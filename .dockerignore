@@ -1,0 +1,9 @@
+*
+!LICENSE
+!THIRD-PARTY.md
+!licenses/
+!package.json
+!package-lock.json
+!core/
+!backend/
+!public/

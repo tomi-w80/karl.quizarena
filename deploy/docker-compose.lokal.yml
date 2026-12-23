@@ -1,0 +1,11 @@
+# QuizArena aus dem Quelltext bauen und lokal starten, ohne Proxy:
+#   docker compose -f deploy/docker-compose.lokal.yml up -d --build     → http://localhost:8091
+services:
+  quizarena:
+    build: ..
+    image: quizarena:lokal
+    ports: ["${APP_PORT:-8091}:8088"]
+    volumes: ["daten:/data"]
+    stop_grace_period: 20s
+volumes:
+  daten:

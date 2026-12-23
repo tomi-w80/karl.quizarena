@@ -1,0 +1,43 @@
+# QuizArena hinter Nginx Proxy Manager (NPM) in Docker auf demselben Server
+#
+# NPM erreicht den Container über seinen Namen: Forward Hostname "quizarena", Port 8088, "Websockets Support" AN.
+# Den Netzwerknamen in eine .env daneben schreiben:  PROXY_NETWORK=<name>
+# Anleitung: deploy/README.md
+
+services:
+  quizarena:
+    image: ghcr.io/tomi-w80/karl.quizarena:latest
+    container_name: quizarena
+    restart: unless-stopped
+    ports:
+      # Nur für Tests direkt auf dem Server (curl); NPM nutzt das gemeinsame Netzwerk.
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8091}:8088"
+    environment:
+      TRUST_PROXY: "1"
+      TZ: Europe/Berlin
+    volumes:
+      - quizarena_data:/data
+    stop_grace_period: 20s
+    networks: [default, proxy]
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+
+  watchtower:
+    image: nickfedor/watchtower:latest
+    container_name: quizarena-watchtower
+    restart: unless-stopped
+    environment:
+      WATCHTOWER_LABEL_ENABLE: "true"
+      WATCHTOWER_POLL_INTERVAL: "300"
+      WATCHTOWER_CLEANUP: "true"
+      TZ: Europe/Berlin
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?PROXY_NETWORK in .env setzen (Netzwerk von Nginx Proxy Manager)}
+
+volumes:
+  quizarena_data:

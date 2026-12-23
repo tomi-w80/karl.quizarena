@@ -1,0 +1,76 @@
+# QuizArena – Version 1.0
+
+**Spielen. Wissen. Gewinnen.** Kostenlose Online-Quizplattform für Familie, Schule und Feste: Raum erstellen, Code
+teilen, gemeinsam spielen. Mitspieler öffnen nur die Website und geben Code und Namen ein, ohne Anmeldung und ohne
+Installation. Wer mag, installiert QuizArena als App (PWA).
+
+- **Betrieb auf dem eigenen Server, Updates, Sicherung:** [`deploy/README.md`](deploy/README.md)
+- **Aufbau des Codes:** [`ARCHITEKTUR.md`](ARCHITEKTUR.md)
+- **Was getestet wurde und was nicht:** [`TESTBERICHT.md`](TESTBERICHT.md)
+
+## Was drin ist
+
+- **Echter Online-Mehrspieler** über WebSockets: sechsstelliger Code, QR-Code und Einladungslink, Lobby, Teams,
+  private und öffentliche Räume, Passwort, Zuschauer, automatische Wiederverbindung
+- **Spielmodi:** Klassisch, Team, Einzelspieler, Weihnachten, König, Überleben, Turnier, Duell, Lernen, Zufall, Umfrage,
+  Familie, Blitz, Experten
+- **Fragetypen:** Multiple Choice, Richtig/Falsch, Mehrfachauswahl, Schätzen, Sortieren, Texteingabe, Bild, Karte, Audio,
+  Video, Umfrage, Wortwolke, offene Frage, Skala, Folie, Entscheidung; jede wertbare Frage auch als Bonusfrage
+- **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
+- **522 Fragen** in 10 Kategorien und 15 fertige Quizze, dazu Zufallsquizze
+- 16 Hintergrunddesigns, eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
+- Freiwillige Konten und ein Administrationsbereich
+
+Punkte und Antwortzeiten berechnet nur der Server. Lösungen verlassen ihn erst, wenn die Frage beendet ist.
+
+## Lokal starten
+
+```sh
+docker compose -f deploy/docker-compose.lokal.yml up -d --build    # http://localhost:8091
+```
+
+oder ohne Docker mit Node.js ab 22.13:
+
+```sh
+npm install
+npm start                                                          # http://localhost:3000
+```
+
+## Administration einrichten
+
+Beim ersten Start steht im Protokoll ein **Einrichtungscode**. Konto anlegen, `/admin` öffnen, Code eingeben. Der Code
+gilt genau einmal. **Vor dem öffentlichen Betrieb** dort die Betreiberangaben (Impressum) eintragen; bis dahin steht auf
+der Seite ein Hinweis statt eines Impressums.
+
+## Einstellungen (Umgebungsvariablen)
+
+| Name | Standard | Bedeutung |
+|---|---|---|
+| `PORT` / `HOST` | 3000 (im Container 8088) / 0.0.0.0 | Adresse des Servers |
+| `DATA_DIR` | `./data` (im Container `/data`) | Datenbank und Medien |
+| `TRUST_PROXY` | 0 | `1` hinter nginx oder Caddy, `cloudflare` nur, wenn alles über Cloudflare kommt |
+| `PUBLIC_URL` | leer | öffentliche Adresse, falls der Proxy `X-Forwarded-Proto` nicht setzt |
+| `OPERATOR` | leer | Betreiberangaben, solange unter `/admin` nichts eingetragen ist |
+
+## Tests
+
+```sh
+npm test               # Spiellogik, API, alle Modi, Wiederverbindung
+npm run test:load      # Lasttest (10 Räume mit je 50 Spielern), z. B. node test/load.mjs 2 50 3
+npm run test:browser   # Durchlauf im Browser (braucht Playwright mit Chromium)
+npm run test:pwa       # Installierbarkeit und Start ohne Netz
+```
+
+Mit `BASE=https://…` prüfen Lasttest, Browser- und PWA-Test eine laufende Installation.
+
+## Bekannte Grenzen
+
+- Zum Spielen ist immer eine Internetverbindung nötig. Offline startet die App nur mit einem Hinweis.
+- Vergessene Passwörter setzt ein Administrator zurück, denn E-Mail-Adressen werden bewusst nicht erfragt.
+- Die Fragenbibliothek ist öffentlich einsehbar, einschließlich der Lösungen.
+- Alle Räume laufen in einem Serverprozess; mehrere parallele Container für dieselbe Datenbank sind nicht vorgesehen.
+- Die Ländergrenzen der Karten stammen unverändert aus Natural Earth.
+
+## Lizenz
+
+GNU General Public License v3.0 oder später, siehe [`LICENSE`](LICENSE). Fremde Bestandteile: [`THIRD-PARTY.md`](THIRD-PARTY.md).

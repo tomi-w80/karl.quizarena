@@ -1,0 +1,9 @@
+{
+  "name": "quizarena", "main": "index.js", "compatibility_date": "2026-01-01",
+  "assets": { "directory": "../public", "html_handling": "none", "not_found_handling": "none" },
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "d1_databases": [{ "binding": "DB", "database_name": "quizarena", "database_id": "HIER-DIE-ID-AUS-wrangler-d1-create-EINTRAGEN" }],
+  "r2_buckets": [{ "binding": "STORAGE", "bucket_name": "quizarena-media" }],
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "QuizHub" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["QuizHub"] }]
+}

@@ -1,0 +1,150 @@
+// Fragetypen, Bereinigung, Bewertung. Läuft ohne Abhängigkeiten auf Node und Cloudflare Workers.
+import { clean } from './moderation.js';
+
+export const TYPES = {
+  choice: { name: 'Multiple Choice', options: [2, 6], scored: true, single: true },
+  truefalse: { name: 'Richtig oder falsch', options: [2, 2], scored: true, single: true },
+  multi: { name: 'Mehrfachauswahl', options: [2, 6], scored: true },
+  estimate: { name: 'Schätzfrage', scored: true },
+  order: { name: 'Sortieren', options: [2, 8], scored: true },
+  text: { name: 'Texteingabe', scored: true },
+  image: { name: 'Bilderquiz', options: [2, 6], scored: true, single: true, needs: 'image' },
+  map: { name: 'Kartenquiz', scored: true, needs: 'image' },
+  audio: { name: 'Audioquiz', options: [2, 6], scored: true, single: true, needs: 'audio' },
+  video: { name: 'Videoquiz', options: [2, 6], scored: true, single: true, needs: 'video' },
+  poll: { name: 'Umfrage', options: [2, 6] },
+  decision: { name: 'Entscheidungsfrage', options: [2, 6] },
+  wordcloud: { name: 'Wortwolke' },
+  open: { name: 'Offene Frage' },
+  scale: { name: 'Bewertungsskala' },
+  slide: { name: 'Präsentationsfolie' },
+};
+export const isScored = q => !!TYPES[q.type]?.scored;
+export const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => (b % 36).toString(36)).join('');
+
+const MEDIA = /^\/(media\/[a-z0-9]{20,40}\.(png|jpg|gif|webp|mp3|ogg|wav|m4a|mp4|webm)|assets\/[a-z0-9_\/-]+\.(svg|png|webp|jpg|mp3|wav|mp4))$/;
+export const mediaUrl = u => typeof u === 'string' && MEDIA.test(u) ? u : '';
+const num = (v, d, lo = -1e15, hi = 1e15) => { const n = typeof v === 'number' ? v : parseFloat(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
+
+// Bringt beliebige Eingaben in die feste Struktur. Unvollständige Fragen bleiben (Entwurf) erhalten.
+export function sanitizeQuestion(raw) {
+  const r = raw && typeof raw === 'object' ? raw : {};
+  const type = Object.hasOwn(TYPES, r.type) ? r.type : 'choice', T = TYPES[type];
+  const q = {
+    id: /^[a-z0-9]{6,20}$/.test(r.id) ? r.id : newId(), type,
+    text: clean(r.text, type === 'slide' ? 200 : 300),
+    image: mediaUrl(r.image), audio: mediaUrl(r.audio), video: mediaUrl(r.video),
+    time: Math.round(num(r.time, 30, 0, 600)), points: Math.round(num(r.points, 1000, 0, 1000)), bonus: !!r.bonus,
+    delay: Math.round(num(r.delay, 0, 0, 300)),
+    explanation: clean(r.explanation, 600), source: clean(r.source, 300), asOf: clean(r.asOf, 20),
+    difficulty: Math.round(num(r.difficulty, 2, 1, 3)), category: clean(r.category, 40), sub: clean(r.sub, 60),
+  };
+  if (q.time && q.time < 3) q.time = 3;
+  if (T.options) {
+    let o = (Array.isArray(r.options) ? r.options : []).slice(0, T.options[1]).map(x => typeof x === 'object' && x ? { text: clean(x.text, 120), image: mediaUrl(x.image) } : { text: clean(x, 120), image: '' });
+    if (type === 'truefalse') o = [{ text: 'Richtig', image: '' }, { text: 'Falsch', image: '' }];
+    while (o.length < T.options[0]) o.push({ text: '', image: '' });
+    q.options = o;
+  }
+  if (T.single || type === 'multi') {
+    const c = [...new Set((Array.isArray(r.correct) ? r.correct : []).filter(i => Number.isInteger(i) && i >= 0 && i < q.options.length))];
+    q.correct = T.single ? c.slice(0, 1) : c.sort((a, b) => a - b);
+  }
+  if (type === 'multi' || type === 'order') q.partial = !!r.partial;
+  if (type === 'estimate') {
+    q.answer = num(r.answer, null); q.min = num(r.min, 0); q.max = num(r.max, 100); q.step = num(r.step, 1, 1e-6);
+    q.tolerance = num(r.tolerance, 10, 0); q.unit = clean(r.unit, 20); q.slider = r.slider !== false;
+  }
+  if (type === 'text') { q.accepted = (Array.isArray(r.accepted) ? r.accepted : []).slice(0, 20).map(x => clean(x, 100)).filter(Boolean); q.ignoreCase = r.ignoreCase !== false; }
+  if (type === 'map') {
+    const t = r.target;
+    q.target = t && typeof t === 'object' ? { x: num(t.x, .5, 0, 1), y: num(t.y, .5, 0, 1), r: num(t.r, .05, .005, .5), ar: num(t.ar, 1, .1, 10) } : null;
+  }
+  if (type === 'scale') { q.max = Math.round(num(r.max, 10, 2, 10)); q.minLabel = clean(r.minLabel, 40); q.maxLabel = clean(r.maxLabel, 40); }
+  if (type === 'slide') { q.body = clean(r.body, 1200); }
+  return q;
+}
+// Gibt eine verständliche Fehlermeldung oder null zurück.
+export function problem(q) {
+  const T = TYPES[q.type];
+  if (!q.text && !(q.type === 'slide' && (q.body || q.image))) return 'Der Fragetext fehlt.';
+  if (T.needs && !q[T.needs]) return { image: 'Es fehlt ein Bild.', audio: 'Es fehlt eine Audiodatei.', video: 'Es fehlt eine Videodatei.' }[T.needs];
+  if (T.options) {
+    if (q.options.some(o => !o.text && !o.image)) return 'Mindestens ein Antwortfeld ist leer.';
+    if (!q.options.some(o => o.image) && new Set(q.options.map(o => o.text.toLowerCase())).size < q.options.length) return 'Zwei Antworten sind gleich.';
+  }
+  if (q.correct && !q.correct.length) return 'Es ist keine richtige Antwort markiert.';
+  if (q.type === 'estimate') {
+    if (q.answer === null) return 'Der richtige Wert fehlt.';
+    if (q.max <= q.min) return 'Der größte Wert muss über dem kleinsten liegen.';
+    if (q.answer < q.min || q.answer > q.max) return 'Der richtige Wert liegt außerhalb des Bereichs.';
+  }
+  if (q.type === 'text' && !q.accepted.length) return 'Es ist keine gültige Antwort hinterlegt.';
+  if (q.type === 'map' && !q.target) return 'Der Zielbereich auf der Karte fehlt.';
+  return null;
+}
+export const normText = (s, ignoreCase = true) => {
+  s = clean(s, 200).replace(/[.!?,;:]+$/, '').replace(/\s*-\s*/g, '-').trim();
+  return ignoreCase ? s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFKD').replace(/[\u0300-\u036f]/g, '') : s;
+};
+// Prüft und normalisiert eine Spielerantwort (Indizes bereits in Originalreihenfolge). null = ungültig.
+export function parseAnswer(q, v) {
+  const n = q.options?.length, idx = i => Number.isInteger(i) && i >= 0 && i < n;
+  switch (q.type) {
+    case 'choice': case 'truefalse': case 'image': case 'audio': case 'video': case 'poll': case 'decision': return idx(v) ? v : null;
+    case 'multi': return Array.isArray(v) && v.length && v.length <= n && v.every(idx) && new Set(v).size === v.length ? [...v].sort((a, b) => a - b) : null;
+    case 'order': return Array.isArray(v) && v.length === n && v.every(idx) && new Set(v).size === n ? v : null;
+    case 'estimate': return typeof v === 'number' && Number.isFinite(v) && Math.abs(v) < 1e15 ? v : null;
+    case 'scale': return Number.isInteger(v) && v >= 1 && v <= q.max ? v : null;
+    case 'text': { const s = clean(v, 100); return typeof v === 'string' && s ? s : null; }
+    case 'wordcloud': { const s = clean(v, 30); return typeof v === 'string' && s ? s : null; }
+    case 'open': { const s = clean(v, 300); return typeof v === 'string' && s ? s : null; }
+    case 'map': return v && typeof v === 'object' && [v.x, v.y].every(c => typeof c === 'number' && c >= 0 && c <= 1) ? { x: v.x, y: v.y } : null;
+  }
+  return null;
+}
+// share: Anteil der Punkte 0..1, correct: gilt als richtige Antwort
+export function grade(q, v) {
+  if (!isScored(q)) return { correct: null, share: 0 };
+  let share = 0, correct = false;
+  if (q.type === 'multi') {
+    const hit = v.filter(i => q.correct.includes(i)).length, miss = v.length - hit;
+    correct = hit === q.correct.length && !miss;
+    share = correct ? 1 : q.partial ? Math.max(0, (hit - miss) / q.correct.length) : 0;
+  } else if (q.type === 'order') {
+    const ok = v.filter((x, i) => x === i).length;
+    correct = ok === v.length; share = correct ? 1 : q.partial ? ok / v.length : 0;
+  } else if (q.type === 'estimate') {
+    const d = Math.abs(v - q.answer);
+    correct = d <= q.tolerance; share = !correct ? 0 : d === 0 ? 1 : 1 - .9 * d / q.tolerance;
+  } else if (q.type === 'text') { correct = q.accepted.some(a => normText(a, q.ignoreCase) === normText(v, q.ignoreCase)); share = +correct; }
+  else if (q.type === 'map') { correct = Math.hypot(v.x - q.target.x, (v.y - q.target.y) / q.target.ar) <= q.target.r; share = +correct; }
+  else { correct = q.correct[0] === v; share = +correct; }
+  return { correct, share };
+}
+export const MAX_POINTS = 2000;
+export function points(q, share, ms, limitMs, s) {
+  if (!isScored(q) || s.scoring === 'none' || share <= 0) return 0;
+  let base = s.scoring === 'custom' ? s.customPoints : q.points;
+  if (q.bonus) base *= 2;
+  if (s.scoring === 'double') base *= 2;
+  base = Math.min(MAX_POINTS, base);
+  const fast = (s.scoring === 'speed' || s.scoring === 'double') && limitMs > 0 ? 1 - .5 * Math.min(1, Math.max(0, ms / limitMs)) : 1;
+  return Math.round(base * share * fast);
+}
+export function sanitizeQuiz(raw) {
+  const r = raw && typeof raw === 'object' ? raw : {}, seen = new Set();
+  return {
+    title: clean(r.title, 100), description: clean(r.description, 500), cover: mediaUrl(r.cover), category: clean(r.category, 40) || 'gemischt',
+    difficulty: Math.round(num(r.difficulty, 2, 1, 3)), language: /^[a-z]{2}$/.test(r.language) ? r.language : 'de',
+    theme: /^[a-z]{3,20}$/.test(r.theme) ? r.theme : 'standard', music: /^[a-z]{3,20}$/.test(r.music) ? r.music : 'auto',
+    audience: clean(r.audience, 60), duration: Math.round(num(r.duration, 0, 0, 600)),
+    questions: (Array.isArray(r.questions) ? r.questions : []).slice(0, 200).map(sanitizeQuestion).map(q => { if (seen.has(q.id)) q.id = newId(); seen.add(q.id); return q; }),
+  };
+}
+export const estimateMinutes = qs => Math.max(1, Math.round(qs.reduce((a, q) => a + (q.type === 'slide' ? 12 : (q.time || 30) * .7 + 12), 0) / 60));
+export function shuffle(a) {
+  a = [...a];
+  for (let i = a.length - 1; i > 0; i--) { const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}

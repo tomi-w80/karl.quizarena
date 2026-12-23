@@ -1,0 +1,68 @@
+# QuizArena auf dem eigenen Server
+#
+#   docker compose up -d                  # App + automatische Updates
+#   docker compose --profile https up -d  # zusätzlich Caddy mit automatischem HTTPS
+#
+# Anleitung: deploy/README.md
+
+services:
+  quizarena:
+    image: ghcr.io/tomi-w80/karl.quizarena:latest
+    container_name: quizarena
+    restart: unless-stopped
+    ports:
+      # Standard: erreichbar unter 192.168.0.13:8091 – dorthin leitet der nginx für
+      # quizarena.karl-warnecke.de weiter (8088–8090 belegen die anderen Apps).
+      # Abweichend in einer .env daneben, z. B. APP_BIND=127.0.0.1 oder APP_PORT=8092
+      - "${APP_BIND:-192.168.0.13}:${APP_PORT:-8091}:8088"
+    environment:
+      # 1 = der Proxy davor meldet Adresse und HTTPS (X-Forwarded-For, X-Forwarded-Proto).
+      # Nur "cloudflare" eintragen, wenn wirklich alle Zugriffe über Cloudflare kommen. Ohne Proxy: 0
+      TRUST_PROXY: "${TRUST_PROXY:-1}"
+      TZ: Europe/Berlin
+    volumes:
+      - quizarena_data:/data   # Datenbank und hochgeladene Medien
+    stop_grace_period: 20s     # laufende Spiele werden beim Beenden gesichert
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+
+  # Prüft regelmäßig, ob ein neues Image veröffentlicht wurde, und startet die App damit neu.
+  # Laufende Räume überstehen den Neustart: Der Spielstand wird gesichert, die Geräte verbinden sich neu.
+  watchtower:
+    image: nickfedor/watchtower:latest
+    container_name: quizarena-watchtower
+    restart: unless-stopped
+    environment:
+      WATCHTOWER_LABEL_ENABLE: "true"       # nur Container mit dem Label oben aktualisieren
+      WATCHTOWER_POLL_INTERVAL: "300"       # alle 5 Minuten nachsehen
+      WATCHTOWER_CLEANUP: "true"            # alte Images löschen
+      TZ: Europe/Berlin
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      # Nur falls das Image privat ist: nach `docker login ghcr.io` zusätzlich
+      # - /root/.docker/config.json:/config.json:ro
+
+  # Optional: HTTPS-Reverse-Proxy mit automatischem Let's-Encrypt-Zertifikat.
+  # Nur verwenden, wenn auf dem Server noch kein Reverse-Proxy (nginx, Traefik, …) auf Port 80/443 läuft.
+  caddy:
+    image: caddy:2-alpine
+    container_name: quizarena-caddy
+    profiles: ["https"]
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:-quizarena.karl-warnecke.de}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - quizarena
+
+volumes:
+  quizarena_data:
+  caddy_data:
+  caddy_config:

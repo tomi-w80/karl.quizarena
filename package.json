@@ -1,0 +1,31 @@
+{
+  "name": "quizarena",
+  "version": "1.0.0",
+  "description": "Online-Quizplattform: Raum erstellen, Code teilen, gemeinsam spielen",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings backend/node.js",
+    "test": "node --test test/*.test.mjs",
+    "test:load": "node test/load.mjs",
+    "test:browser": "node test/e2e.mjs",
+    "inhalte": "node scripts/build-content.mjs",
+    "test:pwa": "node test/pwa.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/unbounded": "^5.3.1",
+    "flag-icons": "^7.9.0",
+    "qrcode-generator": "^2.0.4",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "wrangler": "^4.177.0"
+  }
+}

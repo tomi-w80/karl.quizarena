@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "QuizArena",
+  "short_name": "QuizArena",
+  "description": "Spielen. Wissen. Gewinnen. Raum erstellen, Code teilen, gemeinsam quizzen.",
+  "lang": "de",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#2c1d57",
+  "theme_color": "#2c1d57",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Raum erstellen", "url": "/erstellen", "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Raum beitreten", "url": "/j", "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
