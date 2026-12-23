@@ -164,7 +164,7 @@ export function createApp({ db, media, hub, config = {} }) {
     const r = await db.get('SELECT q.*, u.name AS author FROM quizzes q LEFT JOIN users u ON u.id=q.owner WHERE q.id=?', id); if (!r) fail(404, 'Dieses Quiz gibt es nicht (mehr).');
     const own = !!c.user && r.owner === c.user.id, adm = c.user?.role === 'admin' && !!r.builtin;
     if (write ? !(own || adm) : !(own || adm || r.visibility === 'public')) fail(write ? 403 : 404, write ? 'Du darfst dieses Quiz nicht bearbeiten.' : 'Dieses Quiz gibt es nicht oder es ist privat.');
-    r.own = own; r.edit = own || adm; r.d = JSON.parse(r.data); return r;
+    r.own = own; r.edit = own || adm; r.d = JSON.parse(r.data); r.d.questions = r.d.questions.map(sanitizeQuestion); return r; // ergänzt Felder, die ältere Versionen noch nicht kannten
   };
   const cols = z => [z.title || 'Unbenanntes Quiz', z.category, z.difficulty, z.language, z.questions.length, z.duration || estimateMinutes(z.questions)];
   const quizProblems = z => { const p = z.questions.map((q, i) => ({ i, id: q.id, text: problem(q) })).filter(x => x.text); if (!z.title) p.unshift({ i: -1, text: 'Der Titel fehlt.' }); if (!z.questions.length) p.push({ i: -1, text: 'Das Quiz hat noch keine Fragen.' }); return p; };
@@ -217,7 +217,7 @@ export function createApp({ db, media, hub, config = {} }) {
   on('POST', '/api/quizzes/:id/copy', async c => { const r = await getQuiz(c, c.p.id); return { id: await insertQuiz(c, sanitizeQuiz({ ...r.d, title: (r.d.title + ' (Kopie)').slice(0, 100) })) }; });
   on('POST', '/api/quizzes/:id/favorite', async c => { const u = await ensure(c); await getQuiz(c, c.p.id); await db.run(c.body.on ? 'INSERT OR IGNORE INTO favorites (user_id,quiz_id) VALUES (?,?)' : 'DELETE FROM favorites WHERE user_id=? AND quiz_id=?', u.id, c.p.id); return { ok: true }; });
   on('POST', '/api/quizzes/:id/report', async c => { await limit('rep:' + await ipKey(c), 10, 3600); const r = await getQuiz(c, c.p.id), reason = clean(c.body.reason, 500); if (!reason) fail(400, 'Bitte beschreibe kurz, was nicht stimmt.'); await db.run('INSERT INTO reports (id,quiz_id,reason,reporter,at) VALUES (?,?,?,?,?)', randomHex(8), r.id, reason, c.user?.id || null, Date.now()); return { ok: true }; });
-  on('GET', '/api/quizzes/:id/export', async c => { const r = await getQuiz(c, c.p.id, true); return c.url.searchParams.get('format') === 'csv' ? file(questionsToCsv(r.d.questions), r.title + '.csv', 'text/csv') : file(JSON.stringify({ format: 'quizarena', version: 1, ...r.d }, null, 2), r.title + '.json', 'application/json'); });
+  on('GET', '/api/quizzes/:id/export', async c => { const r = await getQuiz(c, c.p.id, true); return c.url.searchParams.get('format') === 'csv' ? file(questionsToCsv(r.d.questions), r.title + '.csv', 'text/csv') : file(JSON.stringify({ format: 'quizarena', version: 2, ...r.d }, null, 2), r.title + '.json', 'application/json'); });
   on('GET', '/api/csv-template', async () => file(template(), 'quizarena-vorlage.csv', 'text/csv'));
   on('POST', '/api/import', async c => {
     await limit('imp:' + await ipKey(c), 60, 3600); let raw, meta = {};
@@ -237,7 +237,7 @@ export function createApp({ db, media, hub, config = {} }) {
     if (g('difficulty')) { w.push('difficulty=?'); a.push(+g('difficulty')); }
     if (g('q')) { w.push("text LIKE ? ESCAPE '\\'"); a.push(like(g('q'))); }
     const W = w.join(' AND '), off = Math.max(0, +g('offset') || 0);
-    return { total: (await db.get(`SELECT COUNT(*) n FROM library WHERE ${W}`, ...a)).n, items: (await db.all(`SELECT id,data FROM library WHERE ${W} ORDER BY category,sub,id LIMIT 30 OFFSET ?`, ...a, off)).map(r => ({ ...JSON.parse(r.data), id: r.id })), subs: g('category') ? (await db.all('SELECT DISTINCT sub FROM library WHERE active=1 AND category=? ORDER BY sub', g('category'))).map(r => r.sub) : [] };
+    return { total: (await db.get(`SELECT COUNT(*) n FROM library WHERE ${W}`, ...a)).n, items: (await db.all(`SELECT id,data FROM library WHERE ${W} ORDER BY category,sub,id LIMIT 30 OFFSET ?`, ...a, off)).map(r => ({ ...sanitizeQuestion(JSON.parse(r.data)), id: r.id })), subs: g('category') ? (await db.all('SELECT DISTINCT sub FROM library WHERE active=1 AND category=? ORDER BY sub', g('category'))).map(r => r.sub) : [] };
   });
   async function randomQuestions({ categories, difficulty, count, time, survey }) {
     const cats = (Array.isArray(categories) ? categories : []).filter(x => typeof x === 'string').slice(0, 30), w = ['active=1'], a = [];
@@ -250,7 +250,7 @@ export function createApp({ db, media, hub, config = {} }) {
     const qs = await randomQuestions(c.body); if (!qs.length) fail(400, 'Für diese Auswahl gibt es keine Fragen in der Bibliothek.');
     const cats = c.body.categories || []; return { id: await insertQuiz(c, sanitizeQuiz({ title: clean(c.body.title, 100) || 'Zufallsquiz', category: cats.length === 1 ? cats[0] : 'gemischt', difficulty: c.body.difficulty || 2, questions: qs })), count: qs.length };
   });
-  on('GET', '/api/templates', async c => c.user ? { items: (await db.all('SELECT id,name,data FROM templates WHERE user_id=? ORDER BY name', c.user.id)).map(r => ({ id: r.id, name: r.name, q: JSON.parse(r.data) })) } : { items: [] });
+  on('GET', '/api/templates', async c => c.user ? { items: (await db.all('SELECT id,name,data FROM templates WHERE user_id=? ORDER BY name', c.user.id)).map(r => ({ id: r.id, name: r.name, q: sanitizeQuestion(JSON.parse(r.data)) })) } : { items: [] });
   on('POST', '/api/templates', async c => { const u = await ensure(c), q = sanitizeQuestion(c.body.q); if ((await db.get('SELECT COUNT(*) n FROM templates WHERE user_id=?', u.id)).n >= 200) fail(400, 'Mehr als 200 Vorlagen sind nicht möglich.'); await db.run('INSERT INTO templates (id,user_id,name,data) VALUES (?,?,?,?)', randomHex(8), u.id, clean(c.body.name, 80) || q.text.slice(0, 80) || 'Vorlage', JSON.stringify(q)); return { ok: true }; });
   on('DELETE', '/api/templates/:id', async c => { await db.run('DELETE FROM templates WHERE id=? AND user_id=?', c.p.id, c.user?.id || ''); return { ok: true }; });
 

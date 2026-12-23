@@ -3,6 +3,8 @@ import fs from 'node:fs'; import path from 'node:path'; import { createHash } fr
 import os from 'node:os';
 import { feature } from 'topojson-client';
 import { parseFile } from '../content/parse.mjs';
+import { MAPS } from '../core/geo.js';
+import { schaetzen, puzzle, orte } from '../content/puzzles.mjs';
 import { sanitizeQuestion, sanitizeQuiz, problem } from '../core/questions.js';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), P = (...a) => path.join(root, ...a), out = P('public/assets');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'qa-')); process.on('exit', () => fs.rmSync(tmp, { recursive: true, force: true }));
@@ -10,11 +12,8 @@ for (const d of ['public/assets/flags', 'public/assets/maps', 'public/assets/aud
 for (const f of ['unbounded', 'figtree']) fs.copyFileSync(P(`node_modules/@fontsource-variable/${f}/files/${f}-latin-wght-normal.woff2`), P(`public/fonts/${f}.woff2`));
 
 // ---- Karten (Natural Earth, gemeinfrei) in Mercator- bzw. Plattkartenprojektion ----
-const merc = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
-const MAPS = { welt: { file: 'countries-110m', box: [-170, -56, 190, 80], w: 1600, y: l => l }, europa: { file: 'countries-50m', box: [-25, 34, 45, 71.5], w: 1400, y: merc }, deutschland: { file: 'countries-10m', box: [4.8, 47, 16.2, 55.3], w: 1100, y: merc } };
 for (const [name, m] of Object.entries(MAPS)) {
-  const [x0, y0, x1, y1] = m.box, k = m.w / (x1 - x0), ky = m.y === merc ? k * 180 / Math.PI : k * 1.15, Y0 = m.y(y0), Y1 = m.y(y1);
-  m.h = Math.round((Y1 - Y0) * ky); m.at = (lon, lat) => [((lon < x0 ? lon + 360 : lon) - x0) * k, (Y1 - m.y(Math.max(-84, Math.min(84, lat)))) * ky];
+  const [x0, y0, x1, y1] = m.box, { k, ky, Y1 } = m;
   const topo = JSON.parse(fs.readFileSync(P(`node_modules/world-atlas/${m.file}.json`))), fc = feature(topo, topo.objects.countries); let d = '', de = '';
   for (const f of fc.features) for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) {
     if (f.properties.name === 'Antarctica') continue;
@@ -27,6 +26,9 @@ for (const [name, m] of Object.entries(MAPS)) {
   const st = 'stroke="#fff" stroke-width="1.5" stroke-linejoin="round"';
   fs.writeFileSync(path.join(out, 'maps', name + '.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${m.w} ${m.h}" width="${m.w}" height="${m.h}"><rect width="100%" height="100%" fill="#a9d3e8"/><path d="${d}" fill="${de ? '#cfd3c0' : '#8dbb7c'}" ${st}/>${de ? `<path d="${de}" fill="#8dbb7c" ${st}/>` : ''}</svg>`);
 }
+// Vereinfachte Landflächen für den drehenden Globus der Geografiewelt
+{ const topo = JSON.parse(fs.readFileSync(P('node_modules/world-atlas/land-110m.json'))), rings = []; for (const f of feature(topo, topo.objects.land).features) for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) { const r = [], src = poly[0]; for (const p of src) { const l = r.at(-1); if (!l || Math.hypot((p[0] - l[0]) * Math.cos(p[1] * Math.PI / 180), p[1] - l[1]) > 2.2) r.push(p.map(Math.round)); } if (r.length > 4) rings.push(r.flat()); }
+  fs.writeFileSync(P('public/js/land.js'), `// Erzeugt durch scripts/build-content.mjs aus Natural Earth (gemeinfrei)\nexport default ${JSON.stringify(rings)};\n`); }
 const loc = (map, text, lon, lat, r, difficulty, explanation, sub = 'Karte') => { const m = MAPS[map], [x, y] = m.at(lon, lat); return { type: 'map', category: 'geografie', sub, difficulty, time: 30, text, image: `/assets/maps/${map}.svg`, target: { x: x / m.w, y: y / m.h, r, ar: m.w / m.h }, explanation }; };
 const maps = [
   loc('welt', 'Wo befindet sich der Mount Everest?', 86.9, 28, .045, 2, 'Der Mount Everest liegt im Himalaya an der Grenze zwischen Nepal und China (Tibet).'),
@@ -96,6 +98,9 @@ quiz('start-familienweihnacht', 'Das große Familien-Weihnachtsquiz', 'Wissen, M
   { type: 'poll', text: 'Was ist euer Lieblingsweihnachtsessen?', options: ['Kartoffelsalat und Würstchen', 'Weihnachtsgans', 'Raclette', 'Fondue'], time: 30 },
   ...spread(xm.filter(q => q.difficulty === 1), 5), library.find(q => q.id === 'melodie001'), { type: 'wordcloud', text: 'Was verbindet ihr mit Weihnachten?', time: 45 }, ...spread(xm.filter(q => q.difficulty === 2), 5), library.find(q => q.id === 'melodie002'),
   { type: 'decision', text: 'Würdest du lieber beim Weihnachtsmann in der Werkstatt arbeiten oder seinen Schlitten fliegen?', options: ['In der Werkstatt', 'Den Schlitten fliegen'], time: 20 }, library.find(q => q.id === 'melodie003'), { ...xm.filter(q => q.difficulty === 3).at(-1), bonus: true }, { type: 'scale', text: 'Wie weihnachtlich ist euch gerade zumute?', max: 10, minLabel: 'Gar nicht', maxLabel: 'Sehr', time: 30 }], { audience: 'Familien', difficulty: 1 });
+quiz('start-puzzle', 'Der große Puzzle-Abend', 'Buchstaben, Bilder, Memory, Zeitstrahl und mehr: alle neuen Aufgaben in einem Quiz.', 'gemischt', 'standard', puzzle);
+quiz('start-schaetzen', 'Gut geschätzt!', 'Jahreszahlen, Höhen, Längen und Flächen. Wer am nächsten dran ist, gewinnt.', 'allgemeinwissen', 'geschichte', schaetzen);
+quiz('start-orte', 'Triff den Ort', 'Je näher am Ziel, desto mehr Punkte.', 'geografie', 'weltreise', orte);
 quiz('start-weihnachten', 'Weihnachten rund um die Welt', 'Bräuche, Lieder, Filme und Geschichten zum Fest.', 'weihnachten', 'weihnachten', spread(xm, 20));
 quiz('start-geografie', 'Einmal um die Erde', 'Hauptstädte, Flüsse, Gebirge und Rekorde.', 'geografie', 'weltreise', spread(by('geografie', q => std(q) && !q.image), 20));
 quiz('start-flaggen', 'Flaggen erkennen', 'Welche Flagge gehört zu welchem Land?', 'geografie', 'weltreise', by('geografie', q => std(q) && q.image));

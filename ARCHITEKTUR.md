@@ -7,6 +7,7 @@ Browser (public/) ── HTTP /api ──► backend/app.js ──► SQLite, Me
 
 - `core/` – Spiellogik ohne Bezug zu Server oder Datenbank: Fragetypen und Wertung (`questions.js`), Modi und
   Raumeinstellungen (`settings.js`), Spielablauf (`room.js`), Raumverwaltung und Nachrichten (`hub.js`), Namensfilter
+- `public/js/kern/` – Regeln der Puzzles, Textbereinigung und Geografie, die Server und Browser gemeinsam nutzen
 - `backend/` – `app.js` (API, Konten, Administration), `node.js` (Server für den Eigenbetrieb), `schema.js` (Tabellen),
   `seed.js` (erzeugte Fragenbibliothek, nicht von Hand ändern)
 - `content/` – Fragen als Text, Format in `content/FORMAT.md`; `npm run inhalte` erzeugt daraus `backend/seed.js`
@@ -22,4 +23,6 @@ Browser (public/) ── HTTP /api ──► backend/app.js ──► SQLite, Me
 - Dateinamen von Bildern und Klängen dürfen die Antwort nicht verraten.
 - Kein `innerHTML`, keine Inline-Skripte oder -Stile (strenge Content-Security-Policy).
 - Neues JavaScript-Modul: in `APP_FILES` in `public/sw.js` eintragen.
-- Neuer Fragetyp: `core/questions.js`, Anzeige in `public/js/play.js`, Editor in `public/js/types.js` und `editor.js`.
+- Neuer Fragetyp: `core/questions.js`, Name und Symbol in `public/js/types.js`, Anzeige in `play.js`, Formular in `editor.js`.
+- Neues Puzzle: Regeln in `public/js/kern/puzzles.js`, Spiel- und Lösungsansicht in `puzzles.js`, Formular in `puzzle-edit.js`.
+- Spielwelten zeichnet `theme.js`: `paint` das Standbild, `overlay` die Bewegung.

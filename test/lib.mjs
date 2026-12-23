@@ -44,7 +44,7 @@ export const Q = {
   choice: { type: 'choice', text: 'Hauptstadt von Kanada?', options: ['Ottawa', 'Toronto', 'Vancouver', 'Montreal'], correct: [0], time: 20, explanation: 'GEHEIM-Erklaerung' },
   truefalse: { type: 'truefalse', text: 'Der Dreißigjährige Krieg endete 1648.', correct: [0], time: 20 },
   multi: { type: 'multi', text: 'Nachbarn von Deutschland?', options: ['Frankreich', 'Spanien', 'Polen', 'Österreich'], correct: [0, 2, 3], partial: true, time: 20 },
-  estimate: { type: 'estimate', text: 'Höhe des Mount Everest?', answer: 8849, min: 0, max: 12000, tolerance: 1000, unit: 'm', time: 20 },
+  estimate: { type: 'estimate', text: 'Höhe des Mount Everest?', answer: 8849, min: 0, max: 12000, tolerance: 1000, unit: 'm', points: 2000, time: 20 },
   order: { type: 'order', text: 'Chronologisch', options: ['Antike', 'Mittelalter', 'Neuzeit'], partial: true, time: 20 },
   text: { type: 'text', text: 'Rentier mit roter Nase?', accepted: ['Rudolph', 'Rudolf'], time: 20 },
   image: { type: 'image', text: 'Welches Bild?', image: '/assets/logo.svg', options: ['Logo', 'Hund'], correct: [0], time: 20 },
@@ -55,3 +55,26 @@ export const Q = {
   wordcloud: { type: 'wordcloud', text: 'Weihnachten?', time: 20 }, open: { type: 'open', text: 'Schönster Moment?', time: 20 }, scale: { type: 'scale', text: 'Essen?', max: 10, time: 20 }, slide: { type: 'slide', text: 'Willkommen', body: 'Hallo' },
 };
 export const quiz = async (b, questions, x = {}) => (await b.post('/api/quizzes', { title: 'Testquiz', ...x, questions })).id;
+
+// ---- Puzzles: Beispiele, die richtige Eingabe zum ausgeteilten Brett und eine teilweise richtige ----
+const pr = (...l) => l.map(([a, b]) => ({ a: { text: a }, b: { text: b } })), idx = (pool, words) => { const used = new Set(); return words.map(w => { const i = pool.findIndex((t, k) => t === w && !used.has(k)); used.add(i); return i; }); };
+export const KEY = [4, 8, 0, 6, 2, 7, 1, 3, 5];
+export const PUZ = {
+  letters: { q: { type: 'letters', text: 'Hauptstadt?', word: 'Süße Nüsse', extra: 'XQ', hint: 'Tipp', partial: true }, solve: b => idx(b.tiles, [...'SÜßENÜSSE']), secret: 'SÜßE' },
+  spell: { q: { type: 'spell', text: 'Takt?', word: 'Rhythmus', accepted: ['Rythmus-Alt'], partial: true }, solve: () => 'rhythmus', secret: 'Rhythmus' },
+  jigsaw: { q: { type: 'jigsaw', text: 'Bild?', image: '/assets/puzzle/bild.webp', sheet: '/assets/puzzle/teile.webp', sheetKey: KEY, grid: 3, ratio: 1.5 }, solve: b => KEY.map((_, p) => KEY.indexOf(p)), secret: 'bild.webp' },
+  timeline: { q: { type: 'timeline', text: 'Ordne', events: [{ text: 'Caesar', year: -44 }, { text: 'Mauerfall', year: 1989 }, { text: 'Frieden', year: 1648 }] }, solve: b => idx(b.items, ['Caesar', 'Frieden', 'Mauerfall']), secret: '1989' },
+  place: { q: { type: 'timeline', text: 'Platziere', place: true, tolerance: 100, events: [{ text: 'Caesar', year: -44 }, { text: 'Frieden', year: 1648 }] }, solve: b => b.items.map(t => t === 'Caesar' ? -44 : 1648), secret: '1648' },
+  numsort: { q: { type: 'numsort', text: 'Zahlen', numbers: ['1/2', '-3', '0,75', '20 %'] }, solve: b => idx(b.tiles, ['-3', '20 %', '1/2', '0,75']), secret: null },
+  sentence: { q: { type: 'sentence', text: 'Satz', sentence: 'Der frühe Vogel fängt den Wurm', extras: ['Käfer'], partial: true }, solve: b => idx(b.tiles, 'Der frühe Vogel fängt den Wurm'.split(' ')), secret: 'Der frühe Vogel' },
+  connect: { q: { type: 'connect', text: 'Verbinde', pairs: pr(['Goethe', 'Faust'], ['Schiller', 'Tell'], ['Ende', 'Momo']) }, solve: b => b.left.map(l => b.right.findIndex(r => r.text === { Goethe: 'Faust', Schiller: 'Tell', Ende: 'Momo' }[l.text])), secret: null },
+  cloze: { q: { type: 'cloze', text: 'Lücken', cloze: 'Der [Rhein|Rhin] fließt durch [Köln].' }, solve: () => ['rhin', 'köln'], secret: 'Köln' },
+  bank: { q: { type: 'cloze', text: 'Lücken', cloze: 'Der [Rhein] fließt durch [Köln].', bank: true, extras: ['Elbe'] }, solve: b => idx(b.bank, ['Rhein', 'Köln']), secret: null },
+  crossword: { q: { type: 'crossword', text: 'Kreuz', entries: [{ word: 'STERN', clue: 'Oben' }, { word: 'KERZE', clue: 'Brennt' }, { word: 'ENGEL', clue: 'Flügel' }] }, solve: b => { const w = { Oben: 'STERN', Brennt: 'KERZE', Flügel: 'ENGEL' }, v = b.cells.map(() => ''); b.words.forEach(x => x.cells.forEach((c, i) => { v[c] = w[x.clue][i].toLowerCase(); })); return v; }, secret: 'STERN' },
+  recall: { q: { type: 'recall', text: 'Merken', items: ['Puppe', 'Ball', 'Buch'], extras: ['Roller', 'Zug'], secs: 3 }, solve: b => idx(b.pool, ['Ball', 'Puppe', 'Buch']), secret: null },
+  math: { q: { type: 'math', text: 'Rechne', expr: '12 × 7 + 5' }, solve: () => 89, secret: '89' },
+  flag: { q: { type: 'flag', text: 'Italien', layout: 'v3', colors: ['gruen', 'weiss', 'rot'], partial: true }, solve: () => ['gruen', 'weiss', 'rot'], secret: '"colors"' },
+  error: { q: { type: 'error', text: 'Fehler?', statement: 'Der Krieg endete 1748', wrong: [3], fix: 'Der Krieg endete 1648' }, solve: () => [3], secret: '1648' },
+};
+for (const p of Object.values(PUZ)) Object.assign(p.q, { time: 60, explanation: 'GEHEIM-Erklaerung' });
+export const MEMORY = { type: 'memory', text: 'Paare', time: 60, pairs: pr(['Paris', 'Frankreich'], ['Rom', 'Italien'], ['Wien', 'Österreich']) };

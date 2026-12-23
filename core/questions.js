@@ -1,10 +1,14 @@
 // Fragetypen, Bereinigung, Bewertung. Läuft ohne Abhängigkeiten auf Node und Cloudflare Workers.
 import { clean } from './moderation.js';
+import { newId, mediaUrl, num, shuffle, normText, round } from './base.js';
+import { PUZZLES } from './puzzles.js';
+import { distanceKm, mapOf } from './geo.js';
+export { newId, mediaUrl, shuffle, normText, PUZZLES };
 
 export const TYPES = {
   choice: { name: 'Multiple Choice', options: [2, 6], scored: true, single: true },
   truefalse: { name: 'Richtig oder falsch', options: [2, 2], scored: true, single: true },
-  multi: { name: 'Mehrfachauswahl', options: [2, 6], scored: true },
+  multi: { name: 'Mehrfachauswahl', options: [2, 12], scored: true },
   estimate: { name: 'Schätzfrage', scored: true },
   order: { name: 'Sortieren', options: [2, 8], scored: true },
   text: { name: 'Texteingabe', scored: true },
@@ -12,6 +16,21 @@ export const TYPES = {
   map: { name: 'Kartenquiz', scored: true, needs: 'image' },
   audio: { name: 'Audioquiz', options: [2, 6], scored: true, single: true, needs: 'audio' },
   video: { name: 'Videoquiz', options: [2, 6], scored: true, single: true, needs: 'video' },
+  uncover: { name: 'Bild erkennen', options: [2, 6], scored: true, single: true, needs: 'image' },
+  letters: { name: 'Buchstabenpuzzle', scored: true, puzzle: true },
+  spell: { name: 'Buchstabieren', scored: true, puzzle: true },
+  jigsaw: { name: 'Bilderpuzzle', scored: true, puzzle: true },
+  memory: { name: 'Memory', scored: true, puzzle: true },
+  timeline: { name: 'Zeitstrahl', scored: true, puzzle: true },
+  numsort: { name: 'Zahlen sortieren', scored: true, puzzle: true },
+  sentence: { name: 'Satz bauen', scored: true, puzzle: true },
+  connect: { name: 'Verbinden', scored: true, puzzle: true },
+  cloze: { name: 'Lückentext', scored: true, puzzle: true },
+  crossword: { name: 'Kreuzworträtsel', scored: true, puzzle: true },
+  recall: { name: 'Gedächtnis', scored: true, puzzle: true },
+  math: { name: 'Rechenaufgabe', scored: true, puzzle: true },
+  flag: { name: 'Flaggenpuzzle', scored: true, puzzle: true },
+  error: { name: 'Fehler finden', scored: true, puzzle: true },
   poll: { name: 'Umfrage', options: [2, 6] },
   decision: { name: 'Entscheidungsfrage', options: [2, 6] },
   wordcloud: { name: 'Wortwolke' },
@@ -19,12 +38,10 @@ export const TYPES = {
   scale: { name: 'Bewertungsskala' },
   slide: { name: 'Präsentationsfolie' },
 };
+export const isPuzzle = q => !!TYPES[q.type]?.puzzle;
 export const isScored = q => !!TYPES[q.type]?.scored;
-export const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => (b % 36).toString(36)).join('');
 
-const MEDIA = /^\/(media\/[a-z0-9]{20,40}\.(png|jpg|gif|webp|mp3|ogg|wav|m4a|mp4|webm)|assets\/[a-z0-9_\/-]+\.(svg|png|webp|jpg|mp3|wav|mp4))$/;
-export const mediaUrl = u => typeof u === 'string' && MEDIA.test(u) ? u : '';
-const num = (v, d, lo = -1e15, hi = 1e15) => { const n = typeof v === 'number' ? v : parseFloat(v); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
+const digits = v => (String(v).split('.')[1] || '').length;
 
 // Bringt beliebige Eingaben in die feste Struktur. Unvollständige Fragen bleiben (Entwurf) erhalten.
 export function sanitizeQuestion(raw) {
@@ -34,7 +51,7 @@ export function sanitizeQuestion(raw) {
     id: /^[a-z0-9]{6,20}$/.test(r.id) ? r.id : newId(), type,
     text: clean(r.text, type === 'slide' ? 200 : 300),
     image: mediaUrl(r.image), audio: mediaUrl(r.audio), video: mediaUrl(r.video),
-    time: Math.round(num(r.time, 30, 0, 600)), points: Math.round(num(r.points, 1000, 0, 1000)), bonus: !!r.bonus,
+    time: Math.round(num(r.time, 30, 0, 600)), points: Math.round(num(r.points, type === 'estimate' ? 2000 : 1000, 0, type === 'estimate' ? 2000 : 1000)), bonus: !!r.bonus,
     delay: Math.round(num(r.delay, 0, 0, 300)),
     explanation: clean(r.explanation, 600), source: clean(r.source, 300), asOf: clean(r.asOf, 20),
     difficulty: Math.round(num(r.difficulty, 2, 1, 3)), category: clean(r.category, 40), sub: clean(r.sub, 60),
@@ -51,14 +68,20 @@ export function sanitizeQuestion(raw) {
     q.correct = T.single ? c.slice(0, 1) : c.sort((a, b) => a - b);
   }
   if (type === 'multi' || type === 'order') q.partial = !!r.partial;
+  if (type === 'multi') q.maxPick = Math.round(num(r.maxPick, 0, 0, 12));
+  if (type === 'uncover') q.effect = ['tiles', 'blur', 'zoom'].includes(r.effect) ? r.effect : 'tiles';
+  if (T.puzzle) Object.assign(q, PUZZLES[type].clean(r));
   if (type === 'estimate') {
-    q.answer = num(r.answer, null); q.min = num(r.min, 0); q.max = num(r.max, 100); q.step = num(r.step, 1, 1e-6);
+    q.answer = num(r.answer, null); q.min = num(r.min, null); q.max = num(r.max, null); q.step = num(r.step, 1, 1e-6);
+    // Fragen aus Version 1 kennen keine Nachkommastellen: aus Lösung und Schrittweite ableiten
+    q.decimals = Math.round(num(r.decimals, Math.min(6, Math.max(digits(q.answer ?? 0), digits(q.step))), 0, 6)); q.year = r.year === true; q.speed = r.speed === true;
     q.tolerance = num(r.tolerance, 10, 0); q.unit = clean(r.unit, 20); q.slider = r.slider !== false;
   }
   if (type === 'text') { q.accepted = (Array.isArray(r.accepted) ? r.accepted : []).slice(0, 20).map(x => clean(x, 100)).filter(Boolean); q.ignoreCase = r.ignoreCase !== false; }
   if (type === 'map') {
     const t = r.target;
     q.target = t && typeof t === 'object' ? { x: num(t.x, .5, 0, 1), y: num(t.y, .5, 0, 1), r: num(t.r, .05, .005, .5), ar: num(t.ar, 1, .1, 10) } : null;
+    q.distance = r.distance === true; q.maxKm = num(r.maxKm, 500, 1, 20000); q.mapKm = num(r.mapKm, 0, 0, 50000); q.speed = r.speed === true;
   }
   if (type === 'scale') { q.max = Math.round(num(r.max, 10, 2, 10)); q.minLabel = clean(r.minLabel, 40); q.maxLabel = clean(r.maxLabel, 40); }
   if (type === 'slide') { q.body = clean(r.body, 1200); }
@@ -68,6 +91,7 @@ export function sanitizeQuestion(raw) {
 export function problem(q) {
   const T = TYPES[q.type];
   if (!q.text && !(q.type === 'slide' && (q.body || q.image))) return 'Der Fragetext fehlt.';
+  if (T.puzzle) return PUZZLES[q.type].problem(q);
   if (T.needs && !q[T.needs]) return { image: 'Es fehlt ein Bild.', audio: 'Es fehlt eine Audiodatei.', video: 'Es fehlt eine Videodatei.' }[T.needs];
   if (T.options) {
     if (q.options.some(o => !o.text && !o.image)) return 'Mindestens ein Antwortfeld ist leer.';
@@ -76,25 +100,25 @@ export function problem(q) {
   if (q.correct && !q.correct.length) return 'Es ist keine richtige Antwort markiert.';
   if (q.type === 'estimate') {
     if (q.answer === null) return 'Der richtige Wert fehlt.';
-    if (q.max <= q.min) return 'Der größte Wert muss über dem kleinsten liegen.';
-    if (q.answer < q.min || q.answer > q.max) return 'Der richtige Wert liegt außerhalb des Bereichs.';
+    if (q.min !== null && q.max !== null && q.max <= q.min) return 'Der größte Wert muss über dem kleinsten liegen.';
+    if (!(q.tolerance > 0)) return 'Die maximale Abweichung muss größer als null sein.';
+    if (q.min !== null && q.answer < q.min || q.max !== null && q.answer > q.max) return 'Der richtige Wert liegt außerhalb des Bereichs.';
   }
   if (q.type === 'text' && !q.accepted.length) return 'Es ist keine gültige Antwort hinterlegt.';
   if (q.type === 'map' && !q.target) return 'Der Zielbereich auf der Karte fehlt.';
+  if (q.type === 'map' && q.distance && !mapOf(q.image) && !q.mapKm) return 'Gib an, wie viele Kilometer die Karte breit ist, oder nutze einen Zielbereich.';
+  if (q.type === 'multi' && q.maxPick && q.maxPick >= q.options.length) return 'Die begrenzte Auswahl muss kleiner sein als die Zahl der Antworten.';
   return null;
 }
-export const normText = (s, ignoreCase = true) => {
-  s = clean(s, 200).replace(/[.!?,;:]+$/, '').replace(/\s*-\s*/g, '-').trim();
-  return ignoreCase ? s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFKD').replace(/[\u0300-\u036f]/g, '') : s;
-};
 // Prüft und normalisiert eine Spielerantwort (Indizes bereits in Originalreihenfolge). null = ungültig.
-export function parseAnswer(q, v) {
+export function parseAnswer(q, v, key) {
+  if (isPuzzle(q)) return PUZZLES[q.type].parse(q, v, key);
   const n = q.options?.length, idx = i => Number.isInteger(i) && i >= 0 && i < n;
   switch (q.type) {
-    case 'choice': case 'truefalse': case 'image': case 'audio': case 'video': case 'poll': case 'decision': return idx(v) ? v : null;
-    case 'multi': return Array.isArray(v) && v.length && v.length <= n && v.every(idx) && new Set(v).size === v.length ? [...v].sort((a, b) => a - b) : null;
+    case 'choice': case 'truefalse': case 'image': case 'audio': case 'video': case 'uncover': case 'poll': case 'decision': return idx(v) ? v : null;
+    case 'multi': return Array.isArray(v) && v.length && v.length <= (q.maxPick || n) && v.every(idx) && new Set(v).size === v.length ? [...v].sort((a, b) => a - b) : null;
     case 'order': return Array.isArray(v) && v.length === n && v.every(idx) && new Set(v).size === n ? v : null;
-    case 'estimate': return typeof v === 'number' && Number.isFinite(v) && Math.abs(v) < 1e15 ? v : null;
+    case 'estimate': return typeof v === 'number' && Number.isFinite(v) && Math.abs(v) < 1e15 && (q.min === null || v >= q.min) && (q.max === null || v <= q.max) ? round(v, q.decimals) : null;
     case 'scale': return Number.isInteger(v) && v >= 1 && v <= q.max ? v : null;
     case 'text': { const s = clean(v, 100); return typeof v === 'string' && s ? s : null; }
     case 'wordcloud': { const s = clean(v, 30); return typeof v === 'string' && s ? s : null; }
@@ -103,21 +127,26 @@ export function parseAnswer(q, v) {
   }
   return null;
 }
+// Abweichung einer Schätzung bzw. Entfernung in km; auf 9 Stellen gerundet, damit gleiche Abweichungen wirklich gleich sind
+export const deviation = (q, v) => q.type === 'estimate' ? round(Math.abs(v - q.answer), 9) : q.type === 'map' && q.distance ? round(distanceKm(q, v, q.target), 3) : null;
 // share: Anteil der Punkte 0..1, correct: gilt als richtige Antwort
 export function grade(q, v) {
   if (!isScored(q)) return { correct: null, share: 0 };
+  if (isPuzzle(q)) return PUZZLES[q.type].grade(q, v);
   let share = 0, correct = false;
   if (q.type === 'multi') {
     const hit = v.filter(i => q.correct.includes(i)).length, miss = v.length - hit;
-    correct = hit === q.correct.length && !miss;
-    share = correct ? 1 : q.partial ? Math.max(0, (hit - miss) / q.correct.length) : 0;
+    const need = Math.min(q.correct.length, q.maxPick || 99), bad = q.options.length - q.correct.length;
+    correct = hit === need && !miss;
+    // Alle falschen Antworten zusammen kosten so viel, wie alle richtigen bringen: Wahlloses Ankreuzen ergibt null.
+    share = correct ? 1 : q.partial ? Math.max(0, hit / need - (miss ? miss / Math.min(bad, q.maxPick || 99) : 0)) : 0;
   } else if (q.type === 'order') {
     const ok = v.filter((x, i) => x === i).length;
     correct = ok === v.length; share = correct ? 1 : q.partial ? ok / v.length : 0;
   } else if (q.type === 'estimate') {
-    const d = Math.abs(v - q.answer);
-    correct = d <= q.tolerance; share = !correct ? 0 : d === 0 ? 1 : 1 - .9 * d / q.tolerance;
+    share = Math.max(0, 1 - deviation(q, v) / q.tolerance); correct = share >= .5; // ab der Hälfte der Punkte zählt es als Treffer
   } else if (q.type === 'text') { correct = q.accepted.some(a => normText(a, q.ignoreCase) === normText(v, q.ignoreCase)); share = +correct; }
+  else if (q.type === 'map' && q.distance) { share = Math.max(0, 1 - deviation(q, v) / q.maxKm); correct = share >= .5; }
   else if (q.type === 'map') { correct = Math.hypot(v.x - q.target.x, (v.y - q.target.y) / q.target.ar) <= q.target.r; share = +correct; }
   else { correct = q.correct[0] === v; share = +correct; }
   return { correct, share };
@@ -128,9 +157,10 @@ export function points(q, share, ms, limitMs, s) {
   let base = s.scoring === 'custom' ? s.customPoints : q.points;
   if (q.bonus) base *= 2;
   if (s.scoring === 'double') base *= 2;
-  base = Math.min(MAX_POINTS, base);
-  const fast = (s.scoring === 'speed' || s.scoring === 'double') && limitMs > 0 ? 1 - .5 * Math.min(1, Math.max(0, ms / limitMs)) : 1;
-  return Math.round(base * share * fast);
+  base = Math.min(q.points > 1000 ? 2 * MAX_POINTS : MAX_POINTS, base);
+  const exact = q.type === 'estimate' || q.type === 'map' && q.distance; // Genauigkeit zählt, Tempo nur auf Wunsch
+  const fast = (s.scoring === 'speed' || s.scoring === 'double') && limitMs > 0 && (!exact || q.speed) ? 1 - .5 * Math.min(1, Math.max(0, ms / limitMs)) : 1;
+  return exact ? round(base * share * fast) : Math.round(base * share * fast);
 }
 export function sanitizeQuiz(raw) {
   const r = raw && typeof raw === 'object' ? raw : {}, seen = new Set();
@@ -143,8 +173,3 @@ export function sanitizeQuiz(raw) {
   };
 }
 export const estimateMinutes = qs => Math.max(1, Math.round(qs.reduce((a, q) => a + (q.type === 'slide' ? 12 : (q.time || 30) * .7 + 12), 0) / 60));
-export function shuffle(a) {
-  a = [...a];
-  for (let i = a.length - 1; i > 0; i--) { const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1); [a[i], a[j]] = [a[j], a[i]]; }
-  return a;
-}

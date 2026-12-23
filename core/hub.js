@@ -1,4 +1,5 @@
 // Verwaltet alle Räume eines Servers: Codes, Beitritt, Begrenzung von Fehlversuchen, Aufräumen, Wiederherstellung.
+import { sanitizeQuestion } from './questions.js';
 import { Room, newRoomData, same } from './room.js';
 const LIMITS = { idleLobby: 3 * 3600e3, idle: 90 * 60e3, podium: 60 * 60e3, empty: 60 * 60e3 };
 
@@ -16,6 +17,7 @@ export class Hub {
       // Nach einem Neustart erhalten laufende Fragen mindestens 15 Sekunden, damit sich alle neu verbinden können.
       const min = Date.now() + 15000;
       if (!d.paused) { if (d.endsAt && d.endsAt < min) d.endsAt = min; if (d.deadline && d.deadline < min) d.deadline = min; }
+      d.questions = d.questions.map(sanitizeQuestion); // Räume aus einer älteren Version
       this.rooms.set(d.code, new Room(d, this.hooks()));
     }
   }

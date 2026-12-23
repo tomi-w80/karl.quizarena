@@ -24,13 +24,13 @@ const ICONS = {
 };
 export const icon = (n, size = 24) => svg('svg', { viewBox: '0 0 24 24', width: size, height: size, fill: 'none', stroke: 'currentColor', 'stroke-width': n === 'grip' || n === 'dice' ? 2.4 : 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true', class: 'icon' }, svg('path', { d: ICONS[n] || ICONS.help }));
 // Eigene Antwortsymbole: Krone, Mond, Stern, Blitz, Blatt, Tropfen
-const SHAPES = ['M3 19h18v-2.500H3zM3 15h18l1-9-5.5 4L12 4 7.5 10 2 6z', 'M20 14.500A8.5 8.5 0 1 1 10 3.500a7 7 0 0 0 10 11z', 'M12 2l3 6.5 7 .9-5.2 4.9 1.4 7L12 17.8 5.8 21.300l1.4-7L2 9.400l7-.9z', 'M13.5 2L4 13.500h6L8.5 22 20 9.500h-6.500z', 'M20.5 3.500C9 3 3.5 8 4 15c0 1.5.4 2.7 1 3.700L3.3 21l1.5 1 1.6-2c6 1.5 14-1.5 14.1-16.500zM7 17c2-4 5-7 9-9.5-3 3.5-5.5 6.5-7.5 10z', 'M12 2s7 7.5 7 12.500a7 7 0 0 1-14 0C5 9.5 12 2 12 2z'];
-export const SHAPE_NAMES = ['Krone', 'Mond', 'Stern', 'Blitz', 'Blatt', 'Tropfen'];
-export const shape = (i, size = 30) => svg('svg', { viewBox: '0 0 24 24', width: size, height: size, fill: 'currentColor', class: 'shape', role: 'img', 'aria-label': SHAPE_NAMES[i % 6] }, svg('path', { d: SHAPES[i % 6] }));
+const SHAPES = ['M3 19h18v-2.500H3zM3 15h18l1-9-5.5 4L12 4 7.5 10 2 6z', 'M20 14.500A8.5 8.5 0 1 1 10 3.500a7 7 0 0 0 10 11z', 'M12 2l3 6.5 7 .9-5.2 4.9 1.4 7L12 17.8 5.8 21.300l1.4-7L2 9.400l7-.9z', 'M13.5 2L4 13.500h6L8.5 22 20 9.500h-6.500z', 'M20.5 3.500C9 3 3.5 8 4 15c0 1.5.4 2.7 1 3.700L3.3 21l1.5 1 1.6-2c6 1.5 14-1.5 14.1-16.500zM7 17c2-4 5-7 9-9.5-3 3.5-5.5 6.5-7.5 10z', 'M12 2s7 7.5 7 12.500a7 7 0 0 1-14 0C5 9.5 12 2 12 2z', 'M12 21S3 15.500 3 9.200A4.8 4.8 0 0 1 12 6.800a4.8 4.8 0 0 1 9 2.400C21 15.500 12 21 12 21z', 'M12 1.500L21.5 12 12 22.500 2.5 12z', 'M12 2.500L1.5 12H5v9.500h5.500V15h3v6.500H19V12h3.500z', 'M12 2l9 10h-5v10H8V12H3z', 'M9 2.500h6V9h6.500v6H15v6.500H9V15H2.5V9H9z', 'M4 2h16v3l-6 7 6 7v3H4v-3l6-7-6-7z'];
+export const SHAPE_NAMES = ['Krone', 'Mond', 'Stern', 'Blitz', 'Blatt', 'Tropfen', 'Herz', 'Raute', 'Haus', 'Pfeil', 'Kreuz', 'Sanduhr'];
+export const shape = (i, size = 30) => svg('svg', { viewBox: '0 0 24 24', width: size, height: size, fill: 'currentColor', class: 'shape', role: 'img', 'aria-label': SHAPE_NAMES[i % 12] }, svg('path', { d: SHAPES[i % 12] }));
 export const AV = { koenig: ['🤴', 'König'], koenigin: ['👸', 'Königin'], ritter: ['🛡️', 'Ritter'], weihnachtsmann: ['🎅', 'Weihnachtsmann'], schneemann: ['⛄', 'Schneemann'], rentier: ['🦌', 'Rentier'], wichtel: ['🧝', 'Wichtel'], katze: ['🐱', 'Katze'], kaninchen: ['🐰', 'Kaninchen'], hund: ['🐶', 'Hund'], fuchs: ['🦊', 'Fuchs'], loewe: ['🦁', 'Löwe'], roboter: ['🤖', 'Roboter'], astronaut: ['🧑‍🚀', 'Astronaut'], zauberer: ['🧙', 'Zauberer'], drache: ['🐲', 'Drache'] };
 export const avatar = (id, cls = '') => h('span.avatar', { class: cls, 'aria-hidden': 'true' }, (AV[id] || AV.katze)[0]);
 
-const DEF = { look: 'dark', motion: 'auto', volume: 60, music: true, sfx: true, name: '', avatar: '' };
+const DEF = { look: 'dark', motion: 'auto', volume: 60, music: true, sfx: true, gfx: 'auto', gfxBg: true, gfxParts: true, gfxShadow: true, gfxGlow: true, tick: true, bigtext: false, contrast: false, name: '', avatar: '' };
 export const prefs = { ...DEF, ...read('qa_prefs', {}) };
 export function read(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }
 export function write(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch { /* privater Modus */ } }
@@ -57,7 +57,7 @@ export const ask = (title, label, value = '', yes = 'Speichern', attrs = {}) => 
 export const field = (label, input, hint) => h('label.field', h('span', label), input, hint ? h('small', hint) : null);
 export const select = (opts, value, onchange, attrs = {}) => h('select', { value, onchange: e => onchange?.(e.target.value), ...attrs }, opts.map(([v, t]) => h('option', { value: v }, t)));
 export const toggle = (label, checked, onchange, hint) => h('label.toggle', h('input', { type: 'checkbox', checked, role: 'switch', onchange: e => onchange?.(e.target.checked) }), h('i'), h('span', label, hint ? h('small', hint) : null));
-export const fmt = n => Number(n).toLocaleString('de-DE');
+export const fmt = n => Number(n).toLocaleString('de-DE', { maximumFractionDigits: 2 });
 export const fmtCode = c => String(c).replace(/(\d{3})(\d{3})/, '$1 $2');
 export const when = t => new Date(t).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' });
 export const DIFF = ['', 'Leicht', 'Mittel', 'Schwer'];

@@ -1,4 +1,4 @@
-# QuizArena – Version 1.0
+# QuizArena – Version 2.0
 
 **Spielen. Wissen. Gewinnen.** Kostenlose Online-Quizplattform für Familie, Schule und Feste: Raum erstellen, Code
 teilen, gemeinsam spielen. Mitspieler öffnen nur die Website und geben Code und Namen ein, ohne Anmeldung und ohne
@@ -14,11 +14,15 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
   private und öffentliche Räume, Passwort, Zuschauer, automatische Wiederverbindung
 - **Spielmodi:** Klassisch, Team, Einzelspieler, Weihnachten, König, Überleben, Turnier, Duell, Lernen, Zufall, Umfrage,
   Familie, Blitz, Experten
-- **Fragetypen:** Multiple Choice, Richtig/Falsch, Mehrfachauswahl, Schätzen, Sortieren, Texteingabe, Bild, Karte, Audio,
-  Video, Umfrage, Wortwolke, offene Frage, Skala, Folie, Entscheidung; jede wertbare Frage auch als Bonusfrage
+- **Fragetypen:** Multiple Choice, Richtig/Falsch, Mehrfachauswahl (bis zwölf Antworten), Schätzen mit Zahlenstrahl,
+  Rechnen, Fehler finden, Texteingabe, Bild, Bild erkennen, Karte mit Entfernung, Audio, Video, Umfrage, Wortwolke, offene
+  Frage, Skala, Folie, Entscheidung; jede wertbare Frage auch als Bonusfrage
+- **Puzzles:** Buchstabenpuzzle, Buchstabieren, Satz bauen, Lückentext, Kreuzworträtsel, Bilderpuzzle, Memory, Gedächtnis,
+  Zeitstrahl, Sortieren, Zahlen sortieren, Verbinden, Flaggenpuzzle
 - **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
-- **522 Fragen** in 10 Kategorien und 15 fertige Quizze, dazu Zufallsquizze
-- 16 Hintergrunddesigns, eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
+- **522 Fragen** in 10 Kategorien und 18 fertige Quizze, dazu Zufallsquizze
+- 17 bewegte Spielwelten, Grafikstufen von Niedrig bis Ultra, reduzierte Bewegung, größere Schrift, stärkerer Kontrast
+- eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
 - Freiwillige Konten und ein Administrationsbereich
 
 Punkte und Antwortzeiten berechnet nur der Server. Lösungen verlassen ihn erst, wenn die Frage beendet ist.
@@ -59,6 +63,9 @@ npm test               # Spiellogik, API, alle Modi, Wiederverbindung
 npm run test:load      # Lasttest (10 Räume mit je 50 Spielern), z. B. node test/load.mjs 2 50 3
 npm run test:browser   # Durchlauf im Browser (braucht Playwright mit Chromium)
 npm run test:pwa       # Installierbarkeit und Start ohne Netz
+npm run test:puzzles   # löst jeden neuen Fragetyp per Klick auf Handy und PC
+npm run test:editor    # legt jeden neuen Fragetyp im Editor an
+npm run test:grafik    # Grafikstufen, reduzierte Bewegung, Verwaltungsseiten
 ```
 
 Mit `BASE=https://…` prüfen Lasttest, Browser- und PWA-Test eine laufende Installation.

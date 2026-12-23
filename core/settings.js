@@ -1,5 +1,5 @@
 import { clean, isBlocked } from './moderation.js';
-export const THEMES = ['standard', 'weihnachten', 'winter', 'mittelalter', 'koenigreich', 'weltraum', 'schule', 'geburtstag', 'halloween', 'sommer', 'dschungel', 'unterwasser', 'neon', 'dunkel', 'rom', 'weltreise'];
+export const THEMES = ['standard', 'weihnachten', 'winter', 'mittelalter', 'koenigreich', 'weltraum', 'schule', 'geburtstag', 'halloween', 'sommer', 'dschungel', 'unterwasser', 'neon', 'dunkel', 'rom', 'weltreise', 'geschichte'];
 export const AVATARS = ['koenig', 'koenigin', 'ritter', 'weihnachtsmann', 'schneemann', 'rentier', 'wichtel', 'katze', 'kaninchen', 'hund', 'fuchs', 'loewe', 'roboter', 'astronaut', 'zauberer', 'drache'];
 // force: Einstellungen, die der Modus festlegt; preset: Vorschläge, die der Gastgeber ändern darf
 export const MODES = {

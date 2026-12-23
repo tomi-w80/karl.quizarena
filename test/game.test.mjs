@@ -17,7 +17,7 @@ test('Alle 16 Fragetypen, Bonus, Rangliste, Siegerehrung, neue Runde', async () 
     const t = qs[i].type; if (i) await next(h, [a, b], i); assert.equal(a.s.q.type, t); if (t === 'slide') continue;
     a.answer(right[t](a)); await a.answered(); assert.equal(a.me.last, undefined, 'keine Auflösung vor Rundenende'); b.answer(wrong[t](b)); await Promise.all([a, b, h].map(c => c.phase('reveal', i)));
     const scored = a.s.q.scored; assert.equal(a.me.last.correct, scored ? true : null, t); assert.equal(b.me.last.correct, scored ? false : null, t); assert.equal(b.me.last.pts, 0, t);
-    assert.equal(a.me.last.pts, scored ? (qs[i].bonus ? 2000 : 1000) : 0, t); score += a.me.last.pts; assert.equal(a.me.score, score);
+    assert.equal(a.me.last.pts, scored ? (qs[i].bonus || t === 'estimate' ? 2000 : 1000) : 0, t); score += a.me.last.pts; assert.equal(a.me.score, score);
     if (t === 'poll') assert.deepEqual(a.s.sol.counts.reduce((x, y) => x + y), 2); if (t === 'wordcloud') { assert.equal(a.s.sol.words.length, 1); assert.equal(a.s.sol.words[0].n, 2); h.host('hideWord', { w: a.s.sol.words[0].k }); await a.until(c => !c.s.sol.words.length, 'Begriff ausgeblendet'); }
     if (t === 'open') { assert.equal(a.s.sol.open.length, 0, 'offene Antworten zuerst nur beim Gastgeber'); assert.equal(h.s.sol.open.length, 2); h.host('showOpen', { pid: h.s.sol.open.find(o => o.text === 'Singen').pid }); await a.until(c => c.s.sol.open.length === 1, 'Freigabe'); assert.equal(a.s.sol.open[0].text, 'Singen'); assert.equal(a.s.sol.open[0].name, undefined); }
     if (t === 'scale') assert.equal(a.s.sol.avg, 6);

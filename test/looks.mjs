@@ -10,6 +10,6 @@ const play = async (name, mode, theme, view, podium = true, settings = {}) => {
 const TV = { viewport: { width: 1920, height: 1080 } }, PC = { viewport: { width: 1100, height: 690 } };
 await Promise.all([play('weihnacht', 'christmas', '', TV), play('koenig', 'king', '', TV), play('team', 'team', 'standard', PC)]);
 if (process.argv[3]) { await br.close(); await S.stop(); console.log(probs); process.exit(0); }
-const themes = ['winter', 'mittelalter', 'weltraum', 'schule', 'geburtstag', 'halloween', 'sommer', 'dschungel', 'unterwasser', 'neon', 'dunkel', 'rom', 'weltreise']; for (let i = 0; i < themes.length; i += 5) await Promise.all(themes.slice(i, i + 5).map(t => play('d-' + t, 'classic', t, PC, false)));
+const themes = ['geschichte', 'winter', 'mittelalter', 'weltraum', 'schule', 'geburtstag', 'halloween', 'sommer', 'dschungel', 'unterwasser', 'neon', 'dunkel', 'rom', 'weltreise']; for (let i = 0; i < themes.length; i += 5) await Promise.all(themes.slice(i, i + 5).map(t => play('d-' + t, 'classic', t, PC, false)));
 const l = await page(PC); await l.goto(S.base); await l.evaluate(() => localStorage.setItem('qa_prefs', JSON.stringify({ ...JSON.parse(localStorage.getItem('qa_prefs') || '{}'), look: 'light' }))); for (const u of ['', 'entdecken', 'editor/neu', 'spielmodi']) { await l.goto(`${S.base}/${u}`); await sleep(700); await l.screenshot({ path: `${dir}/L-hell-${u.replace('/', '-') || 'start'}.png` }); }
 await br.close(); await S.stop(); console.log([...new Set(probs)].join('\n') || 'Keine Browserfehler'); process.exit(0);

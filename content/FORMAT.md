@@ -13,3 +13,5 @@ Antworten:
 - Bild: nur `flag:xx` mit ISO-Ländercode klein, z. B. `flag:pt`
 
 Prüfen: `node content/parse.mjs content/*.txt`
+
+Puzzles, Schätzfragen und Ortsfragen der drei Themenquizze stehen als Objekte in `content/puzzles.mjs`.

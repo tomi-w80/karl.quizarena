@@ -1,5 +1,6 @@
 // Serverseitige Spiellogik eines Raums. Clients senden nur Absichten; Zeit, Richtigkeit und Punkte bestimmt allein diese Klasse.
-import { TYPES, isScored, parseAnswer, grade, points, shuffle, normText, problem } from './questions.js';
+import { TYPES, PUZZLES, isScored, isPuzzle, parseAnswer, grade, points, shuffle, normText, problem, deviation } from './questions.js';
+import { round } from './base.js';
 import { clean, isBlocked } from './moderation.js';
 import { AVATARS, sanitizeSettings } from './settings.js';
 
@@ -10,12 +11,12 @@ const hex = n => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toStr
 export const same = (a, b) => { a = String(a); b = String(b); let d = a.length ^ b.length; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i % (b.length || 1)); return d === 0; };
 
 export function newRoomData({ code, hostUser = null, settings, passHash = '', game, test = false, now }) {
-  return { v: 1, code, hostToken: hex(24), hostUser, settings, passHash, test, created: now, active: now, phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, locked: false, players: {}, teams: [], answers: {}, perm: null, hist: [], gameNo: 0, started: null, result: null, hiddenWords: [], shownOpen: [], feats: {}, ...game };
+  return { v: 1, code, hostToken: hex(24), hostUser, settings, passHash, test, created: now, active: now, phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, locked: false, players: {}, teams: [], answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], gameNo: 0, started: null, result: null, hiddenWords: [], shownOpen: [], feats: {}, ...game };
 }
 
 export class Room {
   constructor(data, hooks) {
-    this.d = data; this.h = hooks; this.conns = new Set(); this.timer = null; this.flushT = null; this.saveT = null; this.countDirty = false; this.closed = false;
+    this.d = data; data.drafts ||= {}; data.work ||= {}; this.h = hooks; this.conns = new Set(); this.timer = null; this.flushT = null; this.saveT = null; this.countDirty = false; this.closed = false;
     if (data.settings.mode === 'team') this.ensureTeams();
     this.arm();
   }
@@ -87,6 +88,8 @@ export class Room {
     const p = c.pid && this.d.players[c.pid];
     switch (m.t) {
       case 'answer': return p && this.answer(c, p, m);
+      case 'draft': return p && this.draft(p, m);
+      case 'flip': return p && this.flip(c, p, m);
       case 'ready': if (p) { p.ready = !!m.v; this.changed(); } return;
       case 'avatar': if (p && this.d.phase === 'lobby' && AVATARS.includes(m.v)) { p.avatar = m.v; this.changed(); } return;
       case 'emoji': {
@@ -98,22 +101,50 @@ export class Room {
       case 'host': return c.role === 'host' ? this.hostCmd(c, m) : this.err(c, 'forbidden', 'Nur der Gastgeber darf das.');
     }
   }
-  answer(c, p, m) {
-    const d = this.d, q = this.q, now = this.now();
-    const no = (code, text) => this.err(c, code, text);
-    if (d.phase !== 'question' || m.i !== d.qi || m.g !== d.gameNo) return no('late', 'Die Zeit für diese Frage ist abgelaufen.');
-    if (d.paused) return no('paused', 'Das Spiel ist pausiert.');
-    if (p.spectator || p.out != null) return no('spectator', 'Du schaust gerade nur zu.');
-    if (d.answers[p.id]) return no('dup', 'Du hast diese Frage schon beantwortet.');
-    if (now < d.openAt - 150) return no('early', 'Die Antworten sind noch nicht freigegeben.');
-    if (d.endsAt && now > d.endsAt + GRACE) return no('late', 'Die Zeit für diese Frage ist abgelaufen.');
-    let v = m.v;
+  // Darf dieser Spieler jetzt etwas eingeben? Sonst Fehlercode und Text.
+  refuse(p, m) {
+    const d = this.d, now = this.now();
+    if (d.phase !== 'question' || m.i !== d.qi || m.g !== d.gameNo) return ['late', 'Die Zeit für diese Frage ist abgelaufen.'];
+    if (d.paused) return ['paused', 'Das Spiel ist pausiert.'];
+    if (p.spectator || p.out != null) return ['spectator', 'Du schaust gerade nur zu.'];
+    if (d.answers[p.id]) return ['dup', 'Du hast diese Frage schon beantwortet.'];
+    if (now < d.openAt - 150) return ['early', 'Die Antworten sind noch nicht freigegeben.'];
+    if (d.endsAt && now > d.endsAt + GRACE) return ['late', 'Die Zeit für diese Frage ist abgelaufen.'];
+    return null;
+  }
+  // Übersetzt die Eingabe eines Geräts (gemischte Reihenfolge) in die Originalfrage. null = ungültig
+  read(v) {
+    const d = this.d;
     if (d.perm) { const map = i => Number.isInteger(i) && i >= 0 && i < d.perm.length ? d.perm[i] : -1; v = Array.isArray(v) ? v.map(map) : map(v); }
-    v = parseAnswer(q, v);
-    if (v === null) return no('invalid', 'Diese Antwort ist ungültig.');
-    const ms = Math.max(0, Math.min(now - d.openAt, d.endsAt ? d.endsAt - d.openAt : Infinity));
-    d.answers[p.id] = { v, ms };
-    this.sendState(c); this.count(); this.saveSoon(); this.checkAll();
+    return parseAnswer(this.q, v, d.deal?.key);
+  }
+  answer(c, p, m) {
+    const d = this.d, no = this.refuse(p, m); if (no) return this.err(c, ...no);
+    const v = this.q.type === 'memory' ? this.memo(p) : this.read(m.v);
+    if (v === null) return this.err(c, 'invalid', 'Diese Antwort ist ungültig.');
+    this.accept(c, p, v);
+  }
+  accept(c, p, v) {
+    const d = this.d; d.answers[p.id] = { v, ms: Math.max(0, Math.min(this.now() - d.openAt, d.endsAt ? d.endsAt - d.openAt : Infinity)) };
+    delete d.drafts[p.id]; this.sendState(c); this.count(); this.saveSoon(); this.checkAll();
+  }
+  // Zwischenstand eines Puzzles: übersteht einen Verbindungsabbruch und zählt, wenn die Zeit abläuft
+  draft(p, m) {
+    if (this.refuse(p, m) || !isPuzzle(this.q) && !['order', 'multi'].includes(this.q.type) || this.q.type === 'memory' || JSON.stringify(m.v ?? null).length > 2500) return;
+    if (this.read(m.v) === null) delete this.d.drafts[p.id]; else this.d.drafts[p.id] = m.v;
+    this.saveSoon();
+  }
+  memo(p) { const w = this.d.work[p.id]; return { found: (w?.found.length || 0) / 2, tries: w?.tries || 0 }; }
+  card(k) { const { p, s } = this.d.deal.key[k]; return this.q.pairs[p][s]; }
+  // Memory: Karteninhalte verlassen den Server erst beim Aufdecken
+  flip(c, p, m) {
+    if (this.q?.type !== 'memory') return; const no = this.refuse(p, m); if (no) return this.err(c, ...no);
+    const d = this.d, key = d.deal.key, k = m.k, w = d.work[p.id] ||= { open: null, found: [], tries: 0 };
+    if (!Number.isInteger(k) || k < 0 || k >= key.length || w.found.includes(k) || w.open === k) return;
+    const o = { t: 'card', i: d.qi, k, c: this.card(k) };
+    if (w.open === null) w.open = k; else { w.tries++; o.with = w.open; o.match = key[k].p === key[w.open].p; if (o.match) w.found.push(w.open, k); w.open = null; }
+    o.tries = w.tries; o.found = w.found.length / 2; this.send(c, o); this.saveSoon();
+    if (w.found.length === key.length) this.accept(c, p, this.memo(p));
   }
   count() { if (!this.countT) this.countT = setTimeout(() => { this.countT = null; if (this.d.phase === 'question') { this.all({ t: 'count', i: this.d.qi, n: Object.keys(this.d.answers).length, of: this.expected() }); if (this.q.type === 'open' || this.q.type === 'wordcloud') this.hosts(); } }, 60); }
   expected() { return this.alive.filter(p => this.online(p) || this.d.answers[p.id]).length; }
@@ -156,7 +187,7 @@ export class Room {
   load(game) { Object.assign(this.d, game); this.reset(); this.changed(); }
   reset() {
     const d = this.d;
-    Object.assign(d, { phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, answers: {}, perm: null, hist: [], result: null, started: null, hiddenWords: [], shownOpen: [], feats: {} });
+    Object.assign(d, { phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], result: null, started: null, hiddenWords: [], shownOpen: [], feats: {} });
     for (const p of this.list) { Object.assign(p, this.fresh(), { ready: p.isHost, late: false }); if (!p.isHost && !this.online(p)) delete d.players[p.id]; }
     if (this.s.mode === 'team') { this.ensureTeams(); for (const p of this.players) if (p.team == null) p.team = this.smallestTeam(); }
     this.arm();
@@ -187,20 +218,21 @@ export class Room {
   limit(q) {
     const s = this.s; let t = s.time === 'quiz' ? q.time : s.time;
     if (s.mode === 'learn') return 0;
-    if (s.mode === 'blitz') t = Math.min(t || 99, ['text', 'order', 'map', 'multi', 'open', 'wordcloud'].includes(q.type) ? 12 : 7);
+    if (s.mode === 'blitz') t = Math.min(t || 99, isPuzzle(q) ? 25 : ['text', 'order', 'map', 'multi', 'open', 'wordcloud'].includes(q.type) ? 12 : 7);
     return t;
   }
   begin(i) {
     const d = this.d, q = d.questions[i], now = this.now();
-    d.qi = i; d.answers = {}; d.hiddenWords = []; d.shownOpen = []; d.deadline = null; d.perm = null;
+    d.qi = i; d.answers = {}; d.drafts = {}; d.work = {}; d.deal = null; d.hiddenWords = []; d.shownOpen = []; d.deadline = null; d.perm = null;
     if (q.type === 'slide') return this.phase('slide', this.s.auto ? 12000 : 0);
     if (q.options) {
       const idx = q.options.map((_, k) => k);
       if (q.type === 'order') { do d.perm = shuffle(idx); while (d.perm.every((x, k) => x === k)); }
       else d.perm = this.s.shuffleAnswers && q.type !== 'truefalse' ? shuffle(idx) : idx;
     }
-    const t = this.limit(q);
-    d.openAt = now + (q.delay || 0) * 1000 + 300; d.endsAt = t ? d.openAt + t * 1000 : null;
+    if (isPuzzle(q)) d.deal = PUZZLES[q.type].deal(q);
+    const t = this.limit(q), before = isPuzzle(q) && PUZZLES[q.type].before?.(q)?.secs || 0;
+    d.openAt = now + Math.max(q.delay || 0, before) * 1000 + 300; d.endsAt = t ? d.openAt + t * 1000 : null;
     d.phase = 'question'; this.arm(); this.changed();
   }
   next(auto) {
@@ -224,6 +256,10 @@ export class Room {
     const d = this.d, q = this.q; if (d.phase !== 'question') return;
     const scored = isScored(q), lim = d.endsAt ? d.endsAt - d.openAt : 0;
     const act = this.alive, res = { counts: q.options && q.type !== 'order' ? q.options.map(() => 0) : null, correct: 0, wrong: 0, none: 0, ms: 0, n: 0, answers: [] };
+    for (const p of act) if (!d.answers[p.id]) { // nicht abgeschickte Zwischenstände zählen mit der vollen Zeit
+      const w = this.memo(p), v = q.type === 'memory' ? (w.tries ? w : null) : p.id in d.drafts ? this.read(d.drafts[p.id]) : null;
+      if (v !== null) d.answers[p.id] = { v, ms: lim || this.now() - d.openAt, auto: true };
+    }
     let fastest = null;
     for (const p of act) {
       const a = d.answers[p.id]; let r = { correct: scored ? false : null, share: 0 }, pts = 0;
@@ -235,12 +271,12 @@ export class Room {
       }
       if (scored) {
         if (r.correct) { res.correct++; p.correct++; p.streak++; p.best = Math.max(p.best, p.streak); } else { a ? res.wrong++ : res.none++; p.wrong++; p.streak = 0; }
-        p.score += pts; p.time += a ? a.ms : lim || 0;
+        p.score = round(p.score + pts); p.time += a ? a.ms : lim || 0;
         if (this.s.mode === 'survival' && !r.correct && --p.lives <= 0) p.out = d.qi;
         if (r.correct) { if (!d.feats.first) { d.feats.first = true; this.award(act.length === 1 ? p : this.firstCorrect(act), 'first'); } for (const n of [3, 5, 10]) if (p.streak === n) this.award(p, 'streak' + n); }
       }
-      p.last = { qi: d.qi, answered: !!a, correct: r.correct, pts, ms: a?.ms ?? null };
-      p.log.push({ i: d.qi, v: a ? a.v : null, c: r.correct, pts, ms: a ? a.ms : null });
+      p.last = { qi: d.qi, answered: !!a, correct: r.correct, pts, ms: a?.ms ?? null, auto: a?.auto, d: a ? deviation(q, a.v) ?? undefined : undefined };
+      p.log.push({ i: d.qi, v: a ? (isPuzzle(q) ? PUZZLES[q.type].text(q, a.v) : a.v) : null, c: r.correct, pts, ms: a ? a.ms : null });
     }
     // Alle letzten Überlebenden scheiden gleichzeitig aus: dann entscheidet die Punktzahl.
     if (fastest && (!d.feats.fast || fastest.ms < d.feats.fast.ms)) d.feats.fast = { pid: fastest.p.id, ms: fastest.ms };
@@ -249,9 +285,10 @@ export class Room {
       const a = this.ranked().filter(p => p.out == null), keep = Math.max(2, Math.ceil(a.length / 2));
       a.slice(keep).forEach(p => { p.out = d.qi; });
     }
-    res.q = { type: q.type, text: q.text, options: q.options?.map(o => o.text || 'Bild'), correct: q.correct, answer: q.answer, unit: q.unit, accepted: q.accepted, max: q.max, category: q.category };
+    res.q = { type: q.type, text: q.text, options: q.options?.map(o => o.text || 'Bild'), correct: q.correct, answer: q.answer, unit: q.unit, accepted: q.accepted, max: q.max, year: q.year, show: isPuzzle(q) ? PUZZLES[q.type].show(q) : undefined, category: q.category };
     if (['open', 'wordcloud', 'text'].includes(q.type)) res.texts = act.filter(p => d.answers[p.id]).map(p => d.answers[p.id].v);
     if (['estimate', 'scale'].includes(q.type)) res.values = act.filter(p => d.answers[p.id]).map(p => d.answers[p.id].v);
+    if (isPuzzle(q)) res.texts = act.filter(p => d.answers[p.id]).map(p => PUZZLES[q.type].text(q, d.answers[p.id].v));
     delete res.answers; d.hist[d.qi] = res;
     this.phase('reveal', this.s.auto ? (q.explanation ? 9000 : 6000) : 0);
   }
@@ -262,7 +299,7 @@ export class Room {
   ranked() { return [...this.players].sort((a, b) => this.cmp(a, b) || a.joined - b.joined); }
   rank() { const l = this.ranked(); l.forEach((p, i) => { p.prevRank = p.rank; p._r = i && !this.cmp(l[i - 1], p) ? l[i - 1]._r : i + 1; }); l.forEach(p => { p.rank = p._r; delete p._r; }); }
   teamRank() {
-    const t = this.d.teams.map((x, i) => { const m = this.players.filter(p => p.team === i), sum = m.reduce((a, p) => a + p.score, 0); return { i, name: x.name, n: m.length, score: this.s.teamRule === 'avg' ? Math.round(sum / (m.length || 1)) : sum }; }).sort((a, b) => b.score - a.score);
+    const t = this.d.teams.map((x, i) => { const m = this.players.filter(p => p.team === i), sum = m.reduce((a, p) => a + p.score, 0); return { i, name: x.name, n: m.length, score: this.s.teamRule === 'avg' ? round(sum / (m.length || 1), 2) : round(sum) }; }).sort((a, b) => b.score - a.score);
     t.forEach((x, i) => { x.rank = i && t[i - 1].score === x.score ? t[i - 1].rank : i + 1; }); return t;
   }
   finish() {
@@ -311,7 +348,9 @@ export class Room {
     const o = { id: p.id, name: p.name, avatar: p.avatar, spectator: p.spectator, ready: p.ready, team: p.team, lives: p.lives, out: p.out != null, answered: !!a, score: p.score, rank: p.rank, streak: p.streak, correct: p.correct, wrong: p.wrong, awards: p.awards, late: p.late };
     // Während einer laufenden Frage wird nichts über Richtigkeit verraten.
     if (rev && p.last?.qi === d.qi) o.last = p.last;
-    if (a) o.mine = d.perm && a.v !== null ? (Array.isArray(a.v) ? a.v.map(i => d.perm.indexOf(i)) : d.perm.indexOf(a.v)) : a.v;
+    if (!a) { if (d.phase === 'question') { if (d.drafts[p.id]) o.draft = d.drafts[p.id]; const w = d.work[p.id]; if (w) o.work = { tries: w.tries, found: w.found.map(k => [k, this.card(k)]), open: w.open === null ? null : [w.open, this.card(w.open)] }; } }
+    else if (isPuzzle(this.q || {})) { if (rev && d.phase !== 'podium') { o.mine = a.v; const P = PUZZLES[this.q.type]; o.mineText = P.text(this.q, a.v); if (P.marks) o.marks = P.marks(this.q, a.v); } } // Originalbegriffe würden vorher die Lösung verraten
+    else o.mine = d.perm && a.v !== null ? (Array.isArray(a.v) ? a.v.map(i => d.perm.indexOf(i)) : d.perm.indexOf(a.v)) : a.v;
     return o;
   }
   pub(p) { return { id: p.id, name: p.name, avatar: p.avatar, ready: p.ready, spectator: p.spectator || undefined, team: p.team ?? undefined, on: this.online(p), host: p.isHost || undefined }; }
@@ -332,9 +371,12 @@ export class Room {
       v.i = d.qi; v.round = d.rounds.length > 1 ? d.rounds.find(r => d.qi <= r.end)?.title : undefined; v.roundEnd = d.phase === 'board' && this.roundEnd() || undefined;
       if (d.phase !== 'board') {
         const bare = kind === 'bare' && !rev;
-        v.q = { type: q.type, text: bare ? '' : q.text, image: bare && q.type !== 'map' ? '' : q.image, audio: bare ? '' : q.audio, video: bare ? '' : q.video, bonus: q.bonus, scored: isScored(q), time: this.limit(q), bare: bare || undefined, body: q.body };
+        v.q = { type: q.type, text: bare ? '' : q.text, image: bare && q.type !== 'map' || q.type === 'jigsaw' && !rev ? '' : q.image, audio: bare ? '' : q.audio, video: bare ? '' : q.video, bonus: q.bonus, scored: isScored(q), time: this.limit(q), bare: bare || undefined, body: q.body };
         if (q.options) v.q.options = d.perm ? d.perm.map(i => bare && q.type !== 'order' ? { text: '', image: '' } : q.options[i]) : q.options;
-        for (const k of ['min', 'max', 'step', 'unit', 'slider', 'minLabel', 'maxLabel']) if (q[k] !== undefined && q[k] !== '') v.q[k] = q[k];
+        for (const k of ['min', 'max', 'step', 'unit', 'slider', 'minLabel', 'maxLabel', 'decimals', 'year', 'effect', 'maxPick']) if (q[k] != null && q[k] !== '') v.q[k] = q[k];
+        if (d.deal) { v.q.board = d.deal.pub; const b = d.openAt > now && PUZZLES[q.type].before?.(q); if (b) v.q.show = b; }
+        if (q.type === 'multi' && !bare) v.q.partial = q.partial; if (q.type === 'map') v.q.distance = q.distance;
+        if (d.openAt) v.el = Math.max(0, now - d.openAt);
         if (d.openAt) v.opens = Math.max(0, d.openAt - now);
         v.count = Object.keys(d.answers).length; v.of = this.expected();
       }
@@ -351,13 +393,15 @@ export class Room {
     if (r.counts) o.counts = d.perm.map(i => r.counts[i]);
     if (q.correct) o.correct = d.perm.flatMap((i, k) => q.correct.includes(i) ? [k] : []);
     if (q.type === 'order') o.order = q.options;
+    if (isPuzzle(q)) { const P = PUZZLES[q.type]; Object.assign(o, P.sol(q)); const l = this.players.filter(p => d.answers[p.id]); o.full = l.filter(p => p.last?.correct).length; const m = new Map(); for (const p of l) { const t = P.text(q, d.answers[p.id].v); m.set(t, (m.get(t) || 0) + 1); } o.given = [...m].filter(([t]) => !isBlocked(t)).map(([text, n]) => ({ text, n })).sort((a, b) => b.n - a.n).slice(0, 6); if (q.type === 'memory') o.stats = l.map(p => ({ name: p.name, avatar: p.avatar, ...d.answers[p.id].v })).sort((a, b) => b.found - a.found || a.tries - b.tries).slice(0, 5); }
+    if (q.type === 'estimate' || q.type === 'map' && q.distance) o.best = this.players.filter(p => d.answers[p.id] && p.last?.d != null).map(p => ({ id: p.id, name: p.name, avatar: p.avatar, v: d.answers[p.id].v, d: p.last.d, pts: p.last.pts })).sort((a, b) => a.d - b.d).slice(0, 8);
     if (q.type === 'estimate') { o.answer = q.answer; o.tolerance = q.tolerance; o.values = vals.slice(0, 100); }
     if (q.type === 'text') {
       o.accepted = q.accepted; const m = new Map();
       for (const v of vals) { const k = normText(v, q.ignoreCase), e = m.get(k) || { text: v, n: 0, ok: grade(q, v).correct }; e.n++; m.set(k, e); }
       o.given = [...m.values()].filter(e => !isBlocked(e.text)).sort((a, b) => b.n - a.n).slice(0, 8);
     }
-    if (q.type === 'map') { o.target = q.target; o.points = vals; }
+    if (q.type === 'map') { o.target = q.target; o.distance = q.distance; o.maxKm = q.maxKm; o.points = vals; }
     if (q.type === 'scale') { o.counts = Array.from({ length: q.max }, (_, i) => vals.filter(v => v === i + 1).length); o.avg = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null; }
     if (q.type === 'open') o.open = this.openList(host);
     if (q.type === 'wordcloud') {
