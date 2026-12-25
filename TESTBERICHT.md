@@ -29,7 +29,7 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 
 ## Noch offen
 
-- [ ] Die Lieder nach Gehör prüfen; verglichen wurden nur die Noten von 28 Liedern mit einer Notensammlung
+- [ ] Die Lieder nach Gehör prüfen; verglichen wurden nur die Noten von 28 älteren und 6 der 40 neuen Lieder mit einer Notensammlung
 - [ ] Die neuen Wissensfragen einzeln nachschlagen; gegengelesen sind sie, online nachgeschlagen nur einzelne
 - [ ] Aufnahme mit echtem Handymikrofon, vor allem auf dem iPhone, und Abspielen auf anderen Geräten
 - [ ] Version 5 auf dem Server unter der öffentlichen Adresse
