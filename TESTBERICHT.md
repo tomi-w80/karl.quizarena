@@ -1,4 +1,4 @@
-# Testbericht Version 3.0 (Stand 25.12.2026)
+# Testbericht Version 4.0 (Stand 25.12.2026)
 
 Alle Tests liefen auf **einem Rechner** in der Entwicklungsumgebung. Mehrere Spieler waren mehrere echte Verbindungen zum
 echten Server, aber keine echten Handys und keine verschiedenen Internetanschlüsse.
@@ -7,13 +7,14 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 
 | Bereich | Wie |
 |---|---|
-| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 54 Tests |
+| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 58 Tests |
+| Version 4: Diagramm und Punkteliste nach der Frage, Tierrennen bis zum Zieleinlauf, Geräusche raten mit nachgestelltem Mikrofon, Wer bin ich? mit Foto, Aufnahme im Editor, Mikrofon verweigert | `test/v4-browser.mjs` |
 | Version 3: Gastgeber rät mit, QR-Code mit nachgestellter Kamera gescannt (schräg, verrauscht), fremder QR-Code, keine Kamera, Kopf und Hut, Rangliste | `test/v3-browser.mjs` |
 | Jeder neue Fragetyp: richtig, teilweise und falsch gelöst, keine Lösung vor der Auflösung, keine doppelte Antwort, letzter Stand zählt bei Zeitablauf | `test/puzzles.test.mjs` |
 | Schätzformel mit den Beispielen aus dem Pflichtenheft (1480 ergibt 1.960 Punkte und so weiter) | `test/puzzles.test.mjs` |
 | Jeder neue Fragetyp per Klick gelöst, nachgestelltes iPhone als Spieler und PC als Hauptbildschirm | `test/puzzles-browser.mjs` |
 | Jeder neue Fragetyp im Editor angelegt, gespeichert und neu geladen, Bilderpuzzle mit Bild-Upload | `test/editor-browser.mjs` |
-| Update von Version 2 (vorher auch von Version 1): Konto, Quiz, Spielverlauf und ein laufendes Spiel mit Punktestand bleiben | `test/upgrade.mjs` |
+| Update von Version 2 und 3 (vorher auch von Version 1): Konto, Quiz, Spielverlauf und ein laufendes Spiel mit Punktestand bleiben | `test/upgrade.mjs` |
 | Grafikstufen, Schalter, reduzierte Bewegung, Einstellungen, Profil, Administration, schmales Handy mit großer Schrift | `test/grafik.mjs` |
 | Ganzer Durchlauf auf PC, Handy und Tablet, alle Spielwelten, Weihnachts-, Königs- und Teammodus | `test/e2e.mjs`, `test/looks.mjs` |
 | Last: 10 Räume mit je 50 Spielern | 2.000 Antworten, alle verbunden, keine falsch gewertet, Lösung nach höchstens 99 ms |
@@ -24,7 +25,8 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 
 ## Noch offen
 
-- [ ] Version 3 auf dem Server unter der öffentlichen Adresse
+- [ ] Aufnahme mit echtem Handymikrofon, vor allem auf dem iPhone, und Abspielen auf anderen Geräten
+- [ ] Version 4 auf dem Server unter der öffentlichen Adresse
 - [ ] QR-Code scannen in der App mit echter Handykamera, vor allem auf dem iPhone; der eingebaute Leser von Chrome auf Android lief hier nicht, nur jsQR
 - [ ] Sitz der Hüte auf iPhone und Samsung, deren Tierköpfe anders gezeichnet sind
 - [ ] Flüssigkeit der Spielwelten auf leistungsschwachen Smartphones

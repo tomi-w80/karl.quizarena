@@ -40,7 +40,7 @@ await hub.restore();
 const app = createApp({ db, media, hub, config: { log, operator: env.OPERATOR || '' } });
 
 const CSP = "default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
-const HEAD = { 'content-security-policy': CSP, 'x-content-type-options': 'nosniff', 'referrer-policy': 'same-origin', 'permissions-policy': 'camera=(self), microphone=(), geolocation=()', 'x-frame-options': 'DENY' };
+const HEAD = { 'content-security-policy': CSP, 'x-content-type-options': 'nosniff', 'referrer-policy': 'same-origin', 'permissions-policy': 'camera=(self), microphone=(self), geolocation=()', 'x-frame-options': 'DENY' };
 const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2', mp3: 'audio/mpeg', wav: 'audio/wav', mp4: 'video/mp4', webmanifest: 'application/manifest+json', txt: 'text/plain; charset=utf-8' };
 const ipOf = r => TRUST ? (env.TRUST_PROXY === 'cloudflare' && r.headers['cf-connecting-ip'] || String(r.headers['x-forwarded-for'] || '').split(',').pop().trim() || r.socket.remoteAddress) : r.socket.remoteAddress;
 const proto = r => TRUST && r.headers['x-forwarded-proto'] ? String(r.headers['x-forwarded-proto']).split(',')[0].trim() : PUBLIC_HOST ? PUBLIC_HOST.protocol.slice(0, -1) : 'http';

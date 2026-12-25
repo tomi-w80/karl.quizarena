@@ -3,6 +3,7 @@ import { TYPES, PUZZLES, isScored, isPuzzle, parseAnswer, grade, points, shuffle
 import { round } from './base.js';
 import { clean, isBlocked } from './moderation.js';
 import { AVATARS, cleanAvatar, sanitizeSettings } from './settings.js';
+import { OWN_MAX, ownKind, ownEntry, ownQuestions } from './own.js';
 
 const TEAM_NAMES = ['Team Rot', 'Team Blau', 'Team Gold', 'Team Grün', 'Team Violett', 'Team Türkis', 'Team Orange', 'Team Rosa'];
 const EMOJIS = ['👏', '😂', '😮', '❤️', '🎉', '🔥', '😭', '🎄'];
@@ -11,12 +12,12 @@ const hex = n => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toStr
 export const same = (a, b) => { a = String(a); b = String(b); let d = a.length ^ b.length; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i % (b.length || 1)); return d === 0; };
 
 export function newRoomData({ code, hostUser = null, settings, passHash = '', game, test = false, now }) {
-  return { v: 1, code, hostToken: hex(24), hostUser, settings, passHash, test, created: now, active: now, phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, locked: false, players: {}, teams: [], answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], gameNo: 0, started: null, result: null, hiddenWords: [], shownOpen: [], feats: {}, ...game };
+  return { v: 1, code, hostToken: hex(24), hostUser, settings, passHash, test, created: now, active: now, phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, locked: false, players: {}, teams: [], answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], gameNo: 0, started: null, result: null, hiddenWords: [], shownOpen: [], feats: {}, own: [], ...game };
 }
 
 export class Room {
   constructor(data, hooks) {
-    this.d = data; data.drafts ||= {}; data.work ||= {}; this.h = hooks; this.conns = new Set(); this.timer = null; this.flushT = null; this.saveT = null; this.countDirty = false; this.closed = false;
+    this.d = data; data.drafts ||= {}; data.work ||= {}; data.own ||= []; this.h = hooks; this.conns = new Set(); this.timer = null; this.flushT = null; this.saveT = null; this.countDirty = false; this.closed = false;
     if (data.settings.mode === 'team') this.ensureTeams();
     this.arm();
   }
@@ -92,21 +93,35 @@ export class Room {
       case 'flip': return p && this.flip(c, p, m);
       case 'ready': if (p) { p.ready = !!m.v; this.changed(); } return;
       case 'avatar': if (p && this.d.phase === 'lobby' && cleanAvatar(m.v)) { p.avatar = m.v; this.changed(); } return;
+      case 'own': return p && this.ownAdd(c, p, m);
+      case 'ownDel': if (p && this.d.phase === 'lobby') { this.d.own = this.d.own.filter(e => e.pid !== p.id || e.id !== m.id); this.changed(); } return;
       case 'emoji': {
         const n = this.now();
         if (!p && c.role !== 'host' || !EMOJIS.includes(m.v) || n - (c.lastEmoji || 0) < 700) return;
         c.lastEmoji = n; return this.all({ t: 'emoji', v: m.v, name: p?.name || '' });
       }
-      case 'leave': if (p && c.role !== 'host') { this.conns.delete(c); if (['lobby', 'podium'].includes(this.d.phase) || p.spectator) delete this.d.players[p.id]; c.close(4000, 'verlassen'); this.changed(); this.d.phase === 'question' && this.checkAll(); } return;
+      case 'leave': if (p && c.role !== 'host') { this.conns.delete(c); if (['lobby', 'podium'].includes(this.d.phase) || p.spectator) { delete this.d.players[p.id]; this.ownDrop(p.id); } c.close(4000, 'verlassen'); this.changed(); this.d.phase === 'question' && this.checkAll(); } return;
       case 'host': return c.role === 'host' ? this.hostCmd(c, m) : this.err(c, 'forbidden', 'Nur der Gastgeber darf das.');
     }
   }
+  // ---------- Eigene Geräusche und Fotos ----------
+  ownAdd(c, p, m) {
+    const d = this.d, kind = ownKind(this.s.mode); if (!kind || d.phase !== 'lobby' || p.spectator) return;
+    if (d.own.filter(e => e.pid === p.id).length >= OWN_MAX) return this.err(c, 'own', `Mehr als ${OWN_MAX} sind pro Person nicht möglich.`);
+    const e = ownEntry(kind, p.id, hex(5), m); if (typeof e === 'string') return this.err(c, 'own', e);
+    d.own.push(e); p.ready = true; this.changed();
+  }
+  ownDrop(pid) { if (this.d.phase === 'lobby') this.d.own = this.d.own.filter(e => e.pid !== pid); }
+  mine(p) { return !!this.q?.by && this.q.by === p.id; }
+  // Wer bei dieser Frage antworten darf: alle Aktiven außer der Person, von der die Aufgabe stammt
+  get guessers() { return this.alive.filter(p => !this.mine(p)); }
   // Darf dieser Spieler jetzt etwas eingeben? Sonst Fehlercode und Text.
   refuse(p, m) {
     const d = this.d, now = this.now();
     if (d.phase !== 'question' || m.i !== d.qi || m.g !== d.gameNo) return ['late', 'Die Zeit für diese Frage ist abgelaufen.'];
     if (d.paused) return ['paused', 'Das Spiel ist pausiert.'];
     if (p.spectator || p.out != null) return ['spectator', 'Du schaust gerade nur zu.'];
+    if (this.mine(p)) return ['own', 'Das ist deine eigene Aufgabe. Diesmal raten die anderen.'];
     if (d.answers[p.id]) return ['dup', 'Du hast diese Frage schon beantwortet.'];
     if (now < d.openAt - 150) return ['early', 'Die Antworten sind noch nicht freigegeben.'];
     if (d.endsAt && now > d.endsAt + GRACE) return ['late', 'Die Zeit für diese Frage ist abgelaufen.'];
@@ -147,10 +162,10 @@ export class Room {
     if (w.found.length === key.length) this.accept(c, p, this.memo(p));
   }
   count() { if (!this.countT) this.countT = setTimeout(() => { this.countT = null; if (this.d.phase === 'question') { this.all({ t: 'count', i: this.d.qi, n: Object.keys(this.d.answers).length, of: this.expected() }); if (this.q.type === 'open' || this.q.type === 'wordcloud') this.hosts(); } }, 60); }
-  expected() { return this.alive.filter(p => this.online(p) || this.d.answers[p.id]).length; }
+  expected() { return this.guessers.filter(p => this.online(p) || this.d.answers[p.id]).length; }
   checkAll() {
     if (this.d.phase !== 'question' || this.d.paused) return;
-    const a = this.alive.filter(p => this.online(p));
+    const a = this.guessers.filter(p => this.online(p));
     if (a.length && a.every(p => this.d.answers[p.id])) this.endQuestion();
   }
 
@@ -168,7 +183,7 @@ export class Room {
       case 'kick':
         if (!p || p.isHost) return;
         for (const o of [...this.conns]) if (o.pid === p.id) { this.send(o, { t: 'kicked' }); this.conns.delete(o); o.close(4002, 'entfernt'); }
-        delete d.players[p.id]; delete d.answers[p.id]; this.changed(); return this.checkAll();
+        delete d.players[p.id]; delete d.answers[p.id]; this.ownDrop(p.id); this.changed(); return this.checkAll();
       case 'rename': { const n = clean(m.name, 20).replace(/\n/g, ' '); if (p && n) { p.name = this.uniqueName(n, p.id); this.changed(); } return; }
       case 'team': if (p && d.phase === 'lobby' && d.teams[m.team]) { p.team = m.team; this.changed(); } return;
       case 'teamName': { const n = clean(m.name, 24); if (d.teams[m.team] && n) { d.teams[m.team].name = n; this.changed(); } return; }
@@ -183,8 +198,9 @@ export class Room {
       }
       case 'sitOut': {
         const own = this.list.find(x => x.isHost); if (d.phase !== 'lobby' || this.s.mode === 'solo' || !own) return;
-        delete d.players[own.id]; c.pid = null; this.s.hostPlays = false; return this.changed();
+        delete d.players[own.id]; this.ownDrop(own.id); c.pid = null; this.s.hostPlays = false; return this.changed();
       }
+      case 'dropOwn': if (p && d.phase === 'lobby') { this.ownDrop(p.id); this.changed(); } return;
       case 'again': if (d.phase === 'podium') { this.reset(); this.changed(); } return;
       case 'settings': // nur in der Lobby und nur unkritische Felder
         if (d.phase !== 'lobby') return;
@@ -197,7 +213,8 @@ export class Room {
   load(game) { Object.assign(this.d, game); this.reset(); this.changed(); }
   reset() {
     const d = this.d;
-    Object.assign(d, { phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], result: null, started: null, hiddenWords: [], shownOpen: [], feats: {} });
+    Object.assign(d, { phase: 'lobby', qi: -1, deadline: null, openAt: null, endsAt: null, paused: null, answers: {}, drafts: {}, work: {}, deal: null, perm: null, hist: [], result: null, started: null, hiddenWords: [], shownOpen: [], feats: {}, own: [] });
+    if (ownKind(this.s.mode)) { d.questions = []; d.rounds = []; }
     for (const p of this.list) { Object.assign(p, this.fresh(), { ready: p.isHost, late: false }); if (!p.isHost && !this.online(p)) delete d.players[p.id]; }
     if (this.s.mode === 'team') { this.ensureTeams(); for (const p of this.players) if (p.team == null) p.team = this.smallestTeam(); }
     this.arm();
@@ -211,6 +228,12 @@ export class Room {
     if (d.phase !== 'lobby') return;
     if (!this.players.length) return this.err(c, 'empty', 'Es ist noch kein Spieler im Raum.');
     if (this.s.mode === 'duel' && this.players.length !== 2) return this.err(c, 'duel', 'Für ein Duell braucht es genau zwei Spieler.');
+    const kind = ownKind(this.s.mode);
+    if (kind) {
+      if (this.players.length < 2) return this.err(c, 'own', 'Zum Raten braucht ihr mindestens zwei Spieler.');
+      if (!d.own.length) return this.err(c, 'own', kind === 'audio' ? 'Es hat noch niemand ein Geräusch aufgenommen.' : 'Es hat noch niemand ein Foto hinzugefügt.');
+      d.questions = ownQuestions(kind, d.own); d.rounds = [{ title: d.title, end: d.questions.length - 1 }];
+    }
     if (!d.questions.length) return this.err(c, 'noq', 'Dieses Quiz enthält keine spielbaren Fragen.');
     d.gameNo++; d.started = this.now(); d.startCount = this.players.length;
     for (const p of this.list) Object.assign(p, this.fresh());
@@ -256,7 +279,14 @@ export class Room {
     }
   }
   roundEnd() { const r = this.d.rounds; return r.length > 1 && r.some(x => x.end === this.d.qi); }
+  // Länge der Rennstrecke: alle Punkte, die in diesem Spiel höchstens möglich sind
+  track() { return this.d.questions.reduce((a, q) => a + points(q, 1, 0, 0, this.s), 0) || 1; }
+  raceRow(p) {
+    const last = this.d.qi + 1 >= this.d.questions.length, L = this.track(), top = Math.max(0, ...this.players.map(x => x.score)), was = p.score - (p.last?.qi === this.d.qi ? p.last.pts : 0), pos = x => round(Math.max(0, x) / L * .9, 4);
+    return { id: p.id, name: p.name, avatar: p.avatar, score: p.score, rank: p.rank, n: p.joined, from: pos(was), to: last ? (top ? round(p.score / top, 4) : 0) : pos(p.score) };
+  }
   showBoard() {
+    if (this.s.mode === 'race' && isScored(this.q)) return true; // auch nach der letzten Frage: der Zieleinlauf
     if (this.over() || this.s.mode === 'survey' || this.s.scoring === 'none') return false;
     if (this.d.qi + 1 >= this.d.questions.length) return false; // direkt zur Siegerehrung
     return this.roundEnd() || this.s.board && isScored(this.q) && this.players.length > 1;
@@ -265,7 +295,7 @@ export class Room {
   endQuestion() {
     const d = this.d, q = this.q; if (d.phase !== 'question') return;
     const scored = isScored(q), lim = d.endsAt ? d.endsAt - d.openAt : 0;
-    const act = this.alive, res = { counts: q.options && q.type !== 'order' ? q.options.map(() => 0) : null, correct: 0, wrong: 0, none: 0, ms: 0, n: 0, answers: [] };
+    const act = this.guessers, res = { counts: q.options && q.type !== 'order' ? q.options.map(() => 0) : null, correct: 0, wrong: 0, none: 0, ms: 0, n: 0, answers: [] };
     for (const p of act) if (!d.answers[p.id]) { // nicht abgeschickte Zwischenstände zählen mit der vollen Zeit
       const w = this.memo(p), v = q.type === 'memory' ? (w.tries ? w : null) : p.id in d.drafts ? this.read(d.drafts[p.id]) : null;
       if (v !== null) d.answers[p.id] = { v, ms: lim || this.now() - d.openAt, auto: true };
@@ -288,6 +318,9 @@ export class Room {
       p.last = { qi: d.qi, answered: !!a, correct: r.correct, pts, ms: a?.ms ?? null, auto: a?.auto, d: a ? deviation(q, a.v) ?? undefined : undefined };
       p.log.push({ i: d.qi, v: a ? (isPuzzle(q) ? PUZZLES[q.type].text(q, a.v) : a.v) : null, c: r.correct, pts, ms: a ? a.ms : null });
     }
+    // Wer die Aufgabe beigesteuert hat, bekommt so viele Punkte wie die anderen im Schnitt
+    const by = this.alive.find(p => this.mine(p));
+    if (by) { const pts = act.length ? Math.round(act.reduce((a, p) => a + p.last.pts, 0) / act.length) : 0; by.score = round(by.score + pts); by.last = { qi: d.qi, answered: false, correct: null, pts, ms: null, own: true }; by.log.push({ i: d.qi, v: null, c: null, pts, ms: null }); }
     // Alle letzten Überlebenden scheiden gleichzeitig aus: dann entscheidet die Punktzahl.
     if (fastest && (!d.feats.fast || fastest.ms < d.feats.fast.ms)) d.feats.fast = { pid: fastest.p.id, ms: fastest.ms };
     if (scored) this.rank();
@@ -319,7 +352,7 @@ export class Room {
     if (compete) {
       if (d.feats.fast) this.award(d.players[d.feats.fast.pid], 'fastest');
       for (const p of this.players) {
-        if (scoredN >= 5 && p.correct === scoredN) this.award(p, 'flawless');
+        if (scoredN >= 5 && p.correct === scoredN - p.log.filter(l => l.c === null && d.questions[l.i].by === p.id).length) this.award(p, 'flawless');
         for (const [cat, id] of [['geografie', 'geo'], ['geschichte', 'history'], ['weihnachten', 'xmas']]) {
           const l = p.log.filter(x => d.questions[x.i].category === cat && x.c !== null);
           if (l.length >= 5 && l.filter(x => x.c).length / l.length >= .8) this.award(p, id);
@@ -356,6 +389,9 @@ export class Room {
   me(p) {
     const d = this.d, a = d.answers[p.id], rev = ['reveal', 'board', 'podium'].includes(d.phase);
     const o = { id: p.id, name: p.name, avatar: p.avatar, spectator: p.spectator, ready: p.ready, team: p.team, lives: p.lives, out: p.out != null, answered: !!a, score: p.score, rank: p.rank, streak: p.streak, correct: p.correct, wrong: p.wrong, awards: p.awards, late: p.late };
+    if (d.phase === 'lobby' && ownKind(this.s.mode)) o.own = d.own.filter(e => e.pid === p.id).map(({ id, url, text }) => ({ id, url, text }));
+    if (this.q && this.mine(p) && ['question', 'reveal'].includes(d.phase)) o.author = true;
+    if (d.phase === 'board' && this.s.mode === 'race' && !p.spectator) o.race = this.raceRow(p);
     // Während einer laufenden Frage wird nichts über Richtigkeit verraten.
     if (rev && p.last?.qi === d.qi) o.last = p.last;
     if (!a) { if (d.phase === 'question') { if (d.drafts[p.id]) o.draft = d.drafts[p.id]; const w = d.work[p.id]; if (w) o.work = { tries: w.tries, found: w.found.map(k => [k, this.card(k)]), open: w.open === null ? null : [w.open, this.card(w.open)] }; } }
@@ -363,7 +399,7 @@ export class Room {
     else o.mine = d.perm && a.v !== null ? (Array.isArray(a.v) ? a.v.map(i => d.perm.indexOf(i)) : d.perm.indexOf(a.v)) : a.v;
     return o;
   }
-  pub(p) { return { id: p.id, name: p.name, avatar: p.avatar, ready: p.ready, spectator: p.spectator || undefined, team: p.team ?? undefined, on: this.online(p), host: p.isHost || undefined }; }
+  pub(p) { return { id: p.id, name: p.name, avatar: p.avatar, ready: p.ready, spectator: p.spectator || undefined, team: p.team ?? undefined, on: this.online(p), host: p.isHost || undefined, own: this.d.phase === 'lobby' && this.d.own.filter(e => e.pid === p.id).length || undefined }; }
   row(p) { return { id: p.id, name: p.name, avatar: p.avatar, score: p.score, rank: p.rank, diff: p.prevRank ? p.prevRank - p.rank : 0, streak: p.streak, team: p.team ?? undefined, out: p.out != null || undefined, lives: this.s.mode === 'survival' ? p.lives : undefined }; }
   view(kind) {
     const d = this.d, s = this.s, now = d.paused || this.now(), q = this.q, host = kind === 'host';
@@ -393,6 +429,11 @@ export class Room {
       if (rev) v.sol = this.solution(host);
       else if (host && ['open', 'wordcloud'].includes(q.type) && d.phase === 'question') v.sol = { open: this.openList(true) };
     }
+    if (d.phase === 'lobby' && ownKind(s.mode)) v.total = d.own.length;
+    // Punkte dieser Frage: die meisten zuerst, bei Gleichstand die schnellere Antwort
+    if (d.phase === 'reveal' && isScored(q) && s.scoring !== 'none' && s.mode !== 'solo') v.gain = this.players.filter(p => p.last?.qi === d.qi && p.last.pts > 0 && !p.last.own).sort((a, b) => b.last.pts - a.last.pts || a.last.ms - b.last.ms).slice(0, 8).map(p => ({ id: p.id, name: p.name, avatar: p.avatar, pts: p.last.pts, ms: p.last.ms }));
+    if (d.phase === 'reveal' && q?.by) v.by = d.players[q.by]?.name;
+    if (d.phase === 'board' && s.mode === 'race') { v.race = this.ranked().slice(0, 8).map(p => this.raceRow(p)); v.finale = d.qi + 1 >= d.questions.length || undefined; }
     if (['reveal', 'board'].includes(d.phase)) v.top = this.ranked().slice(0, 5).map(p => this.row(p));
     if (d.phase === 'podium') { v.ranking = this.ranked().map(p => this.row(p)); v.compete = d.result?.compete; v.scored = d.result?.scored; if (host || s.mode === 'survey') v.summary = d.result?.questions.map(h => ({ i: h.i, type: h.q.type, text: h.q.text, options: h.q.options, counts: h.counts, n: h.n, correct: h.correct, wrong: h.wrong + h.none, avg: h.values?.length ? h.values.reduce((a, b) => a + b, 0) / h.values.length : undefined, max: h.q.max })); }
     return v;

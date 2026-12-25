@@ -114,7 +114,7 @@ export function createApp({ db, media, hub, config = {} }) {
 
   on('GET', '/api/boot', async c => ({
     user: pubUser(c.user), categories: await db.all('SELECT c.id,c.name,c.icon,(SELECT COUNT(*) FROM library l WHERE l.category=c.id AND l.active=1) AS n FROM categories c ORDER BY pos,name'),
-    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset }])), avatars: AVATARS, hats: HATS,
+    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset, own: m.own }])), avatars: AVATARS, hats: HATS,
     operator: await setting('operator', config.operator || ''), notice: await setting('notice', ''),
   }));
   on('POST', '/api/auth/register', async c => {
@@ -292,6 +292,7 @@ export function createApp({ db, media, hub, config = {} }) {
     return { title: n.length ? (n.length > 2 ? 'Gemischte Fragen' : n.join(' und ')) : 'Gemischte Fragen', quizId: null, category: cats.length === 1 ? cats[0] : 'gemischt', difficulty: +rd.difficulty || 2, questions: qs };
   }
   async function buildGame(c, b, mode) {
+    if (MODES[mode].own) return { title: MODES[mode].name, quizId: null, category: 'gemischt', difficulty: 2, questions: [], rounds: [] };
     if (mode === 'tournament') {
       const rs = (Array.isArray(b.rounds) ? b.rounds : []).slice(0, 8); if (rs.length < 2) fail(400, 'Ein Turnier braucht mindestens zwei Runden.');
       const questions = [], rounds = [];

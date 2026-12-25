@@ -13,6 +13,9 @@ export const MODES = {
   king: { name: 'Königsmodus', force: { theme: 'koenigreich' }, preset: { music: 'koenig' } },
   survival: { name: 'Überlebensmodus' },
   tournament: { name: 'Turniermodus' },
+  race: { name: 'Tierrennen' },
+  sounds: { name: 'Geräusche raten', own: 'audio', force: { public: false } },
+  whoami: { name: 'Wer bin ich?', own: 'image', force: { public: false } },
   duel: { name: 'Duellmodus', force: { maxPlayers: 2 } },
   learn: { name: 'Lernmodus', force: { scoring: 'accuracy', time: 0 } },
   random: { name: 'Zufallsmodus' },
@@ -35,5 +38,6 @@ export function sanitizeSettings(r = {}, themes = THEMES) {
     showOnPlayers: r.showOnPlayers !== false, spectators: r.spectators !== false, hostPlays: r.hostPlays === true, board: r.board !== false,
     teamCount: int(r.teamCount, 2, 2, 8), teamRule: pick(r.teamRule, ['sum', 'avg'], 'sum'), tournamentRule: pick(r.tournamentRule, ['sum', 'knockout'], 'sum'),
   };
+  if (mode === 'race' && s.scoring === 'none') s.scoring = 'speed'; // ohne Punkte käme niemand vom Start
   return Object.assign(s, MODES[mode].force);
 }

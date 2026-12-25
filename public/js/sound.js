@@ -11,6 +11,7 @@ const FX = {
   tap: () => tone(640, ac.currentTime, .05, { v: .07 }), low: () => tone(1180, ac.currentTime, .08, { type: 'square', v: .06 }),
   tick: () => tone(880, ac.currentTime, .07, { type: 'square', v: .06 }), go: () => seq('C5 E5 G5 C6:3', .09), join: () => seq('G5 C6', .07, { v: .1 }), sent: () => tone(520, ac.currentTime, .14, { slide: 780, v: .15 }),
   right: () => seq('E5 G5 C6:2', .1, { v: .22 }), wrong: () => seq('E4 D#4 D4:3', .15, { type: 'sawtooth', v: .07 }), streak: () => seq('C5 E5 G5 C6 E6 G6:2', .07, { v: .18 }), timeup: () => seq('A4 A4 F4:3', .16, { type: 'square', v: .06 }), board: () => seq('G4 C5 E5 G5:2', .11, { v: .16 }),
+  gallop: () => { for (let i = 0; i < 16; i++) tone(i % 4 === 3 ? 96 : 150, ac.currentTime + i * .1 + (i % 4 === 3 ? .03 : 0), .06, { v: i % 4 === 3 ? 0 : .16, slide: 70 }); },
   win: () => seq('C5 C5 C5 E5+G4:3 C5+E5 E5+G5:2 G5+C6:5', .15, { v: .16 }), king: () => seq('G4+C4:2 G4+C4 C5+E4:3 G4+C4 C5+E4 E5+G4:3 C5+E4 E5+G4 G5+C5:6', .16, { type: 'sawtooth', v: .06 }), xmas: () => seq('E5 E5 E5:2 E5 E5 E5:2 E5 G5 C5 D5 E5:4', .17, { v: .17 }),
 };
 export function fx(n) { if (!ac || !prefs.sfx || !prefs.volume) return; try { FX[n]?.(); } catch { /* kein Ton möglich */ } }
