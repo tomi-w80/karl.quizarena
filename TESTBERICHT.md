@@ -1,4 +1,4 @@
-# Testbericht Version 5.1 (Stand 25.12.2026)
+# Testbericht Version 5.2 (Stand 25.12.2026)
 
 Alle Tests liefen auf **einem Rechner** in der Entwicklungsumgebung. Mehrere Spieler waren mehrere echte Verbindungen zum
 echten Server, aber keine echten Handys und keine verschiedenen Internetanschlüsse.
@@ -8,6 +8,7 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 | Bereich | Wie |
 |---|---|
 | Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 67 Tests |
+| Lied erraten (Version 5.2): Sound hochgeladen, falsche Titel ergänzt, im Spiel geraten, Lösung vorher nicht sichtbar; Handy und PC | `test/lied-browser.mjs` |
 | Eigenes Quiz (Version 5.1): Frage für Frage gebaut, Seite neu geladen, Titel gegeben, wiedergefunden, geändert, verschoben, gelöscht, gespielt, dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
 | Version 5: Trefferflächen aller Karten, volle Punkte überall in Italien, keine Lösung vor dem Ende, vier Spiele ohne Wiederholung, „Noch einmal“ mit neuen Fragen | `test/v5.test.mjs` |
 | Version 5: Landkarten-Jagd auf Handy und PC angetippt, Melodien raten mit Plattenspieler, Weltreise, Kartenfrage im Editor | `test/v5-browser.mjs` |
