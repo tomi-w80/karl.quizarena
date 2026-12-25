@@ -29,7 +29,7 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 - **Puzzles:** Buchstabenpuzzle, Buchstabieren, Satz bauen, Lückentext, Kreuzworträtsel, Bilderpuzzle, Memory, Gedächtnis,
   Zeitstrahl, Sortieren, Zahlen sortieren, Verbinden, Flaggenpuzzle
 - **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
-- **Eigene Fragen** direkt von der Startseite: Quizfrage, Richtig oder falsch, Schätzfrage, Tippfrage, Verschiebefrage und alle übrigen Arten; allein spielen oder unter andere Fragen mischen
+- **Eigenes Quiz** direkt von der Startseite, Frage für Frage: Quizfrage, Richtig oder falsch, Schätzfrage, Tippfrage, Verschiebefrage und alle übrigen Arten; speichern, immer wieder spielen oder zu anderen Fragen mischen
 - **10.985 Fragen** in 9 Kategorien: 8.275 geschriebene Wissensfragen, dazu Karten, Flaggen, Länderumrisse, Autokennzeichen, Lieder und Puzzles; 25 fertige Quizze, die bei jedem Spiel neue Fragen ziehen
 - 17 bewegte Spielwelten, Grafikstufen von Niedrig bis Ultra, reduzierte Bewegung, größere Schrift, stärkerer Kontrast
 - eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export

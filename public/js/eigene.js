@@ -1,13 +1,23 @@
-// Eigene Fragen: der kurze Weg ohne Editor. Art antippen, ausfüllen, speichern, spielen.
-import { h, set, icon, app, get, post, api, act, toast, field, toggle, confirmBox, upload, sortable, move } from './util.js';
+// Eigenes Quiz in kleinen Schritten: Frage ausfüllen, Plus, nächste Frage, am Ende speichern und einen Titel geben.
+import { h, set, icon, app, get, post, api, act, ask, toast, field, toggle, confirmBox, upload, sortable, move } from './util.js';
 import { TYPES, TYPENAMES, GROUPS } from './types.js';
 import { shell } from './pages.js';
 import { fresh, questionForm } from './editor.js';
 import { startSolo } from './home.js';
+const nf = n => n === 1 ? '1 Frage' : `${n} Fragen`, konto = () => !app.boot.user || app.boot.user.guest ? h('p', 'Ohne Konto findest du deine Quizze nur in diesem Browser wieder. ', h('a', { href: '/konto' }, 'Kostenloses Konto anlegen')) : null;
 const EASY = { choice: ['Quizfrage', 'Eine richtige und bis zu drei falsche Antworten', 'check'], truefalse: ['Richtig oder falsch', 'Stimmt der Satz?', 'help'], estimate: ['Schätzfrage', 'Wer am nächsten dran ist, gewinnt', 'chart'], text: ['Tippfrage', 'Die Antwort wird eingetippt', 'pen'], order: ['Verschiebefrage', 'In die richtige Reihenfolge schieben', 'grip'] };
 const mix = l => { for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
+// Übersicht: alle eigenen Quizze zum Spielen und Weiterbauen
 export async function eigene(el) {
-  let { items, id: quiz } = await get('/api/own'), id = null; const top = h('div'), box = h('div'), list = h('div'); let q = null, form = null;
+  const list = h('ul.list.ownlist'), load = async () => { const { items } = await get('/api/quizzes?scope=mine'); if (!items.length) return false;
+    set(list, items.map(z => h('li', h('span.grow', h('b', z.title), h('small', nf(z.count))), h('button.btn.green', { type: 'button', disabled: !z.count, onclick: () => app.go('/erstellen?quiz=' + z.id) }, icon('play', 20), 'Spielen'), h('a.btn.quiet', { href: '/quiz-machen/' + z.id }, 'Ändern'), h('button.ghost', { type: 'button', 'aria-label': `Quiz „${z.title}“ löschen`, onclick: act(async () => { if (!await confirmBox('Quiz löschen?', `„${z.title}“ mit ${nf(z.count)} wird endgültig gelöscht.`, 'Löschen')) return; await api('DELETE', '/api/quizzes/' + z.id); if (!await load()) app.go('/quiz-machen', true); }) }, icon('trash', 20))))); return true; };
+  if (!await load()) return app.go('/quiz-machen', true);
+  shell(el, 'Deine Quizze', h('div.col', h('a.btn.big.green', { href: '/quiz-machen' }, icon('plus', 24), 'Neues Quiz machen'), list, konto()));
+}
+export async function bauen(el, id = null) {
+  let d = { title: '', category: 'gemischt', difficulty: 2, visibility: 'private' }, qs = [], alt = false;
+  if (id) { const r = await get('/api/quizzes/' + id); if (!r.own) throw new Error('Dieses Quiz gehört dir nicht.'); d = r.quiz; qs = d.questions; alt = true; }
+  const box = h('div'), list = h('div'); let q = null, form = null, weg = false;
   const inp = (label, value, on, x = {}, hint) => field(label, h('input', { value: value ?? '', maxlength: 120, ...x, oninput: e => on(e.target.value) }), hint);
   // Jede einfache Maske arbeitet auf eigenen Feldern und baut daraus beim Speichern die Frage
   const EIN = {
@@ -21,20 +31,30 @@ export async function eigene(el) {
       return { el: h('div', h('b', 'Schreib alles in der richtigen Reihenfolge auf'), h('p', { style: { margin: '2px 0 10px' } }, 'Im Spiel wird es durcheinandergewürfelt, und die anderen schieben es zurecht.'), rows), done() { const f = l.filter(x => x.text.trim() || x.image); if (f.length < 3) throw new Error('Trag mindestens drei Dinge ein.'); q.options = f; q.partial = true; } }; },
   };
   const FRAGE = { choice: ['Deine Frage', 'Wie heißt unser Hund?'], truefalse: ['Dein Satz', 'Papa mag keinen Rosenkohl.'], estimate: ['Deine Frage', 'Wie viele Plätzchen haben wir gebacken?'], text: ['Deine Frage', 'In welcher Stadt haben sich Oma und Opa kennengelernt?'], order: ['Deine Frage', 'Sortiere unsere Familie vom Jüngsten zum Ältesten.'] };
-  const start = (type, old) => { q = old ? structuredClone(old) : { ...fresh(type), category: '' }; id = old ? old.id : null; draw(); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  const weg = () => { q = null; id = null; draw(); };
-  const save = async () => { if (!q.text.trim() && EASY[q.type]) throw new Error(q.type === 'truefalse' ? 'Dein Satz fehlt noch.' : 'Deine Frage fehlt noch.'); form?.done?.(); const r = await post('/api/own', { q }), neu = !id; items = r.items; quiz = r.id; if (!app.boot.user) app.refresh().catch(() => {}); weg(); toast(neu ? 'Frage gespeichert. Gleich noch eine?' : 'Änderung gespeichert', 'good'); };
+  const oben = () => box.scrollIntoView({ behavior: 'smooth', block: 'start' }), leer = () => q && EASY[q.type] && !q.text.trim();
+  // Jeder Schritt landet sofort auf dem Server, damit nichts verloren geht
+  const sichern = async () => { const body = { ...d, questions: qs }; if (id) return (await api('PUT', '/api/quizzes/' + id, body)).problems; id = (await post('/api/quizzes', body)).id; if (!weg) history.replaceState(null, '', '/quiz-machen/' + id); if (!app.boot.user) await app.refresh().catch(() => {}); return []; };
+  const uebernehmen = async () => { // offene Frage prüfen und ins Quiz legen
+    if (!q) return; if (EASY[q.type] && !q.text.trim()) throw new Error(q.type === 'truefalse' ? 'Dein Satz fehlt noch.' : 'Deine Frage fehlt noch.');
+    form?.done?.(); const { problem: p } = await post('/api/questions/check', { q }); if (p) throw new Error(p); const i = qs.findIndex(x => x.id === q.id), vor = qs; qs = i >= 0 ? qs.with(i, q) : [...qs, q]; try { await sichern(); } catch (e) { qs = vor; throw e; } q = form = null; };
+  const plus = async () => { await uebernehmen(); draw(); oben(); };
+  const fertig = async () => { if (leer()) q = form = null; else await uebernehmen(); draw(); if (!qs.length) throw new Error('Mach zuerst mindestens eine Frage.');
+    const t = await ask('Quiz speichern', 'Wie soll dein Quiz heißen?', d.title, 'Speichern', { maxlength: 100, placeholder: 'z. B. Unser Familienquiz' }); if (t === null) return; if (!t.trim()) throw new Error('Gib deinem Quiz einen Titel.'); d.title = t.trim(); await sichern(); alt = true; const u = el.querySelector('h1'); if (u) u.textContent = d.title; gespeichert(); };
+  const gespeichert = () => { set(list); set(box, h('div.panel.col.center', h('h2', `„${d.title}“ ist gespeichert`), h('p', { style: { margin: '0 auto' } }, `${nf(qs.length)}. Du findest das Quiz jederzeit auf der Startseite unter „Eigenes Quiz machen“.`), h('button.btn.big.green', { type: 'button', onclick: () => app.go('/erstellen?quiz=' + id) }, icon('play', 24), 'Jetzt spielen'), h('div.row.center', h('button.btn.quiet', { type: 'button', onclick: act(() => startSolo({ quizId: id, test: true })) }, 'Allein ausprobieren'), h('button.btn.quiet', { type: 'button', onclick: () => { draw(); oben(); } }, 'Noch mehr Fragen'), h('a.btn.quiet', { href: '/eigene-fragen' }, 'Alle meine Quizze')), konto())); oben(); };
+  const start = (type, x) => { q = x ? structuredClone(x) : { ...fresh(type), category: '' }; draw(); oben(); };
+  const knopf = () => h('div.ownbtns', h('button.btn.big', { type: 'button', onclick: act(plus) }, icon('plus', 24), 'Nächste Frage'), h('button.btn.big.green', { type: 'button', onclick: act(fertig) }, 'Quiz speichern'), h('button.btn.quiet', { type: 'button', onclick: () => { q = form = null; draw(); oben(); } }, qs.some(x => x.id === q.id) ? 'Nichts ändern' : 'Andere Art wählen'));
   const draw = () => {
-    if (!q) { const card = (k, n, d, i) => h('button.typecard', { type: 'button', onclick: () => start(k) }, h('span.ti', icon(i, 24)), h('span', h('b', n), h('small', d))); form = null;
-      set(box, h('div.panel.col', h('h2', 'Neue Frage: Welche Art?'), h('div.types', Object.entries(EASY).map(([k, [n, d, i]]) => card(k, n, d, i))), h('details', h('summary', 'Alle Arten: Puzzle, Bilder, Karten, Musik, Umfragen'), GROUPS.map(g => h('section', h('h3.typegroup', g), h('div.types', Object.entries(TYPES).filter(([k, t]) => t[1] === g && !EASY[k]).map(([k, [n, , d, i]]) => card(k, n, d, i)))))))); }
+    form = null; const nr = q && qs.findIndex(x => x.id === q.id) + 1 || qs.length + 1;
+    if (!q) { const card = (k, n, t, i) => h('button.typecard', { type: 'button', onclick: () => start(k) }, h('span.ti', icon(i, 24)), h('span', h('b', n), h('small', t)));
+      set(box, h('div.panel.col', h('h2', `Frage ${nr}: Welche Art?`), h('div.types', Object.entries(EASY).map(([k, [n, t, i]]) => card(k, n, t, i))), h('details', h('summary', 'Alle Arten: Puzzle, Bilder, Karten, Musik, Umfragen'), GROUPS.map(g => h('section', h('h3.typegroup', g), h('div.types', Object.entries(TYPES).filter(([k, t]) => t[1] === g && !EASY[k]).map(([k, [n, , t, i]]) => card(k, n, t, i)))))), qs.length ? h('button.btn.big.green', { type: 'button', onclick: act(fertig) }, 'Fertig: Quiz speichern') : null)); }
     else if (EASY[q.type]) { form = EIN[q.type](); const [l, p] = FRAGE[q.type], pic = h('div.media'), dp = () => set(pic, q.image ? [h('img', { src: q.image, alt: 'Dein Bild' }), h('button.btn.sm.quiet', { type: 'button', onclick: () => { q.image = ''; dp(); } }, icon('trash', 18), 'Bild entfernen')] : h('button.btn.quiet', { type: 'button', onclick: act(async () => { const u = await upload('image'); if (u) { q.image = u; dp(); } }) }, icon('plus', 20), 'Bild dazu (freiwillig)')); dp();
-      set(box, h('form.panel.col', { onsubmit: e => { e.preventDefault(); } }, h('h2', EASY[q.type][0]), field(l, h('textarea', { value: q.text, maxlength: 300, rows: 2, placeholder: p, oninput: e => { q.text = e.target.value; } })), form.el, pic, inp('Was soll nach der Lösung stehen?', q.explanation, v => { q.explanation = v; }, { maxlength: 300, placeholder: 'z. B. eine kleine Geschichte dazu' }, 'Freiwillig'), knopf())); }
-    else { form = null; set(box, h('div.panel.col', h('h2', TYPENAMES[q.type]), questionForm(q, () => {}, draw), knopf())); }
+      set(box, h('form.panel.col', { onsubmit: e => { e.preventDefault(); } }, h('h2', `Frage ${nr}: ${EASY[q.type][0]}`), field(l, h('textarea', { value: q.text, maxlength: 300, rows: 2, placeholder: p, oninput: e => { q.text = e.target.value; } })), form.el, pic, inp('Was soll nach der Lösung stehen?', q.explanation, v => { q.explanation = v; }, { maxlength: 300, placeholder: 'z. B. eine kleine Geschichte dazu' }, 'Freiwillig'), knopf())); }
+    else set(box, h('div.panel.col', h('h2', `Frage ${nr}: ${TYPENAMES[q.type]}`), questionForm(q, () => {}, draw), knopf()));
     drawList();
   };
-  const knopf = () => h('div.row', h('button.btn.quiet', { type: 'button', onclick: weg }, 'Abbrechen'), h('button.btn.big.green.grow', { type: 'button', onclick: act(save) }, 'Frage speichern'));
-  const drawList = () => { const n = items.length;
-    set(top, n ? h('div.panel.row', h('b.grow', n === 1 ? 'Du hast eine eigene Frage.' : `Du hast ${n} eigene Fragen.`), h('button.btn.quiet', { type: 'button', onclick: act(() => startSolo({ quizId: quiz, test: true })) }, 'Allein ausprobieren'), h('button.btn.green', { type: 'button', onclick: () => app.go('/erstellen?quiz=' + quiz) }, icon('play', 20), 'Damit spielen')) : h('p', 'Denk dir Fragen über deine Familie, deine Freunde oder deine Hobbys aus. Nur du siehst sie, bis ihr damit spielt.'));
-    set(list, n ? [h('h2.mt', 'Deine Fragen'), h('ul.list', items.map(x => h('li', h('span.grow', { style: { minWidth: 0, overflowWrap: 'anywhere' } }, h('b', x.text || 'Ohne Text'), h('small', { style: { display: 'block' } }, EASY[x.type]?.[0] || TYPENAMES[x.type], x.problem ? ` – noch nicht fertig: ${x.problem}` : '')), h('button.btn.sm.quiet', { type: 'button', onclick: () => start(x.type, x) }, 'Ändern'), h('button.ghost', { type: 'button', 'aria-label': 'Frage löschen', onclick: act(async () => { if (!await confirmBox('Frage löschen?', x.text, 'Löschen')) return; items = (await api('DELETE', '/api/own/' + x.id)).items; if (id === x.id) weg(); else drawList(); }) }, icon('trash', 20))))), h('p', 'Beim Erstellen eines Raums kannst du deine Fragen auch unter andere Fragen mischen.')] : null); };
-  shell(el, 'Eigene Fragen', h('div.col', top, box, list)); draw();
+  const drawList = () => { const rows = h('ul.list', qs.map((x, i) => h('li', { 'data-i': i, style: { transition: 'transform .15s' } }, qs.length > 1 ? h('button.grip', { type: 'button', 'aria-label': `Frage ${i + 1} verschieben` }, icon('grip')) : null, h('span.grow', { style: { minWidth: 0, overflowWrap: 'anywhere' } }, h('b', `${i + 1}. ${x.text || 'Ohne Text'}`), h('small', { style: { display: 'block' } }, EASY[x.type]?.[0] || TYPENAMES[x.type])), h('button.btn.sm.quiet', { type: 'button', onclick: act(async () => { if (q && !leer() && q.id !== x.id) await uebernehmen(); start(x.type, qs.find(y => y.id === x.id)); }) }, 'Ändern'), h('button.ghost', { type: 'button', 'aria-label': `Frage ${i + 1} löschen`, onclick: act(async () => { if (!await confirmBox('Frage löschen?', x.text, 'Löschen')) return; qs = qs.filter(y => y.id !== x.id); await sichern(); if (!q || q.id === x.id) { q = null; draw(); } else drawList(); }) }, icon('trash', 20)))));
+    if (qs.length > 1) sortable(rows, (a, b) => { qs = [...qs]; move(qs, a, b); drawList(); sichern().catch(e => toast(e.message, 'bad')); });
+    set(list, qs.length ? [h('h2.mt', `Schon drin: ${nf(qs.length)}`), rows] : null); };
+  shell(el, alt ? d.title || 'Quiz ohne Titel' : 'Neues Quiz', h('div.col', box, list)); draw();
+  return async () => { weg = true; if (q && !leer()) try { await uebernehmen(); } catch { /* unfertige Frage */ } };
 }

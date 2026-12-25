@@ -1,4 +1,4 @@
-# Testbericht Version 5.0 (Stand 25.12.2026)
+# Testbericht Version 5.1 (Stand 25.12.2026)
 
 Alle Tests liefen auf **einem Rechner** in der Entwicklungsumgebung. Mehrere Spieler waren mehrere echte Verbindungen zum
 echten Server, aber keine echten Handys und keine verschiedenen Internetanschlüsse.
@@ -7,8 +7,8 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 
 | Bereich | Wie |
 |---|---|
-| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 65 Tests |
-| Eigene Fragen: fünf einfache Formulare ausgefüllt, geändert, gelöscht, verschoben, allein ausprobiert und dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
+| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 67 Tests |
+| Eigenes Quiz (Version 5.1): Frage für Frage gebaut, Seite neu geladen, Titel gegeben, wiedergefunden, geändert, verschoben, gelöscht, gespielt, dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
 | Version 5: Trefferflächen aller Karten, volle Punkte überall in Italien, keine Lösung vor dem Ende, vier Spiele ohne Wiederholung, „Noch einmal“ mit neuen Fragen | `test/v5.test.mjs` |
 | Version 5: Landkarten-Jagd auf Handy und PC angetippt, Melodien raten mit Plattenspieler, Weltreise, Kartenfrage im Editor | `test/v5-browser.mjs` |
 | Version 4: Diagramm und Punkteliste nach der Frage, Tierrennen bis zum Zieleinlauf, Geräusche raten mit nachgestelltem Mikrofon, Wer bin ich? mit Foto, Aufnahme im Editor, Mikrofon verweigert | `test/v4-browser.mjs` |

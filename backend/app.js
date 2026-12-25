@@ -193,18 +193,7 @@ export function createApp({ db, media, hub, config = {} }) {
     const id = randomHex(8), now = Date.now();
     await db.run("INSERT INTO quizzes (id,owner,visibility,title,category,difficulty,language,count,duration,created,updated,data) VALUES (?,?,'private',?,?,?,?,?,?,?,?,?)", id, u.id, ...cols(z), now, now, JSON.stringify(z)); return id;
   }
-  // Eigene Fragen: ein privates Quiz je Person, das ohne Editor befüllt wird
-  const OWN = 'Meine Fragen', ownRow = u => db.get("SELECT id,data FROM quizzes WHERE owner=? AND id LIKE 'mf-%' ORDER BY updated DESC LIMIT 1", u), ownQs = r => r ? JSON.parse(r.data).questions.map(sanitizeQuestion) : [], ownView = (id, qs) => ({ id, items: qs.map(q => ({ ...q, problem: problem(q) || undefined })).reverse() });
-  const ownSave = (id, d, qs) => { const z = sanitizeQuiz({ ...d, questions: qs }); return db.run('UPDATE quizzes SET count=?,duration=?,updated=?,data=? WHERE id=?', z.questions.length, estimateMinutes(z.questions), Date.now(), JSON.stringify(z), id); };
-  const reihe = new Map(), nacheinander = (u, f) => { const p = (reihe.get(u) || Promise.resolve()).then(f, f); reihe.set(u, p); const weg = () => { if (reihe.get(u) === p) reihe.delete(u); }; p.then(weg, weg); return p; }; // zwei Speichervorgänge derselben Person überschreiben sich nicht
-  on('GET', '/api/own', async c => { const r = c.user ? await ownRow(c.user.id) : null; return ownView(r?.id || null, ownQs(r)); });
-  on('POST', '/api/own', async c => {
-    const u = await ensure(c); await limit('own:' + u.id, 300, 3600); const q = sanitizeQuestion(c.body.q), p = problem(q); if (p) fail(400, p); return nacheinander(u.id, async () => {
-    let r = await ownRow(u.id); if (!r) { const old = await insertQuiz(c, sanitizeQuiz({ title: OWN, category: 'gemischt', difficulty: 2, questions: [] })), id = 'mf-' + old; await db.run('UPDATE quizzes SET id=? WHERE id=?', id, old); r = await ownRow(u.id); }
-    const qs = ownQs(r), i = qs.findIndex(x => x.id === q.id); if (i >= 0) qs[i] = q; else if (qs.length >= 200) fail(400, 'Mehr als 200 eigene Fragen sind nicht möglich.'); else qs.push(q);
-    await ownSave(r.id, JSON.parse(r.data), qs); return ownView(r.id, qs);
-  }); });
-  on('DELETE', '/api/own/:id', c => nacheinander(c.user?.id, async () => { const r = c.user ? await ownRow(c.user.id) : null; if (!r) fail(404, 'Diese Frage gibt es nicht mehr.'); const qs = ownQs(r).filter(q => q.id !== c.p.id); await ownSave(r.id, JSON.parse(r.data), qs); return ownView(r.id, qs); }));
+  on('POST', '/api/questions/check', async c => ({ problem: problem(sanitizeQuestion(c.body.q)) || null }), { max: 1e5 });
   on('POST', '/api/quizzes', async c => { await limit('newq:' + await ipKey(c), 120, 3600); return { id: await insertQuiz(c, sanitizeQuiz(c.body)) }; }, { max: 1.5e6 });
   on('GET', '/api/quizzes/:id', async c => {
     const r = await getQuiz(c, c.p.id), best = c.user ? (await db.get("SELECT MAX(score) b FROM plays WHERE user_id=? AND quiz_id=? AND mode='solo'", c.user.id, r.id))?.b : null;
@@ -365,8 +354,8 @@ export function createApp({ db, media, hub, config = {} }) {
     const p = await part(c, b, mode); let qs = p.questions;
     if (mode === 'survey') { qs = qs.filter(q => !isScored(q)); if (!qs.some(q => q.type !== 'slide')) fail(400, 'Der Umfragemodus braucht ein Quiz mit Umfragen, offenen Fragen, Wortwolken oder Bewertungen.'); }
     if (mode === 'expert') { qs = qs.filter(q => q.difficulty === 3 || q.type === 'slide'); if (!qs.some(q => q.type !== 'slide')) fail(400, 'Der Expertenmodus braucht ein Quiz mit schweren Fragen.'); }
-    // Auf Wunsch eigene Fragen an zufälligen Stellen dazumischen
-    const extra = Math.min(50, Math.max(0, parseInt(b.mine) || 0)); if (extra && mode !== 'survey' && mode !== 'expert') { const da = new Set(qs.map(q => q.id)); for (const q of shuffle(ownQs(await ownRow(c.user.id)).filter(q => !problem(q) && !da.has(q.id))).slice(0, extra)) qs.splice(Math.floor(Math.random() * (qs.length + 1)), 0, q); }
+    // Auf Wunsch ein eigenes Quiz an zufälligen Stellen dazumischen
+    if (typeof b.mine === 'string' && b.mine && b.mine !== b.quizId && mode !== 'survey' && mode !== 'expert') { const r = await getQuiz(c, b.mine); if (!r.own) fail(403, 'Dazumischen geht nur mit deinen eigenen Quizzen.'); const da = new Set(qs.map(q => q.id)); for (const q of shuffle(r.d.questions.filter(q => !problem(q) && !da.has(q.id))).slice(0, 50)) qs.splice(Math.floor(Math.random() * (qs.length + 1)), 0, q); }
     if (qs.length > 100) qs = qs.slice(0, 100);
     return { ...p, questions: qs, rounds: [{ title: p.title, end: qs.length - 1 }] };
   }
