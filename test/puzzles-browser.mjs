@@ -17,7 +17,7 @@ const DO = {
   bank: [PUZ.bank.q, async p => { const b = await p.locator('.pool .stone').filter({ hasText: 'Köln' }).boundingBox(), z = await p.locator('.cloze .slot').nth(1).boundingBox(); await p.mouse.move(b.x + 20, b.y + 20); await p.mouse.down(); await p.mouse.move(z.x + 20, z.y + 12, { steps: 6 }); await p.mouse.up(); await sleep(60); await tap(p, '.pool .stone:not(.used)', 'Rhein'); }],
   crossword: [puzzle.find(q => q.type === 'crossword'), async p => { for (const e of puzzle.find(q => q.type === 'crossword').entries) { await p.locator('.clue').filter({ hasText: e.clue }).click(); await p.keyboard.type(e.word.toLowerCase(), { delay: 8 }); } }],
   recall: [{ ...puzzle.find(q => q.type === 'recall'), secs: 3 }, async p => { for (const w of ['Puppe', 'Ball', 'Buch', 'Schal', 'Kerze']) await tap(p, '.recall .stone', w); }],
-  math: [PUZ.math.q, async p => { await tap(p, '.key', '8'); await tap(p, '.key', '9'); }],
+  math: [PUZ.math.q, async p => { for (const k of '691355') await tap(p, '.key', k); }],
   flag: [PUZ.flag.q, async p => { for (const [i, c] of ['Grün', 'Weiß', 'Rot'].entries()) { await tap(p, '.palette button', c); await p.locator('.flagbox path[data-drop]').nth(i).click(); } }],
   error: [puzzle.find(q => q.type === 'error'), p => tap(p, '.proof button', 'Alpen')],
   estimate: [{ ...schaetzen[2], decimals: 0 }, async p => { await p.locator('.bignum').fill('8.849'); }],
