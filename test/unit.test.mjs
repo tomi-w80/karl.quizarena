@@ -25,7 +25,7 @@ test('Schreibweisen', () => { assert.equal(normText('Müller-Straße.'), normTex
 test('Namensfilter', () => { assert.ok(isBlocked('Hitler')); assert.ok(isBlocked('H1tler')); for (const n of ['Oma Erna', 'Mongolei', 'Anna', 'Dietrich', 'Assistent']) assert.ok(!isBlocked(n), n); });
 test('Bibliothek: Umfang, Vollständigkeit, keine Lösung in Dateinamen', () => {
   const n = {}; for (const q of seed.library) { if (/^(karte|melodie)/.test(q.id)) continue; n[q.category] = (n[q.category] || 0) + 1; }
-  assert.deepEqual(n, { weihnachten: 50, geografie: 100, geschichte: 100, allgemeinwissen: 50, tiere: 50, musik: 30, filme: 30, naturwissenschaften: 30, sport: 30, raetsel: 30 });
+  assert.deepEqual(n, { weihnachten: 60, geografie: 110, geschichte: 110, allgemeinwissen: 60, tiere: 60, musik: 40, filme: 40, naturwissenschaften: 40, sport: 40, raetsel: 40 });
   for (const q of seed.library) { assert.equal(problem(q), null, q.id); assert.ok(q.explanation, 'Erklärung ' + q.id); assert.ok([1, 2, 3].includes(q.difficulty)); assert.ok(!q.image || /flags\/[0-9a-f]{12}\.svg|maps\//.test(q.image), q.image); assert.ok(!q.audio || /audio\/[0-9a-f]{12}\.mp3/.test(q.audio)); }
   assert.equal(new Set(seed.library.map(q => q.text + q.image + q.audio)).size, seed.library.length, 'keine doppelten Fragen');
 });

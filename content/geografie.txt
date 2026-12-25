@@ -98,3 +98,13 @@ Historische Karten|3|Auf der Weltkarte von 1507 taucht erstmals der Name „Amer
 Historische Karten|3|Aus welchem Jahr stammt der „Behaim-Globus“, der älteste erhaltene Globus der Erde?|~1492;;1200;;1650;;20|Er entstand in Nürnberg, kurz bevor Kolumbus von seiner ersten Reise zurückkehrte – Amerika fehlt darauf deshalb.
 Meere|1|Mehr als zwei Drittel der Erdoberfläche sind von Meeren bedeckt.|W|Es sind rund 71 Prozent. Weil die Erde aus dem Weltall dadurch blau aussieht, heißt sie auch „Blauer Planet“.
 Städte|1|Sortiere die Städte nach ihrer Lage – von Norden nach Süden.|>Hamburg;;Hannover;;Frankfurt am Main;;München|Von Hamburg bis München sind es Luftlinie rund 600 Kilometer. Alle vier Städte liegen an einem Fluss.
+Hauptstädte|1|Wie heißt die Hauptstadt von Österreich?|Wien;;Salzburg;;Graz;;Innsbruck|Wien ist zugleich eines der neun österreichischen Bundesländer.
+Hauptstädte|2|Wie heißt die Hauptstadt von Norwegen?|=Oslo|Oslo liegt am Ende des Oslofjords im Süden des Landes.
+Hauptstädte|2|Welche Stadt ist die Hauptstadt der Schweiz, dort „Bundesstadt“ genannt?|Bern;;Zürich;;Genf;;Basel|Regierung und Parlament sitzen in Bern. Zürich ist nur die größte Stadt.
+Flaggen|1|Zu welchem Land gehört diese Flagge?|Italien;;Irland;;Ungarn;;Mexiko|Grün, Weiß und Rot in senkrechten Streifen sind die Farben Italiens.||flag:it
+Flaggen|2|Zu welchem Land gehört diese Flagge?|Norwegen;;Island;;Dänemark;;Finnland|Norwegen hat ein blaues Kreuz mit weißem Rand auf rotem Grund. Bei Island sind Blau und Rot vertauscht.||flag:no
+Flaggen|2|Zu welchem Land gehört diese Flagge?|Argentinien;;Uruguay;;Honduras;;Guatemala|Zwischen zwei hellblauen Streifen strahlt auf Weiß die „Maisonne“.||flag:ar
+Gebirge|2|Wie heißt der höchste Berg Afrikas?|Kilimandscharo;;Mount Kenya;;Tafelberg;;Toubkal|Der Kilimandscharo liegt in Tansania und ist 5.895 Meter hoch.
+Flüsse|2|Durch welche Stadt fließt die Themse?|London;;Dublin;;Edinburgh;;Paris|Die Themse fließt mitten durch London und mündet in die Nordsee.
+Bundesländer|2|Wie heißt die Landeshauptstadt von Sachsen-Anhalt?|Magdeburg;;Halle (Saale);;Erfurt;;Dessau-Roßlau|Halle hat etwa gleich viele Einwohner, Landeshauptstadt ist aber Magdeburg.
+Sehenswürdigkeiten|1|In welcher Stadt steht das Kolosseum?|Rom;;Athen;;Neapel;;Mailand|Das große Amphitheater wurde um das Jahr 80 eröffnet.

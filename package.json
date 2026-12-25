@@ -1,6 +1,6 @@
 {
   "name": "quizarena",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Online-Quizplattform: Raum erstellen, Code teilen, gemeinsam spielen",
   "private": true,
   "license": "GPL-3.0-or-later",
@@ -17,7 +17,8 @@
     "test:pwa": "node test/pwa.mjs",
     "test:puzzles": "node test/puzzles-browser.mjs",
     "test:editor": "node test/editor-browser.mjs",
-    "test:grafik": "node test/grafik.mjs"
+    "test:grafik": "node test/grafik.mjs",
+    "test:v3": "node test/v3-browser.mjs"
   },
   "dependencies": {
     "ws": "^8.23.4"

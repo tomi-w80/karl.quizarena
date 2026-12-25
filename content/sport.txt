@@ -28,3 +28,13 @@ Sportrekorde|2|Welcher Sportler hat die meisten olympischen Goldmedaillen gewonn
 Sportrekorde|2|Der Schwede Armand Duplantis übersprang im März 2026 im Stabhochsprung 6,31 Meter.|W|Das war in Uppsala bereits sein 15. Weltrekord. Er verbesserte die Bestmarke meist nur um einen Zentimeter.|2026
 Sportrekorde|3|Wer gewann bei den Winterspielen 2026 sechsmal Gold und ist nun Rekordsieger bei Winterspielen?|Johannes Høsflot Klæbo;;Ole Einar Bjørndalen;;Bjørn Dæhlie;;Martin Fourcade|Der norwegische Langläufer kommt damit auf elf Goldmedaillen. Zuvor lag der Rekord bei acht.|2026
 Sportrekorde|2|Welcher Tennisspieler gewann 14-mal die French Open und hält damit den Rekord?|Rafael Nadal;;Roger Federer;;Novak Djokovic;;Björn Borg|Der Spanier siegte zwischen 2005 und 2022. So oft gewann kein anderer Profi ein einzelnes Grand-Slam-Turnier.|2026
+Fußball|1|Wie lange dauert ein normales Fußballspiel der Erwachsenen ohne Nachspielzeit?|90 Minuten;;60 Minuten;;80 Minuten;;120 Minuten|Gespielt wird zweimal 45 Minuten.
+Fußball|1|Was bedeutet eine Rote Karte im Fußball?|Der Spieler muss vom Platz;;Eine Verwarnung;;Es gibt eine Ecke;;Das Spiel ist zu Ende|Die Mannschaft spielt danach mit einem Spieler weniger.
+Ballsport|2|Wie viele Spieler einer Mannschaft stehen beim Basketball gleichzeitig auf dem Feld?|Fünf;;Sechs;;Sieben;;Elf|Es darf beliebig oft ausgewechselt werden.
+Ballsport|2|Wie viele Spieler einer Mannschaft sind beim Handball mit Torwart auf dem Feld?|Sieben;;Fünf;;Neun;;Elf|Üblich sind sechs Feldspieler und ein Torwart.
+Schwimmen|2|Welche dieser Schwimmarten gibt es bei Olympischen Spielen?|+Brust;;+Rücken;;+Schmetterling;;-Hundepaddeln;;-Seitenschwimmen|Dazu kommt Freistil, meist als Kraulen geschwommen.
+Schwimmen|2|Wie lang ist ein olympisches Schwimmbecken?|50 Meter;;25 Meter;;100 Meter;;75 Meter|Kurzbahnbecken sind 25 Meter lang.
+Olympische Spiele|2|Welche Farbe hat bei Olympia die Medaille für den zweiten Platz?|Silber;;Bronze;;Gold;;Kupfer|Der dritte Platz bekommt Bronze.
+Wintersport|1|Womit wird beim Eishockey gespielt?|=Puck;;Scheibe;;einem Puck;;mit einem Puck|Der Puck ist eine flache Scheibe aus hartem Gummi.
+Radsport|2|Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?|Gelb;;Rot;;Blau;;Orange|Das Grüne Trikot gibt es für die Punktewertung.
+Kampfsport|2|Aus welchem Land kommt die Sportart Judo?|Japan;;China;;Thailand;;Brasilien|Kanō Jigorō entwickelte Judo Ende des 19. Jahrhunderts.

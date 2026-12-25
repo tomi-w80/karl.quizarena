@@ -2,7 +2,7 @@
 import { TYPES, PUZZLES, isScored, isPuzzle, parseAnswer, grade, points, shuffle, normText, problem, deviation } from './questions.js';
 import { round } from './base.js';
 import { clean, isBlocked } from './moderation.js';
-import { AVATARS, sanitizeSettings } from './settings.js';
+import { AVATARS, cleanAvatar, sanitizeSettings } from './settings.js';
 
 const TEAM_NAMES = ['Team Rot', 'Team Blau', 'Team Gold', 'Team Grün', 'Team Violett', 'Team Türkis', 'Team Orange', 'Team Rosa'];
 const EMOJIS = ['👏', '😂', '😮', '❤️', '🎉', '🔥', '😭', '🎄'];
@@ -50,7 +50,7 @@ export class Room {
     name = clean(name, 20).replace(/\n/g, ' ');
     if (!name) return ['name', 'Bitte gib einen Namen ein.'];
     if (isBlocked(name)) return ['name', 'Dieser Name ist nicht erlaubt. Bitte wähle einen anderen.'];
-    const id = hex(6), p = { id, token: hex(24), userId: userId || null, name: this.uniqueName(name), avatar: AVATARS.includes(avatar) ? avatar : AVATARS[Math.floor(Math.random() * AVATARS.length)], spectator: !!spectator, isHost: !!isHost, ready: !!isHost, joined: this.now(), team: null, ...this.fresh() };
+    const id = hex(6), p = { id, token: hex(24), userId: userId || null, name: this.uniqueName(name), avatar: cleanAvatar(avatar) || AVATARS[Math.floor(Math.random() * AVATARS.length)], spectator: !!spectator, isHost: !!isHost, ready: !!isHost, joined: this.now(), team: null, ...this.fresh() };
     d.players[id] = p;
     if (this.s.mode === 'team' && !spectator) p.team = this.smallestTeam();
     if (ended) p.late = true;
@@ -91,7 +91,7 @@ export class Room {
       case 'draft': return p && this.draft(p, m);
       case 'flip': return p && this.flip(c, p, m);
       case 'ready': if (p) { p.ready = !!m.v; this.changed(); } return;
-      case 'avatar': if (p && this.d.phase === 'lobby' && AVATARS.includes(m.v)) { p.avatar = m.v; this.changed(); } return;
+      case 'avatar': if (p && this.d.phase === 'lobby' && cleanAvatar(m.v)) { p.avatar = m.v; this.changed(); } return;
       case 'emoji': {
         const n = this.now();
         if (!p && c.role !== 'host' || !EMOJIS.includes(m.v) || n - (c.lastEmoji || 0) < 700) return;
@@ -175,6 +175,16 @@ export class Room {
       case 'mixTeams': if (d.phase === 'lobby') { shuffle(this.players).forEach((x, i) => { x.team = i % d.teams.length; }); this.changed(); } return;
       case 'hideWord': { const w = String(m.w || ''), i = d.hiddenWords.indexOf(w); if (w) i < 0 ? d.hiddenWords.push(w) : d.hiddenWords.splice(i, 1); return this.changed(); }
       case 'showOpen': { const i = d.shownOpen.indexOf(m.pid); if (d.answers[m.pid]) i < 0 ? d.shownOpen.push(m.pid) : d.shownOpen.splice(i, 1); return this.changed(); }
+      case 'sitIn': { // Gastgeber rät in der Lobby doch noch mit
+        if (d.phase !== 'lobby' || this.s.mode === 'solo' || this.list.some(x => x.isHost)) return;
+        const e = this.join(c, { name: m.name, avatar: m.avatar, spectator: false, isHost: true, userId: c.userId });
+        if (e) return this.err(c, ...e);
+        this.s.hostPlays = true; return this.changed();
+      }
+      case 'sitOut': {
+        const own = this.list.find(x => x.isHost); if (d.phase !== 'lobby' || this.s.mode === 'solo' || !own) return;
+        delete d.players[own.id]; c.pid = null; this.s.hostPlays = false; return this.changed();
+      }
       case 'again': if (d.phase === 'podium') { this.reset(); this.changed(); } return;
       case 'settings': // nur in der Lobby und nur unkritische Felder
         if (d.phase !== 'lobby') return;

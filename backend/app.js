@@ -1,6 +1,6 @@
 // HTTP-API auf Basis von Request/Response. Läuft unverändert unter Node (backend/node.js) und als Cloudflare Worker (hosting/).
 import { sanitizeQuiz, sanitizeQuestion, problem, isScored, shuffle, estimateMinutes, newId } from '../core/questions.js';
-import { sanitizeSettings, THEMES, MODES, AVATARS } from '../core/settings.js';
+import { sanitizeSettings, THEMES, MODES, AVATARS, HATS } from '../core/settings.js';
 import { clean, isBlocked } from '../core/moderation.js';
 import { SCHEMA } from './schema.js';
 import { randomHex, sha256, hashPass, verifyPass, equal } from './crypto.js';
@@ -114,7 +114,7 @@ export function createApp({ db, media, hub, config = {} }) {
 
   on('GET', '/api/boot', async c => ({
     user: pubUser(c.user), categories: await db.all('SELECT c.id,c.name,c.icon,(SELECT COUNT(*) FROM library l WHERE l.category=c.id AND l.active=1) AS n FROM categories c ORDER BY pos,name'),
-    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset }])), avatars: AVATARS,
+    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset }])), avatars: AVATARS, hats: HATS,
     operator: await setting('operator', config.operator || ''), notice: await setting('notice', ''),
   }));
   on('POST', '/api/auth/register', async c => {

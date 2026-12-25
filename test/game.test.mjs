@@ -77,4 +77,12 @@ test('Einzelspieler speichert Bestleistung, Gastgeber kann mitspielen', async ()
   const r2 = await room(B, { quizId: id, settings: { hostPlays: true, board: false } }), h2 = await hostOf(B, r2, { name: 'Chef' }), p = await player(S.base, r2.code, 'Gast'); await rounds(h2, [h2, p], [[0, 1], [0, 1]]); assert.equal(h2.s.ranking[0].name, 'Chef');
 });
 test('Automatischer Ablauf ohne Zutun', async () => { const B = new Browser(S.base); const { h, ps } = await run('classic', { auto: true, board: true }, tf(2), 2); await go(h, ps); for (let i = 0; i < 2; i++) { await ps[1].phase('question', i, 20000); await settle(); ps[0].answer(0); ps[1].answer(1); await ps[1].phase('reveal', i); } await ps[1].phase('podium', null, 20000); });
+test('Version 3: Kopf mit Hut, Gastgeber rät mit und kann in der Lobby aus- und einsteigen', async () => { const B = new Browser(S.base);
+  const r = await room(B, { quizId: await quiz(B, [Q.choice]), settings: { hostPlays: true, board: false } }), h = await hostOf(B, r, { name: 'Karl', avatar: 'huhn+krone' }), p = await player(S.base, r.code, 'Paul', { avatar: 'pinguin+zylinder' }), x = await player(S.base, r.code, 'Mia', { avatar: 'huhn+<b>' });
+  assert.equal(h.me.avatar, 'huhn+krone'); assert.equal(p.me.avatar, 'pinguin+zylinder'); assert.match(x.me.avatar, /^[a-z]+$/, 'unbekannter Hut wird verworfen');
+  for (const bad of ['huhn+krone+krone', '+krone', 'huhn+', 'huhn+toString', 5]) p.send({ t: 'avatar', v: bad }); p.send({ t: 'avatar', v: 'fuchs+kappe' }); await p.until(c => c.me.avatar === 'fuchs+kappe'); assert.ok(p.msgs.filter(m => m.t === 'state').every(m => ['pinguin+zylinder', 'fuchs+kappe'].includes(m.me?.avatar)));
+  h.host('sitOut'); await h.until(c => !c.me && c.s.players.length === 2, 'ausgestiegen'); p.host('sitIn', { name: 'Hacker' }); h.host('sitIn', { name: '' }); await h.err('name'); h.host('sitIn', { name: 'Karl', avatar: 'huhn+krone' }); await h.until(c => c.me?.name === 'Karl', 'eingestiegen'); h.host('sitIn', { name: 'Doppelt' });
+  await go(h, [p, x]); await settle(); h.host('sitOut'); h.answer(pick(h, 'Ottawa')); p.answer(pick(p, 'Toronto')); x.answer(pick(x, 'Toronto')); await h.phase('reveal'); h.host('next'); await p.phase('podium');
+  assert.equal(p.s.ranking.length, 3); assert.deepEqual([p.s.ranking[0].name, p.s.ranking[0].rank, p.s.ranking[0].avatar], ['Karl', 1, 'huhn+krone']); for (const c of [h, p, x]) c.close();
+});
 });

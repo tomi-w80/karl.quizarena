@@ -28,3 +28,13 @@ Wortspiele|2|Das Wort „Reliefpfeiler“ ist vorwärts und rückwärts gelesen 
 Überraschungsfragen|2|Bananen sind aus Sicht der Botanik Beeren.|W|Auch Gurken, Tomaten und Kürbisse zählen botanisch zu den Beeren. Die Erdbeere gehört dagegen trotz ihres Namens nicht dazu.
 Überraschungsfragen|1|Ordne die Tiere nach der Anzahl ihrer Beine. Beginne mit den wenigsten.|>Huhn;;Katze;;Ameise;;Spinne|Sie haben 2, 4, 6 und 8 Beine. An der Beinzahl erkennt man, dass Spinnen keine Insekten sind.
 Überraschungsfragen|1|Welche Zahl hat als deutsches Wort genau so viele Buchstaben, wie sie angibt?|Vier;;Drei;;Fünf;;Sechs|V-I-E-R hat vier Buchstaben. Drei und fünf haben ebenfalls vier Buchstaben, sechs hat fünf.
+Scherzfragen|1|Welcher Hahn kräht nicht?|Der Wasserhahn;;Der Zwerghahn;;Der Gockelhahn;;Der junge Hahn|Aus ihm kommt nur Wasser.
+Scherzfragen|1|Was hat vier Beine und kann trotzdem nicht laufen?|Der Tisch;;Der Hund;;Der Frosch;;Das Pferd|Auch ein Stuhl würde passen.
+Scherzfragen|1|Welcher Schuh passt an keinen Fuß?|Der Handschuh;;Der Turnschuh;;Der Hausschuh;;Der Skischuh|Er gehört an die Hand.
+Scherzfragen|2|Was gehört dir, wird aber von anderen öfter benutzt als von dir?|Dein Name;;Dein Bett;;Dein Schatten;;Deine Zahnbürste|Andere rufen dich viel öfter beim Namen als du dich selbst.
+Logikrätsel|1|Wie geht die Zahlenreihe weiter: 2, 4, 8, 16, …?|32;;24;;18;;20|Jede Zahl ist doppelt so groß wie die vorige.
+Logikrätsel|2|Ein Vater und zwei Söhne teilen sich drei Äpfel. Jeder bekommt gleich viele ganze Äpfel. Wie viele bekommt jeder?|Einen;;Zwei;;Drei;;Keinen|Es sind drei Personen und drei Äpfel.
+Logikrätsel|2|Heute ist Mittwoch. Welcher Wochentag ist in 10 Tagen?|Samstag;;Freitag;;Sonntag;;Montag|Nach 7 Tagen ist wieder Mittwoch, drei Tage später Samstag.
+Denkaufgaben|2|Du überholst in einem Rennen den Zweiten. Auf welchem Platz bist du dann?|Auf Platz 2;;Auf Platz 1;;Auf Platz 3;;Auf dem letzten Platz|Du nimmst seinen Platz ein, der Erste ist noch vor dir.
+Wortspiele|1|Welches Tier entsteht, wenn du bei „HAUS“ den ersten Buchstaben durch ein M ersetzt?|=Maus|Aus H-A-U-S wird M-A-U-S.
+Wortspiele|2|Welches Wort passt zu beiden: Haus… und …schloss?|Tür;;Dach;;Boot;;Nummer|Haustür und Türschloss.

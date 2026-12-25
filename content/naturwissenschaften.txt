@@ -28,3 +28,13 @@ Technik|1|Ein Computer rechnet im Kern mit den zwei Zuständen 0 und 1.|W|Diese 
 Technik|2|Welche dieser Energiequellen gelten als erneuerbar?|+Windkraft;;+Wasserkraft;;+Erdwärme;;-Erdgas|Erdgas entstand über Millionen Jahre und ist wie Kohle und Erdöl ein fossiler Energieträger, der nicht schnell nachwächst.
 Technik|2|Welches Bauteil erzeugt am Fahrrad beim Fahren Strom für das Licht?|Dynamo;;Transformator;;Kondensator;;Akku|Er wandelt Bewegungsenergie in elektrische Energie um. Heute sitzt er oft als Nabendynamo im Vorderrad.
 Technik|3|Womit arbeitet ein Radargerät, um Objekte zu orten?|Radiowellen;;Schallwellen;;Röntgenstrahlen;;Infrarotstrahlen|Die ausgesandten Wellen werden zurückgeworfen, aus der Laufzeit ergibt sich die Entfernung. Mit Schall arbeitet dagegen das Sonar.
+Physik|1|Bei wie viel Grad Celsius gefriert reines Wasser unter normalem Druck?|0 Grad;;10 Grad;;−10 Grad;;4 Grad|Bei 100 Grad Celsius siedet es.
+Physik|2|Licht ist schneller als Schall.|W|Darum sieht man den Blitz, bevor man den Donner hört.
+Physik|1|Welches dieser Dinge wird von einem Magneten angezogen?|Ein Eisennagel;;Ein Holzlöffel;;Ein Glas;;Ein Gummiband|Magnete ziehen vor allem Eisen, Nickel und Kobalt an.
+Astronomie|1|Um welchen Himmelskörper kreist die Erde?|Sonne;;Mond;;Mars;;Polarstern|Für eine Runde braucht sie etwa 365 Tage.
+Astronomie|2|Welcher Planet wird „der rote Planet“ genannt?|Mars;;Venus;;Saturn;;Neptun|Die Farbe kommt von eisenhaltigem Staub, also Rost.
+Astronomie|2|Die Sonne ist ein Stern.|W|Sie wirkt nur so groß, weil sie uns viel näher ist als alle anderen Sterne.
+Menschlicher Körper|1|Mit welchem Organ atmen wir?|=Lunge;;Lungen;;die Lunge|In der Lunge gelangt Sauerstoff ins Blut.
+Menschlicher Körper|2|Wie viele Zähne hat ein vollständiges Milchgebiss?|20;;28;;32;;24|Das bleibende Gebiss hat mit Weisheitszähnen 32 Zähne.
+Menschlicher Körper|2|Welches ist das größte Organ des Menschen?|Haut;;Leber;;Gehirn;;Magen|Die Haut eines Erwachsenen misst knapp zwei Quadratmeter.
+Chemie|2|Welches Gas brauchen Flammen in der Luft zum Brennen?|Sauerstoff;;Stickstoff;;Helium;;Kohlenstoffdioxid|Ohne Sauerstoff geht eine Kerze aus, zum Beispiel unter einem Glas.

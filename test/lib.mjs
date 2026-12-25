@@ -72,7 +72,7 @@ export const PUZ = {
   bank: { q: { type: 'cloze', text: 'Lücken', cloze: 'Der [Rhein] fließt durch [Köln].', bank: true, extras: ['Elbe'] }, solve: b => idx(b.bank, ['Rhein', 'Köln']), secret: null },
   crossword: { q: { type: 'crossword', text: 'Kreuz', entries: [{ word: 'STERN', clue: 'Oben' }, { word: 'KERZE', clue: 'Brennt' }, { word: 'ENGEL', clue: 'Flügel' }] }, solve: b => { const w = { Oben: 'STERN', Brennt: 'KERZE', Flügel: 'ENGEL' }, v = b.cells.map(() => ''); b.words.forEach(x => x.cells.forEach((c, i) => { v[c] = w[x.clue][i].toLowerCase(); })); return v; }, secret: 'STERN' },
   recall: { q: { type: 'recall', text: 'Merken', items: ['Puppe', 'Ball', 'Buch'], extras: ['Roller', 'Zug'], secs: 3 }, solve: b => idx(b.pool, ['Ball', 'Puppe', 'Buch']), secret: null },
-  math: { q: { type: 'math', text: 'Rechne', expr: '12 × 7 + 5' }, solve: () => 89, secret: '89' },
+  math: { q: { type: 'math', text: 'Rechne', expr: '98765 × 7' }, solve: () => 691355, secret: '691355' },
   flag: { q: { type: 'flag', text: 'Italien', layout: 'v3', colors: ['gruen', 'weiss', 'rot'], partial: true }, solve: () => ['gruen', 'weiss', 'rot'], secret: '"colors"' },
   error: { q: { type: 'error', text: 'Fehler?', statement: 'Der Krieg endete 1748', wrong: [3], fix: 'Der Krieg endete 1648' }, solve: () => [3], secret: '1648' },
 };

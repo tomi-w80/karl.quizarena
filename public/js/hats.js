@@ -1,0 +1,19 @@
+// Hüte zum Avatar, als eigene Zeichnungen: Fläche 100 × 80, der untere Rand sitzt auf der Stirn
+import { svg } from './util.js';
+const p = (d, fill, x = {}) => ['path', { d, fill, ...x }], c = (cx, cy, r, fill) => ['circle', { cx, cy, r, fill }], line = (d, stroke, w = 5) => p(d, 'none', { stroke, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+export const HAT = {
+  zylinder: ['Zylinder', [p('M26 8q24-7 48 0l-4 54H30z', '#2b2a3d'), p('M29 46h42l-1 14H30z', '#d8344a'), p('M8 62q42-12 84 0 4 8-6 11-36 8-72 0-10-3-6-11z', '#3a394f')]],
+  krone: ['Krone', [p('M14 70L8 22l22 20L50 8l20 34 22-20-6 48z', '#ffc93c', { stroke: '#c98a06', 'stroke-width': 3, 'stroke-linejoin': 'round' }), p('M15 60h70l-1 12H16z', '#f0a818'), c(50, 50, 6, '#e0314b'), c(28, 53, 4.500, '#2f7de0'), c(72, 53, 4.500, '#2f7de0'), c(50, 8, 5, '#fff3c4'), c(8, 22, 5, '#fff3c4'), c(92, 22, 5, '#fff3c4')]],
+  partyhut: ['Partyhut', [p('M50 6L78 70q-28 10-56 0z', '#3f7bf0'), p('M41 27l22 9 5 11-33-9zM29 54l45 7 4 9-5 2-49-6z', '#ffd23f'), c(50, 8, 9, '#ff5b7f')]],
+  weihnachtsmuetze: ['Weihnachtsmütze', [p('M16 62Q22 8 58 8q30 2 32 34-10-12-20-8 10 12 12 28z', '#d92b3a'), p('M70 34q8-4 18 6', 'none', { stroke: '#a81b2a', 'stroke-width': 3 }), c(89, 46, 10, '#fff'), p('M14 56h72q9 0 9 9t-9 9H14q-9 0-9-9t9-9z', '#fff'), p('M12 68h76', 'none', { stroke: '#d7deea', 'stroke-width': 4, 'stroke-linecap': 'round' })]],
+  zauberhut: ['Zauberhut', [p('M22 62Q38 40 44 14q14-14 28-2-12 0-10 10 4 24 16 40z', '#5b34b5'), p('M6 64q44-14 88 0 2 9-8 10-36 6-72 0-10-1-8-10z', '#43248c'), p('M48 30l3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1z', '#ffd23f'), c(62, 52, 3.500, '#ffd23f'), c(36, 54, 2.500, '#ffd23f')]],
+  cowboyhut: ['Cowboyhut', [p('M27 60Q26 14 40 14q6 0 10 5 4-5 10-5 14 0 13 46z', '#a4672f'), p('M27 48h46v11H27z', '#5a3213'), p('M2 48q12 12 25 11 23 5 46 0 13 1 25-11 0 20-20 25-28 6-56 0Q2 68 2 48z', '#8a5222')]],
+  piratenhut: ['Piratenhut', [p('M4 58Q18 50 22 34 34 8 50 8t28 26q4 16 18 24-10 14-46 14T4 58z', '#23222f'), line('M5 58q12 11 45 11t45-11', '#ffc93c', 4), c(50, 34, 10, '#fff'), p('M44 40h12v7H44z', '#fff'), c(46, 34, 2.500, '#23222f'), c(54, 34, 2.500, '#23222f'), line('M34 52l32 8M66 52l-32 8', '#fff', 4)]],
+  kochmuetze: ['Kochmütze', [p('M26 52Q6 48 10 30 16 14 32 18 38 4 52 6q14 0 18 12 16-2 20 12 3 18-16 22z', '#fff', { stroke: '#cdd5e3', 'stroke-width': 2.5 }), p('M25 48h50v24H25z', '#eef2f8', { stroke: '#cdd5e3', 'stroke-width': 2.5 }), line('M38 52v14M50 52v14M62 52v14', '#cdd5e3', 2.5)]],
+  kappe: ['Kappe', [p('M18 66q-2-46 34-48 34 2 32 48z', '#1f9d55'), p('M52 18q-14 14-14 48h28q0-34-14-48z', '#27bd68'), p('M56 58q36-6 42 10-2 6-14 5-14-3-28-3z', '#156f3b'), c(52, 18, 4.500, '#156f3b')]],
+  doktorhut: ['Doktorhut', [p('M26 44h48v24q-24 10-48 0z', '#2d3560'), p('M50 14L96 36 50 58 4 36z', '#3f4a85'), line('M50 36l32 8v20', '#ffc93c', 4), c(82, 67, 6, '#ffc93c')]],
+  wikingerhelm: ['Wikingerhelm', [p('M22 56Q0 50 4 12q8 20 24 26zM78 56q22-6 18-44-8 20-24 26z', '#fff3d6', { stroke: '#cdb98a', 'stroke-width': 2.5 }), p('M18 68q0-48 32-48t32 48z', '#98a4b8'), p('M45 20h10v50H45z', '#c98a2b'), p('M14 60h72v13H14z', '#c98a2b'), ...[24, 37, 63, 76].map(x => c(x, 66.5, 2.500, '#ffe2a0'))]],
+  schleife: ['Schleife', [p('M50 54Q18 28 12 42q-4 16 0 28 8 12 38-10zM50 54q32-26 38-12 4 16 0 28-8 12-38-10z', '#ff5b93'), p('M50 56Q30 48 20 56q12 8 30 2zM50 56q20-8 30 0-12 8-30 2z', '#d93370'), c(50, 57, 9, '#ff86b0')]],
+  blumenkranz: ['Blumenkranz', [line('M10 66q40-22 80 0', '#2f9e4f', 7), ...[[14, 62, '#ff6b8b'], [32, 53, '#ffd23f'], [50, 50, '#ff8ad0'], [68, 53, '#7cb8ff'], [86, 62, '#ffa14a']].flatMap(([x, y, f]) => [...[0, 1, 2, 3, 4].map(i => c(+(x + 7 * Math.cos(i * 1.257)).toFixed(1), +(y + 7 * Math.sin(i * 1.257)).toFixed(1), 5.5, f)), c(x, y, 4, '#fff6d8')])]],
+};
+export const hatSvg = id => svg('svg', { viewBox: '0 0 100 80', 'aria-hidden': 'true' }, HAT[id][1].map(([t, a]) => svg(t, a)));

@@ -1,4 +1,4 @@
-# QuizArena – Version 2.0
+# QuizArena – Version 3.0
 
 **Spielen. Wissen. Gewinnen.** Kostenlose Online-Quizplattform für Familie, Schule und Feste: Raum erstellen, Code
 teilen, gemeinsam spielen. Mitspieler öffnen nur die Website und geben Code und Namen ein, ohne Anmeldung und ohne
@@ -12,6 +12,9 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 
 - **Echter Online-Mehrspieler** über WebSockets: sechsstelliger Code, QR-Code und Einladungslink, Lobby, Teams,
   private und öffentliche Räume, Passwort, Zuschauer, automatische Wiederverbindung
+- **Mitmachen per QR-Code:** direkt in der App scannen, mit der Kamera-App oder den Code eintippen
+- **Eigenes Profil:** Name, 32 Köpfe (Huhn, Pinguin, Panda …) und 13 Hüte
+- **Der Gastgeber rät mit**, auf Wunsch zeigt sein Gerät nur den Hauptbildschirm
 - **Spielmodi:** Klassisch, Team, Einzelspieler, Weihnachten, König, Überleben, Turnier, Duell, Lernen, Zufall, Umfrage,
   Familie, Blitz, Experten
 - **Fragetypen:** Multiple Choice, Richtig/Falsch, Mehrfachauswahl (bis zwölf Antworten), Schätzen mit Zahlenstrahl,
@@ -20,7 +23,7 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 - **Puzzles:** Buchstabenpuzzle, Buchstabieren, Satz bauen, Lückentext, Kreuzworträtsel, Bilderpuzzle, Memory, Gedächtnis,
   Zeitstrahl, Sortieren, Zahlen sortieren, Verbinden, Flaggenpuzzle
 - **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
-- **522 Fragen** in 10 Kategorien und 18 fertige Quizze, dazu Zufallsquizze
+- **622 Fragen** in 10 Kategorien und 19 fertige Quizze, dazu Zufallsquizze
 - 17 bewegte Spielwelten, Grafikstufen von Niedrig bis Ultra, reduzierte Bewegung, größere Schrift, stärkerer Kontrast
 - eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
 - Freiwillige Konten und ein Administrationsbereich

@@ -49,7 +49,7 @@ function getApp(env) {
   const hub = new Proxy({}, { get: (_, m) => async (...a) => { const r = await stub().fetch('https://hub/rpc', { method: 'POST', body: JSON.stringify({ m, a }) }); if (!r.ok) throw new Error('Raumserver: ' + r.status); return r.json(); } });
   return app = Object.assign(createApp({ db, media: makeMedia(env.STORAGE), hub, config: { log, operator: env.OPERATOR || '' } }), { db, stub });
 }
-const secure = (r, extra = {}) => { const h = new Headers(r.headers); for (const [k, v] of Object.entries({ 'x-content-type-options': 'nosniff', 'referrer-policy': 'same-origin', 'permissions-policy': 'camera=(), microphone=(), geolocation=()', ...extra })) h.set(k, v); return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h }); };
+const secure = (r, extra = {}) => { const h = new Headers(r.headers); for (const [k, v] of Object.entries({ 'x-content-type-options': 'nosniff', 'referrer-policy': 'same-origin', 'permissions-policy': 'camera=(self), microphone=(), geolocation=()', ...extra })) h.set(k, v); return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h }); };
 // Antwortet auf alles, was zu QuizArena gehört. html: Inhalt der index.html, wird für alle Seitenadressen ausgeliefert.
 export async function handleQuiz(req, env, html) {
   const u = new URL(req.url), ip = env.TEST_IP === '1' && req.headers.get('x-forwarded-for') || req.headers.get('cf-connecting-ip') || '?';

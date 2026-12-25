@@ -28,3 +28,13 @@ Filmfiguren|2|Was für eine Figur ist R2-D2 in „Star Wars“?|Ein Roboter;;Ein
 Filmfiguren|2|Wie heißt die Eule von Harry Potter?|=Hedwig;;Hedwig die Eule;;Hedwieg;;Hedvig|Hedwig ist eine weiße Schnee-Eule und ein Geschenk von Hagrid. Im Film wurde sie von mehreren Eulen gespielt.
 Filmfiguren|2|Aus welchem Land kommt der Bär Paddington?|Peru;;Kanada;;Indien;;Australien|Seinen Namen bekam er nach dem Londoner Bahnhof Paddington, wo ihn die Familie Brown findet. Am liebsten isst er Orangenmarmelade.
 Filmfiguren|1|Was möchte der kleine Außerirdische E.T. im gleichnamigen Film unbedingt tun?|Nach Hause telefonieren;;Die Erde erobern;;Ein Rennen gewinnen;;König werden|Mit Haushaltsgeräten baut er sich eine Art Funkgerät. Regie führte Steven Spielberg, der Film erschien 1982.
+Disney|1|Welche Farbe hat Arielles Haar in Disneys Zeichentrickfilm „Arielle, die Meerjungfrau“?|Rot;;Blond;;Schwarz;;Blau|Der Film kam 1989 heraus.
+Disney|1|Wer ist der beste Freund von Micky Maus und trägt eine Matrosenjacke?|Donald Duck;;Goofy;;Pluto;;Balu|Donald ist eine Ente und verliert schnell die Geduld.
+Disney|2|Was wünscht sich Pinocchio?|Ein richtiger Junge zu sein;;König zu werden;;Fliegen zu können;;Unsichtbar zu sein|Wenn die Holzpuppe lügt, wächst ihre Nase.
+Animationsfilme|1|Was für ein Wesen ist Shrek?|Ein Oger;;Ein Drache;;Ein Riese;;Ein Zwerg|Der grüne Oger lebt in einem Sumpf.
+Animationsfilme|2|Wie heißt der Cowboy in „Toy Story“?|=Woody|Sein Freund ist der Weltraum-Held Buzz Lightyear.
+Filmfiguren|1|Welche Schule besucht Harry Potter?|Hogwarts;;Durmstrang;;Beauxbatons;;Ilvermorny|Harry gehört dort zum Haus Gryffindor.
+Filmfiguren|2|Von welcher Farbe ist das Lichtschwert von Darth Vader?|Rot;;Grün;;Blau;;Gelb|Rote Lichtschwerter tragen in „Star Wars“ vor allem die Sith.
+Bekannte Serien|1|Wie heißt der gelbe Pokémon-Begleiter von Ash?|=Pikachu|Pikachu ist ein Elektro-Pokémon.
+Bekannte Serien|2|Wie heißt die Katze, die in der Zeichentrickserie die Maus Jerry jagt?|Tom;;Garfield;;Sylvester;;Felix|„Tom und Jerry“ gibt es seit 1940.
+Disney|2|In „Der König der Löwen“ sind Timon und Pumbaa ein Erdmännchen und ein Warzenschwein.|W|Ihr Motto lautet „Hakuna Matata“.

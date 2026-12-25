@@ -48,3 +48,13 @@ Umwelt|1|Welche dieser Energiequellen sind erneuerbar?|+Windkraft;;+Sonnenenergi
 Umwelt|2|Wie viel Cent Pfand zahlt man in Deutschland auf eine Einwegflasche aus Plastik (Stand 2025)?|~25;;5;;100;;3;;Cent|Das Einwegpfand gibt es seit 2003. Seitdem werden fast alle Pfandflaschen zurückgebracht und verwertet.|2025
 Umwelt|2|Welche Schicht der Atmosphäre schützt uns vor gefährlicher UV-Strahlung?|Ozonschicht;;Wolkenschicht;;Nebelschicht;;Staubschicht|Bestimmte Treibgase hatten sie stark geschädigt. Seit deren weltweitem Verbot erholt sie sich langsam.
 Umwelt|3|Welches Gas trägt durch den Menschen am meisten zur Erderwärmung bei?|Kohlendioxid;;Sauerstoff;;Stickstoff;;Helium|Es entsteht vor allem beim Verbrennen von Kohle, Öl und Gas und bleibt teilweise über Jahrhunderte in der Luft.
+Haustiere|1|Wie heißt das Junge vom Huhn?|=Küken;;Kücken|Küken schlüpfen nach etwa 21 Tagen aus dem Ei.
+Haustiere|1|Wie nennt man das männliche Huhn?|Hahn;;Erpel;;Ganter;;Rüde|Ein Erpel ist eine männliche Ente, ein Ganter eine männliche Gans.
+Wildtiere|1|Welches Tier hat einen Rüssel und Stoßzähne?|Elefant;;Nashorn;;Nilpferd;;Tapir|Mit dem Rüssel riecht, greift und trinkt der Elefant.
+Wildtiere|2|Wovon ernähren sich Große Pandas fast ausschließlich?|Bambus;;Fisch;;Ameisen;;Honig|Ein Panda frisst viele Kilogramm Bambus am Tag.
+Wildtiere|2|In welchem Land leben Kängurus in freier Wildbahn?|Australien;;Südafrika;;Indien;;Argentinien|Einige Arten gibt es auch auf Neuguinea.
+Wildtiere|2|Pinguine und Eisbären leben in der Natur am selben Pol.|F|Eisbären leben in der Arktis im Norden, Pinguine fast nur auf der Südhalbkugel.
+Meerestiere|2|Wie viele Arme hat ein Oktopus?|Acht;;Sechs;;Zehn;;Zwölf|„Okto“ ist griechisch und bedeutet acht.
+Wildtiere|2|Welches Säugetier kann aktiv fliegen?|Fledermaus;;Flughörnchen;;Igel;;Koala|Flughörnchen können nur gleiten, Fledermäuse schlagen wirklich mit den Flügeln.
+Wildtiere|1|Was sammelt die Honigbiene aus den Blüten, um daraus Honig zu machen?|=Nektar|Im Stock wird der Nektar eingedickt und in Waben gelagert.
+Wildtiere|2|Sortiere die Entwicklung eines Schmetterlings vom Anfang bis zum Ende.|>Ei;;Raupe;;Puppe;;Schmetterling|Diese Verwandlung heißt Metamorphose.

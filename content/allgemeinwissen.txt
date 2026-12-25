@@ -48,3 +48,13 @@ Weltrekorde|3|Welche Kirche hat seit Oktober 2025 den höchsten Kirchturm der We
 Weltrekorde|3|Wie groß ist Sultan Kösen, laut Guinness World Records der größte lebende Mann?|~251;;200;;280;;6;;cm|Er stammt aus der Türkei, der Wert wurde 2011 gemessen. Der größte je sicher gemessene Mensch war Robert Wadlow mit 272 cm.|2026
 Weltrekorde|2|Der kleinste Vogel der Erde ist ein Kolibri.|W|Die Bienenelfe aus Kuba ist nur etwa sechs Zentimeter lang und wiegt rund zwei Gramm – weniger als ein 1-Cent-Stück.
 Weltrekorde|3|Welches Metall hat den höchsten Schmelzpunkt?|Wolfram;;Eisen;;Titan;;Platin|Es schmilzt erst bei über 3.400 °C. Deshalb bestanden die Glühfäden in klassischen Glühlampen aus Wolfram.
+Alltag|1|Welche Farben hat eine Verkehrsampel für Autos von oben nach unten?|Rot, Gelb, Grün;;Grün, Gelb, Rot;;Gelb, Rot, Grün;;Rot, Grün, Gelb|Rot ist immer oben, damit auch Menschen mit Farbsehschwäche die Ampel lesen können.
+Alltag|1|Wie viele Stunden hat eine Woche?|168;;144;;170;;196|7 Tage mal 24 Stunden ergeben 168 Stunden.
+Alltag|1|Aus welcher Frucht wird Rotwein gemacht?|Trauben;;Kirschen;;Pflaumen;;Johannisbeeren|Die Farbe kommt aus den Schalen der blauen Trauben.
+Alltag|2|Welche Farbe entsteht, wenn man blaue und gelbe Wasserfarbe mischt?|=Grün|Je nach Menge wird das Grün heller oder dunkler.
+Kultur|2|In welchem Museum in Paris hängt die „Mona Lisa“?|Louvre;;Musée d’Orsay;;Centre Pompidou;;Schloss Versailles|Der Louvre war früher ein Schloss der französischen Könige.
+Kultur|1|Wer schrieb „Emil und die Detektive“?|Erich Kästner;;Otfried Preußler;;Michael Ende;;Janosch|Das Buch erschien 1929 und spielt in Berlin.
+Kultur|2|Welche Schachfigur darf als einzige über andere Figuren springen?|Springer;;Läufer;;Turm;;Dame|Der Springer zieht zwei Felder geradeaus und eins zur Seite.
+Politik|2|In welcher Stadt hat das Hauptquartier der Vereinten Nationen seinen Sitz?|New York;;Genf;;Washington;;Brüssel|Weitere Sitze der Vereinten Nationen sind in Genf, Wien und Nairobi.
+Kultur|2|Wer malte die berühmte „Sternennacht“ mit den wirbelnden Lichtern am Himmel?|Vincent van Gogh;;Claude Monet;;Pablo Picasso;;Paul Klee|Das Bild entstand 1889 in Südfrankreich.
+Alltag|1|Welche dieser Zahlen sind gerade?|+12;;+48;;+100;;-37;;-51|Gerade Zahlen lassen sich ohne Rest durch 2 teilen.

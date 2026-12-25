@@ -8,6 +8,7 @@ QuizArena selbst steht unter der GNU GPL v3 oder später (`LICENSE`). Enthalten 
 | flag-icons | Flaggen (`public/assets/flags`) | MIT, `licenses/flag-icons-MIT.txt` |
 | Natural Earth (über world-atlas) | Karten (`public/assets/maps`) | gemeinfrei, world-atlas: ISC |
 | qrcode-generator, © 2009 Kazuhiko Arase | QR-Code (`public/js/vendor`) | MIT, Hinweis im Dateikopf |
+| jsQR 1.4.0, Cosmo Wolfe und Mitwirkende | QR-Code scannen (`public/js/vendor`) | Apache 2.0, `licenses/jsQR-Apache-2.0.txt` |
 | ws | WebSocket-Server | MIT, `licenses/ws-MIT.txt` |
 
 Logo, Oberfläche, Hintergründe, Avatare, Musik, Klänge und Melodien sind für QuizArena entstanden. Musik und

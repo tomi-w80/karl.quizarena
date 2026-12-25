@@ -28,3 +28,13 @@ Musikrichtungen|1|Aus welchem Land stammt die Musikrichtung Reggae?|Jamaika;;Kub
 Musikrichtungen|2|In welchem Takt steht ein Walzer?|Dreivierteltakt;;Viervierteltakt;;Zweivierteltakt;;Fünfvierteltakt|Man zählt „eins, zwei, drei“ und betont die Eins. Der „Donauwalzer“ von Johann Strauss (Sohn) ist wohl der berühmteste.
 Musikrichtungen|2|Welche Stadt gilt als Wiege des Jazz?|New Orleans;;Los Angeles;;Boston;;Las Vegas|Dort mischten afroamerikanische Musiker um 1900 Blues, Ragtime und Blasmusik. Auch Louis Armstrong stammt aus New Orleans.
 Musikrichtungen|1|Der Tango entstand in Italien.|F|Der Tango kommt aus Südamerika, aus der Gegend um Buenos Aires und Montevideo. Sein typisches Instrument, das Bandoneon, wurde aber in Deutschland entwickelt.
+Instrumente|1|Wie viele Saiten hat eine normale Konzertgitarre?|Sechs;;Vier;;Fünf;;Acht|Üblicherweise sind sie auf E, A, D, G, H und E gestimmt.
+Instrumente|1|Welches dieser Instrumente ist ein Schlaginstrument?|Pauke;;Oboe;;Cello;;Harfe|Die Pauke wird mit Schlägeln gespielt und kann bestimmte Töne erzeugen.
+Instrumente|2|Welches Instrument wird mit Füßen und Händen gespielt und steht oft in Kirchen?|=Orgel;;Kirchenorgel;;Pfeifenorgel|Mit den Füßen spielt man das Pedal, meist die tiefen Töne.
+Musikgeschichte|2|In welcher Stadt wurde Wolfgang Amadeus Mozart geboren?|Salzburg;;Wien;;München;;Prag|Er kam 1756 in Salzburg zur Welt und starb 1791 in Wien.
+Musikgeschichte|2|In welcher Stadt wurde Ludwig van Beethoven geboren?|Bonn;;Wien;;Köln;;Leipzig|Er wurde 1770 in Bonn getauft und zog später nach Wien.
+Instrumente|1|Eine Blockflöte ist ein Streichinstrument.|F|Sie ist ein Holzblasinstrument. Streichinstrumente spielt man mit einem Bogen.
+Musikgeschichte|1|Was zeigt der Dirigent einem Orchester vor allem an?|Tempo und Einsätze;;Die Sitzordnung;;Den Eintrittspreis;;Die Lichtfarbe|Oft benutzt er dafür einen Taktstock.
+Komponisten|2|Welcher Komponist schrieb den Walzer „An der schönen blauen Donau“?|Johann Strauss (Sohn);;Franz Schubert;;Joseph Haydn;;Richard Wagner|Johann Strauss wurde auch „Walzerkönig“ genannt.
+Musikrichtungen|2|In welchem Land entstand der Flamenco?|Spanien;;Mexiko;;Italien;;Kuba|Er kommt aus Andalusien im Süden Spaniens.
+Musikgeschichte|1|Was bedeutet die Anweisung „forte“ in Noten?|Laut;;Leise;;Schnell;;Langsam|Das Gegenteil ist „piano“, also leise.

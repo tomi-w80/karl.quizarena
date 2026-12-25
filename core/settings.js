@@ -1,6 +1,9 @@
 import { clean, isBlocked } from './moderation.js';
 export const THEMES = ['standard', 'weihnachten', 'winter', 'mittelalter', 'koenigreich', 'weltraum', 'schule', 'geburtstag', 'halloween', 'sommer', 'dschungel', 'unterwasser', 'neon', 'dunkel', 'rom', 'weltreise', 'geschichte'];
-export const AVATARS = ['koenig', 'koenigin', 'ritter', 'weihnachtsmann', 'schneemann', 'rentier', 'wichtel', 'katze', 'kaninchen', 'hund', 'fuchs', 'loewe', 'roboter', 'astronaut', 'zauberer', 'drache'];
+// Ein Profil ist ein Avatar mit oder ohne Hut, gespeichert als „huhn“ oder „huhn+krone“
+export const HATS = ['zylinder', 'krone', 'partyhut', 'weihnachtsmuetze', 'zauberhut', 'cowboyhut', 'piratenhut', 'kochmuetze', 'kappe', 'doktorhut', 'wikingerhelm', 'schleife', 'blumenkranz'];
+export const cleanAvatar = v => { if (typeof v !== 'string') return null; const [a, hat, x] = v.split('+'); return AVATARS.includes(a) && x === undefined && (hat === undefined || HATS.includes(hat)) ? v : null; };
+export const AVATARS = ['huhn', 'kueken', 'pinguin', 'panda', 'koala', 'tiger', 'baer', 'wolf', 'affe', 'schwein', 'kuh', 'frosch', 'maus', 'hamster', 'einhorn', 'eule', 'koenig', 'koenigin', 'ritter', 'weihnachtsmann', 'schneemann', 'rentier', 'wichtel', 'katze', 'kaninchen', 'hund', 'fuchs', 'loewe', 'roboter', 'astronaut', 'zauberer', 'drache'];
 // force: Einstellungen, die der Modus festlegt; preset: Vorschläge, die der Gastgeber ändern darf
 export const MODES = {
   classic: { name: 'Klassisch' },

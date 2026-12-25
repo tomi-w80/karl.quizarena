@@ -1,8 +1,8 @@
 // Service Worker: QuizArena startet als App auch bei wackeligem Netz. Spielen selbst braucht immer eine Verbindung.
 // Grundsatz: zuerst das Netz (Updates kommen sofort an), sonst die Kopie. Spieldaten, Konto und Uploads werden nie gespeichert.
-const CACHE = 'quizarena-2';
+const CACHE = 'quizarena-3';
 const APP_FILES = ['/', '/css/app.css', '/css/puzzles.css', '/fonts/figtree.woff2', '/fonts/unbounded.woff2', '/assets/logo.svg', '/manifest.webmanifest',
-  ...['main', 'util', 'theme', 'sound', 'types', 'home', 'pages', 'play', 'game', 'puzzles', 'puzzle-edit', 'art', 'land', 'kern/base', 'kern/clean', 'kern/geo', 'kern/puzzles', 'editor', 'admin', 'install', 'vendor/qrcode'].map(f => `/js/${f}.js`)];
+  ...['main', 'util', 'theme', 'sound', 'types', 'home', 'hats', 'scan', 'pages', 'play', 'game', 'puzzles', 'puzzle-edit', 'art', 'land', 'kern/base', 'kern/clean', 'kern/geo', 'kern/puzzles', 'editor', 'admin', 'install', 'vendor/qrcode'].map(f => `/js/${f}.js`)];
 addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(APP_FILES)).then(() => skipWaiting())));
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => clients.claim())));
 addEventListener('fetch', e => {
