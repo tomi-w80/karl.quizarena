@@ -1,0 +1,801 @@
+Instrumente|1|Welches Instrument hält man beim Spielen quer vor den Mund?|Querflöte;;Blockflöte;;Klarinette;;Trompete|Obwohl sie heute meist aus Metall ist, zählt sie zu den Holzblasinstrumenten.
+Instrumente|1|Welches kleine Schlaginstrument besteht aus einem dreieckig gebogenen Metallstab?|=Triangel;;die Triangel;;der Triangel;;das Triangel|Man hält sie an einer Schnur, damit sie frei schwingen und klingen kann.
+Instrumente|1|Woraus bestehen die Klangstäbe eines Xylophons?|Holz;;Glas;;Leder;;Papier|Das griechische Wort „xylon“ bedeutet Holz.
+Instrumente|1|Welches Instrument lernen viele Kinder in der Grundschule als erstes Blasinstrument?|Blockflöte;;Tuba;;Fagott;;Waldhorn|Ihr englischer Name lautet „recorder“.
+Instrumente|1|Mit welchem Teil eines Klaviers verändert man den Klang mit den Füßen?|Pedale;;Tasten;;Hämmer;;Saiten|Das rechte Pedal lässt die Töne nach dem Loslassen der Tasten weiterklingen.
+Instrumente|1|Welches große Streichinstrument spielt man im Sitzen zwischen den Knien?|Cello;;Geige;;Bratsche;;Banjo|Sein voller Name lautet Violoncello.
+Instrumente|1|Wie heißt die Geige mit einem anderen Namen?|Violine;;Viola;;Laute;;Fidelio|Der italienische Name „violino“ bedeutet kleine Viola.
+Instrumente|1|Welches Instrument zupft man meist mit beiden Händen im Sitzen und lehnt es an die Schulter?|Harfe;;Trompete;;Pauke;;Oboe|Schon im alten Ägypten gab es Harfen, wie Bilder in Gräbern zeigen.
+Instrumente|1|Eine Gitarre kann man zupfen und schlagen.|W|Zum Anschlagen benutzen viele ein kleines Plättchen, das Plektrum.
+Instrumente|1|Die Trompete hat Saiten.|F|In der Trompete schwingt die Luft, angeregt durch die Lippen.
+Instrumente|1|Welches Instrument zieht man auseinander und drückt es wieder zusammen?|Akkordeon;;Klarinette;;Harfe;;Xylophon|Der mittlere Teil heißt Balg und bläst Luft an kleinen Metallzungen vorbei.
+Instrumente|1|Was gehört zu einem Schlagzeug?|Becken;;Tasten;;Mundstück;;Bogen|Becken sind runde Metallscheiben, die mit Stöcken angeschlagen werden.
+Instrumente|1|Welches Instrument kann man in die Hosentasche stecken?|Mundharmonika;;Kontrabass;;Pauke;;Harfe|Viele Mundharmonikas werden in Trossingen in Baden-Württemberg gebaut.
+Instrumente|1|Was macht man mit einer Rassel, damit sie klingt?|Man schüttelt sie;;Man bläst hinein;;Man streicht sie;;Man zupft sie|Im Inneren springen Körner, Perlen oder Steinchen umher.
+Instrumente|1|Welches Instrument hat Fell und Schellen am Rand?|Tamburin;;Triangel;;Gong;;Kuhglocke|Man kann es schlagen und zugleich schütteln.
+Instrumente|1|Wie viele Saiten hat eine Ukulele normalerweise?|Vier;;Sechs;;Zehn;;Zwölf|Bekannt wurde die kleine Gitarre auf den Inseln von Hawaii.
+Instrumente|1|Welches dieser Instrumente klingt am tiefsten?|Tuba;;Trompete;;Querflöte;;Geige|Eine Tuba wiegt oft um die zehn Kilogramm.
+Instrumente|1|Wie heißt das Klavier, dessen Saiten waagerecht liegen und dessen Deckel man öffnen kann?|Flügel;;Orgel;;Cembalo;;Keyboard|Seinen Namen hat er von der Form, die an einen Vogelflügel erinnert.
+Instrumente|2|Was schlägt im Inneren eines Klaviers gegen die Saiten?|Hämmerchen mit Filz;;Kleine Federkiele;;Stöcke aus Metall;;Bögen mit Haaren|Beim Loslassen der Taste stoppt ein Dämpfer den Ton.
+Instrumente|2|Wie werden die Saiten eines Cembalos zum Klingen gebracht?|Sie werden angezupft;;Sie werden gestrichen;;Sie werden angehaucht;;Sie werden gehämmert|Früher nahm man dafür Federkiele, heute oft Kunststoff.
+Instrumente|2|Wer baute um 1700 in Florenz das erste Hammerklavier?|Bartolomeo Cristofori;;Antonio Stradivari;;Adolphe Sax;;Theobald Böhm|Er arbeitete für die Familie Medici und nannte es Cembalo mit leise und laut.
+Instrumente|1|Nach wem ist das Saxofon benannt?|Nach dem Erfinder Adolphe Sax;;Nach dem Land Sachsen;;Nach dem Komponisten Hans Sachs;;Nach einem Fluss|Der Belgier Sax ließ das Instrument 1846 in Paris patentieren.
+Instrumente|2|In welcher italienischen Stadt baute Antonio Stradivari seine Geigen?|Cremona;;Venedig;;Rom;;Neapel|Auch die Geigenbauer Amati und Guarneri arbeiteten dort.
+Instrumente|2|Welcher bayerische Ort ist seit Jahrhunderten für seinen Geigenbau berühmt?|Mittenwald;;Oberammergau;;Berchtesgaden;;Rothenburg|Matthias Klotz begründete den Geigenbau dort um 1684.
+Instrumente|1|Wie verändert man bei einer Posaune die Tonhöhe besonders gut sichtbar?|Mit dem Zug;;Mit einem Bogen;;Mit Tasten;;Mit einer Kurbel|Je weiter der Zug hinausgeschoben wird, desto tiefer wird der Ton.
+Instrumente|2|Wie viele Ventile hat eine gewöhnliche Trompete?|Drei;;Fünf;;Sechs;;Acht|Mit drei Ventilen und den Lippen lassen sich alle Halbtöne spielen.
+Instrumente|2|Welcher Körperteil steckt beim Waldhorn oft im Schalltrichter?|Die Hand;;Der Fuß;;Der Ellenbogen;;Das Knie|So lassen sich Klang und Tonhöhe fein verändern.
+Instrumente|2|Woraus ist das Rohrblatt einer Klarinette traditionell gemacht?|Schilfrohr;;Eichenholz;;Silber;;Leder|Das Pfahlrohr dafür wächst zum Beispiel in Südfrankreich.
+Instrumente|3|Welches dieser Instrumente hat ein doppeltes Rohrblatt?|Oboe;;Klarinette;;Saxofon;;Querflöte|Auch das Fagott wird mit einem Doppelrohrblatt gespielt.
+Instrumente|2|Das Englischhorn ist weder ein Horn noch stammt es aus England.|W|Es ist eine tiefere Verwandte der Oboe.
+Instrumente|2|Der Kontrabass wird immer nur gestrichen, nie gezupft.|F|Im Jazz wird er sogar meistens mit den Fingern gezupft.
+Instrumente|2|Wie viele Saiten hat eine große Konzertharfe normalerweise?|~47;;10;;100;;6;;Saiten|Die C-Saiten sind meist rot und die F-Saiten blau oder schwarz gefärbt.
+Instrumente|3|Wie viele Pedale hat eine große Konzertharfe?|Sieben;;Drei;;Zwölf;;Zwei|Jedes Pedal gehört zu einem der sieben Stammtöne.
+Instrumente|2|Womit reibt man die Bogenhaare ein, damit die Saiten gut klingen?|Kolophonium;;Olivenöl;;Kreide;;Bienenwachs|Es wird aus Baumharz gewonnen und macht die Haare griffig.
+Instrumente|2|Wie heißt das obere, eingerollte Ende einer Geige?|Schnecke;;Muschel;;Locke;;Rose|Manche alten Instrumente tragen dort stattdessen einen geschnitzten Löwenkopf.
+Instrumente|1|Womit stimmt man die Saiten einer Geige?|Mit den Wirbeln;;Mit dem Bogen;;Mit dem Kinnhalter;;Mit den F-Löchern|Für kleine Korrekturen gibt es oft zusätzliche Feinstimmer.
+Instrumente|2|Welche Form haben die beiden Schalllöcher einer Geige?|Die Form eines f;;Die Form eines o;;Die Form eines Sterns;;Die Form eines Herzens|Durch diese Öffnungen kann der Klangkörper besser schwingen.
+Instrumente|2|Wie heißen die Metallstäbchen auf dem Griffbrett einer Gitarre?|Bünde;;Stege;;Wirbel;;Zargen|Von einem Bund zum nächsten ändert sich der Ton um genau einen Halbton.
+Instrumente|2|Was macht ein Kapodaster an der Gitarre?|Er klemmt alle Saiten in einem Bund ab;;Er macht den Ton lauter;;Er putzt die Saiten;;Er hält die Noten fest|So kann man mit denselben Griffen in einer höheren Tonart spielen.
+Instrumente|3|Welcher berühmte Amerikaner entwickelte 1761 die Glasharmonika?|Benjamin Franklin;;George Washington;;Thomas Jefferson;;Samuel Morse|Mozart schrieb später sogar eigene Stücke für dieses Instrument.
+Instrumente|1|Was braucht man für eine selbst gebaute Glasorgel?|Verschieden volle Wassergläser;;Leere Konservendosen;;Dicke Fensterscheiben;;Farbige Murmeln|Streicht man mit nassem Finger über den Rand, beginnt das Glas zu singen.
+Instrumente|2|Bei welchem Instrument dreht man eine Kurbel, damit gelochte Rollen oder Walzen Musik machen?|Drehorgel;;Hackbrett;;Harmonium;;Spinett|Auf Straßen und Jahrmärkten nannte man sie auch Leierkasten.
+Instrumente|3|Was bringt bei einer Drehleier die Saiten zum Schwingen?|Ein Rad;;Ein Hammer;;Eine Feder;;Ein Luftstrom|Das Rad wird mit einer Kurbel gedreht und wirkt wie ein endloser Bogen.
+Instrumente|2|Welches Saiteninstrument wird mit kleinen Klöppeln geschlagen und in der Alpenmusik gespielt?|Hackbrett;;Mandoline;;Harfe;;Bratsche|Seine Saiten sind über einen trapezförmigen Kasten gespannt.
+Instrumente|2|Welches Zupfinstrument liegt beim Spielen flach auf dem Tisch?|Zither;;Laute;;Banjo;;Mandoline|Durch die Musik zum Film „Der dritte Mann“ wurde sie weltbekannt.
+Instrumente|2|Welches Instrument war in Renaissance und Barock beliebt und hat einen birnenförmigen Körper?|Laute;;Kontrabass;;Zither;;Hackbrett|Der Wirbelkasten knickt am Hals auffällig nach hinten ab.
+Instrumente|3|Die Viola da gamba wurde beim Spielen unter das Kinn geklemmt.|F|Man hielt sie zwischen den Beinen, denn „gamba“ ist italienisch für Bein.
+Instrumente|2|Wie heißt die Bratsche mit anderem Namen?|=Viola;;die Viola|Das Wort Bratsche kommt von „viola da braccio“, also Armgeige.
+Instrumente|1|Welches Instrument klingt höher?|Geige;;Bratsche;;Cello;;Kontrabass|Ihre höchste Saite ist auf den Ton E gestimmt.
+Instrumente|3|Welches Holzblasinstrument ist das tiefste im großen Orchester?|Kontrafagott;;Bassklarinette;;Englischhorn;;Altflöte|Sein Rohr ist mehrfach gefaltet und insgesamt fast sechs Meter lang.
+Instrumente|3|Welches dieser Instrumente ist eine Tuba, die man sich um den Körper legt?|Sousaphon;;Euphonium;;Flügelhorn;;Cornet|Es ist nach dem amerikanischen Marschkomponisten John Philip Sousa benannt.
+Instrumente|2|Welche dieser Instrumente haben Tasten?|+Orgel;;+Cembalo;;+Keyboard;;-Pauke;;-Cello|Tasteninstrumente können ihren Ton trotzdem ganz verschieden erzeugen.
+Instrumente|1|Welche dieser Instrumente sind Schlaginstrumente?|+Trommel;;+Gong;;+Triangel;;-Flöte;;-Geige|Im Orchester sitzen die Schlagzeuger meist ganz hinten.
+Instrumente|2|Welche dieser Instrumente sind Holzblasinstrumente?|+Fagott;;+Querflöte;;+Klarinette;;-Posaune;;-Waldhorn|Zu dieser Familie gehören auch Instrumente, die gar nicht aus Holz sind.
+Instrumente|3|Ordne diese Blechblasinstrumente nach ihrer Tonlage. Beginne mit dem höchsten.|>Trompete;;Tenorposaune;;Tuba|Je länger das Rohr, desto tiefer sind die Töne.
+Instrumente|2|Ordne diese Flöten nach ihrer Tonhöhe. Beginne mit der höchsten.|>Sopranblockflöte;;Altblockflöte;;Tenorblockflöte;;Bassblockflöte|Noch kleiner und höher ist die Sopraninoblockflöte.
+Instrumente|1|Was gibt ein Metronom an?|Ein gleichmäßiges Tempo;;Die Lautstärke;;Die richtige Tonart;;Die Uhrzeit|Johann Nepomuk Mälzel ließ es 1815 patentieren.
+Instrumente|2|Was benutzt man, um einen genauen Ton zum Stimmen zu hören?|Stimmgabel;;Taktstock;;Notenständer;;Dämpfer|Man schlägt sie an und hält den Stiel an einen festen Körper oder ans Ohr.
+Instrumente|3|Auf wie viele Schwingungen pro Sekunde ist der Kammerton a’ meist festgelegt?|~440;;200;;800;;25;;Hertz|Viele Orchester stimmen heute ein kleines bisschen höher.
+Instrumente|1|Was bildet den Ton in den großen Pfeifen einer Kirchenorgel?|Luft;;Wasser;;Feuer;;Saiten|Früher mussten Helfer kräftig Blasebälge treten.
+Instrumente|2|Wie nennt man die Tastenreihen für die Hände bei einer Orgel?|Manuale;;Register;;Mensuren;;Prinzipale|Große Orgeln haben drei, vier oder sogar noch mehr davon.
+Instrumente|2|Was zieht ein Organist, um die Klangfarbe zu verändern?|Register;;Saiten;;Zugposaunen;;Ventile|Die Redensart „alle Register ziehen“ kommt daher.
+Instrumente|2|In welchem deutschen Dom steht eine der größten Orgeln der Welt?|Passau;;Bremen;;Schwerin;;Trier|Sie besteht aus mehreren Orgeln und hat über 17.000 Pfeifen.
+Instrumente|1|Eine Orgelpfeife kann länger sein als ein Mensch groß ist.|W|Die längsten Pfeifen großer Orgeln messen rund zehn Meter.
+Instrumente|2|Wie heißt ein Turmglockenspiel, das meist über eine Tastatur gespielt wird?|Carillon;;Celesta;;Vibraphon;;Marimba|Besonders viele davon gibt es in Belgien und den Niederlanden.
+Instrumente|2|Welches Stabspiel hat Platten aus Metall und Klangrohre mit drehenden Scheiben?|Vibraphon;;Marimba;;Xylophon;;Holzblock|Die kleinen Motorscheiben lassen den Ton leicht schwanken.
+Instrumente|2|Wie heißt das Beckenpaar am Schlagzeug, das man mit dem Fuß schließt?|Hi-Hat;;Snare;;Tom;;Ride|Meist gibt sie den gleichmäßigen Grundschlag eines Songs an.
+Instrumente|1|Welche Trommel im Schlagzeug wird mit einem Fußpedal gespielt?|Große Trommel;;Kleine Trommel;;Hängetom;;Standtom|Auf Englisch heißt sie „bass drum“.
+Instrumente|3|Was sorgt bei der kleinen Trommel für den schnarrenden Klang?|Ein Teppich aus Metallspiralen;;Kleine Glöckchen;;Trockene Erbsen;;Ein Stück Papier|Die Drähte liegen am unteren Fell und lassen sich mit einem Hebel lösen.
+Instrumente|2|Was wandelt bei einer E-Gitarre die Schwingung der Saiten in elektrische Signale um?|Tonabnehmer;;Lautsprecher;;Kapodaster;;Wirbel|Sie bestehen aus Magneten, die mit dünnem Draht umwickelt sind.
+Instrumente|1|Welches Instrument erzeugt Töne rein elektronisch?|Synthesizer;;Fagott;;Harfe;;Cembalo|Robert Moog machte es in den 1960er-Jahren bekannt.
+Instrumente|1|Ein Kazoo klingt nur, wenn man hineinsummt oder singt.|W|Einfach hineinpusten reicht nicht, weil die Stimme eine dünne Haut schwingen lässt.
+Instrumente|2|Welches Instrument aus Ton hat oft die Form eines Eis mit Schnabel?|Okarina;;Panflöte;;Oboe;;Schalmei|Der Name bedeutet auf Italienisch „kleine Gans“.
+Instrumente|1|Welches Instrument besteht aus mehreren verschieden langen Röhren nebeneinander?|Panflöte;;Querflöte;;Blockflöte;;Klarinette|Benannt ist sie nach dem griechischen Hirtengott Pan.
+Instrumente|2|Bei welchem Instrument dient die Mundhöhle als Klangraum für eine kleine Metallzunge?|Maultrommel;;Mandoline;;Melodica;;Rührtrommel|Sie wird an die Zähne gehalten und mit dem Finger angezupft.
+Instrumente|2|Welches Werkzeug kann man mit einem Geigenbogen zum Singen bringen?|Säge;;Hammer;;Zange;;Schraubenzieher|Der Ton ändert sich, wenn man das Blatt stärker biegt.
+Instrumente|1|Mit welchem Blechblasinstrument bliesen Reiter bei der Post früher ihre Signale?|Posthorn;;Tuba;;Posaune;;Alphorn|Es ist noch heute im Zeichen vieler Postunternehmen zu sehen.
+Instrumente|1|Ein Klavier hat mehr weiße als schwarze Tasten.|W|Die schwarzen Tasten stehen in Zweier- und Dreiergruppen.
+Instrumente|1|Eine Blockflöte hat für den Daumen ein Loch auf der Rückseite.|W|Öffnet man es nur halb, erklingen die hohen Töne.
+Instrumente|2|Das Klavier hat pro Taste immer genau eine Saite.|F|Für die meisten Töne gibt es drei Saiten, deshalb sind es insgesamt über 200.
+Instrumente|2|Eine Pauke kann auf verschiedene Tonhöhen gestimmt werden.|W|Meist verändert ein Pedal die Spannung des Fells.
+Instrumente|3|Welches Tasteninstrument sieht aus wie ein kleines Klavier, lässt aber Metallplatten erklingen?|Celesta;;Spinett;;Clavichord;;Harmonium|Ihr Name bedeutet „die Himmlische“.
+Instrumente|3|Wer verbesserte im 19. Jahrhundert die Querflöte mit einem neuen Klappensystem?|Theobald Böhm;;Adolphe Sax;;Heinrich Steinweg;;Matthias Hohner|Er war selbst Flötist in München und dazu gelernter Goldschmied.
+Instrumente|3|In welcher Stadt am Harz hatte der spätere Gründer von Steinway & Sons seine erste Werkstatt?|Seesen;;Goslar;;Wernigerode;;Quedlinburg|Heinrich Steinweg kam aus dem nahen Wolfshagen, wanderte nach New York aus und änderte dort seinen Namen.
+Instrumente|3|Welches Holzblasinstrument entwickelte der Nürnberger Johann Christoph Denner um 1700?|Klarinette;;Fagott;;Saxofon;;Oboe|Er verbesserte dafür ein älteres Instrument, das Chalumeau.
+Instrumente|2|Welches Holz nehmen Geigenbauer meist für die Decke einer Geige?|Fichte;;Eiche;;Birke;;Buche|Boden und Seitenwände bestehen dagegen meist aus Ahorn.
+Instrumente|1|Kleine Kinder können auf kleineren Geigen lernen.|W|Es gibt zum Beispiel halbe, viertel und achtel Geigen.
+Instrumente|1|Was steckt ein Trompeter in den Schalltrichter, um leiser und anders zu klingen?|Dämpfer;;Rohrblatt;;Bogen;;Plektrum|Manche Jazzmusiker nehmen dafür sogar den Gummiteil eines Pömpels.
+Instrumente|2|Welches Zupfinstrument hat Doppelsaiten, die paarweise gleich gestimmt sind?|Mandoline;;Ukulele;;Kontrabass;;Banjo|Sie hat vier Saitenpaare, die wie bei der Geige gestimmt sind.
+Instrumente|2|Welches Tasteninstrument spielt man, indem man gleichzeitig in ein Mundstück bläst?|Melodica;;Akkordeon;;Spinett;;Harmonium|Sie wurde in den 1950er-Jahren von der Firma Hohner herausgebracht.
+Instrumente|3|Wie alt sind die ältesten Flöten, die man auf der Schwäbischen Alb gefunden hat, ungefähr?|~40000;;1000;;100000;;8000;;Jahre|Sie wurden aus Vogelknochen und Mammutelfenbein geschnitzt.
+Komponisten|1|Was macht ein Komponist?|Er denkt sich Musik aus;;Er verkauft Konzertkarten;;Er stimmt Klaviere;;Er baut Geigen|Das Wort kommt vom lateinischen „componere“, das heißt zusammensetzen.
+Komponisten|1|Welcher Komponist trägt den Vornamen Ludwig?|Beethoven;;Mozart;;Bach;;Händel|Seine Familie stammte ursprünglich aus Flandern, daher das „van“ im Namen.
+Komponisten|1|Welches kurze Klavierstück schrieb Beethoven, das nach einem Mädchennamen benannt ist?|Für Elise;;Für Anna;;Für Clara;;Für Sophie|Bis heute ist nicht sicher geklärt, wer Elise eigentlich war.
+Komponisten|1|Wie hieß Mozarts ältere Schwester, die ebenfalls sehr gut Klavier spielte?|Nannerl;;Constanze;;Fanny;;Clara|Eigentlich hieß sie Maria Anna. Als Kinder traten beide gemeinsam auf.
+Komponisten|2|Wie hieß Mozarts Vater, der ihn unterrichtete und mit ihm durch Europa reiste?|Leopold;;Johann;;Michael;;Anton|Er schrieb auch ein berühmtes Lehrbuch für das Geigenspiel.
+Komponisten|1|Johann Sebastian Bach hatte 20 Kinder.|W|Nur etwa die Hälfte wurde erwachsen, und mehrere Söhne wurden selbst Komponisten.
+Komponisten|2|In welcher thüringischen Stadt wurde Johann Sebastian Bach geboren?|Eisenach;;Erfurt;;Gera;;Jena|Dort ging schon Martin Luther zur Schule, und auf der Wartburg versteckte er sich.
+Komponisten|3|In welchem Jahr wurden sowohl Bach als auch Händel geboren?|1685;;1585;;1756;;1810|Obwohl beide aus derselben Gegend kamen, sind sie sich nie begegnet.
+Komponisten|2|Für welchen König schrieb Händel seine „Feuerwerksmusik“?|Georg II. von Großbritannien;;Ludwig XIV. von Frankreich;;Friedrich II. von Preußen;;Karl XII. von Schweden|Beim Feuerwerk 1749 in London geriet ein Teil der Kulissen in Brand.
+Komponisten|2|Auf welchem Fluss erklang 1717 Händels „Wassermusik“ zum ersten Mal?|Themse;;Seine;;Elbe;;Donau|Dem König gefiel die Musik so gut, dass sie wiederholt werden musste.
+Komponisten|2|Aus welchem Oratorium von Händel stammt das berühmte „Halleluja“?|Messias;;Saul;;Judas Maccabäus;;Samson|Händel schrieb das ganze lange Werk in nur etwa drei Wochen.
+Komponisten|2|Welcher Komponist arbeitete fast 30 Jahre lang für die Fürsten Esterházy?|Joseph Haydn;;Robert Schumann;;Franz Liszt;;Carl Maria von Weber|Er lebte dafür meist in Eisenstadt und auf Schloss Esterháza.
+Komponisten|2|Wie viele Sinfonien schrieb Joseph Haydn nach der üblichen Zählung?|~104;;5;;200;;8;;Sinfonien|Deshalb nennt man ihn auch „Vater der Sinfonie“.
+Komponisten|1|Wie viele Sinfonien vollendete Ludwig van Beethoven?|Neun;;Drei;;Zwanzig;;Vierzig|Zu einer zehnten hinterließ er nur Skizzen.
+Komponisten|2|Welchen Beinamen trägt Beethovens 3. Sinfonie?|Eroica;;Pastorale;;Unvollendete;;Jupiter|Zuerst wollte er sie Napoleon widmen, doch dann strich er die Widmung zornig aus.
+Komponisten|2|Welche Sinfonie Beethovens erzählt vom Landleben mit Bach, Gewitter und Vogelstimmen?|Die Sechste;;Die Erste;;Die Fünfte;;Die Achte|Sie heißt „Pastorale“ und ahmt Nachtigall, Wachtel und Kuckuck nach.
+Komponisten|1|In welcher Stadt lebte Beethoven, als er seine großen Sinfonien schrieb?|Wien;;Bonn;;Berlin;;Paris|Er zog dort sehr oft um und wohnte in Dutzenden verschiedenen Wohnungen.
+Komponisten|3|Welchem Schüler und Erzherzog widmete Beethoven ein berühmtes Klaviertrio?|Rudolph;;Ferdinand;;Maximilian;;Leopold|Das „Erzherzog-Trio“ ist nach diesem Freund und Förderer benannt.
+Komponisten|2|Was benutzte Beethoven, um sich trotz seiner Taubheit zu unterhalten?|Hefte zum Aufschreiben;;Flaggen und Fahnen;;Klopfzeichen;;Ein Telefon|Viele dieser „Konversationshefte“ sind bis heute erhalten.
+Komponisten|2|Welcher Komponist schrieb rund 600 Lieder, darunter „Die Forelle“?|Franz Schubert;;Richard Wagner;;Joseph Haydn;;Johann Pachelbel|Er wurde nur 31 Jahre alt.
+Komponisten|2|Wer dichtete den Text zu Schuberts Lied „Erlkönig“?|Johann Wolfgang von Goethe;;Friedrich Schiller;;Wilhelm Busch;;Theodor Fontane|Im Klavier hört man dazu das Pferd durch die Nacht galoppieren.
+Komponisten|2|Welcher in Polen geborene Komponist schrieb fast nur Musik für Klavier?|Frédéric Chopin;;Johannes Brahms;;Antonín Dvořák;;Edvard Grieg|Sein Herz wird in einer Kirche in Warschau aufbewahrt.
+Komponisten|2|Welche Pianistin und Komponistin war auf dem 100-Mark-Schein abgebildet?|Clara Schumann;;Fanny Hensel;;Nannerl Mozart;;Alma Mahler|Sie gab schon als Neunjährige Konzerte im Leipziger Gewandhaus.
+Komponisten|2|Mit welchem Komponisten war Clara Wieck verheiratet?|Robert Schumann;;Johannes Brahms;;Franz Liszt;;Felix Mendelssohn Bartholdy|Weil ihr Vater dagegen war, mussten sie die Heirat vor Gericht erkämpfen.
+Komponisten|2|Wer schrieb die Klavierstücke „Kinderszenen“ mit der „Träumerei“?|Robert Schumann;;Claude Debussy;;Franz Liszt;;Joseph Haydn|Auch das „Album für die Jugend“ mit dem „Fröhlichen Landmann“ ist von ihm.
+Komponisten|2|Wessen Schwester war die Komponistin Fanny Hensel?|Felix Mendelssohn Bartholdy;;Robert Schumann;;Franz Schubert;;Johannes Brahms|Sie veranstaltete in Berlin beliebte Sonntagskonzerte.
+Komponisten|2|Wer schrieb den Hochzeitsmarsch, der zu „Ein Sommernachtstraum“ gehört?|Felix Mendelssohn Bartholdy;;Franz Schubert;;Johann Strauss (Vater);;Joseph Haydn|Die Ouvertüre dazu komponierte er schon mit 17 Jahren.
+Komponisten|2|Welcher ungarische Pianist wurde gefeiert wie ein heutiger Popstar?|Franz Liszt;;Béla Bartók;;Robert Schumann;;Anton Bruckner|Der Dichter Heinrich Heine nannte die Begeisterung „Lisztomanie“.
+Komponisten|3|Welchen Beruf hatte der Komponist Anton Bruckner, bevor er Organist in Linz wurde?|Lehrer;;Arzt;;Bäcker;;Schmied|Er war sehr bescheiden und überarbeitete seine Sinfonien immer wieder.
+Komponisten|2|In welcher Hafenstadt wurde Johannes Brahms geboren?|Hamburg;;Bremen;;Kiel;;Rostock|Als junger Mann verdiente er sein Geld dort als Klavierspieler.
+Komponisten|2|Welcher Komponist ließ in Bayreuth ein eigenes Festspielhaus bauen?|Richard Wagner;;Johannes Brahms;;Giuseppe Verdi;;Franz Liszt|König Ludwig II. von Bayern half ihm dabei mit viel Geld.
+Komponisten|1|Aus welchem Land kam der Komponist Peter Tschaikowski?|Russland;;Italien;;Spanien;;Norwegen|Bevor er Musiker wurde, arbeitete er im Justizministerium.
+Komponisten|2|Aus welchem Land kam der Komponist Edvard Grieg?|Norwegen;;Dänemark;;Schweden;;Finnland|Sein Haus Troldhaugen bei Bergen ist heute ein Museum.
+Komponisten|2|Aus welchem Land kam der Komponist Jean Sibelius?|Finnland;;Schweden;;Island;;Estland|Seine Musik „Finlandia“ wurde zum Zeichen für die Freiheit seines Landes.
+Komponisten|2|Welcher tschechische Komponist schrieb die Sinfonie „Aus der Neuen Welt“?|Antonín Dvořák;;Bedřich Smetana;;Leoš Janáček;;Gustav Mahler|Er komponierte sie, als er in New York eine Musikschule leitete.
+Komponisten|2|Welcher Franzose schrieb das Klavierstück „Clair de lune“ (Mondschein)?|Claude Debussy;;Georges Bizet;;Hector Berlioz;;Jacques Offenbach|Sein Orchesterstück „La Mer“ beschreibt das Meer.
+Komponisten|2|Wer komponierte den „Boléro“, in dem eine Trommel den gleichen Rhythmus immer wiederholt?|Maurice Ravel;;Erik Satie;;Igor Strawinsky;;Manuel de Falla|Das Stück wird rund 15 Minuten lang stetig lauter.
+Komponisten|3|Welcher Komponist schrieb die drei „Gymnopédies“ und trug gern Samtanzüge?|Erik Satie;;Gabriel Fauré;;Camille Saint-Saëns;;Paul Dukas|Er gab Stücken Titel wie „Drei Stücke in Form einer Birne“.
+Komponisten|2|Wer komponierte „Bilder einer Ausstellung“?|Modest Mussorgski;;Igor Strawinsky;;Alexander Borodin;;Dmitri Schostakowitsch|Vorbild waren Bilder seines verstorbenen Freundes Viktor Hartmann.
+Komponisten|3|Welcher russische Komponist war im Hauptberuf Chemiker?|Alexander Borodin;;Peter Tschaikowski;;Sergei Rachmaninow;;Michail Glinka|Berühmt sind seine „Polowetzer Tänze“ aus der Oper „Fürst Igor“.
+Komponisten|2|Wer schrieb den „Hummelflug“, der wie ein summendes Insekt klingt?|Nikolai Rimski-Korsakow;;Sergei Prokofjew;;Peter Tschaikowski;;Modest Mussorgski|In der Oper dazu verwandelt sich ein Prinz in eine Hummel.
+Komponisten|2|Welcher Komponist vertonte Goethes Ballade „Der Zauberlehrling“ für Orchester?|Paul Dukas;;Hector Berlioz;;Franz Liszt;;Carl Orff|Die Musik wurde durch den Disney-Film „Fantasia“ mit Micky Maus bekannt.
+Komponisten|2|Wer komponierte „Carmina Burana“ mit dem gewaltigen Chor „O Fortuna“?|Carl Orff;;Richard Strauss;;Paul Hindemith;;Kurt Weill|Die Texte stammen aus einer mittelalterlichen Handschrift aus Benediktbeuern.
+Komponisten|2|Für wen entwickelte Carl Orff sein „Schulwerk“ mit Xylophonen und Trommeln?|Für Kinder;;Für Soldaten;;Für Opernsänger;;Für Seeleute|Orff-Instrumente gibt es heute in Schulen auf der ganzen Welt.
+Komponisten|2|Wer schrieb den „Kaiser-Walzer“ und die „Tritsch-Tratsch-Polka“?|Johann Strauss (Sohn);;Richard Strauss;;Franz Lehár;;Robert Stolz|Eigentlich wollte sein Vater, dass er in einer Bank arbeitet.
+Komponisten|2|Welchen Marsch schrieb Johann Strauss (Vater), zu dem in Wien an Neujahr geklatscht wird?|Radetzkymarsch;;Florentiner Marsch;;Hochzeitsmarsch;;Trauermarsch|Er ist nach einem österreichischen Feldmarschall benannt.
+Komponisten|2|Johann Strauss (Sohn) und Richard Strauss waren Brüder.|F|Sie waren gar nicht verwandt. Richard Strauss kam aus München.
+Komponisten|3|Welcher Komponist wanderte vor den Nazis in die USA aus und entwickelte die Zwölftontechnik?|Arnold Schönberg;;Richard Strauss;;Carl Orff;;Max Reger|Dabei werden alle zwölf Töne gleich wichtig behandelt.
+Komponisten|2|Der US-Amerikaner George Gershwin schrieb die „Rhapsody in Blue“.|W|Sie beginnt mit einem heulenden Aufstieg der Klarinette und verbindet Jazz mit Klassik.
+Komponisten|3|Welcher Komponist sammelte auf Reisen mit dem Phonographen Bauernlieder in Ungarn?|Béla Bartók;;Franz Lehár;;Johannes Brahms;;Arnold Schönberg|Sein Freund Zoltán Kodály half ihm beim Sammeln.
+Komponisten|2|Welcher englische Komponist schrieb „Die Planeten“?|Gustav Holst;;Edward Elgar;;Henry Purcell;;Benjamin Britten|Der Pluto fehlt darin, weil er damals noch nicht entdeckt war.
+Komponisten|2|Wer war Antonio Vivaldi neben seinem Beruf als Musiker?|Priester;;Seefahrer;;Maler;;Arzt|Er unterrichtete viele Jahre Mädchen in einem Waisenhaus in Venedig.
+Komponisten|2|Wie alt wurde Wolfgang Amadeus Mozart?|~35;;20;;80;;4;;Jahre|In dieser kurzen Zeit schrieb er über 600 Werke.
+Komponisten|3|Wie heißt das Verzeichnis, nach dem Mozarts Werke nummeriert werden?|Köchelverzeichnis;;Bach-Werke-Verzeichnis;;Deutsch-Verzeichnis;;Hoboken-Verzeichnis|Vor den Nummern steht deshalb die Abkürzung KV.
+Komponisten|2|Wofür steht die Abkürzung BWV?|Bach-Werke-Verzeichnis;;Beethovens Wiener Verlag;;Bayerischer Walzerverein;;Bibliothek wertvoller Violinen|Darin stehen über 1.000 Werke mit eigener Nummer.
+Komponisten|2|Welcher dieser Komponisten lebte zuerst?|Johann Sebastian Bach;;Ludwig van Beethoven;;Johannes Brahms;;Claude Debussy|Er starb 1750, zwanzig Jahre bevor Beethoven geboren wurde.
+Komponisten|3|Ordne diese Komponisten nach ihrem Geburtsjahr. Beginne mit dem ältesten.|>Johann Sebastian Bach;;Joseph Haydn;;Wolfgang Amadeus Mozart;;Ludwig van Beethoven|Beethoven wurde in Wien sogar noch von Haydn unterrichtet.
+Komponisten|3|Ordne diese Komponisten nach ihrem Geburtsjahr. Der früheste kommt zuerst.|>Franz Schubert;;Robert Schumann;;Johannes Brahms;;Gustav Mahler|Alle vier lebten eine Zeit lang in Wien, Schumann nur wenige Monate.
+Komponisten|2|Welche dieser Komponisten kamen aus Italien?|+Antonio Vivaldi;;+Giuseppe Verdi;;+Gioachino Rossini;;-Joseph Haydn;;-Claude Debussy|Aus Italien stammen auch die meisten Fachwörter der Musik.
+Komponisten|2|Welche dieser Komponisten kamen aus Russland?|+Peter Tschaikowski;;+Nikolai Rimski-Korsakow;;-Edvard Grieg;;-Frédéric Chopin|In Moskau und Sankt Petersburg gibt es berühmte Musikhochschulen.
+Komponisten|2|Welche dieser Personen waren Komponistinnen?|+Clara Schumann;;+Fanny Hensel;;+Hildegard von Bingen;;-Königin Elisabeth I.;;-Maria Theresia|Früher durften Frauen ihre Werke oft nicht unter eigenem Namen drucken lassen.
+Komponisten|2|Welche Äbtissin aus dem Mittelalter komponierte Gesänge und schrieb über Heilkunde?|=Hildegard von Bingen;;Hildegard;;Hl. Hildegard von Bingen;;von Bingen|Sie gründete im 12. Jahrhundert das Kloster Rupertsberg am Rhein.
+Komponisten|2|Welcher Komponist schrieb die „Kleine Nachtmusik“ und „Figaros Hochzeit“?|=Mozart;;Wolfgang Amadeus Mozart;;W. A. Mozart;;W.A. Mozart;;Amadeus Mozart|Er unterschrieb gern mit „Amadé“ statt mit „Amadeus“.
+Komponisten|3|Welcher Komponist schrieb einen sehr berühmten „Kanon in D-Dur“?|Johann Pachelbel;;Georg Philipp Telemann;;Heinrich Schütz;;Dietrich Buxtehude|Er war Organist in Nürnberg und unterrichtete Bachs älteren Bruder.
+Komponisten|3|Welcher Barockkomponist war ein Freund Händels und leitete die Kirchenmusik in Hamburg?|Georg Philipp Telemann;;Johann Pachelbel;;Heinrich Schütz;;Antonio Vivaldi|Mit weit über 3.000 Werken war er einer der fleißigsten Komponisten überhaupt.
+Komponisten|3|Welcher Komponist starb, nachdem er sich beim Dirigieren mit dem Taktstock am Fuß verletzt hatte?|Jean-Baptiste Lully;;Henry Purcell;;Jean-Philippe Rameau;;François Couperin|Damals stampfte man den Takt mit einem langen Stab auf den Boden.
+Komponisten|1|Mozart wurde auch „Papa Haydn“ genannt.|F|So nannten die Musiker liebevoll Joseph Haydn, mit dem Mozart befreundet war.
+Komponisten|1|Bach, Beethoven und Brahms beginnen alle mit demselben Buchstaben.|W|Man spricht deshalb auch von den „drei großen B“ der Musik.
+Komponisten|2|Beethoven und Mozart waren Schulfreunde.|F|Mozart war 14 Jahre älter und wuchs in Salzburg auf, Beethoven in Bonn.
+Komponisten|2|Welcher Kaiserin spielte der sechsjährige Mozart in Wien vor?|Maria Theresia;;Katharina der Großen;;Kaiserin Sisi;;Kaiserin Joséphine|Er soll ihr dabei fröhlich auf den Schoß gesprungen sein.
+Komponisten|1|Welcher Komponist trägt auf vielen Bildern eine weiße Perücke und schrieb die „Toccata und Fuge in d-Moll“?|Johann Sebastian Bach;;Richard Wagner;;Johannes Brahms;;Peter Tschaikowski|Das Orgelstück hört man oft in Gruselfilmen.
+Komponisten|1|Welche Süßigkeit aus Marzipan und Nugat ist nach einem Komponisten benannt?|Mozartkugel;;Beethovenbrot;;Bachstange;;Händeltaler|Der Salzburger Konditor Paul Fürst erfand sie 1890.
+Komponisten|3|Welcher Opernkomponist war auch als großer Feinschmecker bekannt?|Gioachino Rossini;;Giacomo Puccini;;Giuseppe Verdi;;Antonio Vivaldi|Ein Rindersteak mit Trüffeln heißt nach ihm „Tournedos Rossini“.
+Komponisten|3|Wie heißen die sechs Konzerte, die Bach einem Markgrafen widmete?|Brandenburgische Konzerte;;Sächsische Konzerte;;Preußische Konzerte;;Hessische Konzerte|Jedes davon ist für eine andere Gruppe von Instrumenten geschrieben.
+Komponisten|1|Wie viele Violinkonzerte bilden Vivaldis Zyklus zu Frühling, Sommer, Herbst und Winter?|Vier;;Zwei;;Acht;;Zwölf|Zu jedem Konzert gehört ein kleines Gedicht.
+Klassik|1|Wie nennt man ein großes Musikstück für Orchester, das meist aus vier Teilen besteht?|Sinfonie;;Schlager;;Kanon;;Wiegenlied|Das griechische Wort bedeutet ungefähr „Zusammenklang“.
+Klassik|1|Wie heißen die einzelnen Teile einer Sinfonie?|Sätze;;Kapitel;;Akte;;Strophen|Zwischen ihnen klatscht man im Konzert normalerweise nicht.
+Klassik|1|Wie viele Musiker spielen in einem Streichquartett?|Vier;;Zwei;;Drei;;Acht|Es spielen zwei Geigen, eine Bratsche und ein Cello.
+Klassik|1|Wie nennt man ein Stück für zwei Musiker oder zwei Sänger?|Duett;;Terzett;;Quartett;;Solo|Spielen zwei Instrumente zusammen, sagt man meist Duo.
+Klassik|1|Wie nennt man es, wenn ein Musiker ganz allein spielt?|=Solo;;ein Solo;;Solospiel|Das italienische Wort heißt einfach „allein“.
+Klassik|1|Wie viele Musiker spielen in einem Oktett?|Acht;;Sechs;;Zehn;;Zwölf|Franz Schubert schrieb ein besonders bekanntes für Streicher und Bläser.
+Klassik|2|Was ist ein Solokonzert?|Ein Solist spielt mit einem Orchester;;Ein Orchester spielt ohne Dirigent;;Ein Chor singt ohne Noten;;Ein Konzert ohne Publikum|Der Solist tritt dabei wie in einem Wettstreit gegen das Orchester an.
+Klassik|2|Was ist eine Kadenz in einem Solokonzert?|Eine Stelle, an der der Solist allein glänzt;;Die Pause für das Publikum;;Das Stimmen vor dem Konzert;;Die Verbeugung am Ende|Früher erfanden viele Solisten sie spontan auf der Bühne.
+Klassik|2|Wie nennt man Musik für eine kleine Gruppe, bei der jeder eine eigene Stimme spielt?|Kammermusik;;Kirchenmusik;;Marschmusik;;Blasmusik|Sie wurde früher in den Kammern, also den Zimmern der Fürsten gespielt.
+Klassik|1|Mit welchem berühmten Motiv beginnt Beethovens 5. Sinfonie?|Ta-ta-ta-taaa;;Tri-tra-trallala;;Dideldum-dideldei;;Bim-bam-bommel|Es sind drei kurze Töne und ein langer.
+Klassik|2|Wie wird Beethovens 5. Sinfonie oft genannt?|Schicksalssinfonie;;Frühlingssinfonie;;Rheinische Sinfonie;;Abschiedssinfonie|Angeblich sagte er über den Anfang: So klopft das Schicksal an die Pforte.
+Klassik|2|Wie heißt das Gedicht, das im Schlusschor von Beethovens 9. Sinfonie gesungen wird?|An die Freude;;Der Taucher;;Die Glocke;;Der Handschuh|Friedrich Schiller schrieb es 1785.
+Klassik|2|Welche Melodie ist die offizielle Hymne der Europäischen Union?|„Ode an die Freude“;;„Freude schöner Morgen“;;„Eine kleine Nachtmusik“;;„Der Frühling“|Als Hymne wird sie ohne Text gespielt, damit keine Sprache bevorzugt wird.
+Klassik|2|Bei welcher Sinfonie von Haydn verlassen die Musiker nacheinander die Bühne?|Abschiedssinfonie;;Paukenwirbel-Sinfonie;;Militärsinfonie;;Oxford-Sinfonie|So zeigten sie ihrem Fürsten, dass sie endlich nach Hause wollten.
+Klassik|2|Warum heißt eine Sinfonie von Haydn „Mit dem Paukenschlag“?|Ein lauter Schlag kommt überraschend;;Sie wird nur auf Pauken gespielt;;Sie beginnt mit einem Gewitter;;Eine Pauke ging dabei kaputt|Man erzählt, er habe damit eingeschlafene Zuhörer wecken wollen.
+Klassik|2|Welcher Komponist hinterließ eine berühmte „Unvollendete“ Sinfonie?|Franz Schubert;;Joseph Haydn;;Robert Schumann;;Peter Tschaikowski|Fertig sind nur zwei Sätze, trotzdem wird sie sehr oft gespielt.
+Klassik|2|Welches Klavierstück von Beethoven hat einen Namen, der an den Nachthimmel erinnert?|Mondscheinsonate;;Waldsteinsonate;;Sturmsonate;;Pathétique|Den Namen bekam sie erst nach Beethovens Tod.
+Klassik|3|Wie nennt man ein ruhiges, träumerisches Klavierstück, das nach der Nacht benannt ist?|Nocturne;;Scherzo;;Etüde;;Toccata|Der Ire John Field erfand die Form, Chopin machte sie berühmt.
+Klassik|2|Was ist eine Etüde?|Ein Übungsstück;;Ein Schlaflied;;Ein Trauermarsch;;Ein Kirchenlied|Das französische Wort „étude“ bedeutet Studie.
+Klassik|3|Was bedeutet das Wort „Scherzo“ als Name eines Musikstücks?|Scherz;;Schmerz;;Schritt;;Schluss|Es ist meist schnell und steht oft an der Stelle des alten Menuetts.
+Klassik|2|Was sind „Variationen“ in der Musik?|Veränderungen einer Melodie;;Verschiedene Konzertorte;;Falsch gespielte Noten;;Pausen im Konzert|Mozart schrieb welche über „Morgen kommt der Weihnachtsmann“.
+Klassik|3|Für welchen schlaflosen Grafen soll Bach die Goldberg-Variationen geschrieben haben?|Graf Keyserlingk;;Graf Waldstein;;Graf Esterházy;;Graf Metternich|Der junge Cembalist Goldberg soll ihm nachts daraus vorgespielt haben.
+Klassik|3|Wie heißt ein Musikstück, in dem ein Thema nacheinander in mehreren Stimmen auftaucht?|Fuge;;Marsch;;Arie;;Walzer|Der Name kommt vom lateinischen Wort für Flucht.
+Klassik|3|Was enthält Bachs „Wohltemperiertes Klavier“?|Stücke in allen Tonarten;;Lieder für jeden Monat;;Tänze aus allen Ländern;;Musik für das Badezimmer|Jeder der beiden Bände hat 24 Paare aus Präludium und Fuge.
+Klassik|2|Was ist eine Ouvertüre?|Das Eröffnungsstück einer Oper;;Die Pause einer Oper;;Der Applaus nach der Oper;;Das Kostüm in einer Oper|Das Wort kommt vom französischen „ouvrir“, also öffnen.
+Klassik|1|Wie nennt man ein Musikstück, das nach dem Konzert zusätzlich gespielt wird?|Zugabe;;Vorspiel;;Auftakt;;Probe|Im Englischen ruft man dafür „Encore!“, das ist Französisch für „noch einmal“.
+Klassik|1|Was ruft das Publikum begeisterten Künstlern oft zu?|Bravo;;Allegro;;Adagio;;Presto|In Italien ruft man bei einer Sängerin „Brava“ und bei mehreren „Bravi“.
+Klassik|1|Im klassischen Konzert soll man während der Musik leise sein.|W|Viele Leute heben sich ihr Husten sogar für die Pause zwischen den Sätzen auf.
+Klassik|1|Eine Sinfonie wird normalerweise von einem einzigen Musiker gespielt.|F|Je nach Werk spielen etwa 30 bis über 100 Musiker mit.
+Klassik|2|Das „Forellenquintett“ von Schubert wird von fünf Musikern gespielt.|W|Außer Klavier, Geige, Bratsche und Cello ist auch ein Kontrabass dabei.
+Klassik|2|„Die vier Jahreszeiten“ wurden ursprünglich für ein Rockorchester geschrieben.|F|Sie sind über 300 Jahre alt und für Solovioline und Streicher geschrieben.
+Klassik|1|Welches Tier spielt das Cello im „Karneval der Tiere“?|Den Schwan;;Den Elefanten;;Den Löwen;;Den Esel|Zwei Klaviere begleiten es wie glitzerndes Wasser.
+Klassik|1|Welches tiefe Instrument stellt im „Karneval der Tiere“ den Elefanten dar?|Kontrabass;;Querflöte;;Geige;;Xylophon|Der Elefant tanzt dabei ganz schwerfällig einen Walzer.
+Klassik|2|Welches Instrument klappert im „Karneval der Tiere“ wie Knochen von Fossilien?|Xylophon;;Tuba;;Orgel;;Harfe|Der Komponist wollte das lustige Werk zu Lebzeiten nicht veröffentlichen.
+Klassik|2|Welches Instrument spielt den Großvater in „Peter und der Wolf“?|Fagott;;Querflöte;;Trompete;;Triangel|Seine tiefe, brummige Stimme passt gut zu dem schimpfenden alten Mann.
+Klassik|2|Welche Instrumente stellen in „Peter und der Wolf“ den Wolf dar?|Drei Hörner;;Zwei Geigen;;Vier Flöten;;Fünf Harfen|Die Gewehrschüsse der Jäger werden von den Pauken gespielt.
+Klassik|1|Welches Tier wird in „Peter und der Wolf“ vom Wolf verschluckt?|Die Ente;;Die Katze;;Der Vogel;;Der Hund|Am Ende kann man sie noch leise aus dem Bauch quaken hören.
+Klassik|3|Welche Suite von Grieg enthält die „Morgenstimmung“?|Peer Gynt;;Holberg;;L’Arlésienne;;Karelia|Viele denken an Norwegen, doch in der Geschichte geht die Sonne in Marokko auf.
+Klassik|2|Welcher Planet heißt bei Gustav Holst „der Bringer des Krieges“?|Mars;;Venus;;Saturn;;Neptun|Das Stück steht im ungewöhnlichen Fünfvierteltakt.
+Klassik|1|Was wird in Tschaikowskis „Ouvertüre 1812“ manchmal wirklich abgefeuert?|Kanonen;;Feuerlöscher;;Pfeile;;Konfetti|Das Stück erinnert an den Sieg Russlands über Napoleon.
+Klassik|2|Welche dieser Stücke sind von Beethoven?|+Für Elise;;+Mondscheinsonate;;+Eroica;;-Boléro;;-Der Schwan|Er schrieb auch 32 nummerierte Klaviersonaten.
+Klassik|3|Welche dieser Werke schrieb Johann Sebastian Bach?|+Matthäuspassion;;+Brandenburgische Konzerte;;-Feuerwerksmusik;;-Die Schöpfung|„Die Schöpfung“ ist von Haydn, die „Feuerwerksmusik“ von Händel.
+Klassik|1|Ordne die Gruppen nach der Zahl der Musiker. Beginne mit der kleinsten.|>Duo;;Trio;;Quintett;;Oktett|Neun Musiker bilden ein Nonett.
+Klassik|1|Ordne Vivaldis „Vier Jahreszeiten“ in der Reihenfolge des Werks.|>Frühling;;Sommer;;Herbst;;Winter|Vivaldi beginnt mit Vögeln und Bächen und endet mit eisigem Wind.
+Klassik|2|Wie viele Klaviersonaten von Beethoven tragen eine Nummer?|~32;;2;;150;;4;;Sonaten|Die letzte entstand 1822.
+Klassik|2|Für welches Instrument schrieb Bach sechs berühmte Suiten ohne Begleitung?|Cello;;Trompete;;Klarinette;;Pauke|Der Cellist Pablo Casals entdeckte sie als Junge in einem Notenladen in Barcelona.
+Klassik|2|Welche Eigenschaft hat der „Minutenwalzer“ von Chopin?|Er ist sehr kurz und schnell;;Er dauert genau eine Stunde;;Er wird nur gesungen;;Er hat nur eine Note|Wirklich in einer Minute schaffen ihn nur wenige, meist dauert er etwa zwei.
+Klassik|2|Welches Tier soll Chopin zu seinem Minutenwalzer angeregt haben?|Ein Hund, der seinen Schwanz jagte;;Ein galoppierendes Pferd;;Eine tanzende Maus;;Ein singender Kanarienvogel|Deshalb nennt man das Stück auch „Walzer vom kleinen Hund“.
+Klassik|1|Wie heißt eine Aufführung mit Musik vor Publikum?|Konzert;;Museum;;Turnier;;Messe|Das Wort bezeichnet auch ein Stück für Soloinstrument und Orchester.
+Klassik|2|Wie nennt man ein großes Musikwerk mit Chor und Solisten, meist über eine biblische Geschichte?|Oratorium;;Operette;;Serenade;;Etüde|Anders als in der Oper gibt es dabei keine Kostüme und kein Bühnenspiel.
+Klassik|3|Was ist ein Requiem?|Eine Totenmesse;;Ein Hochzeitstanz;;Ein Jagdlied;;Ein Morgengruß|Mozart starb, bevor er sein eigenes vollenden konnte.
+Klassik|2|Wofür schrieb man früher eine Serenade?|Als Ständchen am Abend;;Als Signal zum Wecken;;Als Musik zum Marschieren;;Als Lied zur Taufe|Verliebte ließen sie gern unter dem Fenster ihrer Liebsten spielen.
+Klassik|3|Wie nennt man Musik, die eine Geschichte oder Landschaft mit Tönen beschreibt?|Programmmusik;;Absolute Musik;;Zwölftonmusik;;Tafelmusik|Ein Beispiel ist die „Alpensinfonie“, in der eine Bergwanderung erklingt.
+Klassik|2|Was wird in der „Alpensinfonie“ von Richard Strauss beschrieben?|Eine Wanderung auf einen Berg;;Eine Fahrt über das Meer;;Ein Tag im Zoo;;Eine Reise zum Mond|Für das Gewitter braucht man sogar eine Windmaschine und ein Donnerblech.
+Klassik|1|Wer sitzt bei einem Klavierkonzert am Flügel?|Ein Pianist;;Ein Flötist;;Ein Trompeter;;Ein Cellist|Auch viele Komponisten wie Mozart und Beethoven traten so auf.
+Klassik|1|Welche Kleidung tragen Musiker im klassischen Konzert oft?|Schwarze Festkleidung;;Bunte Trikots;;Weiße Kittel;;Gelbe Regenjacken|So lenkt nichts von der Musik ab. Früher war der Frack üblich.
+Klassik|3|Aus welchem Werk stammt das bekannte Orchesterstück „Air“ von Bach?|Orchestersuite Nr. 3;;Johannespassion;;Kaffeekantate;;Kunst der Fuge|Eine Bearbeitung davon kann man auf der Geige allein auf der G-Saite spielen.
+Klassik|2|Welches Getränk ist das Thema einer lustigen Kantate von Bach?|Kaffee;;Kakao;;Limonade;;Milch|Darin will ein Vater seiner Tochter das Lieblingsgetränk verbieten.
+Oper und Ballett|1|Wie wird die Handlung in einer Oper vor allem erzählt?|Durch Gesang;;Durch Zaubertricks;;Durch Plakate;;Durch Puppen|Die ersten Opern entstanden um 1600 in Italien.
+Oper und Ballett|1|Womit erzählen die Künstler beim Ballett eine Geschichte?|Mit Tanz und Bewegung;;Mit gesprochenen Versen;;Mit gemalten Bildern;;Mit Liedern|Auch Gesten und Musik helfen, die Handlung zu verstehen.
+Oper und Ballett|1|Wie heißt das kurze, weite Röckchen einer Balletttänzerin?|Tutu;;Kimono;;Frack;;Poncho|Es besteht meist aus vielen Lagen Tüll.
+Oper und Ballett|1|Auf welchem Teil des Fußes tanzen Ballerinen mit besonderen Schuhen?|Auf den Zehenspitzen;;Auf den Fersen;;Auf den Knöcheln;;Auf den Fußkanten|Die Spitzenschuhe sind vorne mit Stoff und Leim gehärtet.
+Oper und Ballett|1|Woran halten sich Balletttänzer beim Üben fest?|An einer Stange;;An einem Seil;;An einem Notenständer;;An einem Vorhang|Fast jede Ballettstunde beginnt mit Übungen an der Stange.
+Oper und Ballett|2|Aus welcher Sprache kommen die Fachwörter beim Ballett?|Französisch;;Englisch;;Italienisch;;Russisch|König Ludwig XIV. gründete 1661 in Paris eine Tanzakademie.
+Oper und Ballett|1|Was ist beim Ballett eine Pirouette?|Eine Drehung auf einem Bein;;Ein Sprung ins Wasser;;Eine Verbeugung;;Ein Schritt rückwärts|Die Tänzer schauen dabei immer wieder auf denselben Punkt, damit ihnen nicht schwindlig wird.
+Oper und Ballett|3|Wie heißt ein Tanz zu zweit im klassischen Ballett?|Pas de deux;;Grand jeté;;Plié;;Arabesque|Übersetzt bedeutet der Begriff „Schritt zu zweit“.
+Oper und Ballett|2|Was ist ein „Plié“ im Ballett?|Eine Kniebeuge;;Ein hoher Sprung;;Eine Drehung;;Ein Handstand|Das französische Wort „plier“ bedeutet beugen oder falten.
+Oper und Ballett|2|Wie nennt man jemanden, der die Schritte für einen Tanz erfindet?|Choreograf;;Dirigent;;Souffleur;;Regisseur|John Cranko machte in diesem Beruf das Stuttgarter Ballett weltberühmt.
+Oper und Ballett|1|Wo sitzt das Orchester bei einer Opernaufführung meistens?|Im Orchestergraben;;Auf dem Dach;;In der letzten Reihe;;Im Foyer|Es sitzt tiefer als die Bühne, damit alle die Sänger sehen und hören können.
+Oper und Ballett|2|Wer flüstert Schauspielern oder Sängern den vergessenen Text zu?|Souffleuse;;Garderobiere;;Platzanweiserin;;Maskenbildnerin|Das französische Wort „souffler“ bedeutet hauchen oder flüstern.
+Oper und Ballett|2|Wie heißt ein gefühlvolles Sololied in einer Oper?|Arie;;Ouvertüre;;Kanon;;Etüde|In einer Arie bleibt die Handlung oft stehen, und eine Figur zeigt ihre Gefühle.
+Oper und Ballett|3|Wie nennt man den Sprechgesang, der in einer Oper die Handlung voranbringt?|Rezitativ;;Arie;;Libretto;;Finale|Früher begleitete ihn oft nur ein Cembalo mit einem tiefen Instrument.
+Oper und Ballett|2|Wie nennt man das Textbuch einer Oper?|Libretto;;Partitur;;Programm;;Manuskript|Das italienische Wort bedeutet eigentlich „kleines Buch“.
+Oper und Ballett|2|Wie nennt man eine heitere, kleinere Schwester der Oper, in der auch gesprochen wird?|Operette;;Sinfonie;;Oratorium;;Kantate|Ein berühmtes Beispiel ist „Die Fledermaus“.
+Oper und Ballett|1|Wer ist der gefiederte Vogelfänger in „Die Zauberflöte“?|Papageno;;Tamino;;Sarastro;;Figaro|Er spielt auf einer kleinen Panflöte und wünscht sich eine Frau.
+Oper und Ballett|1|Wie heißt die Frau, die Papageno am Ende der „Zauberflöte“ findet?|Papagena;;Pamina;;Susanna;;Zerlina|Zuerst erscheint sie ihm verkleidet als alte Frau.
+Oper und Ballett|2|Wer singt in der „Zauberflöte“ extrem hohe Töne?|Die Königin der Nacht;;Der Priester Sarastro;;Der Diener Monostatos;;Der Vogelfänger Papageno|Ihre berühmte Arie reicht bis zum dreigestrichenen F.
+Oper und Ballett|2|Wie heißt die Prinzessin, die Tamino in der „Zauberflöte“ retten soll?|Pamina;;Papagena;;Odette;;Rapunzel|Tamino verliebt sich in sie, als er nur ihr Bild sieht.
+Oper und Ballett|2|Was besänftigt Tamino mit dem Spiel seiner Zauberflöte?|Wilde Tiere;;Das Meer;;Einen Sturm;;Drei Hexen|Auch durch Feuer und Wasser hilft ihm das Instrument.
+Oper und Ballett|2|Welche Oper von Humperdinck erzählt ein Märchen mit einer Knusperhexe?|Hänsel und Gretel;;Königskinder;;Rusalka;;Der Freischütz|Sie wird besonders gern in der Weihnachtszeit gespielt.
+Oper und Ballett|2|In welcher Oper singen zwei Geschwister „Brüderchen, komm, tanz mit mir“?|Hänsel und Gretel;;Zar und Zimmermann;;Der Freischütz;;Fidelio|Die Schwester des Komponisten, Adelheid Wette, schrieb den Operntext.
+Oper und Ballett|2|Wer komponierte die Oper „Carmen“?|Georges Bizet;;Giuseppe Verdi;;Jules Massenet;;Charles Gounod|Bei der Uraufführung 1875 in Paris hatte sie kaum Erfolg, heute ist sie ein Welthit.
+Oper und Ballett|2|In welchem Land spielt die Oper „Carmen“?|Spanien;;Italien;;Portugal;;Griechenland|Carmen arbeitet in einer Zigarettenfabrik in Sevilla.
+Oper und Ballett|2|Welchen Beruf hat Escamillo in der Oper „Carmen“?|Stierkämpfer;;Fischer;;Friseur;;Bäcker|Sein Auftrittslied mit „Toréador“ kennt fast jeder.
+Oper und Ballett|1|Welchen Beruf hat Figaro in „Der Barbier von Sevilla“?|Friseur;;Bäcker;;Schneider;;Gärtner|Barbiere schnitten früher Haare und Bärte und zogen manchmal sogar Zähne.
+Oper und Ballett|2|Wer komponierte „Der Barbier von Sevilla“?|Gioachino Rossini;;Giuseppe Verdi;;Giacomo Puccini;;Vincenzo Bellini|Er soll die lange Oper in weniger als drei Wochen geschrieben haben.
+Oper und Ballett|2|Welche Oper von Verdi spielt im alten Ägypten?|Aida;;Rigoletto;;Nabucco;;Otello|Die Uraufführung war 1871 in Kairo.
+Oper und Ballett|3|Welche Oper von Verdi enthält den berühmten „Gefangenenchor“?|Nabucco;;Falstaff;;La traviata;;Aida|Der Chor beginnt mit den Worten „Va, pensiero“ und ist in Italien sehr beliebt.
+Oper und Ballett|3|Welche Oper von Verdi handelt von einem Hofnarren in Mantua?|Rigoletto;;Don Carlos;;Macbeth;;Aida|Daraus stammt der Ohrwurm „La donna è mobile“.
+Oper und Ballett|2|Verdis Opern „Macbeth“ und „Otello“ beruhen auf Stücken von …|William Shakespeare;;Friedrich Schiller;;Molière;;Goethe|Auch der „Falstaff“ stammt aus dessen Werken.
+Oper und Ballett|2|Wer komponierte die Opern „Tosca“ und „La Bohème“?|Giacomo Puccini;;Gioachino Rossini;;Giuseppe Verdi;;Gaetano Donizetti|In „La Bohème“ geht es um arme Künstler in Paris.
+Oper und Ballett|3|In welchem Land spielt Puccinis Oper „Madama Butterfly“?|Japan;;China;;Indien;;Ägypten|Die Geschichte spielt in der Hafenstadt Nagasaki.
+Oper und Ballett|3|Aus welcher Oper stammt die berühmte Tenorarie „Nessun dorma“?|Turandot;;Tosca;;La Bohème;;Carmen|Die Oper spielt in China. Puccini starb, bevor er sie vollenden konnte.
+Oper und Ballett|2|Welche Oper von Wagner erzählt von einem Kapitän auf einem Geisterschiff?|Der fliegende Holländer;;Tannhäuser;;Parsifal;;Lohengrin|Die Idee kam Wagner auch durch eine stürmische Seereise.
+Oper und Ballett|3|Aus wie vielen Opern besteht Wagners „Der Ring des Nibelungen“?|Vier;;Zwei;;Sechs;;Neun|Zusammen dauern sie ungefähr 15 Stunden.
+Oper und Ballett|3|Ordne die vier Teile von Wagners „Ring des Nibelungen“ in der richtigen Reihenfolge.|>Das Rheingold;;Die Walküre;;Siegfried;;Götterdämmerung|Wagner arbeitete mit Pausen mehr als 25 Jahre daran.
+Oper und Ballett|3|Von welchem Tier wird Lohengrins Boot in Wagners Oper gezogen?|Von einem Schwan;;Von einem Delfin;;Von einem Pferd;;Von einem Drachen|König Ludwig II. liebte diese Sage. Sein Schloss heißt aber erst seit seinem Tod Neuschwanstein.
+Oper und Ballett|2|Aus welcher Oper stammt der bekannte Brautchor „Treulich geführt“?|Lohengrin;;Fidelio;;Aida;;Carmen|In englischsprachigen Ländern zieht dazu oft die Braut in die Kirche ein.
+Oper und Ballett|2|Wie viele Opern vollendete Ludwig van Beethoven?|Eine;;Fünf;;Zehn;;Zwanzig|Sie heißt „Fidelio“ und erzählt, wie eine mutige Frau ihren Mann aus dem Gefängnis rettet.
+Oper und Ballett|2|Was tut die Heldin Leonore in Beethovens Oper „Fidelio“?|Sie verkleidet sich als Mann;;Sie verwandelt sich in einen Vogel;;Sie fährt zur See;;Sie wird Königin|So kann sie im Gefängnis arbeiten und ihren Mann suchen.
+Oper und Ballett|2|Wer komponierte die Oper „Der Freischütz“?|Carl Maria von Weber;;Albert Lortzing;;Otto Nicolai;;Richard Wagner|Sie wurde 1821 in Berlin uraufgeführt und war sofort ein großer Erfolg.
+Oper und Ballett|3|Wie heißt der unheimliche Ort, an dem im „Freischütz“ die Freikugeln gegossen werden?|Wolfsschlucht;;Teufelsmoor;;Hexenwald;;Drachenhöhle|Sieben Kugeln werden dort um Mitternacht hergestellt.
+Oper und Ballett|3|Welcher Herrscher arbeitet in Lortzings Oper „Zar und Zimmermann“ verkleidet auf einer Werft?|Peter der Große;;Napoleon;;Friedrich der Große;;Iwan der Schreckliche|Der Zar lernte 1697 tatsächlich in Holland den Schiffbau.
+Oper und Ballett|2|Wer komponierte die Operette „Die Fledermaus“?|Johann Strauss (Sohn);;Jacques Offenbach;;Franz Lehár;;Paul Lincke|Viele Opernhäuser spielen sie traditionell an Silvester.
+Oper und Ballett|2|Welcher schnelle Tanz stammt aus Offenbachs „Orpheus in der Unterwelt“?|Cancan;;Tango;;Menuett;;Rumba|Eigentlich heißt das Stück dort „Höllengalopp“.
+Oper und Ballett|3|In welcher Oper von Offenbach verliebt sich ein Dichter in eine singende Puppe?|Hoffmanns Erzählungen;;Der Rosenkavalier;;Die Fledermaus;;Der Wildschütz|Die Puppe heißt Olympia und muss zwischendurch aufgezogen werden.
+Oper und Ballett|2|Welches berühmte Opernhaus steht in Mailand?|Scala;;Semperoper;;Covent Garden;;Palais Garnier|Dort wurden viele Opern von Verdi zum ersten Mal aufgeführt.
+Oper und Ballett|2|In welcher deutschen Stadt steht die Semperoper?|Dresden;;Leipzig;;München;;Hamburg|Benannt ist sie nach ihrem Architekten Gottfried Semper.
+Oper und Ballett|1|In welcher australischen Stadt steht ein Opernhaus mit Dächern wie weiße Segel?|=Sydney;;Sidney;;Sidnei|Entworfen hat es der Däne Jørn Utzon.
+Oper und Ballett|2|In welcher Stadt steht das berühmte Bolschoi-Theater?|Moskau;;Kiew;;Sankt Petersburg;;Warschau|„Bolschoi“ ist russisch und bedeutet „groß“.
+Oper und Ballett|2|In welcher italienischen Stadt werden Opern in einer römischen Arena gespielt?|Verona;;Neapel;;Mailand;;Turin|Seit 1913 finden dort im Sommer Festspiele statt.
+Oper und Ballett|2|Wo steht eine Bühne, auf der Opern mitten im Bodensee gespielt werden?|Bregenz;;Konstanz;;Lindau;;Friedrichshafen|Das Publikum sitzt am Ufer auf einer riesigen Tribüne.
+Oper und Ballett|2|Wie heißt der Zauberer, der Odette in „Schwanensee“ verwandelt?|Rotbart;;Drosselmeier;;Kaschtschej;;Merlin|Seine Tochter Odile gibt sich beim Ball als Odette aus.
+Oper und Ballett|1|Welche Farbe trägt Odile, die Gegenspielerin von Odette, in „Schwanensee“ meist?|Schwarz;;Rot;;Gold;;Grün|Oft tanzt dieselbe Ballerina beide Rollen.
+Oper und Ballett|2|Welches Ballett von Tschaikowski erzählt ein Märchen von einem hundertjährigen Schlaf?|Dornröschen;;Schwanensee;;Der Nussknacker;;Romeo und Julia|Es wurde 1890 in Sankt Petersburg uraufgeführt.
+Oper und Ballett|2|Welches Mädchen bekommt im Ballett „Der Nussknacker“ den Nussknacker geschenkt?|Clara;;Odette;;Aurora;;Giselle|In manchen Fassungen heißt sie wie in Hoffmanns Erzählung Marie.
+Oper und Ballett|3|Welches Ballett von Strawinsky löste 1913 in Paris einen Skandal aus?|Le sacre du printemps;;Schwanensee;;Coppélia;;Giselle|Das Publikum lachte und schrie so laut, dass man die Musik kaum hörte.
+Oper und Ballett|3|Welches Ballett von Strawinsky ist nach einem leuchtenden Zaubervogel benannt?|Der Feuervogel;;Petruschka;;Pulcinella;;Schwanensee|Eine Feder des Vogels hilft Prinz Iwan gegen einen bösen Zauberer.
+Oper und Ballett|3|In welchem Ballett von Delibes hält ein junger Mann eine Puppe für ein echtes Mädchen?|Coppélia;;Giselle;;La Sylphide;;Don Quixote|Die kluge Swanilda verkleidet sich darin selbst als Puppe.
+Oper und Ballett|2|Welcher Komponist schrieb ein Ballett über „Romeo und Julia“ mit dem „Tanz der Ritter“?|Sergei Prokofjew;;Maurice Ravel;;Leonard Bernstein;;Aram Chatschaturjan|Zuerst wollte er der traurigen Geschichte ein glückliches Ende geben.
+Oper und Ballett|3|Aus welchem Ballett von Chatschaturjan stammt der wilde „Säbeltanz“?|Gayaneh;;Spartacus;;Cinderella;;Der Feuervogel|Zirkusse nutzen das rasende Stück gern für Tellerjongleure.
+Oper und Ballett|2|Welche dieser Werke sind Opern von Mozart?|+Don Giovanni;;+Così fan tutte;;+Die Zauberflöte;;-Carmen;;-Tosca|Zu drei seiner Opern schrieb Lorenzo Da Ponte den Text.
+Oper und Ballett|2|Welche dieser Werke sind Ballette?|+Schwanensee;;+Giselle;;-Aida;;-Der Freischütz|In „Giselle“ tanzen Geister von Mädchen nachts im Wald.
+Oper und Ballett|3|Welche dieser Opern schrieb Giuseppe Verdi?|+La traviata;;+Aida;;+Rigoletto;;-Tosca;;-Lohengrin|Verdi war so beliebt, dass Hunderttausende seinen Trauerzug begleiteten.
+Oper und Ballett|2|Eine Operndiva ist immer eine Tänzerin.|F|Das Wort Diva kommt vom Lateinischen für „die Göttliche“ und meint eine berühmte Sängerin.
+Oper und Ballett|1|Im Ballett tanzen nur Mädchen und Frauen.|F|Auch Jungen und Männer tanzen Ballett, sie sind oft für hohe Sprünge berühmt.
+Oper und Ballett|2|In Mozarts „Die Entführung aus dem Serail“ wird ganz auf Italienisch gesungen.|F|Kaiser Joseph II. wünschte sich ausdrücklich ein deutsches Singspiel.
+Oper und Ballett|1|In vielen Opernhäusern kann man den Text beim Singen über der Bühne mitlesen.|W|Diese Übertitel helfen, weil oft auf Italienisch oder Französisch gesungen wird.
+Oper und Ballett|2|Opernsänger singen normalerweise ohne Mikrofon.|W|Mit besonderer Atem- und Stimmtechnik übertönen sie sogar ein großes Orchester.
+Oper und Ballett|2|Wer waren „Die drei Tenöre“?|Pavarotti, Domingo und Carreras;;Caruso, Kaufmann und Bocelli;;Mozart, Haydn und Beethoven;;Verdi, Puccini und Rossini|Ihr erstes gemeinsames Konzert gaben sie 1990 in Rom.
+Oper und Ballett|3|Welcher Tenor aus Neapel war einer der ersten Stars auf Schallplatten?|Enrico Caruso;;Luciano Pavarotti;;Plácido Domingo;;Fritz Wunderlich|Er sang ab 1903 viele Jahre an der Metropolitan Opera in New York.
+Oper und Ballett|2|Wem soll der Meisterschütze in Rossinis letzter Oper „Guillaume Tell“ einen Apfel vom Kopf schießen?|Seinem Sohn;;Seinem Bruder;;Seinem Vater;;Seinem König|Das Ende der Ouvertüre kennt man als galoppierende Reitermusik.
+Oper und Ballett|1|Was fällt am Ende eines Aktes oft herunter oder geht zu?|Der Vorhang;;Das Dach;;Der Kronleuchter;;Das Notenpult|Bei großem Applaus öffnet er sich noch einmal für die Künstler.
+Musikgeschichte|1|Womit machten die Menschen vermutlich schon in der Steinzeit Musik?|Mit Knochenflöten;;Mit Klavieren;;Mit E-Gitarren;;Mit Trompeten aus Gold|Auch Klatschen, Singen und Trommeln gab es wohl schon sehr früh.
+Musikgeschichte|1|Was war das Grammofon?|Ein Abspielgerät für Schallplatten;;Ein altes Fernsehgerät;;Ein Notenheft;;Ein Streichinstrument|Emil Berliner aus Hannover erfand es 1887 in den USA.
+Musikgeschichte|1|Womit liest ein CD-Spieler die Musik von der CD?|Mit einem Laser;;Mit einer Nadel;;Mit einem Pinsel;;Mit einem Magnetband|Die Daten stecken in winzigen Vertiefungen auf einer langen Spirale.
+Musikgeschichte|2|In welchem Jahrzehnt kam die Musik-CD auf den Markt?|1980er-Jahre;;1950er-Jahre;;1960er-Jahre;;2000er-Jahre|Eine der ersten Fabriken stand in Langenhagen bei Hannover.
+Musikgeschichte|1|Was steckte in einer Musikkassette?|Ein langes Magnetband;;Eine kleine Schallplatte;;Ein Speicherchip;;Eine Spieluhr|Bei Bandsalat half oft ein Bleistift zum Aufwickeln.
+Musikgeschichte|1|Wie hieß der tragbare Kassettenspieler, den Sony 1979 herausbrachte?|Walkman;;Gameboy;;Discman;;iPod|Damit konnte man zum ersten Mal ganz einfach unterwegs Musik über Kopfhörer hören.
+Musikgeschichte|2|Welches Dateiformat für Musik wurde maßgeblich in Erlangen entwickelt?|MP3;;PDF;;JPG;;ZIP|Forscher vom Fraunhofer-Institut ließen dafür Töne weg, die man kaum hört.
+Musikgeschichte|1|Wie heißt es, wenn man Musik direkt über das Internet hört, ohne sie zu kaufen?|Streaming;;Recording;;Mixing;;Tuning|Das englische Wort „stream“ bedeutet Strom oder Bach.
+Musikgeschichte|1|Schallplatten sind meist aus dem Kunststoff Vinyl.|W|Ältere Platten bestanden aus Schellack und zerbrachen leicht.
+Musikgeschichte|2|Ordne die Tonträger nach ihrer Erfindung. Beginne mit dem ältesten.|>Phonographenwalze;;Schallplatte;;Musikkassette;;CD|Jeder neue Tonträger war leichter zu benutzen als sein Vorgänger.
+Musikgeschichte|2|Welcher Philosoph der Antike untersuchte Töne mit schwingenden Saiten?|Pythagoras;;Sokrates;;Platon;;Diogenes|Er fand heraus, dass eine halb so lange Saite eine Oktave höher klingt.
+Musikgeschichte|2|Mit welchem Instrument besänftigte der Sänger Orpheus in der griechischen Sage wilde Tiere?|Leier;;Trompete;;Trommel;;Orgel|Mit seinem Gesang wollte er seine Frau Eurydike aus der Unterwelt holen.
+Musikgeschichte|1|Welches Instrument spielte der biblische König David?|Harfe;;Klavier;;Trompete;;Geige|Er soll damit den traurigen König Saul getröstet haben.
+Musikgeschichte|2|Wie heißt der einstimmige lateinische Gesang der Mönche im Mittelalter?|Gregorianischer Gesang;;Georgischer Gesang;;Barocker Gesang;;Höfischer Gesang|Benannt ist er nach Papst Gregor dem Großen.
+Musikgeschichte|3|Welcher Mönch gilt als Erfinder der Notenlinien?|Guido von Arezzo;;Franz von Assisi;;Thomas von Aquin;;Benedikt von Nursia|Um 1025 schrieb er Töne auf Linien, damit Sänger neue Lieder schneller lernten.
+Musikgeschichte|1|Wo trugen Minnesänger im Mittelalter oft ihre Lieder vor?|Auf Burgen;;Im Kino;;In Stadien;;Im Radio|Viele von ihnen waren selbst Ritter oder Adlige.
+Musikgeschichte|3|Welcher Minnesänger soll laut Sage an einem Sängerkrieg auf der Wartburg teilgenommen haben?|Wolfram von Eschenbach;;Hans Sachs;;Oswald von Wolkenstein;;Till Eulenspiegel|Auch Richard Wagner machte aus dieser Sage eine Oper, den „Tannhäuser“.
+Musikgeschichte|3|Welchen Beruf hatte der Nürnberger Meistersinger Hans Sachs?|Schuhmacher;;Bäcker;;Schmied;;Weber|Richard Wagner machte ihn zur Hauptfigur einer Oper.
+Musikgeschichte|2|Welche Epoche der Musik folgte auf den Barock?|Klassik;;Romantik;;Renaissance;;Mittelalter|Ihre berühmtesten Komponisten wirkten in Wien.
+Musikgeschichte|3|Welche drei Komponisten zählt man zur „Wiener Klassik“?|Haydn, Mozart und Beethoven;;Bach, Händel und Vivaldi;;Schumann, Brahms und Liszt;;Verdi, Puccini und Rossini|Alle drei arbeiteten viele Jahre in derselben Stadt.
+Musikgeschichte|2|Zu welcher Epoche gehört Johann Sebastian Bach?|Barock;;Klassik;;Romantik;;Mittelalter|Oft setzt man das Ende dieser Epoche mit seinem Todesjahr 1750 gleich.
+Musikgeschichte|2|Zu welcher Epoche gehören Schumann, Chopin und Brahms?|Romantik;;Barock;;Renaissance;;Mittelalter|Gefühle, Natur und Märchen waren damals beliebte Themen.
+Musikgeschichte|2|Welcher preußische König spielte gern Querflöte?|Friedrich der Große;;Wilhelm I.;;Friedrich Wilhelm I.;;Wilhelm II.|Auf Schloss Sanssouci gab er regelmäßig Flötenkonzerte.
+Musikgeschichte|2|Welcher französische König tanzte selbst im Ballett und wurde „Sonnenkönig“ genannt?|Ludwig XIV.;;Ludwig XVI.;;Heinrich IV.;;Franz I.|In einem Ballett trat er als aufgehende Sonne auf.
+Musikgeschichte|2|Wer spielte früher in deutschen Städten Musik vom Kirchturm und bei Festen?|Stadtpfeifer;;Nachtwächter;;Schornsteinfeger;;Marktschreier|Auch Johann Sebastian Bachs Vater übte diesen Beruf aus.
+Musikgeschichte|1|Vor der Erfindung von Tonaufnahmen musste man selbst spielen oder live zuhören.|W|Deshalb gab es in vielen Bürgerhäusern ein Klavier für die Hausmusik.
+Musikgeschichte|1|Mozart konnte seine Musik im Radio hören.|F|Die ersten Radiosendungen gab es erst über hundert Jahre nach seinem Tod.
+Musikgeschichte|1|Womit schrieb Beethoven seine Noten auf?|Mit der Feder;;Mit dem Kugelschreiber;;Mit dem Computer;;Mit der Schreibmaschine|Seine Handschrift war so wild, dass Drucker sie oft kaum lesen konnten.
+Musikgeschichte|3|Wer druckte 1501 in Venedig als Erster ein Buch mit mehrstimmigen Noten aus Metalllettern?|Ottaviano Petrucci;;Johannes Gutenberg;;Claudio Monteverdi;;Aldus Manutius|Bis dahin wurden Noten meist mühsam von Hand abgeschrieben.
+Musikgeschichte|3|Welcher Komponist schrieb 1607 mit „L’Orfeo“ eine der ersten berühmten Opern?|Claudio Monteverdi;;Antonio Vivaldi;;Heinrich Schütz;;Giovanni da Palestrina|Sie wurde am Hof von Mantua zum ersten Mal gespielt.
+Musikgeschichte|2|Was erfand der Franzose Louis Braille auch für Musiker?|Noten in Blindenschrift;;Den Notenständer;;Das Metronom;;Die Stimmgabel|Er war selbst blind und ein guter Organist in Paris.
+Musikgeschichte|2|Welche deutsche Stadt nennt sich wegen ihres berühmtesten Sohnes „Beethovenstadt“?|Bonn;;Mainz;;Trier;;Koblenz|Sein Geburtshaus in der Bonngasse ist heute ein Museum.
+Musikgeschichte|2|In welcher Stadt wurde 1743 das heute nach dem Gewandhaus benannte Orchester gegründet?|Leipzig;;Dresden;;Hamburg;;Köln|Es probte früher in einem Haus der Tuchhändler, daher der Name.
+Musikgeschichte|3|Welcher Komponist führte Bachs fast vergessene „Matthäuspassion“ 1829 wieder auf?|Felix Mendelssohn Bartholdy;;Robert Schumann;;Ludwig van Beethoven;;Richard Wagner|Er war damals erst 20 Jahre alt.
+Musikgeschichte|2|Welche Musikrichtung entstand aus Liedern der Afroamerikaner im Süden der USA und klingt oft traurig?|Blues;;Polka;;Walzer;;Techno|Aus ihr entwickelten sich später Jazz und Rock ’n’ Roll.
+Musikgeschichte|2|Welcher Musiker wurde mit seiner rauen Stimme und der Trompete zum Jazz-Star?|Louis Armstrong;;Duke Ellington;;Glenn Miller;;Benny Goodman|Sein Spitzname war „Satchmo“, das bedeutet etwa „Taschenmund“.
+Musikgeschichte|3|Für welche Musikrichtung wurde der Pianist Scott Joplin berühmt?|Ragtime;;Reggae;;Bossa Nova;;Bebop|Sein bekanntestes Stück heißt „The Entertainer“.
+Musikgeschichte|2|Welches Instrument spielte der Bandleader Glenn Miller?|Posaune;;Klarinette;;Klavier;;Schlagzeug|Sein größter Hit „In the Mood“ gehört zur Swing-Musik.
+Musikgeschichte|2|Welche spontane Kunst ist beim Jazz besonders wichtig?|Improvisieren;;Marschieren;;Abschreiben;;Auswendiglernen|Dabei erfinden die Musiker ihre Melodien im Augenblick.
+Musikgeschichte|2|Wofür nutzte man früher Trompeten und Trommeln auf Schlachtfeldern?|Um Befehle weiterzugeben;;Um Feuer zu machen;;Um Wasser zu holen;;Um Karten zu zeichnen|Ihre Signale waren auch bei großem Lärm weit zu hören.
+Musikgeschichte|1|Was ist eine Spieluhr?|Ein Kästchen, das von selbst Musik macht;;Eine Uhr für Fußballspiele;;Ein Brettspiel mit Zeiger;;Ein Taktstock mit Uhr|Kleine Stifte auf einer Walze zupfen Zähnchen aus Metall an.
+Musikgeschichte|1|Wo wurde früher in vielen Cafés gegen eine Münze Musik abgespielt?|An der Musikbox;;Am Kaugummiautomaten;;Am Telefon;;An der Kasse|Man konnte per Knopfdruck seine Lieblingsplatte auswählen.
+Musikgeschichte|1|Wo hört man Musik, die über Wellen durch die Luft gesendet wird?|Im Radio;;Auf der Schallplatte;;Auf der CD;;In der Spieluhr|In Deutschland begann der öffentliche Rundfunk 1923 in Berlin.
+Musikgeschichte|3|In welchem Jahr starb Johann Sebastian Bach?|~1750;;1600;;1900;;15;;|Seine Söhne waren zu dieser Zeit fast berühmter als er selbst.
+Musikgeschichte|3|In welchem Jahr wurde Wolfgang Amadeus Mozart geboren?|~1756;;1600;;1900;;12;;|Im selben Jahr begann in Europa der Siebenjährige Krieg.
+Musikgeschichte|2|Welche dieser Musikgeräte brauchen eine Schallplatte?|+Grammofon;;+Plattenspieler;;-Kassettenrekorder;;-MP3-Player|Das Grammofon trieb man mit einer Kurbel an.
+Musikgeschichte|2|Welche dieser Musikrichtungen entstanden in den USA?|+Jazz;;+Blues;;+Country;;-Flamenco;;-Walzer|Country-Musik hat ihr Zentrum in der Stadt Nashville.
+Kinderlieder|1|Wohin stecken die Entchen in „Alle meine Entchen“ ihre Köpfchen?|Ins Wasser;;Ins Gras;;In den Sand;;Ins Nest|Man nennt dieses Tauchen nach Futter bei Enten „Gründeln“.
+Kinderlieder|1|Was hat Hänschen klein dabei, als er in die weite Welt geht?|Stock und Hut;;Koffer und Schirm;;Ball und Mütze;;Brot und Käse|Im ursprünglichen Text blieb er sieben Jahre fort.
+Kinderlieder|1|Wer kommt mit dem Schießgewehr in „Fuchs, du hast die Gans gestohlen“?|Der Jäger;;Der Bauer;;Der König;;Der Müller|Der Fuchs bekommt den Rat, sich lieber mit einer Maus zu begnügen.
+Kinderlieder|1|Welches Tier saß auf einem Baum, bis ein junger Jägersmann kam?|Ein Kuckuck;;Ein Uhu;;Eine Amsel;;Ein Storch|Obwohl der Jäger schießt, ist der Vogel ein Jahr später wieder da.
+Kinderlieder|1|Was sitzt „auf der Mauer, auf der Lauer“?|’ne kleine Wanze;;’ne dicke Spinne;;’ne graue Maus;;’ne bunte Schnecke|Bei jeder Wiederholung lässt man vom Wort einen Buchstaben weg.
+Kinderlieder|1|Was suchen die Affen, die durch den Wald rasen?|Die Kokosnuss;;Die Banane;;Den Schlüssel;;Den Tiger|Zum Schluss hat das Affenbaby das Gesuchte in der Hand.
+Kinderlieder|1|Welches Instrument haben die drei Chinesen in dem bekannten Lied dabei?|Kontrabass;;Klavier;;Trompete;;Trommel|Man singt es danach mit immer nur einem einzigen Vokal.
+Kinderlieder|1|Welches Tier summt im Lied „Summ, summ, summ“ herum?|Biene;;Fliege;;Mücke;;Hummel|Den Text schrieb Hoffmann von Fallersleben im 19. Jahrhundert.
+Kinderlieder|2|Welche Pflanze ist mit dem „Männlein im Walde“ gemeint, das ganz still und stumm steht?|Hagebutte;;Tannenzapfen;;Haselnuss;;Eichel|Viele denken an einen Fliegenpilz. Doch die gesprochene Auflösung nennt die Frucht der Rose.
+Kinderlieder|1|Worüber streiten der Kuckuck und der Esel?|Wer am besten singt;;Wer am schnellsten läuft;;Wer am meisten frisst;;Wer am höchsten springt|Am Ende singen beide zugleich, und das klingt ziemlich schrecklich.
+Kinderlieder|1|Was bringt der Vogel in „Kommt ein Vogel geflogen“ im Schnabel mit?|Einen Zettel;;Einen Wurm;;Einen Ring;;Eine Blume|Es ist ein Gruß von der Mutter.
+Kinderlieder|1|Wo klappert die Mühle in dem bekannten Kinderlied?|Am rauschenden Bach;;Auf dem hohen Berg;;Am blauen Meer;;Im dunklen Wald|„Klipp, klapp“ singt man dazu und klatscht in die Hände.
+Kinderlieder|1|Wie viele Kinder hat die Mutter in dem Lied über die Jahreszeiten?|Vier;;Drei;;Sieben;;Zwölf|Sie heißen Frühling, Sommer, Herbst und Winter.
+Kinderlieder|1|Was bringt der Sommer in „Es war eine Mutter, die hatte vier Kinder“?|Klee;;Schnee;;Trauben;;Blumen|Der Frühling bringt Blumen, der Herbst Trauben und der Winter Schnee.
+Kinderlieder|1|Was soll Bruder Jakob in dem Kanon hören?|Glocken;;Trommeln;;Vögel;;Donner|Im französischen Original heißt er „Frère Jacques“.
+Kinderlieder|1|Was sollen die Kinder zu den fleißigen Waschfrauen zeigen?|Füße und Schuhe;;Hände und Ringe;;Zähne und Zunge;;Taschen und Tücher|In jeder Strophe macht man eine andere Arbeit der Frauen nach.
+Kinderlieder|1|Womit fährt die Oma in einem lustigen Lied im Hühnerstall?|=Motorrad;;Motorad;;mit dem Motorrad;;ein Motorrad|Sie ist „eine ganz patente Frau“, heißt es im Lied.
+Kinderlieder|1|Ordne die Körperteile wie im englischen Lied „Head, Shoulders, Knees and Toes“.|>Kopf;;Schultern;;Knie;;Zehen|Beim Singen zeigt man auf jeden Körperteil und wird dabei immer schneller.
+Kinderlieder|1|Was hat Old MacDonald in dem englischen Kinderlied?|Eine Farm;;Ein Schiff;;Eine Bäckerei;;Ein Schloss|In jeder Strophe kommt ein neues Tier mit seinem Geräusch dazu.
+Kinderlieder|1|Was machen die Räder vom Bus in dem bekannten Kinderlied?|Sie drehen sich rundherum;;Sie bleiben stehen;;Sie fliegen davon;;Sie quietschen laut|Das englische Original heißt „The Wheels on the Bus“.
+Kinderlieder|1|Wie viele Ecken hat der Hut im Kinderlied „Mein Hut, der hat …“?|Drei;;Vier;;Fünf;;Sechs|Beim Wiederholen ersetzt man einzelne Wörter durch Gesten.
+Kinderlieder|1|Was tut man laut Lied, „wenn du glücklich bist“?|Klatschen;;Schlafen;;Weinen;;Schweigen|In weiteren Strophen stampft man mit den Füßen oder schnipst mit den Fingern.
+Kinderlieder|1|Wie beginnt das Lied über Jim Knopfs Heimat: „Eine Insel mit zwei …“?|Bergen;;Türmen;;Palmen;;Häfen|Lummerland hat außerdem Tunnel, Gleise und eine Eisenbahn.
+Kinderlieder|1|Wovon singt das Lied, das man zu Sankt Martin über einen Soldaten zu Pferd singt?|Er teilt seinen Mantel;;Er besiegt einen Drachen;;Er findet einen Schatz;;Er baut eine Burg|Martin wurde später Bischof der Stadt Tours in Frankreich.
+Kinderlieder|1|Welche Himmelskörper kommen im Lied „Laterne, Laterne“ vor?|Sonne, Mond und Sterne;;Mars, Mond und Venus;;Sonne, Erde und Mars;;Kometen und Planeten|Man singt das Lied im Herbst bei Laternenumzügen.
+Kinderlieder|1|Wovon handelt „Ich geh mit meiner Laterne“ außer von der Laterne selbst?|Von den leuchtenden Sternen;;Von einem Schneemann;;Von einem Osterhasen;;Von einem Kirschbaum|„Dort oben leuchten die Sterne, und unten, da leuchten wir“, heißt es darin.
+Kinderlieder|1|Welche Jahreszeit begrüßt das Lied „Alle Vögel sind schon da“?|Frühling;;Herbst;;Winter;;Hochsommer|Im Lied kommen Amsel, Drossel, Fink und Star vor.
+Kinderlieder|2|Wer schrieb den Text von „Alle Vögel sind schon da“?|Hoffmann von Fallersleben;;Friedrich Schiller;;Matthias Claudius;;Wilhelm Busch|Er dichtete über 500 Kinderlieder.
+Kinderlieder|1|Welcher Vogel ist in der „Vogelhochzeit“ der Bräutigam?|Die Drossel;;Der Adler;;Der Pinguin;;Der Papagei|Die Braut ist die Amsel.
+Kinderlieder|1|Wie viele Sachen braucht man, um guten Kuchen zu backen, laut „Backe, backe Kuchen“?|Sieben;;Drei;;Zehn;;Fünf|Dazu gehören Eier, Schmalz, Zucker, Salz, Milch, Mehl und Safran.
+Kinderlieder|1|Wer ruft im Lied „Backe, backe Kuchen“?|Der Bäcker;;Die Mutter;;Der Koch;;Der Müller|Früher gab der Bäcker ein Signal, wenn sein Ofen nach dem Brotbacken noch warm war.
+Kinderlieder|1|Wer frisst den Reiter in „Hoppe, hoppe, Reiter“, wenn er in den Graben fällt?|Die Raben;;Die Wölfe;;Die Bären;;Die Katzen|Man lässt das Kind dabei auf den Knien wippen und zum Schluss sanft plumpsen.
+Kinderlieder|1|Welche Farbe besingt man im Lied „… sind alle meine Kleider“ für den Jäger?|Grün;;Blau;;Weiß;;Rot|In weiteren Strophen passen andere Farben zum Bäcker oder zum Schornsteinfeger.
+Kinderlieder|1|Für welchen Beruf steht die Farbe Weiß in „Grün, grün, grün sind alle meine Kleider“?|Bäcker;;Jäger;;Matrose;;Schornsteinfeger|Das Mehl macht die Kleidung hell. Manche singen auch vom Müller.
+Kinderlieder|1|Welche Handwerker sieht man zuerst in „Wer will fleißige Handwerker sehn“?|Die Maurer;;Die Bäcker;;Die Friseure;;Die Gärtner|„Stein auf Stein“ wird dort ein Häuschen gebaut.
+Kinderlieder|1|Was fing der Schneider in einem alten Kinderlied?|’ne Maus;;’nen Fisch;;’nen Fuchs;;’ne Fliege|Er macht sich nach und nach einen Sack aus ihrem Fell.
+Kinderlieder|1|Welches Tier stolziert in „Auf unsrer Wiese gehet was“ durch die Sümpfe?|Storch;;Frosch;;Kuh;;Igel|Er trägt ein schwarz-weißes Röcklein und rote Strümpfe.
+Kinderlieder|1|Welche großen Tiere können unter besonderen Bäumen nicht spazieren gehen, ohne sich zu stoßen?|Elefanten;;Giraffen;;Kamele;;Nashörner|Das Lied beginnt mit „Was müssen das für Bäume sein“.
+Kinderlieder|1|Was fällt in „Schlaf, Kindlein, schlaf“ vom Bäumelein herab?|Ein Träumelein;;Ein Apfel;;Ein Vogel;;Ein Blatt|Die Mutter schüttelt im Lied das Bäumchen.
+Kinderlieder|1|Wer hütet im Schlaflied „Schlaf, Kindlein, schlaf“ die Schafe?|Der Vater;;Der Bruder;;Der Hund;;Die Oma|Ein ganz ähnliches Lied vom „Maikäfer“ hat dieselbe Melodie.
+Kinderlieder|2|Welche Blumen kommen in Brahms’ Wiegenlied „Guten Abend, gut’ Nacht“ vor?|Rosen und Näglein;;Tulpen und Narzissen;;Veilchen und Lilien;;Sonnenblumen und Mohn|„Näglein“ ist ein altes Wort für Nelken oder Gewürznelken.
+Kinderlieder|2|Welches Wiegenlied sang Heinz Rühmann 1955 im Film „Wenn der Vater mit dem Sohne“?|La Le Lu;;Der Mond ist aufgegangen;;Weißt du, wie viel Sternlein stehen;;Schlafe, mein Prinzchen|Darin schaut der Mann im Mond den kleinen Babys beim Schlafen zu.
+Kinderlieder|1|Wer hat in „Weißt du, wie viel Sternlein stehen“ die Sterne gezählt?|Gott der Herr;;Der Sandmann;;Die Großmutter;;Der Mond|Wilhelm Hey schrieb den Text. Er war Pfarrer in Thüringen.
+Kinderlieder|2|Welcher Liedermacher schrieb „Wie schön, dass du geboren bist“?|Rolf Zuckowski;;Detlev Jöcker;;Fredrik Vahle;;Volker Rosin|Auch „Stups, der kleine Osterhase“ stammt von dem Hamburger.
+Kinderlieder|1|Wovon handelt „Die Jahresuhr“ von Rolf Zuckowski?|Von den zwölf Monaten;;Von den sieben Tagen;;Von einem Uhrmacher;;Von einer Kirchturmuhr|„Januar, Februar, März, April“ beginnt das Lied, die Jahresuhr steht niemals still.
+Kinderlieder|2|Von welchem Kinderliedermacher ist der „Katzentatzentanz“?|Fredrik Vahle;;Rolf Zuckowski;;Reinhard Lakomy;;Gerhard Schöne|Die Katze tanzt darin zuerst allein und lehnt viele Tänzer ab.
+Kinderlieder|1|Mit wem tanzt die Katze am Ende des „Katzentatzentanzes“?|Mit dem Kater;;Mit dem Hund;;Mit dem Igel;;Mit dem Hasen|Der Igel war ihr zum Beispiel zu stachelig.
+Kinderlieder|1|Was ist jeder, der froh ist, laut einem bekannten kurzen Kanon?|Ein König;;Ein Ritter;;Ein Zauberer;;Ein Held|Der Kanon beginnt mit „Froh zu sein bedarf es wenig“.
+Kinderlieder|1|Womit soll Heinrich laut Lied den Topf mit dem Loch zustopfen?|Mit Stroh;;Mit Lehm;;Mit Wachs;;Mit Papier|Am Ende fehlt das Wasser, weil der Topf ein Loch hat, und alles beginnt von vorn.
+Kinderlieder|1|Wo verirren sich Hänsel und Gretel in ihrem Kinderlied?|Im Wald;;Auf dem Meer;;Im Gebirge;;In der Stadt|Dort finden sie ein Häuschen aus Pfefferkuchen.
+Kinderlieder|1|Was tut die böse Fee im Singspiel „Dornröschen war ein schönes Kind“?|Sie spricht einen Zauber aus;;Sie backt einen Kuchen;;Sie singt ein Wiegenlied;;Sie pflückt eine Rose|Die Kinder im Kreis spielen dann die wachsende Hecke.
+Kinderlieder|1|Womit reisen wir in „Ri, ra, rutsch“?|Mit der Kutsche;;Mit dem Boot;;Mit dem Ballon;;Mit dem Zug|Im Lied ist es eine Schneckenpost, die keinen Pfennig kostet.
+Kinderlieder|1|Was hat der „Spannenlange Hansel“ mit der „nudeldicken Dirn“ vor?|Birnen schütteln;;Holz sammeln;;Fische fangen;;Pilze suchen|Er schüttelt die großen, sie schüttelt die kleinen Früchte vom Baum.
+Kinderlieder|1|Wie viele Elefanten balancieren zuerst auf dem Spinnennetz in dem bekannten Kinderlied?|Einer;;Drei;;Fünf;;Zehn|Weil es so schön ist, holt er dann immer noch einen dazu.
+Kinderlieder|1|Worüber soll das Pferdchen in „Hopp, hopp, hopp“ laufen, ohne sich die Beine zu brechen?|Über Stock und Steine;;Über Tisch und Bänke;;Über Eis und Schnee;;Über Dach und Turm|Das Lied ist schon über 200 Jahre alt.
+Kinderlieder|2|Welches Kinderlied hat dieselbe Melodie wie „Morgen kommt der Weihnachtsmann“?|Twinkle, Twinkle, Little Star;;London Bridge Is Falling Down;;Old MacDonald Had a Farm;;Hänschen klein|Die Melodie stammt aus Frankreich. Auch das englische ABC-Lied nutzt sie.
+Kinderlieder|2|Auf welcher Brücke tanzt man in einem französischen Kinderlied?|Pont d’Avignon;;Pont Neuf;;Pont du Gard;;Pont Alexandre III|Von der alten Brücke über die Rhone stehen heute nur noch vier Bögen.
+Kinderlieder|2|Welche Brücke stürzt in einem englischen Kinderlied ein?|London Bridge;;Tower Bridge;;Golden Gate Bridge;;Brooklyn Bridge|Eine ältere Ausgabe der Brücke wurde in den US-Bundesstaat Arizona verkauft.
+Kinderlieder|1|Was macht der Bi-Ba-Butzemann in unserem Haus herum?|Er tanzt;;Er schläft;;Er kocht;;Er putzt|Butzemann war früher ein Name für einen Kobold oder ein Schreckgespenst.
+Kinderlieder|1|Was machen alle Kinder am Ende von „Ringel, Ringel, Reihe“?|Sie hocken sich hin;;Sie springen hoch;;Sie laufen weg;;Sie legen sich schlafen|„Husch, husch, husch“ heißt es dazu am Schluss.
+Kinderlieder|1|Was muss der Taler im Kreisspiel „Taler, Taler“ tun?|Wandern;;Schlafen;;Tanzen;;Schwimmen|Ein Kind in der Mitte muss raten, wer ihn gerade versteckt hält.
+Kinderlieder|1|In „Alle meine Entchen“ kommen in einer weiteren Strophe auch Täubchen vor.|W|Sie sitzen auf dem Dach, und auch von Hühnchen und Gänschen wird gesungen.
+Kinderlieder|1|„Hänschen klein“ kehrt am Ende des Liedes nach Hause zurück.|W|Im heute bekannten Text besinnt sich das Kind, weil die Mutter so weint.
+Kinderlieder|1|Im Lied „Ein Vogel wollte Hochzeit machen“ findet das Fest in der Kirche statt.|F|Die Vögel feiern „in dem grünen Walde“.
+Kinderlieder|1|In „Häschen in der Grube“ hüpft der Hase die ganze Zeit fröhlich umher.|F|Er sitzt und schläft zuerst, und alle fragen, ob er krank ist.
+Kinderlieder|2|„Bruder Jakob“ kann man als Kanon mit vier Gruppen singen.|W|Das Lied hat vier kurze Teile, die genau übereinander passen.
+Kinderlieder|1|Welche Tiere kommen im Lied „Der Kuckuck und der Esel“ vor?|+Kuckuck;;+Esel;;-Hund;;-Löwe|Karl Friedrich Zelter, ein Freund Goethes, komponierte die Melodie.
+Kinderlieder|2|Welche Vögel werden in „Alle Vögel sind schon da“ genannt?|+Amsel;;+Drossel;;+Star;;-Adler;;-Papagei|Auch der Fink wird aufgezählt. Viele dieser Vögel kommen im Frühling aus dem Süden zurück.
+Kinderlieder|1|Wie geht das Tröstelied weiter: „Heile, heile …“?|=Segen;;Gänschen;;Gänsje;;Gänsle;;Mausespeck|Gesungen wird es, wenn sich ein Kind wehgetan hat. Je nach Region gibt es andere Texte.
+Volkslieder|1|Was ist typisch für ein Volkslied?|Viele Leute singen es seit langer Zeit;;Nur Profis dürfen es singen;;Es hat keinen Text;;Es ist immer auf Englisch|Oft weiß niemand mehr, wer das Lied erfunden hat.
+Volkslieder|2|Welcher Dichter prägte im 18. Jahrhundert das Wort „Volkslied“?|Johann Gottfried Herder;;Heinrich Heine;;Erich Kästner;;Theodor Storm|Er sammelte Lieder aus vielen Ländern Europas.
+Volkslieder|2|Welche berühmte Liedersammlung gaben Achim von Arnim und Clemens Brentano heraus?|Des Knaben Wunderhorn;;Der Struwwelpeter;;Das Buch der Lieder;;Die Winterreise|Der erste Band erschien 1805 in Heidelberg.
+Volkslieder|1|Was steht „vor dem Tore“ in dem Volkslied „Am Brunnen vor dem Tore“?|Ein Lindenbaum;;Ein Rosenstock;;Ein Eichenbaum;;Ein Apfelbaum|Der Text stammt aus dem Zyklus „Die Winterreise“ von Wilhelm Müller.
+Volkslieder|1|Was ist nach einem alten Volkslied „des Müllers Lust“?|Das Wandern;;Das Backen;;Das Schlafen;;Das Angeln|Müllergesellen zogen früher auf ihrer Wanderschaft von Mühle zu Mühle.
+Volkslieder|1|Wer oder was ist laut einem berühmten Volkslied „frei“?|=Gedanken;;die Gedanken;;Gedanke;;unsere Gedanken|Niemand kann sie erraten, heißt es darin, sie fliehen wie nächtliche Schatten.
+Volkslieder|1|Was ist im Lied „Der Mai ist gekommen“ mit den Bäumen?|Sie schlagen aus;;Sie fallen um;;Sie werden kahl;;Sie tragen Schnee|Damit ist gemeint, dass sie neue Blätter bekommen.
+Volkslieder|1|Was spannt der Bauer im Volkslied „Im Märzen der Bauer“ ein?|Die Rösslein;;Die Ochsen;;Die Hunde;;Die Ziegen|Das Lied kommt aus Mähren und beschreibt die Arbeit im Frühling.
+Volkslieder|2|Wer schrieb den Text zu „Der Mond ist aufgegangen“?|Matthias Claudius;;Eduard Mörike;;Heinrich Heine;;Clemens Brentano|Das „Abendlied“ hat sieben Strophen und denkt am Ende an den kranken Nachbarn.
+Volkslieder|1|Was steigt in „Der Mond ist aufgegangen“ aus den Wiesen auf?|Weißer Nebel;;Schwarzer Rauch;;Bunte Vögel;;Warmer Regen|Der Dichter beschreibt damit einen stillen Abend auf dem Land.
+Volkslieder|1|Welche Jahreszeit wird in „Bunt sind schon die Wälder“ besungen?|Herbst;;Frühling;;Sommer;;Winter|Im Lied weht ein kühler Wind, und die Trauben werden geerntet.
+Volkslieder|1|Wem sagt man im Volkslied „… ade, scheiden tut weh“ Lebewohl?|Dem Winter;;Dem Sommer;;Dem Herbst;;Dem Mond|Der Dichter meint es nicht ernst: Sein Herz lacht über den Abschied.
+Volkslieder|1|Was hört man im Lied „Horch, was kommt von draußen rein“ immer wieder?|Hollahi, hollaho;;Fidirallala;;Simsalabim;;Tri, tra, trallala|Das Lied war besonders bei Studenten und Wanderern beliebt.
+Volkslieder|1|Wohin will der Sänger in „Muss i denn“ hinaus?|Zum Städtele;;Zum Wäldle;;Zum Bergle;;Zum Seele|Das Lied kommt aus Schwaben und wurde von Friedrich Silcher veröffentlicht.
+Volkslieder|2|Welcher US-Sänger machte aus „Muss i denn“ den Hit „Wooden Heart“?|Elvis Presley;;Frank Sinatra;;Bing Crosby;;Johnny Cash|Er kannte Deutschland gut, weil er als Soldat in Hessen gelebt hatte.
+Volkslieder|2|Was verliert der liebe Augustin in dem bekannten Wiener Lied?|Geld und Mädel;;Haus und Hof;;Schuh und Strumpf;;Pferd und Wagen|„Alles ist hin“, singt er trotzdem fröhlich.
+Volkslieder|2|Über welchen Fluss erzählt das Lied von der Loreley?|Rhein;;Mosel;;Donau;;Elbe|Die Loreley ist ein hoher Felsen bei Sankt Goarshausen.
+Volkslieder|2|Welcher Dichter schrieb das Gedicht über die Loreley, das später zum Volkslied wurde?|Heinrich Heine;;Friedrich Schiller;;Theodor Fontane;;Joseph von Eichendorff|Friedrich Silcher komponierte die Melodie dazu.
+Volkslieder|1|Was tut die Loreley auf ihrem Felsen, während sie singt?|Sie kämmt ihr Haar;;Sie angelt Fische;;Sie strickt einen Schal;;Sie backt Brot|Die Schiffer schauen zu ihr hinauf und vergessen die gefährlichen Felsen.
+Volkslieder|2|Welche Blume sah der Knabe in Goethes „Sah ein Knab ein … stehn“?|=Röslein;;Rose;;Heideröslein;;Heidenröslein;;Rösslein|Franz Schubert und Heinrich Werner schrieben berühmte Melodien dazu.
+Volkslieder|1|Was macht das „Heidenröslein“, als der Knabe es brechen will?|Es sticht ihn;;Es verwelkt;;Es fliegt davon;;Es weint|Der Knabe bricht es trotzdem ab, und beide haben ihren Schmerz.
+Volkslieder|1|Durch welche Landschaft reitet der Jäger im Volkslied „Ein Jäger aus Kurpfalz“?|Durch den grünen Wald;;Durch die Wüste;;Durch den tiefen Schnee;;Durch das Watt|Das Lied ist schon seit dem 18. Jahrhundert bekannt.
+Volkslieder|1|Wann singt man „Kein schöner Land in dieser Zeit“ besonders gern?|Am Abend;;Am Mittag;;Beim Frühstück;;Beim Aufstehen|Im Lied finden sich Freunde unter Linden zur Abendzeit zusammen.
+Volkslieder|2|Was fehlt an der hölzernen Wurzel, mit der man in „Jetzt fahrn wir übern See“ reist?|Ein Ruder;;Ein Motor;;Ein Anker;;Ein Steuermann|Der Spaß liegt in den Pausen: Wer dort hineinsingt, muss ein Pfand geben.
+Volkslieder|2|Welches Lied singen Bergleute mit dem Gruß „Glück auf“?|Das Steigerlied;;Das Ännchen von Tharau;;Das Hobellied;;Das Loreleylied|Fans singen es auch in Fußballstadien im Ruhrgebiet.
+Volkslieder|2|Was hat der Steiger im bekannten Bergmannslied „schon angezünd’t“?|Sein helles Licht;;Seine Pfeife;;Sein Feuerwerk;;Seinen Ofen|Ein Steiger ist ein Aufseher im Bergwerk.
+Volkslieder|1|Welches Tier ruft im Volkslied „… , … ruft’s aus dem Wald“?|Kuckuck;;Eule;;Hirsch;;Wolf|Das Lied kündigt an, dass der Frühling bald kommt.
+Volkslieder|2|Welcher Romantiker dichtete „In einem kühlen Grunde“ mit dem zerbrochenen Ringlein?|Joseph von Eichendorff;;Friedrich Schiller;;Wilhelm Busch;;Gottfried Keller|In dem kühlen Grund dreht sich im Lied ein Mühlenrad.
+Volkslieder|2|Aus welcher Region kommt „Ännchen von Tharau“ ursprünglich?|Ostpreußen;;Schwaben;;Tirol;;Friesland|Anna Neander, das Vorbild für Ännchen, hat wirklich gelebt.
+Volkslieder|1|Womit unterhält ein Drehorgelspieler die Leute auf der Straße gern?|Mit alten Liedern;;Mit Zirkustieren;;Mit Schattenspielen;;Mit Rechenaufgaben|Früher verdienten sich damit oft arme Menschen ihr Geld.
+Volkslieder|3|Welches Meer besang das Gedicht, aus dem das Lied von den „Nordseewellen“ wurde, ursprünglich?|Ostsee;;Mittelmeer;;Schwarzes Meer;;Atlantik|Martha Müller-Grählert schrieb es über ihre Heimat in Pommern. Später dichtete man es um.
+Volkslieder|1|In welcher Sprache wird „Dat du min Leevsten büst“ gesungen?|Plattdeutsch;;Bairisch;;Sächsisch;;Schwäbisch|Auf Hochdeutsch heißt der Titel etwa „Dass du mein Liebster bist“.
+Volkslieder|2|Welche Lieder sangen Matrosen, um bei der Arbeit im Takt zu bleiben?|Shantys;;Balladen;;Madrigale;;Couplets|Ein Vorsänger sang die Zeilen vor, die Mannschaft antwortete im Chor.
+Volkslieder|2|Zu welcher Stadt gehört das Lied „An de Eck steiht ’n Jung mit ’n Tüdelband“?|Hamburg;;München;;Köln;;Dresden|Ein Tüdelband war ein Reifen, den Kinder mit einem Stock vor sich her trieben.
+Volkslieder|2|Welches schottische Lied singt man in vielen Ländern zum Jahreswechsel?|Auld Lang Syne;;Loch Lomond;;Scotland the Brave;;Danny Boy|Den Text schrieb der Dichter Robert Burns. Auf Deutsch gibt es „Nehmt Abschied, Brüder“.
+Volkslieder|2|Aus welchem Land kommt das Volkslied „Kalinka“?|Russland;;Griechenland;;Italien;;Ungarn|„Kalinka“ ist eine Verkleinerungsform für Schneeball, einen Strauch mit roten Beeren.
+Volkslieder|1|Welches Lied aus Neapel singt man in Schweden mit anderem Text zum Lichterfest?|Santa Lucia;;Funiculì, Funiculà;;O sole mio;;Volare|Am 13. Dezember tragen Mädchen dabei einen Lichterkranz auf dem Kopf.
+Volkslieder|2|Was bedeutet der neapolitanische Liedtitel „O sole mio“?|Meine Sonne;;Mein Meer;;Mein Herz;;Mein Haus|Das Lied entstand 1898 und wurde von vielen Tenören gesungen.
+Volkslieder|2|Was bedeutet der französische Liedtitel „Alouette“?|Lerche;;Ente;;Taube;;Schwalbe|In dem Lied aus Kanada wird der Vogel Stück für Stück gerupft.
+Volkslieder|3|Welche Bahn war der Anlass für das italienische Lied „Funiculì, Funiculà“?|Eine Seilbahn auf den Vesuv;;Eine Bahn durch die Alpen;;Eine Bahn in Venedig;;Eine Achterbahn in Rom|Das Lied von 1880 warb sozusagen für die neue Bahn am Vulkan.
+Volkslieder|3|Welcher Tübinger Musiklehrer machte viele Volkslieder für Chöre bekannt?|Friedrich Silcher;;Carl Orff;;Max Bruch;;Hugo Wolf|Er wirkte ab 1817 als Musikdirektor an der Universität.
+Volkslieder|1|Zu Volksliedern gab es früher immer nur eine einzige richtige Fassung.|F|Weil man sie mündlich weitergab, entstanden viele Varianten.
+Volkslieder|1|Volkslieder werden oft in Mundart gesungen, also im Dialekt.|W|So hört man manchmal schon am Text, aus welcher Gegend ein Lied kommt.
+Volkslieder|2|„Die Gedanken sind frei“ ist ein Lied von Mozart.|F|Der Verfasser ist unbekannt. Der Text wurde um 1780 auf Flugblättern verbreitet.
+Volkslieder|2|Sophie Scholl spielte „Die Gedanken sind frei“ auf der Blockflöte für ihren Vater im Gefängnis.|W|Er war eingesperrt worden, weil er schlecht über Hitler gesprochen hatte.
+Volkslieder|1|Welche dieser Lieder besingen den Frühling?|+Alle Vögel sind schon da;;+Der Mai ist gekommen;;-Bunt sind schon die Wälder;;-Leise rieselt der Schnee|Frühlingslieder sind so zahlreich, weil der Winter früher besonders hart war.
+Volkslieder|1|Welche Farbe hat der Wagen, auf dem man in einem Lied hoch oben beim Schwager sitzt?|Gelb;;Blau;;Rot;;Grün|Gemeint ist eine Postkutsche. Den Kutscher nannte man früher Schwager.
+Volkslieder|1|Womit wird im Wanderlied „Mein Vater war ein Wandersmann“ gewinkt?|Mit dem Hut;;Mit der Fahne;;Mit dem Stock;;Mit dem Tuch|Der fröhliche Wanderer wurde nach 1953 durch einen Kinderchor weltbekannt.
+Weihnachtsmusik|1|Welches Instrument begleitete „Stille Nacht“ bei der ersten Aufführung?|Gitarre;;Orgel;;Harfe;;Akkordeon|Manche erzählen, die Orgel sei kaputt gewesen, doch sicher ist das nicht.
+Weihnachtsmusik|1|Wie heißt „Stille Nacht“ auf Englisch?|Silent Night;;Holy Star;;Quiet Snow;;White Christmas|Eine Aufnahme von Bing Crosby machte die englische Fassung sehr bekannt.
+Weihnachtsmusik|2|Welchen Beruf hatte Franz Xaver Gruber, der Komponist von „Stille Nacht“?|Lehrer und Organist;;Bäcker und Imker;;Soldat und Trompeter;;Arzt und Apotheker|Er unterrichtete im Dorf Arnsdorf in der Nähe von Oberndorf.
+Weihnachtsmusik|1|Wer schläft in „Stille Nacht“ in himmlischer Ruh?|Der holde Knabe;;Der alte Hirte;;Der kleine Esel;;Der müde König|Gemeint ist das neugeborene Jesuskind mit seinem lockigen Haar.
+Weihnachtsmusik|1|Wo liegt das Kind im Lied „Ihr Kinderlein, kommet“?|Auf Heu und auf Stroh;;Auf Moos und auf Laub;;In einem Himmelbett;;In einem Körbchen|Das Lied beschreibt die Szene im Stall von Bethlehem.
+Weihnachtsmusik|1|Was macht in „Kling, Glöckchen, klingelingeling“ das Christkind vor der Tür?|Es bittet um Einlass;;Es baut einen Schneemann;;Es singt ein Schlaflied;;Es füttert die Vögel|Es möchte nicht erfrieren und verspricht den Kindern Gaben.
+Weihnachtsmusik|1|Was bringt der Weihnachtsmann in „Morgen kommt der Weihnachtsmann“?|Seine Gaben;;Einen Schneesturm;;Eine Katze;;Neue Lieder|Heute singt man oft einen Text ohne das Kriegsspielzeug, das im Original vorkommt.
+Weihnachtsmusik|2|Wer schrieb den Text von „Morgen kommt der Weihnachtsmann“?|Hoffmann von Fallersleben;;Joseph Mohr;;Paul Gerhardt;;Martin Luther|Die Melodie ist ein altes französisches Lied.
+Weihnachtsmusik|1|Wie viele Lichter leuchten im Lied „Wir sagen euch an den lieben Advent“ am Ende?|Vier;;Drei;;Sechs;;Zwölf|In jeder Strophe wird eine weitere Kerze angezündet.
+Weihnachtsmusik|1|Was soll in „Macht hoch die Tür“ außer der Tür noch weit gemacht werden?|Das Tor;;Das Fenster;;Das Dach;;Der Weg|Das Adventslied entstand 1623 in Königsberg.
+Weihnachtsmusik|1|Was geschieht im Lied „O du fröhliche“ mit der Welt, bevor Christ geboren wird?|Sie ging verloren;;Sie schlief ein;;Sie wurde weiß;;Sie drehte sich|In vielen Kirchen singt man es am Ende des Heiligabend-Gottesdienstes.
+Weihnachtsmusik|2|Aus welchem Land stammt die Melodie von „O du fröhliche“?|Italien;;Schweden;;Polen;;England|Sie gehörte zum Marienlied „O sanctissima“ und soll aus Sizilien kommen.
+Weihnachtsmusik|2|Wann blüht das „Blümelein“ im Lied „Es ist ein Ros entsprungen“?|Mitten im kalten Winter;;Am ersten Frühlingstag;;Im heißen Sommer;;An einem Herbstabend|Mit der Blume ist Jesus gemeint. Das Lied ist über 400 Jahre alt.
+Weihnachtsmusik|1|Welche Gestalten verkünden in der Weihnachtsgeschichte „Gloria in excelsis Deo“?|Engel;;Hirten;;Könige;;Soldaten|Der lateinische Satz bedeutet „Ehre sei Gott in der Höhe“.
+Weihnachtsmusik|2|Welches lateinische Wort fehlt im Liedvers „… in excelsis Deo“?|=Gloria;;Gloria in excelsis Deo|Im Lied „Engel auf den Feldern singen“ wird das Wort über viele Töne gezogen.
+Weihnachtsmusik|2|In welcher Sprache wurde „Adeste fideles“ zuerst gesungen?|Latein;;Deutsch;;Spanisch;;Russisch|Auf Deutsch heißt es „Herbei, o ihr Gläub’gen“.
+Weihnachtsmusik|2|Wie heißt das Lied „Joy to the World“ in einer deutschen Fassung?|Freue dich, Welt;;Süßer die Glocken;;Vom Himmel hoch;;Alle Jahre wieder|Der Text beruht auf einem Psalm und ist von Isaac Watts.
+Weihnachtsmusik|1|Welche Nase hat Rudolph aus dem amerikanischen Weihnachtslied?|Eine rote;;Eine grüne;;Eine blaue;;Eine gelbe|Die Figur wurde 1939 für ein Malbuch eines Kaufhauses erfunden.
+Weihnachtsmusik|1|Was für ein Tier ist Rudolph in „Rudolph, the Red-Nosed Reindeer“?|Rentier;;Elch;;Pferd;;Hund|Im Lied wird er zuerst ausgelacht, dann führt er den Schlitten an.
+Weihnachtsmusik|1|Was wird in „Frosty the Snowman“ lebendig?|Ein Schneemann;;Ein Teddybär;;Ein Nussknacker;;Ein Tannenbaum|Ein alter Zylinder macht ihn im Lied lebendig.
+Weihnachtsmusik|2|Welches englische Weihnachtslied wird mit „fa la la la la“ gesungen?|Deck the Halls;;Silent Night;;The First Noel;;Jingle Bells|Die Melodie kommt aus Wales und war dort ein Neujahrslied.
+Weihnachtsmusik|2|Was bekommt man in „The Twelve Days of Christmas“ am ersten Tag geschenkt?|Ein Rebhuhn im Birnbaum;;Fünf goldene Ringe;;Zwei Turteltauben;;Drei Hennen|Bis zum zwölften Tag kommen immer mehr Geschenke dazu.
+Weihnachtsmusik|2|Wie viele goldene Ringe gibt es in „The Twelve Days of Christmas“?|Fünf;;Zwei;;Sieben;;Zwölf|An dieser Stelle wird das Lied meist langsam und besonders feierlich gesungen.
+Weihnachtsmusik|1|In welcher Sprache singt man „Feliz Navidad“ neben Englisch?|Spanisch;;Französisch;;Portugiesisch;;Italienisch|José Feliciano aus Puerto Rico schrieb das Lied 1970.
+Weihnachtsmusik|1|Was klingelt in „Jingle Bells“ am Pferd?|Glöckchen;;Kochtöpfe;;Telefone;;Fahrradklingeln|Im Lied zieht das Pferd einen offenen Schlitten durch den Schnee.
+Weihnachtsmusik|2|Welchen Weihnachtswunsch spricht „We Wish You a Merry Christmas“ außer dem Fest noch aus?|Ein gutes neues Jahr;;Viele Geschenke;;Weißen Schnee;;Gutes Essen|In weiteren Strophen verlangen die Sänger nach einem Pudding mit Feigen.
+Weihnachtsmusik|1|Wo wird im Lied von Rolf Zuckowski gekleckert und genascht?|In der Weihnachtsbäckerei;;In der Osterwerkstatt;;Auf dem Rummelplatz;;Im Schwimmbad|Das Lied erschien 1987 und ist heute fast ein Klassiker im Kindergarten.
+Weihnachtsmusik|1|Was ist in der „Weihnachtsbäckerei“ von Rolf Zuckowski anfangs verschwunden?|Das Rezept;;Der Teig;;Der Ofen;;Die Katze|Die Kinder müssen deshalb ohne Anleitung backen, und am Ende verbrennt etwas.
+Weihnachtsmusik|1|Welche Kinder ziehen um den 6. Januar singend von Haus zu Haus?|Sternsinger;;Laternenkinder;;Ostersinger;;Turmbläser|Sie sammeln dabei Geld für Kinder in Not auf der ganzen Welt.
+Weihnachtsmusik|1|Als wen verkleiden sich die Sternsinger?|Als Heilige Drei Könige;;Als drei kleine Schweinchen;;Als Weihnachtswichtel;;Als Schneemänner|Einer von ihnen trägt den Stern an einem Stab.
+Weihnachtsmusik|2|Wie heißen im Englischen traditionelle Weihnachtslieder?|Carols;;Shantys;;Lullabies;;Spirituals|Gruppen, die damit von Tür zu Tür ziehen, nennt man „carolers“.
+Weihnachtsmusik|2|Mit welchen Worten beginnt Bachs Weihnachtsoratorium?|Jauchzet, frohlocket;;Freude, schöner Götterfunken;;Stille Nacht;;Halleluja, Amen|Die Musik benutzte er zuvor schon in einer Glückwunschkantate für die Kurfürstin.
+Weihnachtsmusik|3|Aus wie vielen Kantaten besteht Bachs Weihnachtsoratorium?|~6;;1;;24;;1;;Kantaten|Heute führt man oft nur die ersten drei zusammen auf.
+Weihnachtsmusik|2|Welcher Tanz kommt im „Nussknacker“ vor?|Tanz der Zuckerfee;;Tanz der Ritter;;Tanz der Schwäne;;Tanz der Stunden|Auch ein Blumenwalzer und ein russischer Tanz gehören zum Ballett.
+Weihnachtsmusik|2|Was schenkt der arme Junge in „The Little Drummer Boy“ dem Jesuskind?|Sein Trommelspiel;;Ein kleines Lamm;;Einen Beutel Gold;;Eine warme Decke|Er hat nichts anderes, das er geben könnte. Das Lied ist auch durch Boney M. bekannt.
+Weihnachtsmusik|1|Wovon träumt der Sänger in „White Christmas“?|Von weißen Weihnachten;;Von einer Reise ans Meer;;Von einem neuen Auto;;Von einem Hund|Irving Berlin schrieb das Lied vermutlich im warmen Kalifornien.
+Weihnachtsmusik|1|Welche Instrumentengruppe spielt oft weihnachtliche Musik von Kirchtürmen?|Blechbläser;;Schlagzeuger;;Streicher;;Harfenisten|Diesen alten Brauch nennt man Turmblasen.
+Weihnachtsmusik|2|Wer sang 1994 „All I Want for Christmas Is You“?|Mariah Carey;;Whitney Houston;;Céline Dion;;Madonna|Das Lied kommt im Winter jedes Jahr wieder in die Charts.
+Weihnachtsmusik|3|Wer schrieb den Text von „Ich steh an deiner Krippen hier“?|Paul Gerhardt;;Hoffmann von Fallersleben;;Joseph Mohr;;Wilhelm Hey|Johann Sebastian Bach verwendete das Lied in seinem Weihnachtsoratorium.
+Weihnachtsmusik|1|„Stille Nacht“ wurde ursprünglich auf Englisch geschrieben.|F|Joseph Mohr dichtete es auf Deutsch, die Übersetzungen kamen später.
+Weihnachtsmusik|1|„O Tannenbaum“ handelt davon, dass der Baum im Winter grün bleibt.|W|Vorher gab es ein Liebeslied mit ähnlichem Text, in dem es um Treue ging.
+Weihnachtsmusik|1|„Jingle Bells“ erzählt von einer Fahrt mit der Eisenbahn.|F|Man saust im Pferdeschlitten über die Felder.
+Weihnachtsmusik|2|Zur Weihnacht 1914 sangen Soldaten verfeindeter Länder an der Front gemeinsam Lieder.|W|Während dieses Weihnachtsfriedens erklang auch „Stille Nacht“ in mehreren Sprachen.
+Weihnachtsmusik|1|Welche dieser Lieder singt man zu Weihnachten?|+O du fröhliche;;+Ihr Kinderlein, kommet;;-Alle Vögel sind schon da;;-Im Märzen der Bauer|Weihnachtslieder gehören in vielen Familien fest zu Heiligabend.
+Weihnachtsmusik|2|Welche dieser Lieder kommen ursprünglich aus dem Englischen?|+Jingle Bells;;+Deck the Halls;;-Stille Nacht;;-O Tannenbaum|„O Tannenbaum“ wird umgekehrt auch auf Englisch als „O Christmas Tree“ gesungen.
+Weihnachtsmusik|3|Welcher Leipziger Lehrer schrieb die heute bekannten Strophen von „O Tannenbaum“?|Ernst Anschütz;;Joseph Mohr;;Wilhelm Hey;;Johannes Daniel Falk|Die erste Strophe übernahm er 1824 von August Zarnack.
+Noten und Musiklehre|1|Wie nennt man die Zeichen, mit denen man Musik aufschreibt?|Noten;;Ziffern;;Runen;;Formeln|Sie zeigen, wie hoch und wie lang ein Ton ist.
+Noten und Musiklehre|1|Welches Zeichen steht oft ganz am Anfang einer Notenzeile?|Notenschlüssel;;Fragezeichen;;Haltestelle;;Pluszeichen|Er legt fest, welche Note auf welcher Linie liegt.
+Noten und Musiklehre|1|Wie heißt der geschwungene Schlüssel, den man für hohe Töne benutzt?|Violinschlüssel;;Hausschlüssel;;Bassschlüssel;;Altschlüssel|Er heißt auch G-Schlüssel, weil sein Bogen die Linie für das G umkreist.
+Noten und Musiklehre|2|Welchen Ton zeigt der Bassschlüssel mit seinen zwei Punkten an?|F;;C;;G;;A|Deshalb nennt man ihn auch F-Schlüssel.
+Noten und Musiklehre|1|Welcher Ton kommt in der C-Dur-Tonleiter direkt nach C?|D;;E;;G;;A|Danach geht es mit E, F, G, A und H weiter bis zum nächsten C.
+Noten und Musiklehre|1|Welcher Ton folgt in der Tonleiter auf das G?|=A;;der Ton A;;a|Nach dem G beginnt das Alphabet für die Töne gewissermaßen von vorn.
+Noten und Musiklehre|2|Wie heißt der deutsche Ton H im Englischen?|B;;H;;K;;C|Im Mittelalter hatte das B zwei Schreibweisen, daraus wurde bei uns das H.
+Noten und Musiklehre|2|Welche Töne bilden den C-Dur-Dreiklang?|C, E, G;;C, D, E;;C, F, A;;C, F, H|Man kann sie auf dem Klavier nur mit weißen Tasten spielen.
+Noten und Musiklehre|1|Wie nennt man mehrere Töne, die gleichzeitig zusammen erklingen?|Akkord;;Tempo;;Takt;;Pause|Auf der Gitarre begleitet man damit viele Lieder.
+Noten und Musiklehre|1|Wie viele Viertelnoten passen in einen Viervierteltakt?|Vier;;Zwei;;Drei;;Sechs|Die meisten Pop- und Rocklieder stehen in dieser Taktart.
+Noten und Musiklehre|1|Wie viele Viertelnoten sind so lang wie eine halbe Note?|Zwei;;Drei;;Vier;;Acht|Zwei halbe Noten ergeben zusammen eine ganze.
+Noten und Musiklehre|1|Wie viele Achtelnoten passen in eine ganze Note?|Acht;;Vier;;Zwei;;Sechzehn|Man kann mit Noten also richtig Bruchrechnen üben.
+Noten und Musiklehre|2|Wie viele Schläge dauert eine ganze Note im Viervierteltakt?|~4;;1;;16;;1;;Schläge|Sie wird als leeres Oval ohne Notenhals geschrieben.
+Noten und Musiklehre|2|Was bewirkt ein Punkt hinter einer Note?|Sie wird um die Hälfte länger;;Sie wird doppelt so laut;;Sie wird höher;;Sie wird weggelassen|Eine punktierte Halbe dauert deshalb drei Viertel.
+Noten und Musiklehre|2|Was bedeutet ein Punkt über oder unter einer Note?|Der Ton wird kurz gespielt;;Der Ton wird länger;;Der Ton wird tiefer;;Der Ton wird gesungen|Der Fachausdruck dafür ist „staccato“.
+Noten und Musiklehre|2|Wie spielt man, wenn „legato“ in den Noten steht?|Gebunden, ohne Lücken;;Kurz und abgehackt;;So laut wie möglich;;Mit geschlossenen Augen|In den Noten zeigt oft ein Bogen, welche Töne zusammengehören.
+Noten und Musiklehre|1|Was macht ein Musiker, wenn in den Noten eine Pause steht?|Er spielt nicht;;Er spielt lauter;;Er geht nach Hause;;Er spielt schneller|Stille gehört zur Musik genauso wie Töne.
+Noten und Musiklehre|2|Was macht das Kreuz vor einer Note?|Es erhöht sie um einen Halbton;;Es löscht sie;;Es verdoppelt ihre Länge;;Es macht sie leiser|Aus F wird so zum Beispiel Fis.
+Noten und Musiklehre|2|Welches Vorzeichen macht eine Note um einen Halbton tiefer?|Das B;;Das Kreuz;;Der Punkt;;Der Bogen|Aus E wird damit Es und aus A wird As.
+Noten und Musiklehre|3|Wie heißt das Zeichen, das ein Kreuz oder B wieder aufhebt?|Auflösungszeichen;;Wiederholungszeichen;;Schlussstrich;;Fermate|Es sieht aus wie ein kleines schiefes Kästchen mit zwei Strichen.
+Noten und Musiklehre|2|Wie heißt der Ton, der einen Halbton über dem C liegt?|Cis;;Ces;;Dis;;Fis|Auf dem Klavier ist es dieselbe Taste wie beim Des.
+Noten und Musiklehre|2|Welche Tonart hat keine Vorzeichen, also weder Kreuz noch B?|C-Dur;;G-Dur;;F-Dur;;D-Dur|Auch a-Moll kommt ohne Vorzeichen aus.
+Noten und Musiklehre|3|Wie viele Kreuze hat die Tonart D-Dur?|Zwei;;Eins;;Drei;;Vier|Es sind Fis und Cis.
+Noten und Musiklehre|3|Welche Moll-Tonart hat dieselben Vorzeichen wie C-Dur?|a-Moll;;e-Moll;;c-Moll;;d-Moll|Solche Paare nennt man parallele Tonarten.
+Noten und Musiklehre|1|Welches Tongeschlecht klingt für viele Menschen eher traurig?|Moll;;Dur;;Forte;;Solo|Das Wort kommt vom lateinischen „mollis“, das heißt weich.
+Noten und Musiklehre|1|Welches Tongeschlecht wirkt meist fröhlich und hell?|=Dur;;dur;;in Dur|Das lateinische Wort „durus“ bedeutet hart.
+Noten und Musiklehre|2|Wie viele verschiedene Halbtöne gibt es innerhalb einer Oktave?|~12;;5;;30;;1;;Halbtöne|Auf dem Klavier sind das sieben weiße und fünf schwarze Tasten.
+Noten und Musiklehre|1|Wie nennt man den gleichmäßigen Puls der Musik, zu dem man mitklatschen kann?|Grundschlag;;Melodie;;Klangfarbe;;Tonleiter|Man spürt ihn oft, ohne nachzudenken, und wippt mit dem Fuß.
+Noten und Musiklehre|1|Wie nennt man die Tonfolge, die man bei einem Lied mitsummen kann?|Melodie;;Takt;;Dirigent;;Notenschlüssel|Das Wort kommt aus dem Griechischen und bedeutet Gesang.
+Noten und Musiklehre|1|Wie nennt man die Teile eines Liedes, die dieselbe Melodie, aber verschiedene Texte haben?|Strophen;;Kapitel;;Takte;;Akkorde|Zwischen ihnen erklingt oft der Refrain.
+Noten und Musiklehre|1|Was trennt in den Noten einen Takt vom nächsten?|Ein senkrechter Strich;;Ein Komma;;Ein Kreis;;Ein Pfeil|Am Ende eines Stückes steht ein Doppelstrich, dessen zweiter Strich dick ist.
+Noten und Musiklehre|2|Was bedeutet ein Doppelstrich mit zwei Punkten davor?|Den Abschnitt wiederholen;;Doppelt so schnell spielen;;Zwei Töne überspringen;;Sofort aufhören|So musste man früher viel weniger Papier und Tinte verbrauchen.
+Noten und Musiklehre|2|Was bedeutet „da capo“ in den Noten?|Noch einmal von vorn;;Sehr leise;;Langsamer werden;;Alle zusammen|Wörtlich übersetzt heißt es „vom Kopf an“.
+Noten und Musiklehre|3|Was bedeutet eine Fermate, also ein Bogen mit Punkt, über einer Note?|Den Ton länger aushalten;;Den Ton zweimal spielen;;Den Ton zupfen;;Den Ton weglassen|Wie lange genau, entscheidet der Musiker oder der Dirigent.
+Noten und Musiklehre|2|Was bedeutet „crescendo“?|Allmählich lauter werden;;Allmählich leiser werden;;Sofort stoppen;;Schneller werden|In den Noten zeigt es oft ein Zeichen, das sich wie eine Gabel öffnet.
+Noten und Musiklehre|2|Was bedeutet „ritardando“?|Langsamer werden;;Lauter werden;;Höher werden;;Fröhlicher werden|Viele Stücke werden kurz vor dem Schluss auf diese Weise gebremst.
+Noten und Musiklehre|2|Was bedeutet „adagio“?|Langsam;;Schnell;;Laut;;Lustig|Wörtlich heißt es auf Italienisch so viel wie „gemächlich“.
+Noten und Musiklehre|1|Wie spielt man ein Stück mit der Angabe „presto“?|Sehr schnell;;Sehr langsam;;Sehr leise;;Sehr tief|In Italien sagt man das Wort auch im Alltag, wenn etwas bald geschehen soll.
+Noten und Musiklehre|3|Was bedeutet „andante“?|Gehend;;Fliegend;;Schlafend;;Springend|Das Tempo liegt etwa bei einem ruhigen Spaziergang.
+Noten und Musiklehre|2|Wie viele f stehen in den Noten für „fortissimo“?|Zwei;;Eins;;Vier;;Sechs|Drei f bedeuten sogar noch lauter als sehr laut.
+Noten und Musiklehre|1|Was bedeutet „pianissimo“?|Sehr leise;;Sehr laut;;Sehr langsam;;Sehr hoch|Abgekürzt wird es mit pp geschrieben.
+Noten und Musiklehre|3|Was bedeutet „mezzoforte“?|Mittellaut;;Ganz leise;;Sehr schnell;;Plötzlich laut|Das italienische Wort „mezzo“ bedeutet halb.
+Noten und Musiklehre|3|Was tun Streicher, wenn „pizzicato“ in den Noten steht?|Sie zupfen die Saiten;;Sie klopfen auf das Holz;;Sie stimmen das Instrument;;Sie singen mit|Mit „arco“ wechseln sie danach wieder zum Bogen.
+Noten und Musiklehre|3|Was ist ein Tremolo?|Eine schnelle, zitternde Tonwiederholung;;Eine lange Pause;;Ein lauter Schlusston;;Ein ruhiger Tanz|Das Wort ist mit „tremare“, also zittern, verwandt.
+Noten und Musiklehre|2|Was ist ein Triller?|Ein schneller Wechsel zweier Nachbartöne;;Ein Schlag auf die Pauke;;Ein tiefer, langer Ton;;Ein Notenheft|Er dient als Verzierung und erinnert ein wenig an Vogelgesang.
+Noten und Musiklehre|2|Aus welcher Sprache kommen die meisten Fachwörter für Tempo und Lautstärke?|Italienisch;;Englisch;;Griechisch;;Russisch|Im Barock waren Musiker aus diesem Land in ganz Europa gefragt.
+Noten und Musiklehre|2|Wie heißt der Abstand von zwei benachbarten Stammtönen wie C und D?|Sekunde;;Terz;;Quarte;;Quinte|Das Wort kommt vom lateinischen „secunda“, die Zweite.
+Noten und Musiklehre|3|Welchen Abstand haben die Töne C und G?|Quinte;;Terz;;Quarte;;Sexte|Bei der Geige haben benachbarte Saiten genau diesen Abstand.
+Noten und Musiklehre|2|Mit welchem Abstand beginnt das Rufen „Ku-ckuck“ in Kinderliedern?|Mit einer kleinen Terz;;Mit einer Oktave;;Mit einer Septime;;Mit einer Sekunde|Auch der echte Vogel ruft oft in diesem oder einem ähnlichen Abstand.
+Noten und Musiklehre|3|Wie viele Halbtonschritte liegen in einer Dur-Tonleiter von Grundton zu Grundton?|Zwei;;Eins;;Vier;;Sieben|In C-Dur liegen sie zwischen E und F sowie zwischen H und C.
+Noten und Musiklehre|2|Mit welchen Silben kann man eine Tonleiter singen?|Do, re, mi, fa, so, la, ti;;Ene, mene, muh, raus bist du;;Bim, bam, bum, bom, bem, bäm, bim;;La, le, lu, lo, li, lä, lü|Die Methode geht auf ein altes lateinisches Kirchenlied zurück.
+Noten und Musiklehre|1|Welche Silbe folgt beim Singen der Tonleiter auf „do“ und „re“?|mi;;fa;;so;;la|In Italien und Frankreich heißen die Töne auch im Alltag so.
+Noten und Musiklehre|2|Was bedeutet „unisono“?|Alle spielen dieselben Töne;;Jeder spielt etwas anderes;;Niemand spielt;;Nur einer spielt|Das Wort setzt sich aus „ein“ und „Klang“ zusammen.
+Noten und Musiklehre|2|Was ist ein Auftakt?|Töne vor dem ersten vollen Takt;;Der Schlussapplaus;;Eine Pause in der Mitte;;Ein falscher Ton|Bei „O Tannenbaum“ steht zum Beispiel das „O“ davor.
+Noten und Musiklehre|3|Wie nennt man eine Betonung, die absichtlich neben dem Grundschlag liegt?|Synkope;;Fermate;;Kadenz;;Tonika|Im Jazz und in lateinamerikanischer Musik ist sie sehr häufig.
+Noten und Musiklehre|1|Was braucht man, um Noten beim Spielen bequem vor sich zu haben?|Notenständer;;Taktstock;;Mikrofon;;Metronom|Viele Musiker lesen ihre Noten inzwischen auch vom Tablet.
+Noten und Musiklehre|1|Eine halbe Note dauert länger als eine Viertelnote.|W|Sie ist doppelt so lang und hat einen leeren statt einen gefüllten Kopf.
+Noten und Musiklehre|1|Je höher eine Note im Notensystem steht, desto höher klingt der Ton.|W|Für sehr hohe und sehr tiefe Töne zeichnet man zusätzliche Hilfslinien.
+Noten und Musiklehre|1|Ein lauter Ton ist immer auch ein hoher Ton.|F|Lautstärke und Tonhöhe sind zwei verschiedene Dinge. Auch tiefe Töne können laut sein.
+Noten und Musiklehre|2|Im Bassschlüssel notiert man vor allem hohe Töne.|F|Ihn benutzen tiefe Instrumente wie Tuba, Cello und Kontrabass.
+Noten und Musiklehre|2|Zwischen E und F liegt auf dem Klavier eine schwarze Taste.|F|Auch zwischen H und C fehlt sie, weil dort nur ein Halbton Abstand ist.
+Noten und Musiklehre|1|Wer keine Noten lesen kann, kann auch kein Instrument spielen.|F|Viele Musiker spielen nach Gehör, darunter berühmte Jazz- und Popstars.
+Noten und Musiklehre|1|Mit dem Finger auf einer kürzeren Saite entsteht ein höherer Ton.|W|Deshalb rutscht die Hand beim Geigenspiel für hohe Töne näher zum Bogen.
+Noten und Musiklehre|1|Ordne die Notenwerte nach ihrer Dauer. Beginne mit dem längsten.|>Ganze Note;;Halbe Note;;Viertelnote;;Achtelnote|Jeder Wert ist halb so lang wie der vorige.
+Noten und Musiklehre|1|Ordne die Lautstärken. Beginne mit der leisesten.|>pianissimo;;piano;;forte;;fortissimo|Die Lautstärke in der Musik nennt man auch Dynamik.
+Noten und Musiklehre|3|Ordne die Tempoangaben. Beginne mit der langsamsten.|>Largo;;Andante;;Allegro;;Presto|„Largo“ bedeutet eigentlich „breit“.
+Noten und Musiklehre|1|Ordne die Töne wie in der C-Dur-Tonleiter aufwärts.|>C;;D;;E;;F;;G|Danach folgen noch A und H.
+Noten und Musiklehre|2|Welche dieser Wörter geben eine Lautstärke an?|+piano;;+forte;;-allegro;;-adagio|Die anderen Begriffe beschreiben das Tempo.
+Noten und Musiklehre|2|Welche dieser Wörter beschreiben ein Tempo?|+presto;;+andante;;+largo;;-fortissimo;;-pianissimo|Genauer kann man es mit Schlägen pro Minute angeben.
+Noten und Musiklehre|1|Welche dieser Buchstaben sind Namen von Tönen?|+A;;+G;;+H;;-Z;;-M|Aus den Tonnamen lassen sich Wörter spielen, zum Beispiel CAFE.
+Noten und Musiklehre|2|Welcher Komponist verewigte seinen Namen mit vier Tönen, weil alle Buchstaben Tonnamen sind?|Bach;;Mozart;;Haydn;;Liszt|Viele spätere Komponisten benutzten dieses Motiv, um ihn zu ehren.
+Noten und Musiklehre|2|Wie heißt das Heft, in dem alle Stimmen eines Orchesterstücks untereinander stehen?|Partitur;;Libretto;;Programmheft;;Tagebuch|Vor allem der Dirigent arbeitet damit.
+Noten und Musiklehre|3|Was bedeutet die Abkürzung „bpm“ bei Musik?|Schläge pro Minute;;Bass per Mikrofon;;Töne pro Meter;;Bilder pro Moment|Tanzmusik in Clubs hat häufig 120 oder mehr davon.
+Musik der Welt|2|Auf welcher Inselgruppe in der Karibik wurde die Steeldrum erfunden?|Trinidad und Tobago;;Bahamas;;Kapverden;;Malediven|Man baute die Trommeln dort zuerst aus alten Ölfässern.
+Musik der Welt|1|Woraus wurden Steeldrums ursprünglich gebaut?|Aus Ölfässern;;Aus Baumstämmen;;Aus Kokosnüssen;;Aus Blumentöpfen|Jede Delle im Metall ergibt einen eigenen Ton.
+Musik der Welt|2|Aus welchem Land stammt die Balalaika?|Russland;;Griechenland;;Portugal;;Irland|Sie hat drei Saiten und wird in vielen verschiedenen Größen gebaut.
+Musik der Welt|1|Welche Form hat der Körper einer Balalaika?|Dreieckig;;Kreisrund;;Sternförmig;;Herzförmig|Die größte Ausgabe steht beim Spielen mit einer Spitze auf dem Boden.
+Musik der Welt|2|Welches Land verbindet man mit der Langhalslaute Bouzouki?|Griechenland;;Schweden;;Japan;;Schottland|Sie klingt in der Musik zum Tanz Sirtaki mit.
+Musik der Welt|2|Aus welchem Land kommt das Saiteninstrument Sitar?|Indien;;Brasilien;;Norwegen;;Kenia|Der Musiker Ravi Shankar machte es auf der ganzen Welt bekannt.
+Musik der Welt|2|Was sind Tablas in der indischen Musik?|Zwei kleine Trommeln;;Lange Flöten;;Metallbecken;;Zupfinstrumente|Der Spieler benutzt einzelne Finger und den Handballen für verschiedene Klänge.
+Musik der Welt|3|Aus welchem Land kommt die Koto, eine lange Wölbbrettzither?|Japan;;Türkei;;Mexiko;;Finnland|Sie hat meistens 13 Saiten und liegt beim Spielen flach vor dem Musiker.
+Musik der Welt|1|Wie heißen die großen Trommeln aus Japan, die mit viel Körpereinsatz gespielt werden?|Taiko;;Sushi;;Origami;;Haiku|Früher dienten sie auch in Tempeln und bei Festen als Signal.
+Musik der Welt|3|Welches chinesische Streichinstrument hat nur zwei Saiten?|Erhu;;Pipa;;Guzheng;;Guqin|Die Haare des Bogens laufen fest zwischen den beiden Saiten hindurch.
+Musik der Welt|2|Auf welchem Kontinent ist die Bechertrommel Djembe zu Hause?|Afrika;;Europa;;Australien;;Nordamerika|Sie stammt aus dem Westen und wird mit bloßen Händen gespielt.
+Musik der Welt|3|Aus welchem Material besteht der Klangkörper der westafrikanischen Kora?|Aus einem Kürbis;;Aus einem Schneckenhaus;;Aus einem Kochtopf;;Aus Bambus|Das Zupfinstrument mit 21 Saiten klingt ein wenig wie eine Harfe.
+Musik der Welt|2|Mit welchen Fingern spielt man die afrikanische Mbira oder Kalimba vor allem?|Mit den Daumen;;Mit den kleinen Fingern;;Mit den Ringfingern;;Mit den Zeigefingern|Deshalb heißt sie auf Deutsch auch Daumenklavier.
+Musik der Welt|3|Wie nennt man die singenden Geschichtenerzähler in Westafrika?|Griots;;Barden;;Skalden;;Mariachis|Sie geben Familiengeschichten von Generation zu Generation weiter.
+Musik der Welt|2|Auf welchem Instrument sitzt der Spieler beim Trommeln?|Cajón;;Conga;;Djembe;;Bongo|Die Holzkiste kommt aus Peru, wo Sklaven auf Transportkisten trommelten.
+Musik der Welt|1|Was sind Maracas?|Rasseln;;Flöten;;Geigen;;Becken|Traditionell bestehen sie aus getrockneten Kürbissen mit Samen darin.
+Musik der Welt|1|Welche kleinen Instrumente klappern beim Flamenco oft in den Händen?|Kastagnetten;;Triangeln;;Xylophone;;Panflöten|Der Name kommt vom spanischen Wort für Kastanie.
+Musik der Welt|1|Wie heißen die breiten Hüte der Mariachi-Musiker?|=Sombrero;;Sombreros;;der Sombrero;;Sombreo|Im Wort steckt das spanische „sombra“, also Schatten.
+Musik der Welt|1|Mit welchem Gebirge verbindet man Panflötenmusik in Südamerika?|Anden;;Alpen;;Himalaja;;Ural|Dort heißen die Flöten „Siku“ oder „Zampoña“.
+Musik der Welt|2|Welches kleine Zupfinstrument aus den Anden hatte früher oft einen Körper aus Gürteltierpanzer?|Charango;;Banjo;;Mandoline;;Balalaika|Heute wird es zum Glück meistens aus Holz gebaut.
+Musik der Welt|2|Welches Lied aus Peru wurde durch Simon & Garfunkel weltbekannt?|El cóndor pasa;;La Bamba;;Guantanamera;;Cielito lindo|Es handelt von einem großen Vogel, der über die Berge fliegt.
+Musik der Welt|2|Aus welchem Land stammt das Lied „Guantanamera“?|Kuba;;Spanien;;Chile;;Italien|Der Titel bedeutet „die Frau aus Guantánamo“.
+Musik der Welt|2|Welcher ruhige Musikstil aus Brasilien wurde mit „The Girl from Ipanema“ berühmt?|Bossa Nova;;Calypso;;Reggae;;Flamenco|Der Name bedeutet auf Portugiesisch ungefähr „neue Welle“.
+Musik der Welt|2|Aus welchem Land kommt der wehmütige Gesang Fado?|Portugal;;Polen;;Griechenland;;Türkei|Das Wort bedeutet Schicksal. Oft geht es um Sehnsucht.
+Musik der Welt|2|Welche dieser Instrumente gehören zur irischen Musik?|+Tin Whistle;;+Bodhrán;;+Fiddle;;-Sitar;;-Koto|Die Bodhrán ist eine Rahmentrommel, die Tin Whistle eine Blechflöte.
+Musik der Welt|1|Welches Instrument ist auf dem Wappen von Irland zu sehen?|Harfe;;Trommel;;Geige;;Dudelsack|Man findet sie auch auf den irischen Euro-Münzen.
+Musik der Welt|1|In welchem Land gehört das Jodeln zur traditionellen Musik?|Schweiz;;Portugal;;Dänemark;;Island|Man wechselt dabei schnell zwischen Brust- und Kopfstimme.
+Musik der Welt|1|Wozu nutzten Hirten in den Bergen das Jodeln früher?|Um sich über Täler zu verständigen;;Um Lawinen auszulösen;;Um Käse zu verkaufen;;Um Bären zu füttern|Die hohen Töne tragen weit und hallen an den Felsen zurück.
+Musik der Welt|2|Wie lang ist ein übliches Alphorn ungefähr?|~3.5;;0.5;;12;;0.8;;Meter|Traditionell wird es aus einer krumm gewachsenen Fichte gebaut.
+Musik der Welt|3|In welchem Land ist die Zither Kantele das Nationalinstrument?|Finnland;;Bulgarien;;Kroatien;;Belgien|Im Epos „Kalevala“ baut ein Held sie aus dem Kiefer eines Hechts.
+Musik der Welt|3|In welchem Land spielt man traditionell die vielsaitige Bandura?|Ukraine;;Spanien;;Norwegen;;Irland|Wandernde Sänger begleiteten sich darauf, sie hat oft über 50 Saiten.
+Musik der Welt|3|In welchem asiatischen Land beherrschen Hirten den Kehlgesang mit zwei Tönen gleichzeitig?|Mongolei;;Thailand;;Philippinen;;Sri Lanka|Der Sänger formt mit dem Mund zusätzlich hohe, flötenartige Obertöne.
+Musik der Welt|3|Was schmückt den Hals der mongolischen Geige Morin Khuur?|Ein Pferdekopf;;Ein Adler;;Eine Schlange;;Ein Kamel|Eine Sage erzählt, sie sei zum Andenken an ein geliebtes Tier gebaut worden.
+Musik der Welt|3|Wie heißen die Orchester aus Gongs und Metallophonen in Indonesien?|Gamelan;;Mariachi;;Klezmer;;Taiko|Die Musik begleitet auf Java und Bali auch das Schattentheater.
+Musik der Welt|2|Zu welcher Kultur gehört die Klezmer-Musik ursprünglich?|Zu den Juden Osteuropas;;Zu den Inuit;;Zu den Maori;;Zu den Wikingern|Klarinette und Geige klingen darin oft, als würden sie lachen oder weinen.
+Musik der Welt|2|Welches Volk in Neuseeland ist für den Haka bekannt?|Maori;;Inuit;;Massai;;Samen|Zum Haka gehören Rufe, Stampfen und herausgestreckte Zungen.
+Musik der Welt|2|Wie heißt der traditionelle Gesang der Samen in Nordeuropa?|Joik;;Fado;;Shanty;;Jodeln|Ein solches Lied kann einem Menschen, einem Tier oder einem Ort gehören.
+Musik der Welt|1|Auf welchen Inseln begrüßt man Gäste gern mit Hula und Ukulele?|Hawaii;;Island;;Kanaren;;Falklandinseln|Mit den Händen erzählen die Tanzenden dabei ganze Geschichten.
+Musik der Welt|3|Seefahrer aus welchem Land brachten das Vorbild der Ukulele nach Hawaii?|Portugal;;Norwegen;;China;;Deutschland|Das Instrument stammt von der Insel Madeira.
+Musik der Welt|2|Wer spielt das Didgeridoo traditionell?|Die Ureinwohner Australiens;;Die Hirten der Anden;;Die Fischer Portugals;;Die Mönche Tibets|Mit einer besonderen Atemtechnik klingt der Ton ohne Unterbrechung weiter.
+Musik der Welt|3|Wie heißt die Technik, bei der man ohne Pause weiterbläst und durch die Nase einatmet?|Zirkularatmung;;Bauchatmung;;Kiemenatmung;;Wechselatmung|Dabei drückt man Luft aus den Backen, während man neue holt.
+Musik der Welt|2|Welche laute Plastiktröte war bei der Fußball-WM 2010 in Südafrika überall zu hören?|Vuvuzela;;Kazoo;;Okarina;;Schalmei|Sie erzeugt nur einen Ton, meist ungefähr ein B.
+Musik der Welt|1|Wie heißt die Nationalhymne von Frankreich?|Marseillaise;;Parisienne;;Bourgogne;;Champagne|Ein Offizier schrieb sie 1792 in einer einzigen Nacht in Straßburg.
+Musik der Welt|2|Welche Hymne hat zwar eine Melodie, aber keinen offiziellen Text?|Die spanische;;Die französische;;Die italienische;;Die polnische|Bei Länderspielen summen die Fans deshalb oft „lo lo lo“.
+Musik der Welt|2|Für wen betet man in der britischen Hymne „God Save the King“?|Für den König;;Für den Papst;;Für die Seeleute;;Für den Premierminister|Regiert eine Königin, singt man stattdessen „Queen“.
+Musik der Welt|2|Wovon handelt die Hymne der USA?|Von der Flagge;;Von einem Adler;;Von einem Fluss;;Von einem Präsidenten|Sie heißt auf Deutsch „Das sternenbesetzte Banner“.
+Musik der Welt|1|Womit werden Bongos gespielt?|Mit den Händen;;Mit einem Bogen;;Mit den Füßen;;Mit dem Mund|Die beiden kleinen Trommeln kommen aus Kuba.
+Musik der Welt|1|Wie viele Trommeln gehören zu einem Paar Bongos?|Zwei;;Vier;;Fünf;;Drei|Die größere nennt man auf Spanisch „hembra“, die kleinere „macho“.
+Musik der Welt|2|Aus welchem Land kommt die Musikrichtung K-Pop?|Südkorea;;Japan;;China;;Thailand|Das K im Namen steht für den Anfangsbuchstaben des Landes auf Englisch.
+Musik der Welt|1|Welche dieser Instrumente sind Trommeln?|+Conga;;+Bongo;;+Djembe;;-Sitar;;-Balalaika|Manche Trommeln kann man so laut spielen, dass sie kilometerweit zu hören sind.
+Musik der Welt|2|Welche dieser Instrumente kommen aus Asien?|+Sitar;;+Koto;;+Erhu;;-Alphorn;;-Charango|Viele asiatische Instrumente sind schon weit über tausend Jahre alt.
+Musik der Welt|1|Dudelsäcke gibt es nur in Schottland.|F|Man spielt sie auch in Irland, Spanien, Bulgarien und vielen anderen Ländern.
+Musik der Welt|1|Mit Trommeln wurden in Afrika früher auch Nachrichten weitergegeben.|W|Sprechende Trommeln können die Tonhöhen einer Sprache nachahmen.
+Musik der Welt|1|Das Alphorn hat viele Löcher wie eine Flöte.|F|Der Spieler verändert die Töne nur mit Lippen und Atemluft.
+Musik der Welt|1|Kastagnetten bestehen aus zwei Schalen, die gegeneinanderschlagen.|W|Eine Schnur um den Daumen hält sie fest.
+Musik der Welt|2|Der Regenmacher ist ein Rohr, in dem Steinchen oder Samen rieseln.|W|Dornen oder Stäbchen im Inneren bremsen den Fall, deshalb klingt es wie Regen.
+Musik der Welt|2|Die Sitar ist ein Blasinstrument.|F|Sie ist eine Langhalslaute. Unter den gespielten Saiten schwingen weitere mit.
+Musik der Welt|2|Nationalhymnen gibt es nur in Europa.|F|Fast jeder Staat der Welt hat eine. Die japanische hat einen besonders kurzen Text.
+Musik der Welt|1|In Schottland tragen Dudelsackspieler bei Festen oft einen Kilt.|W|Jedes Jahr spielen große Gruppen beim „Tattoo“ in Edinburgh.
+Tänze|1|Wie viele Menschen tanzen normalerweise zusammen einen Walzer?|Zwei;;Drei;;Vier;;Zehn|Das Paar dreht sich dabei um sich selbst und zugleich durch den ganzen Saal.
+Tänze|1|Woher hat der Walzer seinen Namen?|Vom Drehen und Wälzen;;Von einer Straßenwalze;;Vom Wal im Meer;;Vom Land Wales|„Walzen“ bedeutete früher auch, sich beim Tanzen zu drehen.
+Tänze|2|Aus welchem Land kommt die Polka ursprünglich?|Tschechien;;Spanien;;Schottland;;Griechenland|Um 1830 entstand sie in Böhmen und wurde dann überall in Europa Mode.
+Tänze|2|In welcher Taktart tanzt man eine Polka?|Zweivierteltakt;;Dreivierteltakt;;Fünfvierteltakt;;Siebenachteltakt|Ihr fröhlicher Wechselschritt passt genau in diesen Takt.
+Tänze|2|Was tun Tänzer beim griechischen Sirtaki meist mit ihren Armen?|Sie legen sie auf die Schultern der Nachbarn;;Sie halten sie hinter dem Rücken;;Sie wirbeln Tücher;;Sie klatschen über dem Kopf|Der Tanz beginnt langsam und wird immer schneller.
+Tänze|2|Aus welchem Land kommt der Csárdás?|Ungarn;;Portugal;;Irland;;Dänemark|Er beginnt langsam und wird dann immer wilder.
+Tänze|3|Welcher italienische Tanz ist nach einer Spinne oder der Stadt Tarent benannt?|Tarantella;;Saltarello;;Siciliana;;Pavane|Nach einem Spinnenbiss sollte wildes Tanzen das Gift austreiben.
+Tänze|1|Mit welchem Tanz läuft man in einer langen Schlange durch den Saal?|Polonaise;;Walzer;;Tango;;Menuett|Oft legt man dabei die Hände auf die Schultern des Vordermanns.
+Tänze|2|Aus welchem Land stammt die Polonaise als feierlicher Schreittanz?|Polen;;Portugal;;Peru;;Panama|Dort eröffnet sie noch heute viele Abschlussbälle von Schülern.
+Tänze|2|Welcher höfische Tanz mit kleinen Schritten war im 18. Jahrhundert sehr beliebt?|Menuett;;Samba;;Charleston;;Rumba|Mozart und Haydn bauten ihn auch in ihre Sinfonien ein.
+Tänze|2|Welcher Tanz wurde in den 1920er-Jahren mit wirbelnden Beinen Mode?|Charleston;;Menuett;;Lambada;;Breakdance|Er ist nach einer Stadt in den Südstaaten der USA benannt.
+Tänze|1|Bei welchem Tanz dreht man sich auf dem Rücken oder sogar auf dem Kopf?|Breakdance;;Walzer;;Foxtrott;;Menuett|2024 war er unter dem Namen „Breaking“ in Paris sogar olympisch.
+Tänze|2|Aus welchem Land kommt die Tanzshow „Riverdance“?|Irland;;Russland;;Spanien;;Türkei|Sie begann 1994 als Pausenauftritt beim Eurovision Song Contest in Dublin.
+Tänze|2|Wie halten Tänzer beim traditionellen irischen Stepptanz ihre Arme?|Ruhig am Körper;;Hoch über dem Kopf;;Im Kreis schwingend;;Vor dem Gesicht|Alle Aufmerksamkeit gilt so den blitzschnellen Füßen.
+Tänze|2|Bei welchem bayerischen Tanz klatschen sich Männer auf Schenkel und Schuhsohlen?|Schuhplattler;;Zwiefacher;;Ländler;;Polka|Er entstand im Alpenraum und wird meist in Lederhosen getanzt.
+Tänze|1|Um welchen geschmückten Baum tanzt man in vielen Orten im Frühling?|Um den Maibaum;;Um den Apfelbaum;;Um die Palme;;Um die Weide|Beim Bändertanz entsteht aus bunten Bändern ein geflochtenes Muster.
+Tänze|1|Welcher Stuhltanz eignet sich gut für Kindergeburtstage?|Reise nach Jerusalem;;Fahrt nach Rom;;Flug nach Paris;;Weg nach Wien|Wenn die Musik stoppt, fehlt immer genau ein Platz.
+Tänze|1|Was muss man beim „Stopptanz“ tun, wenn die Musik ausgeht?|Ganz still stehen;;Laut singen;;Schneller tanzen;;Hinausgehen|Wer sich trotzdem bewegt, scheidet aus.
+Tänze|1|Unter welchem Gegenstand geht man beim Limbo hindurch?|Unter einer Stange;;Unter einem Tisch;;Unter einem Tuch;;Unter einer Leiter|Der Tanz kommt von der Karibikinsel Trinidad.
+Tänze|1|Wie beugt man sich beim Limbo?|Nach hinten;;Nach vorn;;Nach links;;Nach rechts|Mit jeder Runde wird die Latte etwas tiefer gelegt.
+Tänze|2|Aus welchem Land kommt der Mambo?|Kuba;;Schweden;;Italien;;Kanada|Aus ihm entwickelte sich in den 1950er-Jahren der Cha-Cha-Cha.
+Tänze|1|Welcher Tanz ist nach seinem Rhythmus „eins, zwei, …“ benannt?|Cha-Cha-Cha;;Tango;;Walzer;;Polka|Ein Geiger aus Kuba erfand ihn in den 1950er-Jahren.
+Tänze|2|Welche Tänze gehören beim Turniertanz zu den Lateintänzen?|+Rumba;;+Samba;;+Paso Doble;;-Langsamer Walzer;;-Quickstep|Dazu zählen außerdem Cha-Cha-Cha und Jive.
+Tänze|3|Welche Tänze gehören beim Turniertanz zu den Standardtänzen?|+Tango;;+Slowfox;;+Wiener Walzer;;-Jive;;-Rumba|Auch der Langsame Walzer und der Quickstep gehören dazu.
+Tänze|3|Welcher Turniertanz stellt einen Stierkampf dar?|Paso Doble;;Jive;;Rumba;;Slowfox|Der Herr spielt den Torero, die Dame oft sein rotes Tuch.
+Tänze|2|Was bedeutet „Paso Doble“ übersetzt?|Doppelschritt;;Großer Sprung;;Letzter Tanz;;Roter Schuh|Der Name kommt aus dem Spanischen und beschreibt einen schnellen Marsch.
+Tänze|1|Welches Tier steckt im englischen Namen des Tanzes „Foxtrott“?|Fuchs;;Wolf;;Pferd;;Hase|Vielleicht wurde er aber auch nach dem Schauspieler Harry Fox benannt.
+Tänze|2|Bei welchem schnellen Paartanz fliegen Tänzer in Wettkämpfen durch die Luft?|Rock ’n’ Roll;;Langsamer Walzer;;Menuett;;Polonaise|Die Musik dazu stammt aus den USA der 1950er-Jahre.
+Tänze|1|Wie nennt man das gemeinsame Tanzen in Reihen zu Country-Musik?|Line Dance;;Square Ballett;;Ring Walzer;;Step Polka|Man braucht dazu keinen Partner, alle machen dieselben Schritte.
+Tänze|2|Wer ruft beim amerikanischen Square Dance die Figuren aus?|Der Caller;;Der Trainer;;Der Speaker;;Der Leader|Vier Paare bilden dabei zusammen ein Quadrat.
+Tänze|1|Was braucht man beim Hula-Hoop-Tanzen?|Einen Reifen;;Einen Ball;;Einen Stab;;Ein Seil|Der Reifen kreist um die Hüfte. 1958 war er ein riesiger Spielzeughit.
+Tänze|1|Was ahmt man beim „Ententanz“ mit den angewinkelten Armen nach?|Flügel;;Ohren;;Hörner;;Flossen|Das Lied dazu schrieb der Schweizer Akkordeonspieler Werner Thomas.
+Tänze|2|Aus welchem Land kommt der Tanz „Macarena“?|Spanien;;Frankreich;;Brasilien;;Mexiko|Das Duo Los del Río aus Andalusien hatte damit 1996 einen Welthit.
+Tänze|2|Wofür waren die tanzenden Derwische ursprünglich bekannt?|Für ihr Drehen als Gebet;;Für ihr Springen über Feuer;;Für ihr Tanzen auf Seilen;;Für ihr Stampfen im Regen|Sie gehören zu einem Orden im Islam, der in der Türkei entstand.
+Tänze|2|Auf welcher indonesischen Insel sind Tempeltänze mit goldenem Kopfschmuck berühmt?|Bali;;Kreta;;Mallorca;;Madagaskar|Schon kleine Bewegungen der Augen und Finger haben dort eine Bedeutung.
+Tänze|1|Welches Tier tanzt beim chinesischen Neujahrsfest an langen Stangen durch die Straßen?|Drache;;Elefant;;Pinguin;;Krokodil|Er gilt in China als Glücksbringer. Viele Menschen tragen ihn gemeinsam.
+Tänze|2|Wie heißt der große festliche Ball, der jedes Jahr in der Wiener Staatsoper stattfindet?|Wiener Opernball;;Wiener Stadtball;;Wiener Kaiserball;;Wiener Sommerball|Er findet immer am letzten Donnerstag im Fasching statt.
+Tänze|2|Was heißt „Alles Walzer!“ auf einem Wiener Ball?|Alle dürfen jetzt tanzen;;Der Ball ist zu Ende;;Das Essen ist fertig;;Die Musik macht Pause|Vorher haben nur die jungen Paare des Eröffnungskomitees getanzt.
+Tänze|1|Was lernen viele Jugendliche in einer Tanzschule?|Paartänze wie Walzer;;Geige spielen;;Turmspringen;;Töpfern|Am Ende des Kurses gibt es oft einen Abschlussball.
+Tänze|1|Tanzen kann man nur, wenn man einen Partner hat.|F|Hip-Hop, Stepptanz oder Ballett tanzen viele Menschen auch ganz allein.
+Tänze|1|Beim Seilspringen und Hüpfen zu Musik trainiert man auch das Herz.|W|Tanzen ist gut für Ausdauer, Gleichgewicht und Laune.
+Tänze|1|Im Mittelalter tanzten die Menschen oft gemeinsam im Kreis oder in Reihen.|W|Solche Reigentänze gibt es als Kinderspiele bis heute.
+Tänze|2|Der Walzer galt früher als unanständig, weil sich die Paare so nah kamen.|W|An manchen Höfen war er deshalb sogar eine Zeit lang verboten.
+Tänze|1|Hula tanzt man traditionell in dicken Skistiefeln.|F|Man tanzt barfuß, oft mit Blumenkränzen und einem Rock aus Blättern.
+Tänze|2|Der Tango wird immer allein getanzt.|F|Er ist ein Paartanz, bei dem beide eng aufeinander achten müssen.
+Tänze|2|Der Lambada kommt aus Brasilien.|W|Im Sommer 1989 tanzte man ihn zum Hit der Gruppe Kaoma auf der ganzen Welt.
+Tänze|3|Ordne die Tänze nach der Zeit, in der sie Mode waren. Beginne mit dem ältesten.|>Menuett;;Walzer;;Charleston;;Breakdance|Zwischen dem ersten und dem letzten liegen etwa 300 Jahre.
+Tänze|3|Wie viele Tänze gehören beim Turniertanz zur Gruppe Latein?|~5;;1;;20;;1;;Tänze|Auch die Standardtänze sind genauso viele, deshalb gibt es den Wettbewerb „Zehn Tänze“.
+Tänze|1|Welches Kleidungsstück schwingt beim Flamenco besonders schön?|Der lange Rock;;Die Mütze;;Der Schal;;Der Handschuh|An vielen Kleidern sitzen zusätzlich üppige Rüschen.
+Tänze|1|Zu welcher Zeit im Jahr sieht man besonders viele Gardetänze?|Im Karneval;;An Ostern;;In den Sommerferien;;An Allerheiligen|Die Uniformen machen sich über die Soldaten früherer Zeiten lustig.
+Orchester|1|Wer steht vor dem Orchester und leitet es?|=Dirigent;;Dirigentin;;der Dirigent;;die Dirigentin;;Dirrigent|Selbst macht er beim Konzert keinen Ton, trotzdem prägt er den Klang.
+Orchester|1|Womit gibt ein Dirigent meistens den Takt?|Mit einem Taktstock;;Mit einer Trillerpfeife;;Mit einer Fahne;;Mit einer Glocke|Manche Dirigenten arbeiten auch nur mit den Händen.
+Orchester|1|Welche Instrumentengruppe hat im Sinfonieorchester die meisten Musiker?|Streicher;;Blechbläser;;Holzbläser;;Schlagzeuger|Sie sitzen vorn, weil ein einzelnes Streichinstrument eher leise ist.
+Orchester|2|Welches Instrument gibt dem Orchester den Ton zum Stimmen vor?|Oboe;;Pauke;;Trompete;;Harfe|Ihr Ton ist sehr klar und bleibt besonders stabil.
+Orchester|2|Auf welchem Ton stimmt sich ein Orchester ein?|Auf dem A;;Auf dem C;;Auf dem F;;Auf dem H|Dieser Ton wird Kammerton genannt.
+Orchester|2|Welche Aufgabe hat der Konzertmeister?|Er führt die ersten Geigen an;;Er verkauft die Karten;;Er räumt die Stühle auf;;Er schreibt die Stücke|Vor dem Konzert gibt ihm der Dirigent meist die Hand.
+Orchester|1|Was macht das Orchester, kurz bevor das Konzert beginnt?|Es stimmt die Instrumente;;Es isst zu Abend;;Es tauscht die Noten;;Es singt ein Lied|Wenn alle gleichzeitig ihre Töne prüfen, klingt das ziemlich durcheinander.
+Orchester|1|Welche vier Gruppen hat ein Sinfonieorchester? Wähle alle richtigen.|+Streicher;;+Holzbläser;;+Blechbläser;;+Schlagwerk;;-Alphörner;;-Dudelsäcke|Dazu kommen je nach Stück noch Harfe, Klavier oder Orgel.
+Orchester|2|Wie viele Musiker hat ein großes Sinfonieorchester ungefähr?|~100;;10;;500;;25;;Musiker|Für Mozarts Musik reicht oft schon ein Drittel davon.
+Orchester|2|Welche Instrumente sitzen im Sinfonieorchester meist ganz vorne?|Geigen;;Posaunen;;Pauken;;Hörner|So kann man sie trotz der lauten Bläser gut hören.
+Orchester|2|Welches Instrument gehört normalerweise nicht zum klassischen Sinfonieorchester?|Akkordeon;;Oboe;;Bratsche;;Horn|Einige Komponisten haben es trotzdem ab und zu eingesetzt.
+Orchester|1|Zu welcher Gruppe im Orchester gehört die Bratsche?|Streicher;;Holzbläser;;Blechbläser;;Schlagwerk|Über die Bratsche erzählen sich Musiker besonders viele Witze.
+Orchester|1|Zu welcher Gruppe im Orchester gehört die Pauke?|Schlagwerk;;Streicher;;Holzbläser;;Blechbläser|Der Fachausdruck für alle Schlaginstrumente ist „Perkussion“.
+Orchester|2|Zu welcher Gruppe im Orchester gehört das Horn?|Blechbläser;;Holzbläser;;Streicher;;Schlagwerk|Ausgerollt wäre sein Rohr mehrere Meter lang.
+Orchester|2|Zu welcher Gruppe im Orchester gehört die Oboe?|Holzbläser;;Blechbläser;;Streicher;;Schlagwerk|Oboisten schnitzen sich ihre Mundstücke oft selbst.
+Orchester|1|Wie viele Dirigenten leiten ein Orchester normalerweise gleichzeitig?|Einer;;Drei;;Fünf;;Zehn|Ganz selten verlangt ein Stück mehrere, wenn Gruppen im Raum verteilt sind.
+Orchester|2|Welche Geigengruppen gibt es im Orchester?|Erste und zweite Geigen;;Große und kleine Geigen;;Rote und braune Geigen;;Laute und leise Geigen|Die zweite Gruppe spielt oft die Begleitung oder eine tiefere Stimme.
+Orchester|1|Woran erkennt man beim Orchester, dass die Geiger gut zusammenspielen?|Ihre Bögen gehen gleich auf und ab;;Sie tragen rote Schuhe;;Sie singen dazu;;Sie stehen auf Stühlen|Die Bogenstriche werden vorher abgesprochen und in die Noten geschrieben.
+Orchester|2|Was tun Streicher im Orchester oft, um dem Dirigenten Beifall zu geben?|Sie klopfen mit dem Bogen aufs Pult;;Sie werfen den Bogen hoch;;Sie pfeifen laut;;Sie zupfen eine Saite|Zum Klatschen fehlt ihnen schließlich eine freie Hand.
+Orchester|2|In welcher Stadt ist die Elbphilharmonie?|Hamburg;;Dresden;;Magdeburg;;Bremen|Das Konzerthaus steht auf einem alten Speicher im Hafen und wurde 2017 eröffnet.
+Orchester|2|Welchen Spitznamen hat die Elbphilharmonie?|Elphi;;Elbi;;Philli;;Harmi|Ihr Dach sieht aus wie Wellen oder ein Segel.
+Orchester|2|In welcher Stadt ist der Goldene Saal des Musikvereins?|Wien;;Prag;;Budapest;;Zürich|Von dort wird jedes Jahr das Neujahrskonzert übertragen.
+Orchester|2|Welches Orchester spielt das berühmte Neujahrskonzert in Wien?|Wiener Philharmoniker;;Berliner Philharmoniker;;Londoner Sinfonieorchester;;Gewandhausorchester|Den Saal schmücken dabei Tausende Blumen.
+Orchester|1|Welche Musik erklingt beim Neujahrskonzert in Wien vor allem?|Musik der Familie Strauss;;Musik von Richard Wagner;;Musik der Beatles;;Musik von Bach|Millionen Menschen in aller Welt sehen im Fernsehen zu.
+Orchester|3|Welcher Dirigent leitete von 1955 bis 1989 die Berliner Philharmoniker?|Herbert von Karajan;;Leonard Bernstein;;Kurt Masur;;Carlos Kleiber|Er stammte aus Salzburg und dirigierte oft mit geschlossenen Augen.
+Orchester|3|Welcher Dirigent leitete 1989 kurz nach dem Mauerfall Beethovens Neunte in Berlin?|Leonard Bernstein;;Herbert von Karajan;;Claudio Abbado;;Simon Rattle|Aus „Freude“ wurde dabei im Chor das Wort „Freiheit“.
+Orchester|3|Welcher Architekt entwarf die Berliner Philharmonie mit der Bühne in der Mitte?|Hans Scharoun;;Walter Gropius;;Gottfried Semper;;Le Corbusier|Wegen ihrer Form wurde sie von Berlinern spöttisch „Zirkus Karajani“ genannt.
+Orchester|2|Wie nennt man ein Orchester, das nur aus Bläsern und Schlagzeug besteht?|Blasorchester;;Streichorchester;;Kammerorchester;;Zupforchester|In vielen Dörfern begleitet es Umzüge und Feste.
+Orchester|2|Was ist eine Bigband?|Ein großes Jazzorchester;;Ein riesiges Gummiband;;Ein Streichquartett;;Ein Kinderchor|Trompeten, Posaunen und Saxofone bilden darin eigene Gruppen.
+Orchester|2|Ordne die Gruppen nach ihrer üblichen Größe. Beginne mit der kleinsten.|>Streichquartett;;Kammerorchester;;Großes Sinfonieorchester|Ein Kammerorchester hat meist etwa 15 bis 40 Mitglieder.
+Orchester|3|Ordne die Gruppen im Orchester vom Dirigenten aus. Beginne vorne.|>Streicher;;Holzbläser;;Blechbläser|Je lauter ein Instrument ist, desto weiter hinten sitzt es normalerweise.
+Orchester|2|Wie heißt der erhöhte Platz, auf dem der Dirigent steht?|=Podest;;Dirigentenpult;;Podium;;Pult;;Dirigentenpodest|So können ihn auch die Musiker in der letzten Reihe gut sehen.
+Orchester|2|Welche dieser Instrumente findest du in der Streichergruppe?|+Geige;;+Kontrabass;;+Bratsche;;-Fagott;;-Harfe|Die Harfe hat zwar Saiten, wird aber gezupft und nicht gestrichen.
+Orchester|1|Im Orchester spielen alle Musiker immer genau dieselben Noten.|F|Jede Gruppe hat ihre eigene Stimme, erst zusammen ergibt sich das Stück.
+Orchester|1|Auch Frauen können Dirigentinnen sein.|W|Berühmt sind zum Beispiel Simone Young und Joana Mallwitz.
+Orchester|1|Die Triangel kann man im Orchester trotz ihrer Größe gut hören.|W|Ihr heller Klang dringt sogar durch laute Musik hindurch.
+Orchester|1|Alle Musiker im Orchester müssen während des ganzen Konzerts durchspielen.|F|Schlagzeuger zählen manchmal minutenlang Takte, bis sie wieder dran sind.
+Orchester|2|Es gibt Orchester, die ohne Dirigenten spielen.|W|Oft gibt dann der Konzertmeister mit Bewegungen die Einsätze.
+Orchester|2|Es gibt ein Orchester in Wien, das auf Gemüse spielt.|W|Es bastelt zum Beispiel Flöten aus Karotten. Aus den Resten kocht es Suppe.
+Orchester|2|Der Taktstock wurde schon in der Steinzeit benutzt.|F|Üblich wurde er erst im 19. Jahrhundert, vorher leitete man oft vom Cembalo aus.
+Orchester|2|Was machen Blechbläser in Spielpausen mit einer kleinen Klappe am Instrument?|Sie lassen Wasser heraus;;Sie ölen die Tasten;;Sie wechseln die Saiten;;Sie dämpfen das Licht|Beim Blasen sammelt sich feuchte Atemluft im kühlen Metallrohr.
+Orchester|1|Was ist ein Schulorchester?|Kinder und Jugendliche musizieren gemeinsam;;Lehrer singen in der Pause;;Ein Bus voller Instrumente;;Ein Raum für Noten|Oft treten sie beim Sommerfest oder Weihnachtskonzert auf.
+Orchester|2|Wie heißt der bekannte Wettbewerb für junge Musiker in Deutschland?|Jugend musiziert;;Jugend forscht;;Jugend trainiert;;Jugend debattiert|Er findet seit den 1960er-Jahren jedes Jahr statt.
+Orchester|1|Was bedeutet das Wort „tutti“ in Orchesternoten?|Alle spielen;;Keiner spielt;;Nur Flöten spielen;;Die Früchte sind reif|Das Eis „Tutti Frutti“ hat seinen Namen von demselben italienischen Wort.
+Chormusik|1|Was ist ein Chor?|Eine Gruppe, die zusammen singt;;Eine Gruppe, die Theater spielt;;Ein einzelner Sänger;;Ein Saal für Konzerte|In Deutschland singen über zwei Millionen Menschen in Chören.
+Chormusik|1|Was macht ein Chor am Anfang der Probe fast immer?|Er singt sich ein;;Er putzt die Bühne;;Er isst ein Eis;;Er wählt Kostüme|Dabei werden Stimme, Atem und Körper aufgewärmt.
+Chormusik|1|Womit atmen Sänger besonders tief ein?|Mit Bauch und Zwerchfell;;Mit den Schultern;;Mit den Ohren;;Mit den Armen|Das Zwerchfell ist ein Muskel unter der Lunge.
+Chormusik|1|Was schwingt in unserem Hals, wenn wir singen?|Die Stimmlippen;;Die Mandeln;;Die Zähne;;Die Speiseröhre|Bei hohen Tönen schwingen sie mehrere Hundert Mal in der Sekunde.
+Chormusik|2|Wie heißt die tiefere Frauenstimme im Chor?|=Alt;;der Alt;;Altstimme;;Altistin|Das Wort bedeutete im Lateinischen eigentlich „hoch“.
+Chormusik|2|Wie heißt die hohe Männerstimme im Chor?|=Tenor;;der Tenor;;Tenorstimme|In vielen Chören fehlen gerade dafür Sänger.
+Chormusik|2|Ordne die Stimmlagen von hoch nach tief.|>Sopran;;Alt;;Tenor;;Bass|Zwischen Sopran und Alt gibt es noch den Mezzosopran.
+Chormusik|3|Welche Stimmlage liegt zwischen Tenor und Bass?|Bariton;;Alt;;Sopran;;Countertenor|In dieser Lage bewegen sich die meisten Männerstimmen.
+Chormusik|3|Wie nennt man einen Mann, der mit Kopfstimme so hoch wie eine Frau singt?|Countertenor;;Bariton;;Bassist;;Kapellmeister|Besonders in Barockopern sind solche Sänger gefragt.
+Chormusik|2|In welcher Stadt singen die „Domspatzen“?|Regensburg;;Leipzig;;Augsburg;;Köln|Der Chor ist über 1.000 Jahre alt und nimmt seit 2022 auch Mädchen auf.
+Chormusik|2|In welcher Stadt ist der Kreuzchor zu Hause?|Dresden;;Leipzig;;Berlin;;Nürnberg|Die Sänger heißen Kruzianer und wohnen zum Teil in einem Internat.
+Chormusik|2|Welcher berühmte Knabenchor tritt in Matrosenanzügen auf?|Wiener Sängerknaben;;Thomanerchor;;Tölzer Knabenchor;;Windsbacher Knabenchor|Franz Schubert sang als Kind in ihrem Vorläufer, der Hofkapelle.
+Chormusik|1|Was passiert mit der Stimme von Jungen im Stimmbruch?|Sie wird tiefer;;Sie wird höher;;Sie verschwindet;;Sie bleibt gleich|Der Kehlkopf wächst, und die Stimme kann eine Zeit lang plötzlich kippen.
+Chormusik|2|Wie nennt man religiöse Lieder der versklavten Afroamerikaner in den USA?|Spirituals;;Madrigale;;Couplets;;Serenaden|Ein Beispiel ist „Swing Low, Sweet Chariot“.
+Chormusik|1|Welche schwungvolle Kirchenmusik aus den USA wird von Chören in Roben gesungen?|Gospel;;Techno;;Polka;;Reggae|Das Wort kommt von „good spell“, also gute Nachricht.
+Chormusik|2|Welches bekannte Lied beginnt mit „Oh happy …“?|Day;;Night;;Life;;Song|Es ist die moderne Fassung eines viel älteren Kirchenliedes.
+Chormusik|1|Was macht ein Beatboxer in einer A-cappella-Gruppe?|Er ahmt Schlagzeug mit dem Mund nach;;Er baut Boxen auf;;Er schlägt auf Kisten;;Er dirigiert|Aus „Boots and cats“ schnell gesprochen entsteht schon ein einfacher Rhythmus.
+Chormusik|2|Wie nannte sich die berühmte Berliner Gesangsgruppe um 1930?|Comedian Harmonists;;Die Prinzen;;Wise Guys;;Golden Gate Quartet|Bekannt ist ihr Lied vom kleinen grünen Kaktus.
+Chormusik|2|Welche Pflanze steht laut Lied der Comedian Harmonists draußen am Balkon?|Ein Kaktus;;Eine Rose;;Eine Palme;;Ein Gummibaum|Er sticht, sticht, sticht, wenn ein Bösewicht etwas Schlimmes spricht.
+Chormusik|2|Wie heißt das katholische Gesangbuch in Deutschland und Österreich?|Gotteslob;;Himmelslied;;Kirchenklang;;Psalmenbuch|Die evangelische Kirche benutzt das „Evangelische Gesangbuch“.
+Chormusik|3|Wie nennt man ein mehrstimmiges weltliches Lied der Renaissance, oft über die Liebe?|Madrigal;;Choral;;Requiem;;Gospel|Besonders beliebt war es in Italien und England.
+Chormusik|2|Was ist ein Choral?|Ein Kirchenlied;;Ein Seemannslied;;Ein Tanzlied;;Ein Schlaflied|Bach baute viele davon in seine Passionen und Kantaten ein.
+Chormusik|2|In welchem Land feiern Zehntausende Menschen alle paar Jahre ein riesiges Liederfest in Tallinn?|Estland;;Lettland;;Finnland;;Schweden|Gemeinsames Singen half dort ab 1988 auf dem Weg zur Unabhängigkeit.
+Chormusik|3|Wie wird die Unabhängigkeitsbewegung im Baltikum um 1990 wegen der Lieder genannt?|Singende Revolution;;Klingende Republik;;Tanzende Grenze;;Stiller Aufstand|1989 bildeten rund zwei Millionen Menschen dort eine lange Menschenkette.
+Chormusik|1|Im Chor muss jeder Sänger so laut wie möglich singen, damit man ihn heraushört.|F|Gute Chorsänger hören aufeinander, damit die Stimmen zu einem Klang verschmelzen.
+Chormusik|1|Jeder Mensch hat eine eigene, unverwechselbare Stimme.|W|Sogar Geräte können Menschen an ihrem Stimmklang erkennen.
+Chormusik|1|Ein Chor kann auch ohne Klavier oder Orchester singen.|W|Den ersten Ton gibt dann oft eine Stimmgabel oder Stimmpfeife an.
+Chormusik|1|Singen im Chor ist nur für Erwachsene erlaubt.|F|Viele Kitas, Schulen und Kirchen haben eigene Kinderchöre.
+Chormusik|2|Beim Flüstern schwingen die Stimmlippen genauso wie beim Singen.|F|Beim Flüstern rauscht nur Luft hindurch, deshalb hört man keine klare Tonhöhe.
+Chormusik|2|Viel Milchschokolade direkt vor dem Auftritt macht die Stimme immer klarer.|F|Sänger trinken lieber Wasser, weil Süßes oft für Räusperreiz sorgt.
+Chormusik|1|Welche dieser Stimmen singen meist Frauen?|+Sopran;;+Alt;;-Tenor;;-Bass|In Knabenchören übernehmen Jungen die hohen Stimmen.
+Chormusik|1|Was singt ein Fußballstadion gemeinsam oft vor dem Anpfiff?|Die Vereinshymne;;Eine Oper;;Ein Schlaflied;;Einen Kanon|Zehntausende Stimmen bilden dabei einen der größten Chöre überhaupt.
+Chormusik|1|Welches Lied singt man gemeinsam für jemanden, der ein Jahr älter wird?|Zum Geburtstag viel Glück;;Der Mond ist aufgegangen;;Stille Nacht;;Winter ade|Die Melodie kam aus den USA, wo sie zwei Schwestern veröffentlichten.
+Instrumente|1|Eine normale Geige ist größer als ein Cello.|F|Eine Geige ist ungefähr 60 Zentimeter lang, ein Cello etwa doppelt so lang.
+Instrumente|1|Auf einer Trommel kann man laut und leise spielen.|W|Mit weichen Besen klingt sie sanft, mit harten Stöcken kräftig.
+Instrumente|1|Eine Harfe spielt man mit einem Bogen.|F|Man zupft ihre Saiten mit den Fingerkuppen, die kleinen Finger bleiben frei.
+Instrumente|1|Womit spielt man normalerweise auf einem Xylophon?|=Schlägel;;Schlegel;;mit Schlägeln;;Klöppel;;Schläger;;Schlägeln|Weiche Köpfe klingen sanft, harte Köpfe klingen hell.
+Instrumente|2|Wie viele schwarze Tasten hat ein modernes Klavier?|~36;;10;;80;;5;;Tasten|Sie liegen in Zweier- und Dreiergruppen, das hilft den Fingern bei der Orientierung.
+Instrumente|1|Ordne diese Instrumente nach ihrer Größe. Beginne mit dem kleinsten.|>Triangel;;Trompete;;Cello;;Konzertflügel|Ein großer Konzertflügel wiegt rund eine halbe Tonne.
+Instrumente|1|Welche dieser Instrumente bläst man?|+Flöte;;+Trompete;;+Posaune;;-Gitarre;;-Trommel|Auch ein einfacher Grashalm zwischen den Daumen kann beim Hineinblasen tönen.
+Komponisten|1|Joseph Haydn und Wolfgang Amadeus Mozart waren befreundet.|W|Mozart widmete ihm sogar sechs Streichquartette.
+Komponisten|1|Antonio Vivaldi stammte aus Deutschland.|F|Er wurde in Venedig geboren, der Stadt mit den vielen Kanälen.
+Komponisten|3|In welchem Jahr wurde Ludwig van Beethoven geboren?|~1770;;1600;;1950;;12;;|Sein genauer Geburtstag ist unbekannt, nur der Tag der Taufe steht fest.
+Klassik|2|Wie viele Tasten schlägt ein Pianist in John Cages Stück „4′33″“ an?|Keine;;Eine;;Hundert;;Tausend|Man hört nur die Geräusche im Saal, viereinhalb Minuten lang.
+Oper und Ballett|1|Balletttänzer trainieren oft vor einem großen Spiegel.|W|So können sie ihre Haltung ständig selbst überprüfen.
+Oper und Ballett|1|Wie nennt man eine Tänzerin im Ballett?|=Ballerina;;Balletttänzerin;;Balerina;;Ballettänzerin;;Primaballerina|Die erste Solistin einer Truppe heißt Primaballerina.
+Musikgeschichte|1|Welche dieser Tonträger gab es schon vor der CD?|+Schallplatte;;+Musikkassette;;-USB-Stick;;-Blu-ray|Die CD löste Anfang der 1980er-Jahre langsam die älteren Tonträger ab.
+Kinderlieder|1|Schlaflieder sollen möglichst laut und schnell gesungen werden.|F|Ruhige, langsame Melodien helfen Babys beim Einschlafen.
+Kinderlieder|1|Welches Tier hat laut Kinderlied Schwänzchen, die „in die Höh“ gehen?|=Ente;;Enten;;Entchen;;Entlein;;die Ente|Beim Gründeln suchen die Tiere unter Wasser nach Pflanzen und Schnecken.
+Volkslieder|1|Was erklingt in Volksliedern über den Kuckuck fast immer?|Sein Ruf;;Sein Flügelschlag;;Sein Schnarchen;;Sein Klopfen|Er gehört zu den wenigen Vögeln, die ihren eigenen Namen rufen.
+Volkslieder|1|Am Lagerfeuer werden Volkslieder oft mit einer Gitarre begleitet.|W|Junge Wanderer nannten ihre Gitarre um 1900 liebevoll „Klampfe“.
+Weihnachtsmusik|1|Zu welchem Fest erklingt „Alle Jahre wieder“?|=Weihnachten;;Weinachten;;Heiligabend;;Weihnacht|Friedrich Silcher schrieb eine der bekannten Melodien zu diesem Lied.
+Weihnachtsmusik|1|Weihnachtslieder gibt es nur auf Deutsch und Englisch.|F|Fast jedes Land mit christlicher Tradition hat eigene Lieder zum Fest.
+Weihnachtsmusik|2|Wie viele Strophen hat „Stille Nacht“ in der ursprünglichen Fassung?|~6;;1;;20;;1;;Strophen|Heute singt man meistens nur noch drei davon.
+Weihnachtsmusik|2|Ordne diese Weihnachtslieder nach ihrem Alter. Beginne mit dem ältesten.|>Vom Himmel hoch;;Stille Nacht;;White Christmas;;In der Weihnachtsbäckerei|Zwischen dem ersten und dem letzten liegen etwa 450 Jahre.
+Noten und Musiklehre|1|Noten gibt es nur für das Klavier.|F|Man kann mit ihnen Musik für jedes Instrument und auch für Gesang aufschreiben.
+Noten und Musiklehre|1|Eine Tonleiter kann man aufwärts und abwärts spielen.|W|Der Name passt gut: Man geht die Töne wie Sprossen hinauf und hinunter.
+Noten und Musiklehre|1|Wie viele Stammtöne gibt es, bevor sich die Tonnamen wiederholen?|~7;;3;;20;;1;;Töne|Sie heißen C, D, E, F, G, A und H.
+Musik der Welt|1|Welches Zupfinstrument ist beim spanischen Flamenco am wichtigsten?|=Gitarre;;Gitarren;;eine Gitarre;;Guitarre;;Gitare;;Flamencogitarre|Dazu kommen Gesang, Händeklatschen und stampfende Füße.
+Musik der Welt|2|Ordne die Trommeln nach ihrer Größe. Beginne mit der kleinsten.|>Bongo;;Conga;;Große Taiko-Trommel|Die größten japanischen Trommeln haben über zwei Meter Durchmesser.
+Musik der Welt|1|Panflöten bestehen oft aus Bambus oder Schilfrohr.|W|Jedes Rohr ist verschieden lang und hat deshalb einen anderen Ton.
+Tänze|1|Eine Discokugel besteht außen aus vielen kleinen Spiegeln.|W|Trifft sie ein Lichtstrahl, wandern helle Punkte durch den Raum.
+Tänze|1|Wie heißt der Tanz mit Pirouetten und Spitzenschuhen?|=Ballett;;Balett;;Ballet;;klassisches Ballett;;Spitzentanz|Er entwickelte sich an den Höfen Italiens und Frankreichs.
+Orchester|1|Welche dieser Dinge braucht ein Geiger im Orchester?|+Bogen;;+Noten;;+Geige;;-Taktstock;;-Schlägel|Meist teilen sich zwei Geiger ein Notenpult, und einer blättert um.
+Chormusik|1|Vor dem Singen lockern Chöre oft Schultern und Gesicht.|W|Manche gähnen sogar absichtlich, weil das den Hals weit macht.
+Chormusik|2|Wie viele Stimmen hat die Motette „Spem in alium“ von Thomas Tallis, die für ihre Größe berühmt ist?|~40;;4;;150;;5;;Stimmen|Die Sänger stehen dabei gern in acht kleinen Chören rund um das Publikum.

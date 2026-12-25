@@ -8,7 +8,7 @@ const root = document.getElementById('app'); let current = null, nav = 0;
 const R = [
   [/^\/$/, home.home], [/^\/(?:j|beitreten)(?:\/(\d{3} ?\d{3}))?$/, home.join], [/^\/erstellen$/, home.create], [/^\/spiel\/(\d{6})$/, home.play], [/^\/gastgeber\/(\d{6})$/, home.host],
   [/^\/quiz\/([\w-]+)$/, pages.quizPage], [/^\/meine-quizze$/, pages.mine], [/^\/entdecken$/, pages.discover], [/^\/einzelspieler$/, pages.solo], [/^\/raeume$/, pages.rooms], [/^\/spielmodi$/, pages.modes], [/^\/bibliothek$/, pages.library], [/^\/verlauf$/, pages.historyList], [/^\/verlauf\/([\w-]+)$/, pages.historyGame], [/^\/statistik$/, pages.stats], [/^\/einstellungen$/, pages.settings], [/^\/hilfe$/, pages.help], [/^\/datenschutz$/, pages.privacy], [/^\/konto$/, pages.account],
-  [/^\/editor\/([\w-]+)$/, async (el, id) => (await import('./editor.js')).editor(el, id)], [/^\/admin$/, async el => (await import('./admin.js')).admin(el)],
+  [/^\/eigene-fragen$/, async el => (await import('./eigene.js')).eigene(el)], [/^\/editor\/([\w-]+)$/, async (el, id) => (await import('./editor.js')).editor(el, id)], [/^\/admin$/, async el => (await import('./admin.js')).admin(el)],
 ];
 app.go = (url, replace) => { if (url !== location.pathname + location.search) history[replace ? 'replaceState' : 'pushState'](null, '', url); route(); };
 app.refresh = async () => { app.boot = await get('/api/boot'); };

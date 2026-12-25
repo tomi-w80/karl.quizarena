@@ -1,0 +1,684 @@
+Steinzeit|1|Woraus machten die Menschen der Steinzeit viele ihrer Messer und Klingen?|Feuerstein;;Eisen;;Kupfer;;Glas|Feuerstein splittert beim Schlagen in sehr scharfe Kanten.||
+Steinzeit|1|Welches große Tier mit langem Fell und Stoßzähnen jagten Menschen in der Eiszeit?|Mammut;;Nilpferd;;Kamel;;Giraffe|Aus Mammutknochen bauten manche Gruppen sogar Hütten.||
+Steinzeit|1|Was malten Steinzeitmenschen besonders oft an die Wände von Höhlen?|Tiere;;Häuser;;Schiffe;;Buchstaben|Als Farben dienten zum Beispiel Holzkohle und rötliche Erde.||
+Steinzeit|1|Menschen und die großen Dinosaurier lebten in der Steinzeit gleichzeitig.|F|Zwischen ihnen liegen mehr als 60 Millionen Jahre.||
+Steinzeit|1|Wie bekamen die Menschen der Altsteinzeit ihr Essen?|Durch Jagen und Sammeln;;Durch Ackerbau;;Durch Handel mit Geld;;Durch Viehzucht|Gesammelt wurden Beeren, Nüsse, Wurzeln, Eier und Pilze.||
+Steinzeit|2|In welchem Land liegt die berühmte Bilderhöhle von Lascaux?|Frankreich;;Italien;;Griechenland;;Portugal|Jugendliche entdeckten sie 1940. Besucher sehen heute einen Nachbau.||
+Steinzeit|2|In welchem Land liegt die Höhle von Altamira mit ihren gemalten Bisons?|Spanien;;Frankreich;;Kroatien;;Deutschland|Anfangs glaubten viele Forscher nicht, dass die Bilder so alt sind.||
+Steinzeit|2|Nach welchem Ort bei Düsseldorf ist eine ausgestorbene Menschenart benannt?|Neandertal;;Ahrtal;;Wuppertal;;Siebengebirge|Arbeiter fanden dort 1856 Knochen in einem Steinbruch.||
+Steinzeit|1|Was änderte sich in der Jungsteinzeit für viele Menschen?|Sie wurden sesshafte Bauern;;Sie erfanden das Schießpulver;;Sie bauten Eisenbahnen;;Sie druckten Bücher|Forscher sprechen von der „neolithischen Revolution“.||
+Steinzeit|2|Wie heißt der rund 5.300 Jahre alte Gletschermann aus den Alpen?|=Ötzi;;Oetzi;;Özi;;Mann vom Hauslabjoch|Ein Paar aus Nürnberg fand ihn 1991 beim Wandern.||
+Steinzeit|2|Aus welchem Metall war die Klinge des Beils, das der Gletschermann aus den Alpen dabeihatte?|Kupfer;;Eisen;;Silber;;Zinn|Das Beil zeigt, dass die Metallzeit schon begonnen hatte.||
+Steinzeit|2|Aus welchem Material wurden Flöten geschnitzt, die in Höhlen der Schwäbischen Alb gefunden wurden?|Knochen und Elfenbein;;Bambus;;Bronze;;Ton und Glas|Sie sind rund 40.000 Jahre alt und gehören zu den ältesten Instrumenten der Welt.||
+Steinzeit|2|In welchem Land steht der Steinkreis Stonehenge?|England;;Irland;;Norwegen;;Belgien|Einige der Steine wurden aus dem fernen Wales herbeigeschafft.||
+Steinzeit|3|Was stellt die rund 40.000 Jahre alte Elfenbeinfigur vom Hohlenstein-Stadel dar?|Einen Löwenmenschen;;Eine Eule;;Ein Boot;;Eine Sonne|Sie wurde aus Hunderten von Splittern zusammengesetzt und steht in Ulm.||
+Steinzeit|1|Welches Tier war das erste Haustier des Menschen?|Hund;;Katze;;Pferd;;Huhn|Hunde stammen vom Wolf ab und begleiteten schon Jäger der Eiszeit.||
+Steinzeit|2|Wie heißen die großen Gräber aus Findlingen, die man vor allem in Norddeutschland findet?|Hünengräber;;Katakomben;;Mausoleen;;Pyramiden|Früher glaubten die Leute, Riesen hätten die Steine aufgetürmt.||
+Steinzeit|2|Ordne die Zeitalter von der frühesten zur spätesten Zeit.|>Steinzeit;;Bronzezeit;;Eisenzeit;;Mittelalter|Die ersten drei sind nach dem wichtigsten Werkstoff benannt.||
+Steinzeit|1|Wie konnten Steinzeitmenschen Feuer machen?|Mit Feuerstein und Pyrit;;Mit Streichhölzern;;Mit Feuerzeugen;;Mit Brennglas aus Plastik|Die Funken fingen sie zum Beispiel mit trockenem Zunderschwamm auf.||
+Steinzeit|1|Aus welchem Material nähten Menschen der Eiszeit ihre warme Kleidung?|Felle und Leder;;Baumwolle;;Seide;;Kunststoff|Genäht wurde mit feinen Nadeln aus Knochen.||
+Steinzeit|1|Alle Menschen der Steinzeit lebten ihr Leben lang in Höhlen.|F|Viele wohnten in Zelten oder Hütten, denn Höhlen gibt es nicht überall.||
+Steinzeit|2|Auf welchem Erdteil liegen die ältesten Spuren der Menschheit?|Afrika;;Europa;;Australien;;Südamerika|Von dort aus verbreiteten sich die Menschen nach und nach über die Erde.||
+Steinzeit|3|Unter welchem Namen wurde ein rund 3,2 Millionen Jahre altes Vormenschen-Skelett aus Äthiopien bekannt?|Lucy;;Emma;;Mary;;Rosie|Benannt ist es nach einem Lied der Beatles, das die Forscher im Lager hörten.||
+Steinzeit|3|Aus welchen beiden Metallen wird Bronze hergestellt?|Kupfer und Zinn;;Eisen und Silber;;Gold und Blei;;Zink und Nickel|Bronze ist härter als reines Kupfer und lässt sich gut gießen.||
+Steinzeit|2|Was zeigt die Himmelsscheibe von Nebra?|Sonne, Mond und Sterne;;Jäger und Hirsche;;Schiffe und Fische;;Könige und Burgen|Sie ist rund 3.600 Jahre alt und in Halle an der Saale zu sehen.||
+Steinzeit|3|In welchem heutigen Bundesland wurde die Himmelsscheibe von Nebra gefunden?|Sachsen-Anhalt;;Bayern;;Hessen;;Saarland|Raubgräber hatten sie 1999 heimlich ausgegraben und verkauft.||
+Steinzeit|2|Welche Pflanzen bauten die ersten Bauern in Mitteleuropa an?|+Emmer;;+Erbsen;;-Kartoffeln;;-Mais|Kartoffeln und Mais kamen erst nach den Fahrten des Kolumbus nach Europa.||
+Steinzeit|1|In der Steinzeit gab es noch keine Schrift.|W|Deshalb erzählen uns nur Funde wie Werkzeuge und Knochen von dieser Zeit.||
+Steinzeit|2|Wozu diente in der Steinzeit eine Speerschleuder?|Um Speere weiter zu werfen;;Um Speere zu schärfen;;Um Speere zu färben;;Um Speere zu tragen|Sie verlängert den Arm wie ein Hebel.||
+Steinzeit|2|Am Ufer welches Sees kann man in Unteruhldingen nachgebaute Pfahlbauten besuchen?|Bodensee;;Chiemsee;;Müritz;;Starnberger See|Die echten Pfahlbauten der Alpen gehören zum Welterbe.||
+Steinzeit|3|Wie heißt die Steinzeitfigur einer rundlichen Frau, die 1908 in Österreich gefunden wurde?|Venus von Willendorf;;Venus von Milo;;Nofretete;;Lorelei|Sie ist nur elf Zentimeter groß und steht in Wien.||
+Steinzeit|1|Wie nennt man Forscher, die alte Dinge aus der Erde ausgraben?|Archäologen;;Astronomen;;Biologen;;Geografen|Mit Pinsel und Kelle arbeiten sie sich Schicht für Schicht vor.||
+Steinzeit|2|Aus welchem Stoff formten die ersten Bauern Töpfe, um Vorräte aufzubewahren?|Ton;;Porzellan;;Gusseisen;;Glas|Nach den Mustern der Töpfe benennen Forscher ganze Kulturen.||
+Steinzeit|3|Welche Kultur der ersten Bauern in Mitteleuropa ist nach ihrem Topfmuster benannt?|Bandkeramiker;;Etrusker;;Kelten;;Minoer|Sie bauten bis zu 40 Meter lange Häuser aus Holz und Lehm.||
+Altes Ägypten|1|Wie viele Seitenflächen laufen bei einer Pyramide in Gizeh oben zusammen?|Vier;;Drei;;Sechs;;Fünf|Früher waren sie mit glattem, hellem Kalkstein verkleidet.||
+Altes Ägypten|1|Welches Haustier verehrten die Alten Ägypter besonders?|Katze;;Hamster;;Meerschweinchen;;Kaninchen|Katzen schützten die Kornspeicher vor Mäusen und wurden sogar mumifiziert.||
+Altes Ägypten|2|Welche ägyptische Königin ist durch ihre bemalte Büste im Neuen Museum in Berlin berühmt?|Nofretete;;Hatschepsut;;Isis;;Nefertari|Ihr Name bedeutet ungefähr „Die Schöne ist gekommen“.||
+Altes Ägypten|2|Welchen Tierkopf hat der ägyptische Gott Anubis?|Schakal;;Falke;;Krokodil;;Widder|Er galt als Beschützer der Gräber.||
+Altes Ägypten|2|Mit welchem Tierkopf wurde der ägyptische Himmelsgott Horus dargestellt?|Falke;;Katze;;Schakal;;Nilpferd|Der Pharao galt als irdische Gestalt dieses Gottes.||
+Altes Ägypten|2|Wie heißt der ägyptische Sonnengott?|=Re;;Ra;;Amun-Re;;Amun-Ra|Der Sage nach fuhr er jeden Tag in einer Barke über den Himmel.||
+Altes Ägypten|1|Wie hieß ein Mann, der im Alten Ägypten beruflich lesen und schreiben konnte?|Schreiber;;Gladiator;;Knappe;;Senator|Sie führten Listen über Ernten und Steuern und waren hoch angesehen.||
+Altes Ägypten|2|Was ließ die jährliche Überschwemmung auf den Feldern der Alten Ägypter zurück?|Fruchtbaren Schlamm;;Goldstaub;;Salz;;Wüstensand|Darum konnte mitten in der Wüste viel Getreide wachsen.||
+Altes Ägypten|2|In welchem Tal ließen sich viele Pharaonen in versteckten Felsgräbern bestatten?|Tal der Könige;;Tal der Tempel;;Tal des Todes;;Tal der Loire|Die Verstecke sollten vor Grabräubern schützen.||
+Altes Ägypten|3|Welche Frau regierte im 15. Jahrhundert v. Chr. als Pharao und schickte Schiffe ins Land Punt?|Hatschepsut;;Kleopatra;;Teje;;Nofretete|Auf Bildern ließ sie sich sogar mit dem Bart der Könige zeigen.||
+Altes Ägypten|3|Welcher Pharao ließ die Felsentempel von Abu Simbel bauen?|Ramses II.;;Tutanchamun;;Cheops;;Djoser|In den 1960er-Jahren wurden die Tempel vor einem Stausee gerettet.||
+Altes Ägypten|3|Wer entzifferte 1822 die ägyptischen Hieroglyphen?|Jean-François Champollion;;Heinrich Schliemann;;Howard Carter;;Alexander von Humboldt|Er beherrschte schon als Jugendlicher viele alte Sprachen.||
+Altes Ägypten|2|Welche Form hat die älteste große Pyramide Ägyptens in Sakkara?|Stufenpyramide;;Rundpyramide;;Knickpyramide;;Doppelpyramide|Der Baumeister Imhotep errichtete sie für König Djoser.||
+Altes Ägypten|2|Welches Organ ließen die Ägypter beim Mumifizieren meist im Körper?|Herz;;Leber;;Lunge;;Magen|Sie glaubten, es werde im Totengericht gegen eine Feder gewogen.||
+Altes Ägypten|3|Wie heißen die Krüge, in denen die Organe der Mumien aufbewahrt wurden?|Kanopen;;Amphoren;;Sarkophage;;Obelisken|Ihre Deckel hatten oft die Köpfe von Schutzgöttern.||
+Altes Ägypten|2|Wie nennt man die hohen, spitz zulaufenden Steinpfeiler der Ägypter?|Obelisken;;Minarette;;Säulenheilige;;Menhire|Mehrere davon stehen heute in Rom, einer in Paris.||
+Altes Ägypten|1|Welcher Käfer galt im Alten Ägypten als Glücksbringer?|Skarabäus;;Marienkäfer;;Maikäfer;;Hirschkäfer|Der Mistkäfer rollt Kugeln und erinnerte an die wandernde Sonne.||
+Altes Ägypten|1|Die Alten Ägypter gaben ihren Toten Essen und Schmuck mit ins Grab.|W|Sie glaubten an ein Weiterleben im Jenseits.||
+Altes Ägypten|2|Die Pyramiden von Gizeh sind jünger als das Kolosseum in Rom.|F|Sie waren beim Bau des Kolosseums schon mehr als 2.500 Jahre alt.||
+Altes Ägypten|2|Wie viele große Pyramiden stehen in Gizeh nebeneinander?|Drei;;Zwei;;Fünf;;Sieben|Zu ihnen gehören auch mehrere kleine Pyramiden für Königinnen.||
+Altes Ägypten|2|Welche beiden Tiere trug der Pharao als Zeichen an der Stirn?|+Kobra;;+Geier;;-Löwe;;-Krokodil|Sie standen für Unterägypten und Oberägypten.||
+Altes Ägypten|3|Schätze: Wie viele Jahre alt war Tutanchamun ungefähr, als er Pharao wurde?|~9;;3;;40;;2;;Jahre|Er starb schon mit etwa 18 oder 19 Jahren.||
+Altes Ägypten|1|Aus welchem Material besteht die berühmte Totenmaske des Tutanchamun vor allem?|Gold;;Holz;;Silber;;Bronze|Sie wiegt rund elf Kilogramm.||
+Griechenland|1|Wie heißt der Berg, auf dem die griechischen Götter wohnen sollten?|=Olymp;;Olympos;;Der Olymp;;Berg Olymp|Er ist mit über 2.900 Metern der höchste Berg Griechenlands.||
+Griechenland|1|Wer war in der griechischen Sage der Gott des Meeres?|Poseidon;;Apollon;;Hermes;;Ares|Sein Zeichen ist der Dreizack.||
+Griechenland|1|Wie sah das Ungeheuer Minotauros aus der griechischen Sage aus?|Mensch mit Stierkopf;;Pferd mit Flügeln;;Löwe mit Adlerkopf;;Frau mit Fischschwanz|Es lebte im Labyrinth auf der Insel Kreta.||
+Griechenland|2|Mit welchem Hilfsmittel fand Theseus aus dem Labyrinth heraus?|Einem Wollfaden;;Einer Landkarte;;Einer Fackel;;Einem Kompass|Die Königstochter Ariadne hatte ihn ihm gegeben.||
+Griechenland|1|Was hatte die Medusa der griechischen Sage statt Haaren auf dem Kopf?|Schlangen;;Federn;;Flammen;;Blumen|Wer sie ansah, wurde angeblich zu Stein.||
+Griechenland|1|Wie heißt das geflügelte Pferd der griechischen Sage?|Pegasus;;Sleipnir;;Bukephalos;;Zentaur|Nach ihm ist auch ein Sternbild benannt.||
+Griechenland|1|Welcher Held der griechischen Sage musste zwölf schwere Aufgaben erfüllen?|Herakles;;Achilles;;Orpheus;;Jason|Die Römer nannten ihn Herkules.||
+Griechenland|2|An welcher Körperstelle war der Held Achilles verwundbar?|Ferse;;Knie;;Schulter;;Stirn|Heute ist danach eine Sehne am Fuß benannt.||
+Griechenland|1|Wer flog der Sage nach zu nah an die Sonne, sodass das Wachs seiner Flügel schmolz?|Ikarus;;Hermes;;Perseus;;Prometheus|Sein Vater Dädalus hatte die Flügel gebaut und ihn gewarnt.||
+Griechenland|2|Wer brachte den Menschen in der griechischen Sage das Feuer?|Prometheus;;Hephaistos;;Atlas;;Dionysos|Zur Strafe ließ Zeus ihn an einen Felsen ketten.||
+Griechenland|2|Welche Göttin ist die Schutzherrin von Athen?|Athene;;Hera;;Aphrodite;;Artemis|Ihre heiligen Zeichen sind die Eule und der Olivenbaum.||
+Griechenland|2|Wer war die griechische Göttin der Liebe und Schönheit?|Aphrodite;;Demeter;;Hestia;;Nike|Die Römer nannten sie Venus.||
+Griechenland|2|Welcher griechische Gott war der Bote der Götter?|Hermes;;Ares;;Hades;;Apollon|Er trug Sandalen mit kleinen Flügeln.||
+Griechenland|2|Wer war in der griechischen Sage der Herrscher der Unterwelt?|Hades;;Zeus;;Helios;;Pan|Den Eingang bewachte der dreiköpfige Hund Kerberos.||
+Griechenland|1|Was durfte Pandora in der griechischen Sage auf keinen Fall öffnen?|Eine Büchse;;Ein Buch;;Ein Fenster;;Ein Stadttor|Heraus kamen alle Übel der Welt, zurück blieb die Hoffnung.||
+Griechenland|1|Wie heißt der erste Buchstabe des griechischen Alphabets?|Alpha;;Beta;;Omega;;Delta|Zusammen mit dem zweiten Buchstaben ergibt er das Wort „Alphabet“.||
+Griechenland|1|Was bekamen die Sieger der Olympischen Spiele der Antike in Olympia?|Einen Kranz aus Olivenzweigen;;Eine Goldmedaille;;Einen Silberpokal;;Eine Geldkarte|In ihrer Heimatstadt wurden sie wie Helden gefeiert.||
+Griechenland|2|Wie viele Jahre lagen in der Antike zwischen zwei Olympischen Spielen?|Vier;;Zwei;;Fünf;;Zehn|Diese Zeitspanne heißt Olympiade.||
+Griechenland|3|In welches Jahr legt die Überlieferung die ersten Olympischen Spiele?|776 v. Chr.;;476 v. Chr.;;146 v. Chr.;;1200 v. Chr.|Anfangs gab es nur einen einzigen Wettlauf.||
+Griechenland|2|Welche Eigenschaft sagte man den Kriegern aus Sparta nach?|Strenge und harte Erziehung;;Liebe zum Luxus;;Angst vor Pferden;;Freude am Dichten|Das Wort „spartanisch“ bedeutet heute einfach und streng.||
+Griechenland|2|Welcher Philosoph sagte sinngemäß: „Ich weiß, dass ich nichts weiß“?|Sokrates;;Pythagoras;;Epikur;;Heraklit|Er schrieb selbst nichts auf. Wir kennen ihn vor allem durch Platon.||
+Griechenland|2|Welcher Philosoph soll in einem Fass gelebt haben?|Diogenes;;Platon;;Thales;;Archimedes|Er bat Alexander den Großen angeblich nur, ihm aus der Sonne zu gehen.||
+Griechenland|3|Wessen Schüler war Platon?|Sokrates;;Aristoteles;;Diogenes;;Euklid|Später gründete Platon in Athen eine eigene Schule, die Akademie.||
+Griechenland|1|Was rief Archimedes der Legende nach, als er in der Badewanne eine Idee hatte?|Heureka!;;Hurra!;;Veni, vidi, vici!;;Hallo!|Das bedeutet auf Griechisch „Ich habe es gefunden!“.||
+Griechenland|2|Nach welchem Griechen ist der Satz über rechtwinklige Dreiecke benannt, in dem a² + b² = c² gilt?|Pythagoras;;Homer;;Hippokrates;;Perikles|Er gründete im 6. Jahrhundert v. Chr. eine Schule in Süditalien.||
+Griechenland|2|Welcher griechische Arzt gilt als Vater der Medizin?|Hippokrates;;Sophokles;;Herodot;;Solon|Ein berühmter Eid für Ärzte trägt seinen Namen.||
+Griechenland|2|Welchem Dichter werden die „Ilias“ und die „Odyssee“ zugeschrieben?|=Homer;;Homeros|Der Überlieferung nach war er blind.||
+Griechenland|3|Wer gilt als „Vater der Geschichtsschreibung“?|Herodot;;Aristophanes;;Pindar;;Demokrit|Er berichtete über die Kriege der Griechen gegen die Perser.||
+Griechenland|3|Bei welchem Ort besiegten die Athener 490 v. Chr. ein persisches Heer?|Marathon;;Olympia;;Delphi;;Korinth|Die Legende vom Boten, der nach Athen rannte, gab dem Marathonlauf den Namen.||
+Griechenland|3|Wo fragten die Griechen ein berühmtes Orakel um Rat?|Delphi;;Theben;;Mykene;;Rhodos|Die Priesterin Pythia gab dort oft rätselhafte Antworten.||
+Griechenland|2|Wie heißt der Burgberg über der Stadt Athen?|Akropolis;;Agora;;Olymp;;Kapitol|Das Wort bedeutet „Oberstadt“.||
+Griechenland|2|Im antiken Griechenland spielten in Theaterstücken nur Männer mit.|W|Sie trugen Masken und spielten auch die Frauenrollen.||
+Griechenland|1|Im antiken Athen durften auch Frauen und Sklaven über Gesetze abstimmen.|F|Mitbestimmen durften nur freie männliche Bürger.||
+Griechenland|2|Wen besiegte Odysseus, indem er ihm das einzige Auge nahm?|Den Zyklopen Polyphem;;Den Riesen Atlas;;Den Hund Kerberos;;Den Drachen Fafnir|Er hatte sich ihm vorher mit dem Namen „Niemand“ vorgestellt.||
+Griechenland|3|Wer grub ab den 1870er-Jahren im Hügel Hisarlik nach dem antiken Troja?|Heinrich Schliemann;;Howard Carter;;Theodor Mommsen;;Arthur Evans|Der Kaufmann war durch Homers Dichtung darauf gekommen.||
+Griechenland|2|Welche dieser Figuren sind griechische Göttinnen?|+Athene;;+Artemis;;+Hera;;-Juno|Juno gehört zu den Römern und entspricht der griechischen Hera.||
+Griechenland|2|Welche drei Säulenarten stammen aus dem antiken Griechenland?|Dorisch, ionisch, korinthisch;;Gotisch, barock, romanisch;;Lateinisch, etruskisch, keltisch;;Persisch, ägyptisch, maurisch|Man erkennt sie am oberen Ende, dem Kapitell.||
+Antike|1|Welches dieser sieben Weltwunder der Antike steht heute noch?|Pyramiden von Gizeh;;Koloss von Rhodos;;Leuchtturm von Alexandria;;Hängende Gärten|Es ist zugleich das älteste der sieben Weltwunder.||
+Antike|2|In welcher antiken Stadt sollen die berühmten Hängenden Gärten gewesen sein?|Babylon;;Karthago;;Athen;;Memphis|Ob es sie wirklich gab, ist bis heute nicht bewiesen.||
+Antike|2|Welche Stadt in Ägypten war in der Antike für ihre riesige Bibliothek berühmt?|Alexandria;;Kairo;;Theben;;Assuan|Dort sollen Hunderttausende Schriftrollen gelegen haben.||
+Antike|2|Wie heißt die Schrift der Sumerer, die mit Griffeln in Ton gedrückt wurde?|Keilschrift;;Runen;;Blindenschrift;;Kyrillisch|Viele Tafeln enthalten einfache Listen über Getreide und Vieh.||
+Antike|3|Wie hieß das Land zwischen Euphrat und Tigris in der Antike?|Mesopotamien;;Anatolien;;Phönizien;;Makedonien|Der Name bedeutet „Land zwischen den Flüssen“.||
+Antike|3|Welcher König von Babylon ließ eine berühmte Gesetzessammlung in Stein meißeln?|Hammurabi;;Nebukadnezar II.;;Dareios I.;;Xerxes I.|Die Steinsäule steht heute im Louvre in Paris.||
+Antike|2|In welchem Berliner Museum steht das blaue Ischtar-Tor aus Babylon?|Pergamonmuseum;;Bode-Museum;;Alte Nationalgalerie;;Museum für Naturkunde|Es wurde aus unzähligen Ziegelscherben wieder zusammengesetzt.||
+Antike|3|Welches Seefahrervolk entwickelte ein Alphabet, aus dem das griechische entstand?|Phönizier;;Hunnen;;Kelten;;Wikinger|Ihre Städte Tyros und Sidon liegen im heutigen Libanon.||
+Antike|2|In welchem heutigen Land lag die antike Stadt Karthago?|Tunesien;;Marokko;;Libyen;;Türkei|Karthago war lange die große Gegnerin Roms im Mittelmeer.||
+Antike|2|Wie hieß das Pferd Alexanders des Großen?|Bukephalos;;Pegasus;;Rosinante;;Incitatus|Nach dem Tier benannte er sogar eine Stadt.||
+Antike|3|Welche Aufgabe soll Alexander der Große mit einem Schwerthieb gelöst haben?|Den Gordischen Knoten;;Das Rätsel der Sphinx;;Das Labyrinth;;Den Turmbau zu Babel|Heute meint der Ausdruck eine schwierige Aufgabe, die man einfach löst.||
+Antike|2|Wie heißt die Armee aus Tonfiguren beim Grab des ersten chinesischen Kaisers?|Terrakotta-Armee;;Porzellan-Armee;;Jade-Armee;;Bronze-Armee|Die Krieger sind lebensgroß, und jedes Gesicht sieht anders aus.||
+Römisches Reich|1|Welches Tier säugte der Sage nach die Zwillinge Romulus und Remus?|Eine Wölfin;;Eine Bärin;;Eine Kuh;;Eine Löwin|Das Tier ist bis heute ein Wahrzeichen der Stadt Rom.||
+Römisches Reich|1|Wie heißt das riesige antike Amphitheater mitten in Rom?|=Kolosseum;;Colosseum;;Das Kolosseum;;Kollosseum|Etwa 50.000 Menschen fanden darin Platz.||
+Römisches Reich|1|Wie hieß das Gewand, das vornehme römische Bürger trugen?|Toga;;Kimono;;Frack;;Kilt|Das lange Tuch musste kunstvoll um den Körper gelegt werden.||
+Römisches Reich|1|Wie nannte man einen Soldaten der römischen Armee?|Legionär;;Musketier;;Samurai;;Ritter|Er trug sein Gepäck auf langen Märschen selbst.||
+Römisches Reich|1|Wie hießen die öffentlichen Badehäuser der Römer?|Thermen;;Tempel;;Katakomben;;Arenen|Dort traf man sich auch zum Reden und für Geschäfte.||
+Römisches Reich|2|Wie wurden Fußböden in vielen römischen Badehäusern geheizt?|Mit heißer Luft unter dem Boden;;Mit elektrischem Strom;;Mit Gasöfen;;Mit heißem Sand auf dem Boden|Diese Fußbodenheizung heißt Hypokaustum.||
+Römisches Reich|1|Welche Zahl steht für das römische Zeichen V?|5;;1;;10;;50|Es wird oft als Bild einer offenen Hand erklärt.||
+Römisches Reich|2|Welche Zahl steht für das römische Zeichen L?|50;;100;;500;;5|Mit wenigen Buchstaben konnten die Römer alle ihre Zahlen schreiben.||
+Römisches Reich|2|Welche Zahl steht für das römische Zeichen C?|100;;50;;500;;1000|Man kann sich das lateinische Wort „centum“ dazu merken.||
+Römisches Reich|2|Für welche Zahl hatten die Römer kein eigenes Zahlzeichen?|Null;;Eins;;Fünfzig;;Tausend|Unsere heutigen Ziffern stammen ursprünglich aus Indien.||
+Römisches Reich|2|Wie hieß der römische Göttervater?|Jupiter;;Mars;;Merkur;;Neptun|Nach ihm ist der größte Planet unseres Sonnensystems benannt.||
+Römisches Reich|2|Welcher römische Gott war für den Krieg zuständig?|Mars;;Apollo;;Vulcanus;;Bacchus|Auch der Monat März trägt seinen Namen.||
+Römisches Reich|1|Welcher Monat ist nach Julius Caesar benannt?|Juli;;Juni;;August;;Januar|Caesar führte auch einen neuen Kalender mit Schaltjahren ein.||
+Römisches Reich|2|Welcher Monat ist nach dem ersten römischen Kaiser benannt?|August;;September;;Mai;;März|Vorher hieß der Monat einfach „Sextilis“, der sechste.||
+Römisches Reich|2|Was bedeutet Caesars Satz „Veni, vidi, vici“?|Ich kam, ich sah, ich siegte;;Ich denke, also bin ich;;Auch du, mein Sohn;;Der Würfel ist gefallen|So soll er einen besonders schnellen Sieg gemeldet haben.||
+Römisches Reich|2|Welchen Fluss überschritt Caesar 49 v. Chr. und begann damit einen Bürgerkrieg?|Rubikon;;Tiber;;Rhein;;Donau|Bis heute heißt „den Rubikon überschreiten“, dass es kein Zurück mehr gibt.||
+Römisches Reich|2|Wer führte im 1. Jahrhundert v. Chr. einen großen Sklavenaufstand gegen Rom an?|Spartacus;;Brutus;;Cicero;;Vercingetorix|Er war aus einer Gladiatorenschule in Capua geflohen.||
+Römisches Reich|3|Welcher gallische Fürst kämpfte 52 v. Chr. gegen Caesar?|Vercingetorix;;Arminius;;Marbod;;Attila|Er musste sich nach der Belagerung von Alesia ergeben.||
+Römisches Reich|1|In welchem Land leben Asterix und Obelix, die sich gegen die Römer wehren?|Gallien;;Germanien;;Ägypten;;Britannien|So nannten die Römer ungefähr das Gebiet des heutigen Frankreichs.||
+Römisches Reich|2|Welche dieser deutschen Städte wurden von den Römern gegründet?|+Köln;;+Trier;;+Augsburg;;-Berlin|Augsburg hieß bei den Römern „Augusta Vindelicum“.||
+Römisches Reich|2|Wie hieß Köln zur Römerzeit?|Colonia;;Londinium;;Vindobona;;Lutetia|Das lateinische Wort bedeutet Siedlung.||
+Römisches Reich|3|Welche heutige Hauptstadt hieß bei den Römern Vindobona?|Wien;;Bern;;Prag;;Budapest|Unter dem Hohen Markt kann man Reste des Lagers besichtigen.||
+Römisches Reich|3|Welche heutige Hauptstadt hieß bei den Römern Lutetia?|Paris;;London;;Lissabon;;Brüssel|Die Reste eines Amphitheaters sind dort noch zu sehen.||
+Römisches Reich|2|Welcher Kaiser ließ im Norden Englands einen langen Grenzwall bauen?|Hadrian;;Nero;;Trajan;;Caligula|Der Wall reicht fast von Küste zu Küste.||
+Römisches Reich|3|Unter welchem Kaiser hatte das Römische Reich um 117 n. Chr. seine größte Ausdehnung?|Trajan;;Augustus;;Nero;;Konstantin|Eine hohe Säule in Rom zeigt seine Feldzüge in Bildern.||
+Römisches Reich|2|Welcher Kaiser regierte, als 64 n. Chr. ein großer Brand Rom verwüstete?|Nero;;Augustus;;Titus;;Vespasian|Dass er dabei gesungen haben soll, ist wohl nur eine Legende.||
+Römisches Reich|3|Welcher römische Kaiser schrieb die „Selbstbetrachtungen“?|Marc Aurel;;Tiberius;;Domitian;;Caracalla|Er gilt als „Philosoph auf dem Kaiserthron“.||
+Römisches Reich|2|Wie hieß die Versammlung angesehener Männer, die in Rom über Politik beriet?|Senat;;Bundestag;;Thing;;Kongress|Auch in den USA gibt es heute eine Kammer mit diesem Namen.||
+Römisches Reich|1|Womit schrieben römische Kinder in der Schule auf Wachstafeln?|Mit einem Griffel;;Mit einem Kugelschreiber;;Mit Kreide;;Mit Wasserfarben|Mit dem flachen Ende konnte man Fehler wieder glattstreichen.||
+Römisches Reich|1|Die Römer bauten ein großes Netz aus gepflasterten Straßen.|W|Das berühmteste Stück, die Via Appia, kann man noch heute begehen.||
+Römisches Reich|1|Die alten Römer aßen gerne Pizza mit Tomaten.|F|Tomaten stammen aus Amerika und waren in Europa noch unbekannt.||
+Römisches Reich|2|Von den Wachtürmen am Limes konnten die Römer Signale an die Nachbartürme weitergeben.|W|Mit Feuer, Rauch oder Hörnern warnten sich die Wachen gegenseitig.||
+Römisches Reich|2|Alle Gladiatoren im alten Rom waren reiche Senatoren.|F|Die meisten waren Sklaven oder Kriegsgefangene, einige meldeten sich freiwillig.||
+Römisches Reich|1|Welches Transportmittel stand bei Rennen im Circus Maximus im Mittelpunkt?|Pferdewagen;;Ruderboote;;Kamele;;Fahrräder|Die Rennställe hatten Farben, und die Fans feuerten sie laut an.||
+Römisches Reich|3|Schätze: In welchem Jahr v. Chr. wurde Rom der Sage nach gegründet?|~753;;300;;1500;;50;;v. Chr.|Dazu gibt es den Merkspruch „Sieben-fünf-drei, Rom kroch aus dem Ei“.||
+Römisches Reich|3|Wie hieß die Hauptstadt des Oströmischen Reiches?|Konstantinopel;;Karthago;;Jerusalem;;Ravenna|Heute heißt die Stadt Istanbul.||
+Römisches Reich|3|Ordne diese Römer nach ihrer Lebenszeit, den frühesten zuerst.|>Caesar;;Augustus;;Trajan;;Marc Aurel|Zwischen dem ersten und dem letzten liegen mehr als 200 Jahre.||
+Römisches Reich|2|Wie hieß der Anführer der Hunnen, der im 5. Jahrhundert das Römische Reich bedrohte?|Attila;;Alarich;;Theoderich;;Dschingis Khan|In der Nibelungensage heißt er König Etzel.||
+Römisches Reich|2|Wen meinten die Römer, wenn sie von „Germanen“ sprachen?|Viele verschiedene Stämme;;Nur die Bayern;;Nur die Sachsen;;Die Bewohner Roms|Dazu zählten zum Beispiel Cherusker, Chatten und Sueben.||
+Wikinger|1|Womit fuhren die Wikinger über das Meer?|Mit Langschiffen;;Mit Dampfschiffen;;Mit U-Booten;;Mit Galeonen|Die Schiffe hatten wenig Tiefgang und kamen auch in Flüsse hinein.||
+Wikinger|1|Welche Figur schmückte oft den Bug eines Wikingerschiffs?|Ein Drachenkopf;;Ein Elefant;;Eine Giraffe;;Ein Pinguin|Er sollte Feinde und böse Geister erschrecken.||
+Wikinger|1|Wie heißt der kleine schlaue Wikingerjunge aus der Zeichentrickserie?|Wickie;;Hägar;;Michel;;Nils|Mit guten Ideen hilft er seinem Vater Halvar.||
+Wikinger|1|Wie heißen die Schriftzeichen der Wikinger?|=Runen;;Rune;;Runenschrift|Viele sind in große Steine geritzt.||
+Wikinger|1|Wie heißt der oberste Gott in der Sagenwelt der Wikinger?|Odin;;Loki;;Balder;;Freyr|Er hat nur ein Auge und zwei Raben als Boten.||
+Wikinger|1|Mit welcher Waffe kämpft der nordische Gott Thor?|Hammer;;Bogen;;Dreizack;;Speer|Wenn es donnert, sollte er damit auf Riesen losgehen.||
+Wikinger|2|Welcher Wochentag ist nach dem Gott Thor oder Donar benannt?|Donnerstag;;Dienstag;;Samstag;;Mittwoch|Auf Englisch heißt der Tag „Thursday“.||
+Wikinger|2|Wie heißt die Halle, in die gefallene Krieger nach dem Glauben der Wikinger kamen?|Walhalla;;Elysium;;Avalon;;Atlantis|Bei Regensburg gibt es eine Ruhmeshalle mit demselben Namen.||
+Wikinger|3|Wie viele Beine hat Odins Pferd Sleipnir?|Acht;;Sechs;;Vier;;Zwölf|Es galt als das schnellste Pferd der Welt.||
+Wikinger|2|Wie heißt der listige Gott der nordischen Sagen, der ständig Ärger macht?|Loki;;Tyr;;Heimdall;;Njörd|Er kann sich in Tiere verwandeln.||
+Wikinger|3|Wie heißt der Weltenbaum in der nordischen Sagenwelt?|Yggdrasil;;Ragnarök;;Mjölnir;;Bifröst|Die riesige Esche verbindet neun Welten miteinander.||
+Wikinger|3|Was bezeichnet das Wort „Ragnarök“ in der nordischen Sage?|Den Untergang der Götter;;Das Fest zur Sommermitte;;Den Hammer Thors;;Das erste Langschiff|Nach dem Untergang soll eine neue, friedliche Welt entstehen.||
+Wikinger|2|Welcher Wikinger gründete um 985 eine Siedlung auf Grönland?|Erik der Rote;;Ragnar Lodbrok;;Knut der Große;;Olaf Tryggvason|Er war von Island verbannt worden.||
+Wikinger|3|Wie nannten die Wikinger das Land, das sie in Nordamerika erreichten?|Vinland;;Danelag;;Midgard;;Thule|Reste einer Siedlung fand man in Neufundland in Kanada.||
+Wikinger|3|Wie hieß der große Handelsplatz der Wikinger bei Schleswig?|Haithabu;;Birka;;Vineta;;Rungholt|Heute gibt es dort ein Museum mit nachgebauten Häusern.||
+Wikinger|2|Warum versenkten Wikinger im 11. Jahrhundert fünf Schiffe im dänischen Roskilde-Fjord?|Als Sperre gegen Feinde;;Als Opfer für Thor;;Als künstliches Riff für Fische;;Als Fundament einer Brücke|Heute stehen die geborgenen Schiffe in einem eigenen Museum.||
+Wikinger|2|Welche Region in Frankreich ist nach den „Nordmännern“ benannt?|Normandie;;Bretagne;;Provence;;Elsass|Der Wikinger Rollo bekam das Gebiet 911 vom französischen König.||
+Wikinger|1|Die meisten Wikinger lebten zu Hause als Bauern, Fischer und Handwerker.|W|Auf Raubzug oder Handelsfahrt ging nur ein Teil von ihnen.||
+Wikinger|2|Wikinger gelangten auf Flüssen bis ins heutige Russland und nach Konstantinopel.|W|Einige dienten sogar als Leibwache des dortigen Kaisers.||
+Wikinger|1|Wikinger wuschen und kämmten sich nie.|F|In ihren Gräbern fand man viele Kämme und Pinzetten.||
+Wikinger|2|Mit dem Überfall auf welches Kloster beginnt oft die Erzählung der Wikingerzeit im Jahr 793?|Lindisfarne;;Cluny;;Lorsch;;Sankt Gallen|Es lag auf einer kleinen Insel vor der englischen Küste.||
+Wikinger|2|Wie hieß die Versammlung, bei der Wikinger Recht sprachen und Streit klärten?|Thing;;Senat;;Zunft;;Turnier|Das Parlament von Island heißt bis heute Althing.||
+Wikinger|2|Auf welcher Insel siedelten Wikinger ab etwa 870 dauerhaft?|Island;;Kreta;;Sizilien;;Zypern|Vorher lebten dort höchstens ein paar Mönche.||
+Mittelalter|1|Wie nannte man im Mittelalter Leute, die auf Märkten jonglierten und Kunststücke zeigten?|Gaukler;;Bischöfe;;Knappen;;Vögte|Diese Leute zogen oft von Ort zu Ort.||
+Mittelalter|1|Womit schrieben Mönche im Mittelalter?|Mit Federkiel und Tinte;;Mit Füller;;Mit Bleistift;;Mit Schreibmaschine|Die Federn stammten meist von Gänsen.||
+Mittelalter|2|Aus welchem Material waren die Seiten vieler Bücher im Mittelalter?|Tierhaut;;Baumrinde;;Seide;;Stein|Man nennt es Pergament. Für ein dickes Buch brauchte man viele Tiere.||
+Mittelalter|1|Wer trat im Mittelalter mit Schellenkappe auf und durfte sogar über den König spotten?|Hofnarr;;Hofkoch;;Schatzmeister;;Stallmeister|Unter Scherzen konnte er auch die Wahrheit sagen.||
+Mittelalter|2|Wie hießen die Vereinigungen der Handwerker in den Städten des Mittelalters?|Zünfte;;Fabriken;;Klöster;;Lehen|Sie regelten Preise, Ausbildung und die Qualität der Waren.||
+Mittelalter|2|Wer war im Mittelalter für das Bekämpfen von Bränden in der Stadt verantwortlich?|Die Bürger selbst;;Die Berufsfeuerwehr;;Die Polizei;;Das Technische Hilfswerk|Sie bildeten Ketten und reichten Wassereimer weiter.||
+Mittelalter|1|Wer stand im Mittelalter in der Gesellschaft ganz oben?|Der König;;Der Bauer;;Der Müller;;Der Schmied|Er verlieh Land an Adlige, die ihm dafür Treue schworen.||
+Mittelalter|2|Wie nennt man Land, das ein König einem Adligen für seine Treue überließ?|Lehen;;Zunft;;Pacht;;Zehnt|Wer es bekam, hieß Lehnsmann oder Vasall.||
+Mittelalter|2|Wie hieß die Abgabe der Bauern an die Kirche, der zehnte Teil der Ernte?|Zehnt;;Mitgift;;Zoll;;Maut|In manchen Dörfern stehen noch alte Zehntscheunen.||
+Mittelalter|2|Wie nannte man Bauern, die ihrem Herrn gehörten und nicht einfach wegziehen durften?|Leibeigene;;Freiherren;;Patrizier;;Knappen|In Preußen wurde diese Abhängigkeit erst ab 1807 aufgehoben.||
+Mittelalter|2|Was bedeutete der Spruch „Stadtluft macht frei“?|Wer lange genug in der Stadt lebte, wurde frei;;In der Stadt musste niemand arbeiten;;Die Stadt war besonders sauber;;In Städten gab es keine Gesetze|Meist galt die Frist von einem Jahr und einem Tag.||
+Mittelalter|2|Welcher Baustil mit spitzen Bögen und hohen Fenstern prägt den Kölner Dom?|Gotik;;Romanik;;Barock;;Klassizismus|Der Stil entstand im 12. Jahrhundert in Frankreich.||
+Mittelalter|2|Woran erkennt man romanische Kirchen besonders gut?|An Rundbögen und dicken Mauern;;An Glasfassaden;;An goldenen Zwiebeltürmen;;An Beton und Stahl|Bekannte Beispiele sind die Dome in Speyer und Worms.||
+Mittelalter|3|Schätze: In welchem Jahr wurde der Kölner Dom nach über 600 Jahren fertig?|~1880;;1300;;1950;;20|Der Bau hatte 1248 begonnen und lag lange still.||
+Mittelalter|3|Zu welcher Stadt wollten die Kreuzfahrer beim ersten Kreuzzug?|Jerusalem;;Mekka;;Athen;;Kairo|Papst Urban II. hatte 1095 dazu aufgerufen.||
+Mittelalter|3|Welcher Herrscher eroberte Jerusalem 1187 zurück und galt auch bei Christen als ritterlich?|Saladin;;Süleyman;;Dschingis Khan;;Timur|Lessing machte ihn zur Figur in „Nathan der Weise“.||
+Mittelalter|3|Welche Ordensfrau aus dem Mittelalter schrieb über Heilkräuter und Musik?|Hildegard von Bingen;;Katharina von Bora;;Jeanne d’Arc;;Elisabeth von Thüringen|Sie leitete im 12. Jahrhundert ein Kloster am Rhein.||
+Mittelalter|2|Welches Volk eroberte unter Dschingis Khan ein riesiges Reich in Asien?|Mongolen;;Perser;;Japaner;;Inder|Die Krieger waren hervorragende Reiter und Bogenschützen.||
+Mittelalter|2|Welche Stadt galt als „Königin der Hanse“?|Lübeck;;Hamburg;;Bremen;;Rostock|Das Holstentor war Teil ihrer Befestigung.||
+Mittelalter|2|Wie heißt der bauchige Schiffstyp, mit dem die Hanse ihre Waren transportierte?|Kogge;;Galeere;;Karavelle;;Fregatte|In Bremerhaven kann man ein echtes Schiff von 1380 sehen.||
+Mittelalter|3|Welcher Seeräuber soll um 1400 in Hamburg hingerichtet worden sein?|Klaus Störtebeker;;Francis Drake;;Blackbeard;;Henry Morgan|Seine Mannschaft nannte man Likedeeler, also „Gleichteiler“.||
+Mittelalter|2|Welche dieser Berufe gab es schon im Mittelalter?|+Schmied;;+Bader;;+Müller;;-Lokführer|Ein Bader schnitt Haare, zog aber auch Zähne.||
+Mittelalter|1|Im Mittelalter konnten die meisten Menschen lesen und schreiben.|F|Lesen lernten vor allem Geistliche, einige Adlige und reiche Kaufleute.||
+Mittelalter|2|Im Mittelalter glaubten die meisten Gelehrten, die Erde sei eine Scheibe.|F|Die Kugelform war den Gelehrten bekannt. Der Irrtum entstand erst viel später.||
+Mittelalter|1|In den Städten des Mittelalters schlossen nachts oft Wächter die Tore.|W|Wer zu spät kam, musste draußen bleiben oder zahlen.||
+Mittelalter|1|Wer rief im Mittelalter nachts in den Gassen die Stunden aus?|Nachtwächter;;Türmer;;Postbote;;Bürgermeister|Er trug eine Laterne, ein Horn und eine Hellebarde.||
+Mittelalter|2|Wie heißt die riesige Stickerei, die die Eroberung Englands im Jahr 1066 zeigt?|Teppich von Bayeux;;Quedlinburger Teppich;;Mona Lisa;;Goldenes Vlies|Er ist fast 70 Meter lang und zeigt auch den Halleyschen Kometen.||
+Mittelalter|3|Welcher englische König musste 1215 die Magna Carta anerkennen?|Johann Ohneland;;Richard Löwenherz;;Heinrich VIII.;;Eduard I.|Sie legte fest, dass auch der König sich an Recht halten muss.||
+Mittelalter|1|Welcher Held soll im Sherwood Forest gelebt und den Armen geholfen haben?|Robin Hood;;König Artus;;Wilhelm Tell;;Siegfried|Ob es ihn wirklich gab, weiß niemand sicher.||
+Mittelalter|1|Was soll der Schweizer Sagenheld Wilhelm Tell vom Kopf seines Sohnes geschossen haben?|Einen Apfel;;Einen Hut;;Eine Birne;;Ein Ei|Friedrich Schiller schrieb darüber ein berühmtes Theaterstück.||
+Mittelalter|3|Ordne diese Baustile vom frühesten zum spätesten.|>Romanik;;Gotik;;Renaissance;;Barock|An manchen alten Kirchen sieht man mehrere Stile nebeneinander.||
+Ritter und Burgen|1|Wie nennt man eine junge adlige Frau, die auf einer Burg lebte?|Burgfräulein;;Bäuerin;;Magd;;Nonne|Viele adlige Mädchen lernten Sticken, Reiten und Musizieren.||
+Ritter und Burgen|1|Wie heißt der höchste Turm einer Burg?|=Bergfried;;Der Bergfried;;Bergfried-Turm|Er diente als Ausguck und als letzte Zuflucht.||
+Ritter und Burgen|1|Womit stachen Ritter im Turnier aufeinander zu?|Lanze;;Axt;;Dolch;;Sense|Sieger war, wer den Gegner aus dem Sattel hob.||
+Ritter und Burgen|1|Womit schützte ein Ritter seinen Kopf im Kampf?|Helm;;Krone;;Hut;;Turban|Durch den schmalen Sehschlitz konnte er nur wenig sehen.||
+Ritter und Burgen|1|Woran erkannte man einen Ritter in voller Rüstung?|An seinem Wappen;;An seiner Stimme;;An seinen Schuhen;;An seinem Namensschild|Löwen und Adler waren als Zeichen besonders beliebt.||
+Ritter und Burgen|2|Wie hieß ein Junge, der ab etwa sieben Jahren an einem fremden Hof für das Rittertum lernte?|Page;;Knecht;;Geselle;;Novize|Mit etwa 14 Jahren wurde er dann Knappe.||
+Ritter und Burgen|2|Ordne die Stufen auf dem Weg zum Ritter, von der ersten zur letzten.|>Page;;Knappe;;Ritter|Die ganze Ausbildung dauerte rund 14 Jahre.||
+Ritter und Burgen|1|Wie heißt der Raum unter der Burg, in dem man Gefangene einsperrte?|Verlies;;Kemenate;;Rittersaal;;Zwinger|Oft kam man nur durch ein Loch in der Decke hinein.||
+Ritter und Burgen|2|Wie nannte man den heizbaren Wohnraum einer Burg?|Kemenate;;Verlies;;Zinne;;Palisade|Das Wort hängt mit dem lateinischen „caminata“ für Kamin zusammen.||
+Ritter und Burgen|2|Wie heißen die gezackten Aufsätze oben auf einer Burgmauer?|Zinnen;;Zargen;;Giebel;;Gauben|Dahinter konnten sich Verteidiger vor Pfeilen schützen.||
+Ritter und Burgen|2|Wozu dienten die schmalen Schlitze in Burgmauern?|Zum Schießen mit Pfeil und Bogen;;Zum Lüften der Küche;;Zum Einwerfen der Post;;Zum Trocknen der Wäsche|Sie wurden nach innen breiter, damit der Schütze Platz hatte.||
+Ritter und Burgen|2|Wie heißt die Wurfmaschine, die mit einem Gegengewicht schwere Steine schleuderte?|Blide;;Kogge;;Ballista;;Hellebarde|Ein großes Modell konnte Steine über hundert Meter weit werfen.||
+Ritter und Burgen|1|Womit rammten Angreifer das Tor einer Burg ein?|Mit einem Rammbock;;Mit einem Bagger;;Mit einer Säge;;Mit einem Amboss|Der dicke Baumstamm hatte oft eine Spitze aus Eisen.||
+Ritter und Burgen|2|Wie heißt das schwere Eisengitter, das man am Burgtor herunterlassen konnte?|Fallgatter;;Schlagbaum;;Falltür;;Fußangel|Im Notfall fiel es in wenigen Augenblicken herab.||
+Ritter und Burgen|1|Was ist ein Kettenhemd?|Schutzkleidung aus Eisenringen;;Ein Hemd mit Halskette;;Ein Umhang aus Wolle;;Ein Nachthemd für Gefangene|Es konnte aus Zehntausenden kleinen Ringen bestehen.||
+Ritter und Burgen|2|Was bedeutete es, wenn ein Ritter jemandem den Fehdehandschuh hinwarf?|Er forderte ihn heraus;;Er bat um Verzeihung;;Er wollte ihm danken;;Er hatte kalte Hände|Wer den Handschuh aufhob, nahm die Herausforderung an.||
+Ritter und Burgen|3|Wie nannte man die Liebeslieder, die im Mittelalter an Höfen vorgetragen wurden?|Minnesang;;Gregorianik;;Moritat;;Madrigal|Ein berühmter Sänger war Walther von der Vogelweide.||
+Ritter und Burgen|2|Auf welcher Burg in Thüringen soll der Sage nach ein Sängerkrieg stattgefunden haben?|Wartburg;;Burg Eltz;;Burg Hohenzollern;;Marksburg|Die Burg liegt hoch über der Stadt Eisenach.||
+Ritter und Burgen|1|Welcher König soll sich mit seinen Rittern an einem runden Tisch getroffen haben?|Artus;;Barbarossa;;Lear;;Etzel|An einem runden Tisch hat niemand einen besseren Platz.||
+Ritter und Burgen|2|Wie heißt das Schwert von König Artus?|=Excalibur;;Exkalibur;;Caliburn|Die Fee vom See soll es ihm gegeben haben.||
+Ritter und Burgen|1|Wie heißt der Zauberer in der Sage von König Artus?|Merlin;;Gandalf;;Catweazle;;Dumbledore|Er soll den jungen König erzogen und beraten haben.||
+Ritter und Burgen|3|Welcher Ritter hatte eine eiserne Hand?|Götz von Berlichingen;;Ulrich von Hutten;;Franz von Sickingen;;Oswald von Wolkenstein|Goethe schrieb über ihn ein Theaterstück.||
+Ritter und Burgen|3|Welche Ordensritter trugen einen weißen Mantel mit schwarzem Kreuz?|Deutscher Orden;;Templer;;Johanniter;;Hosenbandorden|Ihr Hauptsitz war lange die Marienburg im heutigen Polen.||
+Ritter und Burgen|1|Womit besiegt Siegfried in der Nibelungensage den Drachen?|Mit seinem Schwert;;Mit einer Kanone;;Mit Gift;;Mit einem Zauberspruch|Das Bad im Drachenblut machte ihn fast unverwundbar.||
+Ritter und Burgen|3|Welches Blatt fiel Siegfried in der Sage beim Bad im Drachenblut auf den Rücken?|Lindenblatt;;Eichenblatt;;Ahornblatt;;Kleeblatt|An dieser Stelle blieb er verwundbar.||
+Ritter und Burgen|1|Auf Burgen gab es im Mittelalter überall Glasfenster und warme Heizungen.|F|Meist hielten nur Holzläden oder Stoffe die Kälte ab.||
+Ritter und Burgen|1|Viele Burgen wurden auf Bergen gebaut, weil man sie dort gut verteidigen konnte.|W|Im Flachland baute man stattdessen oft Wasserburgen.||
+Ritter und Burgen|2|Eine Ritterrüstung war so schwer, dass kein Ritter darin allein aufstehen konnte.|F|Eine Feldrüstung wog etwa 20 bis 25 Kilogramm und war gut beweglich.||
+Ritter und Burgen|2|Welche Erfindung machte Burgmauern und Rüstungen immer nutzloser?|Kanonen und Gewehre;;Der Buchdruck;;Die Brille;;Der Kompass|Bald baute man stattdessen niedrige, dicke Festungen.||
+Ritter und Burgen|1|Was gehört zu einer Ritterburg?|+Burgtor;;+Wehrgang;;+Brunnen;;-Bahnhof|Ohne eigenes Wasser hätte man keine Belagerung überstanden.||
+Heiliges Römisches Reich|1|Welche Form hat die berühmte Reichskrone der römisch-deutschen Kaiser?|Achteckig;;Rund;;Dreieckig;;Quadratisch|Sie ist mit Edelsteinen und Perlen geschmückt und liegt in der Wiener Hofburg.||
+Heiliges Römisches Reich|2|Wie nannte man die Burgen und Höfe, in denen die reisenden Könige des Mittelalters wohnten?|Pfalzen;;Kasernen;;Kontore;;Herbergen|Die Könige zogen ständig umher und regierten von unterwegs.||
+Heiliges Römisches Reich|1|Welches Tier war das Wappentier des Heiligen Römischen Reiches?|Adler;;Löwe;;Bär;;Pferd|Später bekam er im Wappen sogar zwei Köpfe.||
+Heiliges Römisches Reich|2|Wohin zog König Heinrich IV. im Winter 1077, um den Papst um Verzeihung zu bitten?|Canossa;;Avignon;;Venedig;;Assisi|Heute meint ein „Gang“ dorthin eine demütige Bitte.||
+Heiliges Römisches Reich|3|Welcher Papst hatte König Heinrich IV. aus der Kirche ausgeschlossen?|Gregor VII.;;Leo X.;;Urban II.;;Innozenz III.|Beide stritten darum, wer Bischöfe einsetzen darf.||
+Heiliges Römisches Reich|2|Wie nannte man Städte, die nur dem Kaiser unterstanden?|Reichsstädte;;Kreisstädte;;Residenzstädte;;Hafenstädte|Beispiele waren Nürnberg, Augsburg und Ulm.||
+Heiliges Römisches Reich|2|In welchem Berg schläft Kaiser Barbarossa der Sage nach?|Kyffhäuser;;Brocken;;Watzmann;;Zugspitze|Sein Bart soll dabei durch den Tisch gewachsen sein.||
+Heiliges Römisches Reich|1|Der Name „Barbarossa“ bedeutet „Rotbart“.|W|Diesen Beinamen bekam Kaiser Friedrich I. in Italien.||
+Heiliges Römisches Reich|3|In welcher Stadt wurden im Mittelalter die meisten römisch-deutschen Könige gekrönt?|Aachen;;Berlin;;München;;Leipzig|Sie setzten sich dort auf den Thron Karls des Großen.||
+Heiliges Römisches Reich|3|Über welchen Kaiser sagte man, in seinem Reich gehe die Sonne nicht unter?|Karl V.;;Otto I.;;Heinrich IV.;;Rudolf II.|Er war auch König von Spanien und herrschte über Gebiete in Amerika.||
+Heiliges Römisches Reich|1|Im Heiligen Römischen Reich benutzten alle Menschen dieselbe Münze.|F|Viele Fürsten und Städte prägten eigenes Geld.||
+Könige und Kaiser|1|Welche Gegenstände gehörten zum Schmuck vieler Herrscher bei der Krönung?|+Krone;;+Zepter;;+Reichsapfel;;-Regenschirm|Die goldene Kugel mit dem Kreuz stand für die Welt.||
+Könige und Kaiser|1|Wie nennt man den prächtigen Sessel eines Königs?|=Thron;;Königsthron;;Der Thron|Er stand meist erhöht, damit der Herrscher über allen saß.||
+Könige und Kaiser|2|Welcher englische König war auf Kreuzzug, während sein Bruder Johann im Land Unruhe stiftete?|Richard Löwenherz;;Heinrich VIII.;;Karl I.;;Wilhelm III.|Auf dem Rückweg wurde er in Österreich gefangen genommen.||
+Könige und Kaiser|1|Welchen Beinamen hatte der bayerische König Ludwig II.?|Märchenkönig;;Sonnenkönig;;Soldatenkönig;;Bettelkönig|Er liebte die Opern Richard Wagners und ließ sich nachts im Schlitten fahren.||
+Könige und Kaiser|2|In welchem See kam König Ludwig II. von Bayern 1886 ums Leben?|Starnberger See;;Chiemsee;;Bodensee;;Königssee|Wie genau er starb, ist bis heute rätselhaft.||
+Könige und Kaiser|2|Auf welcher Insel ließ Ludwig II. ein Schloss nach dem Vorbild von Versailles bauen?|Herrenchiemsee;;Mainau;;Reichenau;;Lindau|Die Spiegelgalerie dort ist sogar länger als das Original.||
+Könige und Kaiser|2|Welche Kaiserin regierte Russland und war eine deutsche Prinzessin?|Katharina die Große;;Maria Theresia;;Elisabeth I.;;Königin Luise|Sie kam aus dem Fürstenhaus Anhalt-Zerbst.||
+Könige und Kaiser|2|Welcher russische Zar lernte in den Niederlanden selbst den Schiffbau?|Peter der Große;;Iwan der Schreckliche;;Nikolaus II.;;Alexander I.|Er gründete später eine neue Hauptstadt an der Ostsee.||
+Könige und Kaiser|2|Wie viele Kinder hatte Kaiserin Maria Theresia?|16;;2;;5;;9|Eine ihrer Töchter war die französische Königin Marie-Antoinette.||
+Könige und Kaiser|1|Wer folgte 2022 auf Königin Elisabeth II. auf den britischen Thron?|Charles III.;;William IV.;;Georg VI.;;Eduard VIII.|Er war schon 73 Jahre alt und hatte so lange gewartet wie kein Thronfolger vor ihm.||
+Könige und Kaiser|1|Nach welcher britischen Königin ist das „viktorianische Zeitalter“ benannt?|Victoria;;Anne;;Mary;;Elisabeth I.|Sie regierte fast 64 Jahre und wurde „Großmutter Europas“ genannt.||
+Könige und Kaiser|2|Wie heißt die offizielle Residenz der britischen Könige in London?|Buckingham Palace;;Schloss Balmoral;;Tower;;Schloss Windsor|Ist der Monarch zu Hause, weht seine eigene Flagge auf dem Dach.||
+Könige und Kaiser|1|Wie heißt der Titel der früheren russischen Kaiser?|Zar;;Sultan;;Schah;;Khan|Das Wort geht auf den Namen Caesar zurück.||
+Könige und Kaiser|2|Wie lautet der Titel des japanischen Kaisers?|Tenno;;Shogun;;Mikado-San;;Daimyo|Das Wort bedeutet ungefähr „himmlischer Herrscher“.||
+Könige und Kaiser|3|Welcher dieser Herrscher wurde als Kind im Alter von zwei Jahren letzter Kaiser von China?|Puyi;;Kangxi;;Qianlong;;Kublai Khan|Später arbeitete er in Peking in einem botanischen Garten.||
+Könige und Kaiser|3|Welche Königin wurde 1587 auf Befehl Elisabeths I. hingerichtet?|Maria Stuart;;Anne Boleyn;;Marie-Antoinette;;Katharina von Aragon|Sie war Königin von Schottland gewesen.||
+Könige und Kaiser|2|Am Hof des Sonnenkönigs trugen viele Männer Perücken.|W|Auch der König selbst trug prächtige lange Locken.||
+Könige und Kaiser|1|Ein König wurde früher immer vom ganzen Volk gewählt.|F|Meist erbte der älteste Sohn den Thron.||
+Könige und Kaiser|1|Wer stand am Hof des Königs dafür bereit, seine Speisen auf Gift zu prüfen?|Vorkoster;;Mundschenk;;Kämmerer;;Herold|Wurde er nicht krank, durfte der König essen.||
+Könige und Kaiser|3|Welcher Kaiser regierte Österreich 68 Jahre lang, bis 1916?|Franz Joseph I.;;Karl I.;;Leopold II.;;Joseph II.|Er stand angeblich jeden Morgen gegen vier Uhr auf.||
+Könige und Kaiser|2|Welcher Preußenkönig lud den Denker Voltaire an seinen Hof ein?|Friedrich der Große;;Friedrich Wilhelm I.;;Wilhelm I.;;Friedrich Wilhelm IV.|Der König schrieb selbst lieber Französisch als Deutsch.||
+Historische Königreiche|1|Welches Land hatte früher Pharaonen, dann Könige und ist heute eine Republik?|Ägypten;;Schweden;;Spanien;;Norwegen|König Faruk musste 1952 nach einem Aufstand von Offizieren abdanken.||
+Historische Königreiche|2|Welches Volk baute die Bergstadt Machu Picchu?|Inka;;Azteken;;Maya;;Olmeken|Sie liegt in Peru auf rund 2.400 Metern Höhe.||
+Historische Königreiche|2|Wofür nutzten die Inka Schnüre mit vielen Knoten?|Zum Festhalten von Zahlen;;Zum Fischen;;Als Schmuck für Lamas;;Als Leiter|Diese Knotenschnüre heißen Quipu.||
+Historische Königreiche|2|Welche Kultur baute die Pyramide von Chichén Itzá in Mexiko?|Maya;;Inka;;Römer;;Perser|An zwei Tagen im Jahr sieht der Schatten dort wie eine Schlange aus.||
+Historische Königreiche|3|Welcher spanische Eroberer besiegte ab 1519 das Reich der Azteken?|Hernán Cortés;;Francisco Pizarro;;Vasco Núñez de Balboa;;Juan Carlos|Eingeschleppte Krankheiten töteten dabei sehr viele Menschen.||
+Historische Königreiche|3|Welcher spanische Eroberer besiegte ab 1532 das Inkareich?|Francisco Pizarro;;Hernán Cortés;;Bartolomeu Dias;;Diego Velázquez|Er nahm den Herrscher Atahualpa durch eine List gefangen.||
+Historische Königreiche|3|Welche heutige Hauptstadt steht auf den Resten der Aztekenstadt Tenochtitlán?|Mexiko-Stadt;;Lima;;Bogotá;;Havanna|Die alte Stadt lag auf Inseln in einem See.||
+Historische Königreiche|2|Von welchem Land war August der Starke, der Kurfürst von Sachsen, zugleich König?|Polen;;Schweden;;Ungarn;;Dänemark|Er machte Dresden mit prächtigen Bauten berühmt.||
+Historische Königreiche|2|Wie hieß das Reich der Sultane, das von Istanbul aus regiert wurde?|Osmanisches Reich;;Mogulreich;;Persisches Reich;;Khmer-Reich|Es bestand mehr als 600 Jahre bis 1922.||
+Historische Königreiche|3|Welche Stadt belagerten die Osmanen 1529 und 1683 vergeblich?|Wien;;Prag;;Budapest;;Venedig|1683 half ein Heer unter dem polnischen König Sobieski.||
+Historische Königreiche|2|Welche dieser Länder haben noch heute einen König oder eine Königin?|+Spanien;;+Dänemark;;+Schweden;;-Frankreich|Regiert wird dort aber von gewählten Politikern.|2024|
+Historische Königreiche|2|Hannover war früher einmal ein eigenes Königreich.|W|1866 wurde es von Preußen übernommen.||
+Dynastien|1|Was ist eine Dynastie?|Eine Herrscherfamilie;;Ein Kriegsschiff;;Eine Währung;;Eine Rüstung|Oft ging die Macht über viele Generationen weiter.||
+Dynastien|2|Welche Dynastie ließ den größten Teil der heute bekannten Chinesischen Mauer bauen?|Ming;;Qin;;Tang;;Yuan|Auch die Verbotene Stadt in Peking entstand in dieser Zeit.||
+Dynastien|2|In welcher Stadt steht der Palast, der als „Verbotene Stadt“ bekannt ist?|Peking;;Shanghai;;Tokio;;Seoul|Normale Bürger durften ihn früher nicht betreten.||
+Dynastien|3|Aus welcher Familie stammten Kaiser Friedrich I. Barbarossa und Friedrich II.?|Staufer;;Welfen;;Salier;;Karolinger|Der Name kommt von einer Burg in Schwaben.||
+Dynastien|3|Ordne diese Herrscherfamilien im mittelalterlichen Reich von der frühesten zur spätesten.|>Karolinger;;Ottonen;;Salier;;Staufer|Sie regierten nacheinander vom 8. bis ins 13. Jahrhundert.||
+Dynastien|3|Welcher Familie gehörten die französischen Könige Ludwig XIV. und Ludwig XVI. an?|Bourbonen;;Tudors;;Stuarts;;Medici|Auch der spanische König stammt aus dieser Familie.||
+Dynastien|2|Welche reiche Familie beherrschte im 15. Jahrhundert die Stadt Florenz?|Medici;;Fugger;;Borgia;;Grimaldi|Sie waren Bankiers und unterstützten viele Künstler.||
+Dynastien|2|Aus welcher Stadt stammte die reiche Kaufmannsfamilie Fugger?|Augsburg;;Köln;;Hamburg;;Dresden|Jakob Fugger gründete 1521 eine Siedlung für Arme, die es noch heute gibt.||
+Dynastien|3|Wie heißt die Dynastie, die seit 1297 mit Unterbrechungen in Monaco herrscht?|Grimaldi;;Savoyen;;Oranien;;Bernadotte|Der Gründer soll als Mönch verkleidet in die Burg gekommen sein.||
+Entdecker|1|Welches Land wollte Kolumbus eigentlich erreichen, als er nach Westen segelte?|Indien;;Australien;;Grönland;;Brasilien|Darum nannte man die Ureinwohner Amerikas fälschlich „Indianer“.||
+Entdecker|1|Wie hieß eines der drei Schiffe von Christoph Kolumbus?|Santa Maria;;Titanic;;Bounty;;Endeavour|Die beiden anderen hießen Niña und Pinta.||
+Entdecker|1|Welches Gerät mit Nadel zeigt Seefahrern, wo Norden ist?|=Kompass;;Kompaß;;Der Kompass|In China war das Prinzip schon lange vor der Nutzung in Europa bekannt.||
+Entdecker|2|Nach wem ist der Kontinent Amerika benannt?|Amerigo Vespucci;;Christoph Kolumbus;;Leif Eriksson;;John Cabot|Der Name steht zuerst auf einer deutschen Weltkarte von 1507.||
+Entdecker|2|Welche dieser Lebensmittel kamen erst nach Kolumbus aus Amerika nach Europa?|+Kartoffel;;+Tomate;;+Mais;;-Apfel|Auch Kakao, Paprika und Kürbis stammen von dort.||
+Entdecker|2|Welches Tier brachten die Spanier im 16. Jahrhundert nach Amerika zurück?|Pferd;;Lama;;Truthahn;;Bison|Wildpferde waren dort vor rund 10.000 Jahren ausgestorben.||
+Entdecker|2|Welche Krankheit bekamen Seefahrer auf langen Reisen, weil ihnen Vitamin C fehlte?|Skorbut;;Masern;;Malaria;;Grippe|Zitronen und Sauerkraut halfen dagegen.||
+Entdecker|2|Welcher Seefahrer erforschte im 18. Jahrhundert Neuseeland und die Ostküste Australiens?|James Cook;;Francis Drake;;Vasco da Gama;;Henry Hudson|Er starb 1779 auf Hawaii.||
+Entdecker|1|Wer erreichte 1911 als Erster den Südpol?|Roald Amundsen;;Robert Scott;;Ernest Shackleton;;Fridtjof Nansen|Der Norweger setzte auf Schlittenhunde.||
+Entdecker|3|Wie hieß das Schiff von Ernest Shackleton, das 1915 im Eis der Antarktis zerdrückt wurde?|Endurance;;Fram;;Terra Nova;;Discovery|Alle 28 Männer überlebten. Das Wrack wurde 2022 gefunden.||
+Entdecker|2|Welcher deutsche Naturforscher bereiste ab 1799 Südamerika und bestieg fast den Chimborazo?|Alexander von Humboldt;;Carl von Linné;;Georg Forster;;Alfred Brehm|Nach ihm sind ein Pinguin und ein Meeresstrom benannt.||
+Entdecker|2|Welche beiden Männer standen 1953 als erste nachweislich auf dem Mount Everest?|Edmund Hillary und Tenzing Norgay;;Reinhold Messner und Peter Habeler;;Lewis und Clark;;Livingstone und Stanley|Der eine kam aus Neuseeland, der andere war ein Sherpa.||
+Entdecker|2|Wer war 1963 die erste Frau im Weltall?|Walentina Tereschkowa;;Sally Ride;;Laika;;Amelia Earhart|Sie umkreiste die Erde fast drei Tage lang allein.||
+Entdecker|1|Welches Tier umkreiste 1957 als erstes die Erde in einem Raumschiff?|Hündin Laika;;Katze Félicette;;Affe Ham;;Maus Minnie|Sie flog mit dem sowjetischen Satelliten Sputnik 2.||
+Entdecker|2|Ordne diese Entdeckungen von der frühesten zur spätesten.|>Kolumbus erreicht Amerika;;James Cook erreicht Hawaii;;Amundsen erreicht den Südpol;;Armstrong betritt den Mond|Dazwischen liegen fast 500 Jahre.||
+Entdecker|2|Welche Meerenge an der Südspitze Südamerikas trägt den Namen eines Seefahrers?|Magellanstraße;;Beringstraße;;Straße von Gibraltar;;Bosporus|Vor dem Panamakanal war sie eine wichtige Route.||
+Entdecker|3|Welcher Portugiese umsegelte 1488 als erster Europäer die Südspitze Afrikas?|Bartolomeu Dias;;Heinrich der Seefahrer;;Ferdinand Magellan;;Pedro Álvares Cabral|Er nannte sie wegen des Wetters „Kap der Stürme“.||
+Entdecker|3|Welcher Missionar suchte die Quellen des Nils und gab den Victoriafällen ihren Namen?|David Livingstone;;Henry Morton Stanley;;Richard Burton;;Heinrich Barth|Ein Reporter fand den Verschollenen 1871 am Tanganjikasee.||
+Entdecker|3|Welche Forscherin wurde für ihre Reisen durch den Nahen Osten als „Königin der Wüste“ bekannt?|Gertrude Bell;;Marie Curie;;Maria Sibylla Merian;;Ida Pfeiffer|Sie zeichnete Karten und grub nach alten Städten.||
+Entdecker|3|Welche Naturforscherin reiste 1699 nach Surinam, um Schmetterlinge zu malen?|Maria Sibylla Merian;;Jane Goodall;;Caroline Herschel;;Emmy Noether|Ihr Bild war früher auf dem 500-Mark-Schein zu sehen.||
+Entdecker|1|Was suchten viele europäische Seefahrer in Asien besonders?|Gewürze;;Kartoffeln;;Kakao;;Erdöl|Pfeffer und Muskat waren damals sehr teuer.||
+Entdecker|1|Kolumbus wusste sofort, dass er einen neuen Kontinent gefunden hatte.|F|Er glaubte wohl bis zu seinem Tod, Asien erreicht zu haben.||
+Entdecker|1|In Amerika lebten schon Menschen, lange bevor Kolumbus dort ankam.|W|Ihre Vorfahren waren vor vielen Tausend Jahren aus Asien gekommen.||
+Entdecker|2|Welche Flugpionierin überquerte 1932 als erste Frau allein den Atlantik im Flugzeug?|Amelia Earhart;;Elly Beinhorn;;Melli Beese;;Bertha Benz|1937 verschwand sie bei einem Flug über den Pazifik.||
+Entdecker|2|Wer überflog 1927 allein und ohne Zwischenstopp den Atlantik von New York nach Paris?|Charles Lindbergh;;Otto Lilienthal;;Orville Wright;;Ferdinand von Zeppelin|Er blieb dafür mehr als 33 Stunden wach.||
+Entdecker|3|Welches Gerät benutzten Seefahrer, um die Höhe von Sonne und Sternen zu messen?|Sextant;;Barometer;;Echolot;;Thermometer|So konnten sie ihre Position auf dem Meer berechnen.||
+Renaissance|2|Was bedeutet das Wort „Renaissance“?|Wiedergeburt;;Aufbruch;;Neues Land;;Freiheit|Gemeint war die Kunst der Antike, die man neu entdeckte.||
+Renaissance|2|In welchem Land begann die Renaissance?|Italien;;Schweden;;Polen;;England|Besonders wichtig war die Stadt Florenz.||
+Renaissance|2|Welcher Nürnberger Künstler malte 1502 den berühmten Feldhasen?|Albrecht Dürer;;Lucas Cranach;;Hans Holbein;;Caspar David Friedrich|Jedes Barthaar und die Spiegelung im Auge sind zu sehen.||
+Renaissance|2|Welche riesige Figur meißelte Michelangelo aus einem einzigen Marmorblock?|David;;Laokoon;;Der Denker;;Diskuswerfer|Sie ist mehr als fünf Meter hoch und steht in Florenz.||
+Renaissance|3|Welches Tier zeichnete Dürer 1515, ohne es je gesehen zu haben?|Nashorn;;Elefant;;Giraffe;;Krokodil|Er arbeitete nach einer Beschreibung und erfand Panzerplatten dazu.||
+Renaissance|2|Welcher Gelehrte beschrieb 1543, dass sich die Erde um die Sonne dreht?|Nikolaus Kopernikus;;Isaac Newton;;Albert Einstein;;Ptolemäus|Sein Buch erschien erst kurz vor seinem Tod.||
+Renaissance|2|Welcher Forscher sah 1610 mit dem Fernrohr vier Monde des Jupiter?|Galileo Galilei;;Johannes Kepler;;Tycho Brahe;;Edmond Halley|Die Kirche stellte ihn später unter Hausarrest.||
+Renaissance|3|Wer malte die „Geburt der Venus“ mit der großen Muschel?|Sandro Botticelli;;Raffael;;Tizian;;Giotto|Das Bild hängt in den Uffizien in Florenz.||
+Renaissance|3|Wer schrieb 1513 das Buch „Der Fürst“ über Macht und Politik?|Niccolò Machiavelli;;Dante Alighieri;;Thomas Morus;;Francesco Petrarca|Ein rücksichtsloser Machtpolitiker heißt nach ihm bis heute.||
+Renaissance|2|Welche dieser Dinge zeichnete Leonardo da Vinci in seine Notizbücher?|+Flugmaschinen;;+Muskeln und Knochen;;-Computer;;-Glühlampen|Er schrieb seine Notizen in Spiegelschrift.||
+Renaissance|3|Welcher Nürnberger baute 1492 den ältesten erhaltenen Erdglobus?|Martin Behaim;;Peter Henlein;;Adam Ries;;Veit Stoß|Amerika fehlt darauf noch.||
+Renaissance|2|Wessen Rechenbücher machten im 16. Jahrhundert das Rechnen für viele Menschen leichter?|Adam Ries;;Carl Friedrich Gauß;;Leonhard Euler;;Albert Einstein|Bis heute sagt man beim Rechnen gern „nach Adam Riese“.||
+Renaissance|1|Leonardo da Vinci war nicht nur Maler, sondern auch Erfinder und Forscher.|W|Solche vielseitigen Menschen nennt man Universalgelehrte.||
+Renaissance|2|Zu welchem Fest gehörte schon in der Renaissance das Tragen von Masken in Venedig?|Karneval;;Ostern;;Erntedank;;Pfingsten|Hinter der Maske waren Arm und Reich kaum zu unterscheiden.||
+Reformation|1|An welche Tür soll Martin Luther seine Thesen geschlagen haben?|An eine Kirchentür;;An ein Stadttor;;An eine Burgtür;;An eine Rathaustür|Ob er wirklich selbst den Hammer schwang, ist umstritten.||
+Reformation|1|In welcher Stadt lebte und lehrte Martin Luther als Professor?|Wittenberg;;Hamburg;;München;;Freiburg|Sein Wohnhaus dort ist heute ein Museum.||
+Reformation|2|Unter welchem falschen Namen versteckte sich Luther auf der Wartburg?|Junker Jörg;;Bruder Martin;;Ritter Georg;;Doktor Faustus|Er ließ sich dafür Haare und Bart wachsen.||
+Reformation|1|Welches Buch übersetzte Luther ins Deutsche?|Die Bibel;;Den Koran;;Die Odyssee;;Den Sachsenspiegel|Einige seiner Ausdrücke wie „Lückenbüßer“ benutzen wir noch heute.||
+Reformation|2|Was konnte man kaufen, um angeblich Strafen für Sünden zu verkürzen?|Ablassbriefe;;Heiligenbilder;;Kerzen;;Gebetbücher|Mit dem Geld wurde auch der Petersdom in Rom bezahlt.||
+Reformation|2|Wie hieß Martin Luthers Frau, die früher Nonne war?|Katharina von Bora;;Hildegard von Bingen;;Käthe Kruse;;Argula von Grumbach|Sie braute Bier, führte den Haushalt und verwaltete die Güter.||
+Reformation|3|In welcher Stadt sollte Luther 1521 vor Kaiser Karl V. seine Lehre widerrufen?|Worms;;Speyer;;Augsburg;;Wittenberg|Er blieb bei seiner Meinung und galt danach als vogelfrei.||
+Reformation|1|An welchem Tag feiern evangelische Christen den Reformationstag?|31. Oktober;;1. November;;24. Dezember;;11. November|Am selben Abend ist Halloween.||
+Reformation|3|Welcher Reformator wirkte in Zürich?|Ulrich Zwingli;;Johannes Calvin;;Philipp Melanchthon;;Jan Hus|Er stritt mit Luther über die Bedeutung des Abendmahls.||
+Reformation|3|In welcher Stadt wirkte der Reformator Johannes Calvin vor allem?|Genf;;Wien;;Straßburg;;Rom|Seine Lehre verbreitete sich bis nach Schottland und in die Niederlande.||
+Reformation|3|Welcher böhmische Reformator wurde schon 1415 in Konstanz verbrannt?|Jan Hus;;John Wyclif;;Thomas Müntzer;;Martin Bucer|In Tschechien ist sein Todestag heute ein Feiertag.||
+Reformation|3|Welcher Prediger führte 1525 in Thüringen aufständische Bauern an?|Thomas Müntzer;;Martin Luther;;Johannes Bugenhagen;;Florian Geyer|Bei Frankenhausen wurden die Bauern von den Fürsten besiegt.||
+Reformation|2|Der Buchdruck half, dass sich Luthers Ideen schnell verbreiteten.|W|Kurze Flugschriften mit Bildern konnten sich viele leisten.||
+Reformation|2|Welche beiden großen Kirchen entstanden durch die Reformation in Deutschland nebeneinander?|Evangelische und katholische;;Orthodoxe und anglikanische;;Koptische und armenische;;Jüdische und islamische|Der Augsburger Religionsfriede von 1555 erkannte beide an.||
+Reformation|1|Martin Luther wollte zuerst als Seefahrer nach Amerika reisen.|F|Er sollte Jurist werden, ging dann aber ins Kloster.||
+Reformation|2|Was versprach Luther der Legende nach bei einem heftigen Gewitter?|Mönch zu werden;;Nie wieder zu reisen;;Eine Burg zu bauen;;König zu werden|Bei Stotternheim in Thüringen erinnert ein Stein daran.||
+Dreißigjähriger Krieg|2|In welchem Jahr endete der Dreißigjährige Krieg mit dem Westfälischen Frieden?|~1648;;1500;;1800;;5|In Osnabrück erinnern Kinder jedes Jahr mit Steckenpferden daran.||
+Dreißigjähriger Krieg|1|Womit wurde die Nachricht vom Westfälischen Frieden verbreitet?|Mit Reitern;;Mit dem Telefon;;Mit dem Radio;;Mit der Eisenbahn|Berühmt ist ein Bild des „Friedensreiters“ mit seinem Posthorn.||
+Dreißigjähriger Krieg|1|Im Dreißigjährigen Krieg litten auch viele Bauern und Stadtbewohner unter Hunger und Krankheiten.|W|Manche Gegenden verloren mehr als die Hälfte ihrer Einwohner.||
+Dreißigjähriger Krieg|2|Welche beiden Gruppen von Christen standen sich zu Beginn des Dreißigjährigen Krieges gegenüber?|Katholiken und Protestanten;;Orthodoxe und Anglikaner;;Mönche und Nonnen;;Kopten und Hugenotten|Später ging es immer mehr um Macht und Land.||
+Dreißigjähriger Krieg|3|Welcher Dichter erzählt im „Simplicissimus“ vom Leben im Dreißigjährigen Krieg?|Grimmelshausen;;Goethe;;Lessing;;Schiller|Er hatte den Krieg selbst als Junge und Soldat erlebt.||
+Dreißigjähriger Krieg|3|Aus welchem Gebäude wurden 1618 in Prag zwei kaiserliche Statthalter geworfen?|Aus der Prager Burg;;Aus dem Veitsdom;;Aus dem Theater;;Aus einer Schule|Sie fielen etwa 17 Meter tief und überlebten trotzdem.||
+Französische Revolution|1|An welchem Tag feiern die Franzosen ihren Nationalfeiertag?|14. Juli;;1. Mai;;3. Oktober;;4. Juli|In Paris gibt es dann eine große Parade und ein Feuerwerk.||
+Französische Revolution|1|Welche drei Farben hat die Flagge Frankreichs seit der Revolution?|Blau, Weiß, Rot;;Grün, Weiß, Rot;;Schwarz, Gelb, Rot;;Rot, Weiß, Schwarz|Man nennt sie „Trikolore“, das heißt Dreifarbige.||
+Französische Revolution|1|Viele Menschen in Paris hungerten vor der Revolution, weil das Brot so teuer war.|W|Schlechte Ernten hatten die Preise steigen lassen.||
+Französische Revolution|2|Wie hieß die Königin von Frankreich zur Zeit der Revolution?|Marie-Antoinette;;Joséphine;;Katharina von Medici;;Madame Pompadour|Der Satz „Dann sollen sie doch Kuchen essen“ stammt wohl gar nicht von ihr.||
+Französische Revolution|2|Wie heißt die Nationalhymne Frankreichs, die in der Revolutionszeit entstand?|=Marseillaise;;La Marseillaise;;Die Marseillaise;;Marsellaise|Sie wurde 1792 in Straßburg geschrieben.||
+Französische Revolution|2|Wie nannte man die drei Gruppen, in die Frankreichs Bevölkerung vor 1789 eingeteilt war?|Stände;;Zünfte;;Kasten;;Parteien|Zum dritten gehörten über 95 Prozent der Menschen.||
+Französische Revolution|2|Der Adel zahlte in Frankreich vor der Revolution die meisten Steuern.|F|Adel und Kirche waren von vielen Steuern befreit.||
+Französische Revolution|3|In welchem Raum schworen die Abgeordneten 1789, erst mit einer Verfassung auseinanderzugehen?|In einem Ballhaus;;In einer Kirche;;In einem Theater;;In einem Weinkeller|Dort spielte man sonst eine frühe Form von Tennis.||
+Französische Revolution|3|Welche neue Maßeinheit für Längen entstand in der Zeit der Französischen Revolution?|Meter;;Elle;;Zoll;;Meile|Er sollte ein Zehnmillionstel der Strecke vom Pol zum Äquator sein.||
+Französische Revolution|2|Welches frühere Königsschloss in Paris wurde 1793 als Museum eröffnet?|Louvre;;Versailles;;Élysée-Palast;;Fontainebleau|Heute kommen jedes Jahr Millionen Besucher.||
+Napoleon|1|Welche Kopfbedeckung ist typisch für Bilder von Napoleon?|Ein Zweispitz;;Ein Zylinder;;Ein Turban;;Eine Baskenmütze|Er trug den Hut meist quer, damit man ihn schon von Weitem erkannte.||
+Napoleon|1|Napoleon war ein Feldherr und Kaiser aus Frankreich.|W|Mit 24 Jahren war er schon General.||
+Napoleon|1|Napoleon war mit etwa 1,30 Metern ungewöhnlich klein.|F|Er maß knapp 1,70 Meter und war für seine Zeit normal groß.||
+Napoleon|1|Welche Jahreszeit machte Napoleons Soldaten beim Rückzug aus Russland schwer zu schaffen?|Winter;;Frühling;;Sommer;;Herbstanfang|Nur ein kleiner Teil der riesigen Armee kehrte zurück.||
+Napoleon|2|Durch welches Tor in Berlin zog Napoleon 1806 als Sieger ein?|Brandenburger Tor;;Holstentor;;Schlesisches Tor;;Isartor|Die Figurengruppe mit den vier Pferden ließ er nach Paris bringen.||
+Napoleon|2|Bei welcher sächsischen Stadt verlor Napoleon 1813 die „Völkerschlacht“?|Leipzig;;Dresden;;Chemnitz;;Zwickau|Dort steht heute ein 91 Meter hohes Denkmal.||
+Napoleon|2|Wie hieß Napoleons erste Ehefrau?|Joséphine;;Marie-Louise;;Marie-Antoinette;;Désirée|Sie liebte Rosen und legte eine berühmte Sammlung an.||
+Napoleon|3|Welcher englische Admiral besiegte 1805 die französische Flotte bei Trafalgar?|Horatio Nelson;;Francis Drake;;James Cook;;William Bligh|In London erinnert eine hohe Säule an ihn.||
+Napoleon|3|Auf welchem großen Treffen ordneten Europas Fürsten 1814 und 1815 den Kontinent neu?|Wiener Kongress;;Berliner Konferenz;;Reichstag zu Worms;;Prager Frieden|Weil so viele Bälle stattfanden, hieß es: „Der Kongress tanzt.“||
+Napoleon|2|In welches Land zog Napoleon 1798 mit Soldaten und vielen Forschern?|Ägypten;;Indien;;Japan;;Mexiko|Die Forscher zeichneten Tempel, Pflanzen und Tiere.||
+Napoleon|1|In welcher Stadt steht der Triumphbogen, den Napoleon für seine Armee bauen ließ?|Paris;;Rom;;Berlin;;Madrid|Fertig wurde der Arc de Triomphe erst lange nach seinem Tod.||
+Preußen|1|Welche Stadt war die Hauptstadt des Königreichs Preußen?|=Berlin|Der König wohnte aber auch gern im nahen Potsdam.||
+Preußen|1|Welches Tier war auf der Flagge Preußens zu sehen?|Ein Adler;;Ein Löwe;;Ein Bär;;Ein Einhorn|Er war schwarz auf weißem Grund.||
+Preußen|1|Unter welchem Spitznamen kannte das Volk Friedrich den Großen im Alter?|Der Alte Fritz;;Der Kleine Willi;;Der Rote Baron;;Der Eiserne Karl|Auf sein Grab in Potsdam legen Besucher bis heute Kartoffeln.||
+Preußen|1|Welches Instrument spielte Friedrich der Große gern?|Querflöte;;Trompete;;Geige;;Orgel|Er schrieb sogar selbst mehr als hundert Stücke dafür.||
+Preußen|2|In welcher Stadt steht Schloss Sanssouci?|Potsdam;;Berlin;;Dresden;;Schwerin|Der Name bedeutet auf Französisch „ohne Sorge“.||
+Preußen|2|Welchen Beinamen hatte der Preußenkönig Friedrich Wilhelm I.?|Soldatenkönig;;Sonnenkönig;;Märchenkönig;;Löwenherz|Er war sparsam und führte selbst kaum Kriege.||
+Preußen|1|Wen suchte der Soldatenkönig für seine Lieblingstruppe, die „Langen Kerls“?|Besonders große Männer;;Besonders alte Männer;;Besonders reiche Männer;;Besonders schnelle Läufer|Sie sollten etwa 1,88 Meter oder größer sein.||
+Preußen|2|Welche Glaubensflüchtlinge aus Frankreich nahm Brandenburg-Preußen ab 1685 auf?|Hugenotten;;Kreuzritter;;Jakobiner;;Templer|Um 1700 war etwa jeder fünfte Berliner einer von ihnen.||
+Preußen|2|Welche beliebte preußische Königin traf 1807 Napoleon, um für ihr Land zu bitten?|Luise;;Augusta;;Viktoria;;Charlotte|Sie starb schon mit 34 Jahren.||
+Preußen|3|Wie hieß das Zimmer, das der Preußenkönig 1716 dem russischen Zaren schenkte?|Bernsteinzimmer;;Spiegelsaal;;Porzellankabinett;;Goldener Saal|Es ist seit dem Zweiten Weltkrieg verschollen.||
+Preußen|3|Um welches Gebiet kämpfte Friedrich der Große gegen Maria Theresia?|Schlesien;;Bayern;;Elsass;;Tirol|Es liegt heute zum größten Teil in Polen.||
+Preußen|2|Schätze: Wie viele Jahre dauerte der Krieg, den Friedrich der Große ab 1756 führte?|~7;;1;;30;;1;;Jahre|Gekämpft wurde auch in Nordamerika und Indien.||
+Preußen|2|Friedrich der Große ließ seinen Hunden eigene Gräber anlegen.|W|Er wollte neben seinen Windspielen begraben werden. Seit 1991 liegt er dort.||
+Preußen|3|Welcher preußische Reformer gab Schulen und der Berliner Universität neue Ideen?|Wilhelm von Humboldt;;Otto von Bismarck;;Gebhard von Blücher;;Karl Marx|Sein Bruder war ein weltberühmter Naturforscher.||
+Preußen|2|Preußen gibt es heute noch als deutsches Bundesland.|F|Die Siegermächte lösten es 1947 auf.||
+Industrialisierung|1|Womit wurden die ersten Lokomotiven angetrieben?|Mit Dampf;;Mit Strom;;Mit Benzin;;Mit Windkraft|Der Heizer schaufelte dafür ständig Kohle ins Feuer.||
+Industrialisierung|1|Wie nennt man ein großes Gebäude, in dem viele Waren mit Maschinen hergestellt werden?|=Fabrik;;Fabriken;;Eine Fabrik;;Werk|Hier wurde die Arbeit in viele kleine Schritte aufgeteilt.||
+Industrialisierung|1|Welcher Rohstoff wurde im Ruhrgebiet unter Tage abgebaut?|Steinkohle;;Gold;;Diamanten;;Marmor|Die letzte Zeche schloss 2018 in Bottrop.||
+Industrialisierung|1|In der Zeit der ersten Fabriken mussten auch viele Kinder arbeiten.|W|Preußen verbot 1839 die Fabrikarbeit für Kinder unter neun Jahren.||
+Industrialisierung|1|Mit welchem Tier zogen Bergleute früher Wagen durch die Stollen?|Mit Grubenpferden;;Mit Kamelen;;Mit Rentieren;;Mit Schafen|Manche Tiere lebten jahrelang unter der Erde.||
+Industrialisierung|2|In welchem Land begann die Industrialisierung?|Großbritannien;;Russland;;Italien;;Japan|Dort gab es viel Kohle, Wolle und Geld für neue Maschinen.||
+Industrialisierung|2|Wie hieß die erste Dampflokomotive, die 1835 in Deutschland Personen zog?|Adler;;Rakete;;Saxonia;;Emma|Der Lokführer kam aus England und verdiente sehr gut.||
+Industrialisierung|2|Was stellte die Maschine „Spinning Jenny“ her?|Garn;;Papier;;Nägel;;Butter|Eine Person konnte damit viele Fäden auf einmal spinnen.||
+Industrialisierung|2|Welchen Vogel nahmen Bergleute mit, um vor giftigem Gas gewarnt zu werden?|Kanarienvogel;;Papagei;;Spatz;;Huhn|Wurde der Vogel schwach, mussten alle schnell nach draußen.||
+Industrialisierung|1|Welche Tiere arbeiteten vor dem Lkw als wichtigste Zugtiere in den Städten?|Pferde;;Esel;;Hunde;;Ziegen|Ihr Mist war in Großstädten ein echtes Problem.||
+Industrialisierung|1|Welches Bauwerk entstand für die Weltausstellung 1889 in Paris?|Eiffelturm;;Triumphbogen;;Notre-Dame;;Louvre-Pyramide|Eigentlich sollte es nach 20 Jahren wieder abgebaut werden.||
+Industrialisierung|3|Welche Handwerker in Schlesien wehrten sich 1844 gegen Hungerlöhne?|Weber;;Bäcker;;Schmiede;;Müller|Gerhart Hauptmann schrieb darüber ein berühmtes Theaterstück.||
+Industrialisierung|3|Welche beiden Männer schrieben 1848 das „Kommunistische Manifest“?|Marx und Engels;;Krupp und Thyssen;;Goethe und Schiller;;Daimler und Maybach|Das Geburtshaus des einen steht in Trier.||
+Industrialisierung|3|Welche Stadt war Stammsitz der Stahlfirma Krupp?|Essen;;Bremen;;Kassel;;Stuttgart|Die Firma baute für ihre Arbeiter eigene Wohnsiedlungen.||
+Industrialisierung|2|Was wurde 1863 in London als erste der Welt eröffnet?|Die U-Bahn;;Die Seilbahn;;Die Straßenbahn;;Die Achterbahn|Anfangs fuhr sie mit Dampflokomotiven durch die Tunnel.||
+Industrialisierung|2|Welcher Autobauer führte 1913 das Fließband für sein „Modell T“ ein?|Henry Ford;;Ferdinand Porsche;;Carl Benz;;Enzo Ferrari|Durch die schnelle Herstellung wurde das Auto viel billiger.||
+Industrialisierung|2|Schätze: In welchem Jahr fuhr die erste öffentliche Dampfeisenbahn für Personen in England?|~1825;;1700;;1950;;15|Sie verband die Orte Stockton und Darlington.||
+Industrialisierung|1|Alle Menschen freuten sich über die ersten Eisenbahnen, niemand hatte Angst davor.|F|Manche fürchteten, das hohe Tempo mache krank.||
+Industrialisierung|2|Wie nannte man große Mietshäuser mit engen Hinterhöfen, die in Berlin für Arbeiter entstanden?|Mietskasernen;;Plattenbauten;;Reihenhäuser;;Pfalzen|Oft teilten sich mehrere Familien eine Toilette.||
+Industrialisierung|1|Welche dieser Dinge haben mit Bergbau zu tun?|+Stollen;;+Grubenlampe;;+Förderturm;;-Leuchtturm|Bergleute grüßen sich mit „Glück auf!“.||
+Industrialisierung|3|Welcher Kanal verbindet seit 1869 das Mittelmeer mit dem Roten Meer?|Suezkanal;;Panamakanal;;Nord-Ostsee-Kanal;;Kanal von Korinth|Schiffe sparen sich dadurch den Weg um ganz Afrika.||
+Deutsches Kaiserreich|1|Welchen Spitznamen hatte Otto von Bismarck?|Eiserner Kanzler;;Alter Fritz;;Roter Baron;;Sonnenkönig|Ein eingelegter Hering ist bis heute nach ihm benannt.||
+Deutsches Kaiserreich|1|Welche spitze Kopfbedeckung trugen Soldaten im Kaiserreich?|Pickelhaube;;Zipfelmütze;;Sombrero;;Stahlkappe|Auch Polizisten und Feuerwehrleute trugen ähnliche Helme.||
+Deutsches Kaiserreich|2|Wer war der letzte deutsche Kaiser?|Wilhelm II.;;Wilhelm I.;;Friedrich III.;;Franz II.|Er lebte später in den Niederlanden und hackte dort gern Holz.||
+Deutsches Kaiserreich|2|Gegen welches Land führten Preußen und seine Verbündeten 1870 und 1871 Krieg?|Frankreich;;Russland;;Spanien;;Schweden|Der Sieg führte zur Gründung des Kaiserreichs.||
+Deutsches Kaiserreich|2|Welche Kleidung für Kinder war um 1900 wegen der Begeisterung für die Marine sehr beliebt?|Matrosenanzug;;Lederhose;;Trainingsanzug;;Jeans|Sogar die Prinzen wurden so fotografiert.||
+Deutsches Kaiserreich|3|Als was gab sich ein Schuhmacher aus, der 1906 in Köpenick die Stadtkasse mitnahm?|Als Hauptmann;;Als Arzt;;Als Kaiser;;Als Lehrer|Eine gebrauchte Uniform reichte, und die Soldaten gehorchten ihm.||
+Deutsches Kaiserreich|2|Welches Parlamentsgebäude in Berlin wurde 1894 fertig?|Reichstag;;Rotes Rathaus;;Paulskirche;;Schloss Bellevue|Die heutige begehbare Glaskuppel kam erst 1999 dazu.||
+Deutsches Kaiserreich|3|Welches heutige afrikanische Land war bis zum Ersten Weltkrieg eine deutsche Kolonie?|Namibia;;Ägypten;;Kenia;;Nigeria|Deutsche Truppen verübten dort einen Völkermord an Herero und Nama.||
+Deutsches Kaiserreich|2|Welcher Kanal wurde 1895 zwischen Nordsee und Ostsee eröffnet?|Nord-Ostsee-Kanal;;Mittellandkanal;;Elbe-Lübeck-Kanal;;Suezkanal|Er wird bis heute von Tausenden Schiffen im Jahr benutzt.||
+Deutsches Kaiserreich|2|Im Deutschen Kaiserreich durften Frauen den Reichstag wählen.|F|Wählen durften nur Männer ab 25 Jahren.||
+Deutsches Kaiserreich|3|Ordne die drei deutschen Kaiser nach ihrer Regierungszeit, den ersten zuerst.|>Wilhelm I.;;Friedrich III.;;Wilhelm II.|Weil alle drei 1888 regierten, spricht man vom „Dreikaiserjahr“.||
+Deutsches Kaiserreich|1|Worauf schrieben Schulanfänger im Kaiserreich meistens?|Auf eine Schiefertafel;;Auf ein Tablet;;Auf Papyrus;;Auf ein Whiteboard|Mit einem Schwämmchen wurde die Schrift wieder abgewischt.||
+Erster Weltkrieg|2|In welcher Stadt wurde im Juni 1914 der österreichische Thronfolger Franz Ferdinand ermordet?|Sarajevo;;Wien;;Belgrad;;Budapest|Fünf Wochen später war halb Europa im Krieg.||
+Erster Weltkrieg|1|Schätze: Wie viele Jahre dauerte der Erste Weltkrieg?|~4;;1;;15;;1;;Jahre|Viele Soldaten hatten geglaubt, sie seien an Weihnachten wieder zu Hause.||
+Erster Weltkrieg|1|Wie nannte man die langen Gräben, in denen sich die Soldaten verschanzten?|Schützengräben;;Burggräben;;Wassergräben;;Straßengräben|Dort war es oft nass, kalt und voller Ratten.||
+Erster Weltkrieg|1|Was geschah an Weihnachten 1914 an einigen Stellen der Front?|Soldaten feierten gemeinsam;;Der Krieg endete;;Der Kaiser kam zu Besuch;;Alle Kanonen wurden verkauft|Manche tauschten kleine Geschenke und spielten sogar Fußball.||
+Erster Weltkrieg|2|Welches Land kämpfte ab 1917 gegen Deutschland und brachte frische Truppen nach Europa?|USA;;Schweiz;;Schweden;;Spanien|Präsident war damals Woodrow Wilson.||
+Erster Weltkrieg|1|Welche Tiere überbrachten im Ersten Weltkrieg Nachrichten durch die Luft?|Brieftauben;;Möwen;;Adler;;Fledermäuse|Einige bekamen dafür sogar Orden.||
+Erster Weltkrieg|2|Welches gepanzerte Fahrzeug wurde 1916 zum ersten Mal in einer Schlacht eingesetzt?|Panzer;;Jeep;;Hubschrauber;;Motorrad|Die ersten Modelle fuhren kaum schneller als ein Fußgänger.||
+Erster Weltkrieg|2|Welche Blume erinnert in Großbritannien an die Toten des Ersten Weltkriegs?|Mohnblume;;Sonnenblume;;Rose;;Tulpe|Sie blühte auf den zerstörten Feldern in Flandern.||
+Erster Weltkrieg|2|Was aßen viele Deutsche im Hungerwinter 1916/17, weil Kartoffeln fehlten?|Steckrüben;;Bananen;;Reis;;Spargel|Man machte daraus sogar Marmelade und Brot.||
+Erster Weltkrieg|3|Wie heißt der Friedensvertrag, der 1919 mit Deutschland geschlossen wurde?|Vertrag von Versailles;;Westfälischer Frieden;;Vertrag von Rom;;Frieden von Lunéville|Er trat 1920 in Kraft und verlangte hohe Zahlungen.||
+Erster Weltkrieg|3|Bei welcher französischen Stadt tobte 1916 eine der längsten Schlachten des Krieges?|Verdun;;Lyon;;Bordeaux;;Marseille|Heute ist der Ort ein Zeichen der Versöhnung.||
+Erster Weltkrieg|2|Die Schweiz blieb im Ersten Weltkrieg neutral.|W|Neutral heißt, dass ein Land keiner Seite hilft.||
+Erster Weltkrieg|3|Welche Reiche gingen während des Ersten Weltkriegs oder in den Jahren danach unter?|+Österreich-Ungarn;;+Osmanisches Reich;;+Russisches Zarenreich;;-Britisches Weltreich|Auf der Landkarte entstanden viele neue Staaten.||
+Weimarer Republik|2|Warum heißt die erste deutsche Demokratie „Weimarer Republik“?|Die Verfassung entstand in Weimar;;Weimar war die Hauptstadt;;Der Präsident hieß Weimar;;Goethe gründete sie|In Berlin war es den Abgeordneten 1919 zu unruhig.||
+Weimarer Republik|2|Wer war der erste Reichspräsident der Weimarer Republik?|Friedrich Ebert;;Paul von Hindenburg;;Gustav Stresemann;;Theodor Heuss|Er hatte als junger Mann Sattler gelernt.||
+Weimarer Republik|1|Was geschah 1923 mit dem Geld in Deutschland?|Es wurde fast wertlos;;Es wurde abgeschafft;;Es wurde aus Gold gemacht;;Es wurde bunt bemalt|Ein Brot kostete am Ende Hunderte Milliarden Mark.||
+Weimarer Republik|2|Wie nennt man es, wenn Geld immer weniger wert wird?|=Inflation;;Hyperinflation;;Teuerung;;Geldentwertung|Kinder spielten damals mit Bündeln alter Geldscheine.||
+Weimarer Republik|1|Wie nennt man die Jahre zwischen etwa 1924 und 1929 oft?|Goldene Zwanziger;;Silberne Dreißiger;;Eiserne Zeit;;Wilde Sechziger|Kinos, Tanzlokale und Jazz waren besonders beliebt.||
+Weimarer Republik|2|Welcher Tanz war in den 1920er-Jahren besonders angesagt?|Charleston;;Breakdance;;Menuett;;Rock ’n’ Roll|Getanzt wurde er mit schnellen, wirbelnden Beinen.||
+Weimarer Republik|2|Welche berühmte Kunstschule gründete Walter Gropius 1919 in Weimar?|Bauhaus;;Brücke;;Akademie der Künste;;Blauer Reiter|Später zog die Schule nach Dessau.||
+Weimarer Republik|3|Welcher deutsche Außenminister erhielt 1926 den Friedensnobelpreis?|Gustav Stresemann;;Walther Rathenau;;Willy Brandt;;Friedrich Ebert|Er teilte ihn sich mit seinem französischen Kollegen Briand.||
+Weimarer Republik|2|Welches neue Medium startete 1923 in Deutschland mit regelmäßigen Sendungen?|Radio;;Fernsehen;;Internet;;Zeitung|Die erste Sendung kam aus dem Vox-Haus in Berlin.||
+Weimarer Republik|2|In welcher Stadt begann 1929 mit einem Börsenkrach die Weltwirtschaftskrise?|New York;;London;;Berlin;;Tokio|In Deutschland waren 1932 rund sechs Millionen Menschen arbeitslos.||
+Weimarer Republik|2|Welche Farben hatte die Flagge der Weimarer Republik?|Schwarz-Rot-Gold;;Schwarz-Weiß-Rot;;Blau-Weiß-Rot;;Schwarz-Weiß|Die gleichen Farben trugen schon Demokraten im Jahr 1832 beim Hambacher Fest.||
+Weimarer Republik|3|Wer war der zweite Reichspräsident der Weimarer Republik?|Paul von Hindenburg;;Friedrich Ebert;;Heinrich Brüning;;Philipp Scheidemann|Er ernannte Hitler 1933 zum Reichskanzler.||
+Weimarer Republik|1|In der Weimarer Republik durften Frauen und Männer wählen.|W|Schon 1919 zogen 37 Frauen in die Nationalversammlung ein.||
+Zweiter Weltkrieg|1|Schätze: Wie viele Jahre dauerte der Zweite Weltkrieg?|~6;;1;;20;;1;;Jahre|Mehr als 60 Millionen Menschen verloren dabei ihr Leben.||
+Zweiter Weltkrieg|2|Mit dem Angriff auf welches Land begann 1939 der Zweite Weltkrieg in Europa?|Polen;;Frankreich;;Norwegen;;Griechenland|Zwei Tage später erklärten Großbritannien und Frankreich Deutschland den Krieg.||
+Zweiter Weltkrieg|1|Welcher Diktator regierte Deutschland von 1933 bis 1945?|Adolf Hitler;;Benito Mussolini;;Josef Stalin;;Francisco Franco|Er schaffte die Demokratie ab und ließ Andersdenkende verfolgen.||
+Zweiter Weltkrieg|1|Welches Zeichen mussten Juden in der NS-Zeit sichtbar an der Kleidung tragen?|Einen gelben Stern;;Ein rotes Band;;Eine weiße Rose;;Einen blauen Punkt|So wurden sie ausgegrenzt und bloßgestellt.||
+Zweiter Weltkrieg|2|Wie nennt man den Völkermord an rund sechs Millionen Juden in der NS-Zeit?|=Holocaust;;Shoah;;Schoah;;Schoa;;Der Holocaust|Der 27. Januar ist der Gedenktag für die Opfer.||
+Zweiter Weltkrieg|2|Woran erinnern die kleinen Messingplatten, die „Stolpersteine“ heißen?|An Opfer der NS-Zeit;;An alte Handelswege;;An berühmte Sportler;;An frühere Bürgermeister|Sie liegen im Gehweg vor den letzten frei gewählten Wohnhäusern.||
+Zweiter Weltkrieg|2|Wie hieß die Widerstandsgruppe um die Geschwister Hans und Sophie Scholl?|Weiße Rose;;Roter Stern;;Blauer Reiter;;Schwarze Hand|Sie verteilte in München Flugblätter gegen Hitler.||
+Zweiter Weltkrieg|3|Wer versuchte am 20. Juli 1944, Hitler mit einer Bombe zu töten?|Claus von Stauffenberg;;Georg Elser;;Dietrich Bonhoeffer;;Erwin Rommel|Der Umsturzversuch scheiterte noch am selben Tag.||
+Zweiter Weltkrieg|3|Welcher Schreiner versuchte schon 1939 in München allein, Hitler zu töten?|Georg Elser;;Hans Scholl;;Kurt Huber;;Oskar Schindler|Hitler hatte den Saal 13 Minuten zu früh verlassen.||
+Zweiter Weltkrieg|2|Welcher Unternehmer rettete rund 1.200 Juden, indem er sie in seiner Fabrik beschäftigte?|Oskar Schindler;;Robert Bosch;;Gustav Krupp;;Adam Opel|Ein berühmter Film erzählt von seiner Liste.||
+Zweiter Weltkrieg|2|In welcher Region Frankreichs landeten die Alliierten am 6. Juni 1944?|Normandie;;Elsass;;Provence;;Korsika|Der Tag wird auf Englisch „D-Day“ genannt.||
+Zweiter Weltkrieg|2|Welcher britische Premierminister führte sein Land ab 1940 durch den Krieg?|Winston Churchill;;Neville Chamberlain;;Tony Blair;;Margaret Thatcher|Er bekam später den Nobelpreis für Literatur.||
+Zweiter Weltkrieg|3|Welchen Hafen der USA griff Japan im Dezember 1941 an?|Pearl Harbor;;New York;;San Francisco;;Boston|Danach traten die USA in den Krieg ein.||
+Zweiter Weltkrieg|2|Auf welche beiden japanischen Städte fielen 1945 Atombomben?|+Hiroshima;;+Nagasaki;;-Tokio;;-Kyoto|Beide Städte setzen sich heute für den Frieden ein.||
+Zweiter Weltkrieg|1|Wohin flüchteten Menschen in den Städten bei Bombenangriffen?|In Luftschutzkeller;;Auf Kirchtürme;;In Kaufhäuser;;Auf Sportplätze|Sirenen warnten sie, manchmal mehrmals in einer Nacht.||
+Zweiter Weltkrieg|1|Wie nannte man Frauen, die nach dem Krieg die zerstörten Städte aufräumen halfen?|Trümmerfrauen;;Marktfrauen;;Burgfrauen;;Waschfrauen|Sie klopften den Mörtel von Ziegeln, damit man sie wieder nutzen konnte.||
+Zweiter Weltkrieg|1|In der Zeit des Zweiten Weltkriegs brauchte man für viele Lebensmittel besondere Marken.|W|Sie legten fest, wie viel Brot, Fett oder Fleisch jeder kaufen durfte.||
+Zweiter Weltkrieg|1|Wer Hitlers Regierung öffentlich kritisierte, musste nichts befürchten.|F|Viele Kritiker kamen ins Gefängnis oder ins Konzentrationslager.||
+Zweiter Weltkrieg|2|An welchem Tag im Mai 1945 endete der Krieg in Europa?|8. Mai;;1. Mai;;17. Mai;;31. Mai|Der Tag wird auch „Tag der Befreiung“ genannt.||
+Zweiter Weltkrieg|2|In welcher Stadt standen nach dem Krieg führende Nationalsozialisten vor Gericht?|Nürnberg;;München;;Hamburg;;Dresden|Die Reden wurden gleichzeitig in vier Sprachen übersetzt.||
+Zweiter Weltkrieg|2|Welche vier Staaten teilten Deutschland 1945 in Besatzungszonen auf?|USA, Sowjetunion, Großbritannien, Frankreich;;USA, Kanada, Italien, Polen;;Polen, Dänemark, Belgien, Frankreich;;Sowjetunion, China, Japan, USA|Auch Berlin wurde in vier Sektoren geteilt.||
+Zweiter Weltkrieg|2|Ordne diese Ereignisse vom frühesten zum spätesten.|>Hitler wird Reichskanzler;;Deutschland überfällt Polen;;Alliierte landen in der Normandie;;Deutschland kapituliert|Die Jahre dazu sind 1933, 1939, 1944 und 1945.||
+DDR und Bundesrepublik|1|In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?|1949;;1918;;1961;;1990|Im selben Jahr entstand auch der zweite deutsche Staat im Osten.||
+DDR und Bundesrepublik|1|Wie heißt die Fernsehfigur, die Kindern in der DDR jeden Abend Schlafsand brachte?|=Sandmännchen;;Unser Sandmännchen;;Das Sandmännchen;;Sandmann|Die Figur mit dem Spitzbart startete 1959 in Ost-Berlin.||
+DDR und Bundesrepublik|1|Was brauchte man in der DDR, wenn man ein Auto kaufen wollte?|Viel Geduld;;Eine Krone;;Einen Bootsschein;;Ein Pferd zum Tauschen|Oft wartete man länger als zehn Jahre auf den Wagen.||
+DDR und Bundesrepublik|1|Die DDR hatte dieselben Reisefreiheiten wie die Bundesrepublik.|F|In den Westen durften die meisten Bürger nicht einfach fahren.||
+DDR und Bundesrepublik|1|Schätze: Wie viele Jahre lang bestand die DDR ungefähr?|~41;;10;;90;;4;;Jahre|Kurz vor ihrem Ende feierte sie noch ihren 40. Geburtstag.||
+DDR und Bundesrepublik|2|Wie hieß die Geheimpolizei der DDR kurz?|=Stasi;;Staatssicherheit;;MfS;;Ministerium für Staatssicherheit|Ihre Akten würden aneinandergereiht über 100 Kilometer lang.||
+DDR und Bundesrepublik|2|Welche Farbe hatte das Halstuch der Jungpioniere in der DDR zuerst?|Blau;;Gelb;;Grün;;Schwarz|Die älteren Thälmannpioniere trugen ab 1973 ein rotes.||
+DDR und Bundesrepublik|2|Was war ein „Intershop“ in der DDR?|Laden für Waren gegen Westgeld;;Ein Internetcafé;;Eine Autowerkstatt;;Ein Spielplatz|Dort roch es nach Kaffee und Seife aus dem Westen.||
+DDR und Bundesrepublik|1|Was schickten viele Familien aus dem Westen an Verwandte in der DDR?|Westpakete;;Goldbarren;;Zugvögel;;Autos im Karton|Darin steckten oft Kaffee, Schokolade und Strumpfhosen.||
+DDR und Bundesrepublik|1|Welches Bauwerk in Ost-Berlin ist seit 1969 das höchste in Deutschland?|Fernsehturm;;Funkturm;;Siegessäule;;Rotes Rathaus|Er ist 368 Meter hoch.||
+DDR und Bundesrepublik|2|Wie nannte man die große Grenze durch Europa zwischen Ost und West?|Eiserner Vorhang;;Goldener Zaun;;Roter Graben;;Großer Wall|An vielen Stellen liegt dort heute das „Grüne Band“ für die Natur.||
+DDR und Bundesrepublik|3|Wer war der erste Deutsche im Weltall?|Sigmund Jähn;;Ulf Merbold;;Thomas Reiter;;Alexander Gerst|Er flog 1978 und hatte ein Sandmännchen dabei.||
+DDR und Bundesrepublik|2|Was geschah am 17. Juni 1953 in der DDR?|Arbeiter protestierten;;Die Mauer fiel;;Olympische Spiele begannen;;Das erste Auto fuhr|Sowjetische Panzer schlugen den Aufstand nieder.||
+DDR und Bundesrepublik|3|Welcher Politiker sagte 1961: „Niemand hat die Absicht, eine Mauer zu errichten“?|Walter Ulbricht;;Erich Honecker;;Willy Brandt;;Egon Krenz|Zwei Monate später wurde sie gebaut.||
+DDR und Bundesrepublik|2|Welcher US-Präsident sagte 1963 in Berlin: „Ich bin ein Berliner“?|John F. Kennedy;;Ronald Reagan;;Barack Obama;;Richard Nixon|Er hatte sich den Satz in Lautschrift aufgeschrieben.||
+DDR und Bundesrepublik|3|Wer führte die DDR von 1971 bis 1989?|Erich Honecker;;Walter Ulbricht;;Lothar de Maizière;;Hans Modrow|Er war im Saarland geboren und hatte eine Lehre als Dachdecker begonnen.||
+DDR und Bundesrepublik|1|Wie nannten die Berliner die Flugzeuge, die 1948/49 Lebensmittel und Süßes brachten?|Rosinenbomber;;Brotflieger;;Zuckervögel;;Kuchenjets|Ein Pilot warf für Kinder Schokolade an kleinen Fallschirmen ab.||
+DDR und Bundesrepublik|2|Wie nennt man den schnellen Aufschwung der Bundesrepublik in den 1950er-Jahren?|Wirtschaftswunder;;Mauerfall;;Gründerkrach;;Goldrausch|Viele Familien kauften den ersten Kühlschrank und das erste Auto.||
+DDR und Bundesrepublik|1|Welches rundliche Auto wurde in den 1950er-Jahren zum Zeichen des Aufschwungs im Westen?|VW Käfer;;Ford Mustang;;Trabant;;Smart|Vom gesamten Modell wurden über 21 Millionen Stück gebaut.||
+DDR und Bundesrepublik|2|Wie nannte man ausländische Arbeitskräfte, die ab 1955 in die Bundesrepublik geholt wurden?|Gastarbeiter;;Pendler;;Kolonisten;;Hugenotten|Die ersten kamen aus Italien.||
+DDR und Bundesrepublik|1|Nur im Westen Deutschlands gab es ein Fernsehprogramm, in der DDR nicht.|F|Auch die DDR hatte eigene Sender mit vielen Sendungen für Kinder.||
+DDR und Bundesrepublik|1|Berlin war geteilt, obwohl es mitten in der DDR lag.|W|West-Berlin war dadurch wie eine Insel.||
+DDR und Bundesrepublik|1|Womit flohen zwei Familien 1979 aus der DDR über die Grenze?|Mit einem Heißluftballon;;Mit einem U-Boot;;Mit einem Zeppelin;;Mit einem Segelflugzeug|Sie hatten ihn heimlich aus vielen Stoffbahnen genäht.||
+DDR und Bundesrepublik|2|Welche dieser Dinge gab es typischerweise in der DDR?|+Pionierhalstuch;;+Broiler;;+Trabi;;-McDonald’s-Filialen|„Broiler“ ist das Wort für ein Brathähnchen.||
+DDR und Bundesrepublik|3|Welcher Vertrag regelte 1963 die Freundschaft zwischen Deutschland und Frankreich?|Élysée-Vertrag;;Vertrag von Versailles;;Warschauer Vertrag;;Vertrag von Maastricht|Seitdem gibt es sehr viele Schüleraustausche zwischen beiden Ländern.||
+DDR und Bundesrepublik|2|Welche Stadt hieß in der DDR Karl-Marx-Stadt?|Chemnitz;;Leipzig;;Rostock;;Erfurt|Der riesige Marx-Kopf aus Bronze steht dort noch heute.||
+DDR und Bundesrepublik|1|Welches Mainzer Fernsehprogramm startete 1963 in der Bundesrepublik als zweites Programm?|ZDF;;RTL;;ARD;;Pro Sieben|Die Mainzelmännchen waren von Anfang an dabei.||
+DDR und Bundesrepublik|2|Ordne diese Bundeskanzler nach ihrer Amtszeit, den frühesten zuerst.|>Konrad Adenauer;;Willy Brandt;;Helmut Schmidt;;Helmut Kohl|Am längsten von ihnen regierte der letzte, nämlich 16 Jahre.||
+Wiedervereinigung|1|Was riefen die Menschen 1989 bei den Demonstrationen in der DDR?|Wir sind das Volk!;;Hoch lebe der König!;;Land in Sicht!;;Freie Fahrt für alle!|Die Proteste blieben friedlich, viele trugen Kerzen.||
+Wiedervereinigung|1|Womit klopften viele Menschen nach dem Mauerfall Stücke aus der Berliner Mauer?|Mit Hammer und Meißel;;Mit Löffeln;;Mit Schneeschiebern;;Mit Nussknackern|Man nannte sie „Mauerspechte“.||
+Wiedervereinigung|1|Wie viele Bundesländer hat Deutschland seit der Wiedervereinigung?|~16;;5;;30;;1;;Länder|Vorher gab es im Westen elf, wenn man West-Berlin mitzählt.||
+Wiedervereinigung|1|Welche dieser Bundesländer kamen 1990 neu dazu?|+Sachsen;;+Thüringen;;+Brandenburg;;-Hessen|Auch Sachsen-Anhalt und Mecklenburg-Vorpommern gehörten dazu.||
+Wiedervereinigung|1|Die Berliner Mauer wurde vollständig abgerissen, kein Stück steht mehr.|F|An der East Side Gallery ist ein über einen Kilometer langes, bemaltes Stück erhalten.||
+Wiedervereinigung|2|Welcher sowjetische Politiker ermöglichte mit Reformen die Wiedervereinigung?|Michail Gorbatschow;;Leonid Breschnew;;Nikita Chruschtschow;;Boris Jelzin|Er erhielt 1990 den Friedensnobelpreis.||
+Wiedervereinigung|3|Wer verkündete am Abend des 9. November 1989 vor der Presse die neue Reiseregelung?|Günter Schabowski;;Egon Krenz;;Hans-Dietrich Genscher;;Erich Mielke|Auf die Frage, ab wann sie gelte, sagte er: „sofort, unverzüglich“.||
+Wiedervereinigung|2|Von welchem Gebäude aus sprach Außenminister Genscher 1989 zu DDR-Flüchtlingen in Prag?|Deutsche Botschaft;;Prager Burg;;Hauptbahnhof;;Rathaus|Sein Satz ging im Jubel unter.||
+Wiedervereinigung|2|Welches Geld bekamen die Menschen in der DDR schon im Juli 1990?|Die D-Mark;;Den Euro;;Den Dollar;;Den Rubel|Vor den Banken bildeten sich lange Schlangen.||
+Wiedervereinigung|2|Ordne vom frühesten zum spätesten Ereignis.|>Mauerfall;;Freie Wahl in der DDR;;Deutsche Einheit;;Regierung zieht nach Berlin|Der Umzug der Regierung kam erst 1999.||
+Deutsche Geschichte|1|Welche Stadt war 1949 bis 1990 geteilt und ist heute Hauptstadt Deutschlands?|Berlin;;Hamburg;;Köln;;Bonn|Sogar U-Bahn-Linien wurden damals unterbrochen.||
+Deutsche Geschichte|1|Mit welchem Geld bezahlt man seit 2002 in Deutschland bar?|Euro;;Mark;;Taler;;Gulden|Zum Start gab es kleine Tüten mit Münzen im Wert von rund zehn Euro.||
+Deutsche Geschichte|2|Auf welchem Schloss in der Pfalz forderten 1832 Tausende Freiheit und Einheit?|Hambacher Schloss;;Schloss Neuschwanstein;;Heidelberger Schloss;;Schloss Charlottenburg|Damals wurden viele schwarz-rot-goldene Fahnen getragen.||
+Deutsche Geschichte|3|Welche Brüder gehörten zu den „Göttinger Sieben“, die 1837 gegen ihren König protestierten?|Brüder Grimm;;Brüder Humboldt;;Brüder Wright;;Brüder Montgolfier|Der König von Hannover entließ die Professoren.||
+Deutsche Geschichte|2|Wer dichtete 1841 das „Lied der Deutschen“, dessen dritte Strophe unsere Hymne ist?|Hoffmann von Fallersleben;;Friedrich Schiller;;Heinrich Heine;;Joseph Haydn|Von ihm stammen auch Kinderlieder wie „Alle Vögel sind schon da“.||
+Deutsche Geschichte|2|Welche norddeutsche Stadt traf 1962 eine schwere Sturmflut?|Hamburg;;Hannover;;Kiel;;Bremen|Helmut Schmidt leitete als Senator die Rettung.||
+Deutsche Geschichte|2|Die deutsche Kaiserzeit begann erst nach der Zeit der Weimarer Republik.|F|Es war umgekehrt: Die Republik folgte 1918 auf das Kaiserreich.||
+Deutsche Geschichte|3|Wie hieß die Zollgemeinschaft vieler deutscher Staaten ab 1834?|Deutscher Zollverein;;Norddeutscher Bund;;Hanse;;Rheinbund|Händler mussten nun nicht mehr an jeder Grenze bezahlen.||
+Deutsche Geschichte|1|Deutschland bestand früher aus vielen kleinen Fürstentümern und Königreichen.|W|Darum gibt es heute so viele Schlösser und Theater.||
+Historische Erfindungen|1|Welches Gerät zeigt die Uhrzeit mit Hilfe des Sonnenlichts an?|=Sonnenuhr;;Eine Sonnenuhr;;Die Sonnenuhr|Bei Wolken und nachts funktioniert sie nicht.||
+Historische Erfindungen|1|Wer stellte 1876 in den USA ein Telefon vor und ließ es patentieren?|Alexander Graham Bell;;Thomas Edison;;Nikola Tesla;;Guglielmo Marconi|In Deutschland hatte Philipp Reis schon 1861 ein Gerät gezeigt.||
+Historische Erfindungen|1|Welches Gerät braucht man, um Morsezeichen über eine Leitung zu schicken?|Telegraf;;Mikroskop;;Grammofon;;Fernrohr|Damit reisten Nachrichten erstmals viel schneller als jeder Bote.||
+Historische Erfindungen|1|Welches Transportmittel wird oft als eine der wichtigsten Erfindungen der frühen Menschheit genannt?|Wagen mit Rädern;;Rakete;;Rolltreppe;;Skateboard|Das älteste bekannte Holzrad mit Achse ist über 5.000 Jahre alt.||
+Historische Erfindungen|2|Welches Land erfand das Schießpulver und das Papier?|China;;Ägypten;;Griechenland;;Mexiko|Auch das Porzellan stammt von dort.||
+Historische Erfindungen|1|Womit ließen die Brüder Montgolfier 1783 Menschen in die Luft steigen?|Heißluftballon;;Hubschrauber;;Gleitschirm;;Zeppelin|Zuerst flogen ein Schaf, eine Ente und ein Hahn mit.||
+Historische Erfindungen|2|Welcher Deutsche flog ab 1891 mit selbst gebauten Gleitern von Hügeln?|Otto Lilienthal;;Hugo Junkers;;Claude Dornier;;Gustav Weißkopf|Er lernte viel vom Flug der Störche.||
+Historische Erfindungen|2|Wer unternahm 1888 mit ihren Söhnen die erste lange Autofahrt der Welt?|Bertha Benz;;Clara Schumann;;Melitta Bentz;;Käthe Kruse|Benzin kaufte sie unterwegs in einer Apotheke.||
+Historische Erfindungen|2|Was erfand Melitta Bentz 1908 mit einem Löschblatt aus dem Schulheft ihres Sohnes?|Kaffeefilter;;Teebeutel;;Backpapier;;Briefumschlag|Als Halter diente zuerst ein durchlöcherter Messingtopf.||
+Historische Erfindungen|2|Wer erfand das Dynamit und stiftete berühmte Preise?|Alfred Nobel;;Justus von Liebig;;Robert Bunsen;;Werner von Siemens|Die ersten Preise wurden 1901 vergeben.||
+Historische Erfindungen|2|Welcher Motor ist nach seinem deutschen Erfinder Rudolf benannt?|Dieselmotor;;Ottomotor;;Wankelmotor;;Stirlingmotor|Er kommt ohne Zündkerzen aus.||
+Historische Erfindungen|1|Welches kleine Ding aus Metall hält Papier zusammen, ohne es zu durchlöchern?|Büroklammer;;Reißzwecke;;Nagel;;Stecknadel|Sie wurde im 19. Jahrhundert erfunden.||
+Historische Erfindungen|3|Wofür meldete Levi Strauss 1873 mit einem Schneider ein Patent an?|Hosen mit Nieten;;Turnschuhe;;Regenschirme;;Reißverschlüsse|Goldgräber und Arbeiter brauchten Hosen, die nicht so schnell rissen.||
+Historische Erfindungen|2|Welcher US-Amerikaner erfand den Blitzableiter?|Benjamin Franklin;;George Washington;;Henry Ford;;Samuel Colt|Sein Gesicht ist auf dem 100-Dollar-Schein zu sehen.||
+Historische Erfindungen|1|Welches Süßgetränk mischte ein Apotheker 1886 in Atlanta zuerst als Medizin?|Coca-Cola;;Fanta;;Apfelschorle;;Red Bull|Verkauft wurde es anfangs für fünf Cent pro Glas.||
+Historische Erfindungen|1|Was konnte man mit einem Grammofon tun?|Musik von Schallplatten hören;;Briefe verschicken;;Wäsche waschen;;Fotos entwickeln|Emil Berliner aus Hannover erfand es 1887.||
+Historische Erfindungen|2|Welche Brüder zeigten 1895 in Paris einem zahlenden Publikum kurze Filme?|Lumière;;Montgolfier;;Wright;;Grimm|Ein Film zeigte nur, wie ein Zug in den Bahnhof einfährt.||
+Historische Erfindungen|3|Nach wem ist das Erhitzen von Milch zum Haltbarmachen benannt?|Louis Pasteur;;Robert Koch;;Justus von Liebig;;Marie Curie|Er entwickelte auch eine Impfung gegen Tollwut.||
+Historische Erfindungen|3|Welcher englische Arzt impfte 1796 erstmals gegen die Pocken?|Edward Jenner;;Joseph Lister;;Charles Darwin;;John Snow|Das Wort „Vakzin“ kommt vom lateinischen Wort für Kuh.||
+Historische Erfindungen|1|Welche dieser Dinge gab es schon vor 200 Jahren?|+Buch;;+Kutsche;;+Fernrohr;;-Handy|Das erste tragbare Telefon wog noch über ein Kilogramm.||
+Historische Erfindungen|1|Ordne die Verkehrsmittel nach ihrer Erfindung, das älteste zuerst.|>Pferdewagen;;Dampflokomotive;;Auto;;Flugzeug|Zwischen Auto und Motorflug lagen weniger als 20 Jahre.||
+Historische Erfindungen|1|Ordne diese Schreibgeräte von früher nach heute.|>Griffel für Tontafeln;;Gänsefeder;;Schreibmaschine;;Computer|Die ersten Schriftzeichen waren über 5.000 Jahre vor dem Computer da.||
+Historische Erfindungen|1|Ordne diese Lichtquellen nach ihrem Alter, die älteste zuerst.|>Lagerfeuer;;Öllampe;;Glühlampe;;LED|Schon Steinzeitmenschen nutzten kleine Lampen mit Tierfett.||
+Historische Erfindungen|2|Schätze: In welchem Jahr zeigte Berlin die erste elektrische Lokomotive von Siemens?|~1879;;1750;;1970;;12|Sie zog auf einer Ausstellung kleine Wagen mit Sitzbänken.||
+Historische Erfindungen|1|Der Reißverschluss ist älter als der Knopf.|F|Knöpfe gab es schon vor Tausenden Jahren, den Reißverschluss erst ab etwa 1900.||
+Historische Erfindungen|1|Das Flugzeug wurde nach dem Heißluftballon erfunden.|W|Zwischen beiden liegen rund 120 Jahre.||
+Historische Erfindungen|2|Das Fahrrad wurde früher erfunden als die Brille.|F|Brillen gab es in Italien schon Ende des 13. Jahrhunderts.||
+Historische Erfindungen|1|Welcher deutsche Graf baute riesige Luftschiffe?|=Zeppelin;;Ferdinand von Zeppelin;;Graf Zeppelin;;Ferdinand Graf von Zeppelin|Das erste startete 1900 am Bodensee.||
+Bedeutende Persönlichkeiten|1|Welche Forscherin erhielt als erste Frau einen Nobelpreis?|=Marie Curie;;Curie;;Maria Curie;;Marie Skłodowska-Curie|Sie bekam sogar zwei: einen für Physik und einen für Chemie.||
+Bedeutende Persönlichkeiten|1|Welcher Physiker mit wirren weißen Haaren entwickelte die Relativitätstheorie?|Albert Einstein;;Isaac Newton;;Max Planck;;Stephen Hawking|Er wurde 1879 in Ulm geboren.||
+Bedeutende Persönlichkeiten|1|Was soll Isaac Newton der Legende nach auf die Idee der Schwerkraft gebracht haben?|Ein fallender Apfel;;Ein rollender Ball;;Ein springender Frosch;;Ein fliegender Vogel|Ob er ihm wirklich auf den Kopf fiel, ist sehr zweifelhaft.||
+Bedeutende Persönlichkeiten|1|Wie hieß die Sprachlehrerin, die der taubblinden Helen Keller das Lesen beibrachte?|Anne Sullivan;;Maria Montessori;;Rosa Parks;;Emily Brontë|Sie buchstabierte ihr die Wörter in die Hand.||
+Bedeutende Persönlichkeiten|2|Welche US-Amerikanerin blieb 1955 im Bus sitzen und wurde zum Vorbild für Bürgerrechte?|Rosa Parks;;Harriet Tubman;;Helen Keller;;Amelia Earhart|Danach fuhren viele Schwarze in Montgomery über ein Jahr lang nicht mehr Bus.||
+Bedeutende Persönlichkeiten|2|Welcher US-Präsident setzte sich für das Ende der Sklaverei ein und wurde 1865 im Theater erschossen?|Abraham Lincoln;;Thomas Jefferson;;Theodore Roosevelt;;John F. Kennedy|Er war mit etwa 1,93 Metern der größte aller US-Präsidenten.||
+Bedeutende Persönlichkeiten|2|Welche Ordensfrau half in Kalkutta den Ärmsten und erhielt 1979 den Friedensnobelpreis?|Mutter Teresa;;Edith Stein;;Clara von Assisi;;Hildegard von Bingen|Sie stammte aus Skopje im heutigen Nordmazedonien.||
+Bedeutende Persönlichkeiten|2|Welcher Forscher reiste mit dem Schiff „Beagle“ zu den Galápagos-Inseln?|Charles Darwin;;James Cook;;Alfred Wegener;;Carl von Linné|Dort beobachtete er Finken und Riesenschildkröten.||
+Bedeutende Persönlichkeiten|2|Welcher Arzt entdeckte 1882 den Erreger der Tuberkulose?|Robert Koch;;Rudolf Virchow;;Louis Pasteur;;Emil von Behring|Nach ihm ist ein Institut für Gesundheit in Berlin benannt.||
+Bedeutende Persönlichkeiten|3|Welcher Arzt erkannte, dass Händewaschen Frauen vor dem Kindbettfieber schützt?|Ignaz Semmelweis;;Robert Koch;;Paul Ehrlich;;Christiaan Barnard|Viele Kollegen wollten ihm im 19. Jahrhundert nicht glauben.||
+Bedeutende Persönlichkeiten|1|Welcher Schriftsteller schrieb „Die Schatzinsel“ mit dem Piraten Long John Silver?|Robert Louis Stevenson;;Jules Verne;;Mark Twain;;Karl May|Der Schotte zeichnete zuerst eine Karte und erfand dann die Geschichte dazu.||
+Bedeutende Persönlichkeiten|2|Wer gründete das Rote Kreuz mit, nachdem er das Leid nach einer Schlacht gesehen hatte?|Henry Dunant;;Albert Schweitzer;;Florence Nightingale;;Friedrich Fröbel|Der Schweizer erhielt 1901 den ersten Friedensnobelpreis mit.||
+Bedeutende Persönlichkeiten|2|Welcher Arzt baute in Lambaréne in Afrika ein Krankenhaus auf?|Albert Schweitzer;;David Livingstone;;Robert Koch;;Henry Dunant|Er war außerdem ein bekannter Orgelspieler.||
+Bedeutende Persönlichkeiten|3|Welche Kämpferin für den Frieden schrieb den Roman „Die Waffen nieder!“?|Bertha von Suttner;;Rosa Luxemburg;;Clara Zetkin;;Käthe Kollwitz|Sie erhielt 1905 als erste Frau den Friedensnobelpreis.||
+Bedeutende Persönlichkeiten|2|Welcher Pädagoge gründete 1840 in Thüringen den ersten „Kindergarten“?|Friedrich Fröbel;;Rudolf Steiner;;Adolph Diesterweg;;Konrad Duden|Das deutsche Wort wird sogar in den USA benutzt.||
+Bedeutende Persönlichkeiten|1|Nach wem ist das bekannteste deutsche Wörterbuch für Rechtschreibung benannt?|Konrad Duden;;Johann Gutenberg;;Karl May;;Wilhelm Busch|Der Lehrer veröffentlichte sein Wörterbuch 1880.||
+Bedeutende Persönlichkeiten|1|Wie hieß die junge Französin, die eine Rüstung trug und ein Heer anführte?|Jeanne d’Arc;;Marie-Antoinette;;Edith Piaf;;Coco Chanel|Sie war damals erst etwa 17 Jahre alt.||
+Bedeutende Persönlichkeiten|2|Welcher Häuptling der Lakota wurde in der Schlacht am Little Bighorn bekannt?|Sitting Bull;;Winnetou;;Geronimo;;Tecumseh|Später trat er kurze Zeit in einer Wildwest-Show auf.||
+Bedeutende Persönlichkeiten|3|Welche Mathematikerin schrieb im 19. Jahrhundert ein Programm für eine geplante Rechenmaschine?|Ada Lovelace;;Marie Curie;;Lise Meitner;;Grace Hopper|Eine Programmiersprache trägt ihren Vornamen.||
+Bedeutende Persönlichkeiten|1|Welcher Komponist hörte im Alter fast nichts mehr und schrieb trotzdem Musik?|Ludwig van Beethoven;;Wolfgang Amadeus Mozart;;Johann Strauss;;Joseph Haydn|Er benutzte Hörrohre und kleine Hefte für Gespräche.||
+Bedeutende Persönlichkeiten|1|Wilhelm und Jacob Grimm waren Brüder.|W|Sie begannen auch ein riesiges deutsches Wörterbuch.||
+Bedeutende Persönlichkeiten|1|Albert Einstein war der erste Mensch auf dem Mond.|F|Er war Physiker und starb schon 1955, lange vor der Mondlandung.||
+Bedeutende Persönlichkeiten|1|Welche dieser Personen waren Forscher oder Erfinder?|+Isaac Newton;;+Thomas Edison;;+Marie Curie;;-Ludwig XIV.|Edison meldete mehr als tausend Patente an.||
+Bedeutende Persönlichkeiten|1|Wofür wurde Johann Wolfgang von Goethe berühmt?|Für seine Bücher und Gedichte;;Für seine Siege im Krieg;;Für seine Dampfmaschine;;Für seine Seereisen|Nebenbei erforschte er Farben, Pflanzen und Steine.||
+Bedeutende Persönlichkeiten|2|Ordne diese Personen nach ihrer Lebenszeit, die früheste zuerst.|>Kleopatra;;Karl der Große;;Martin Luther;;Marie Curie|Zusammen umfasst die Reihe fast 2.000 Jahre.||
+Bedeutende Persönlichkeiten|1|Schätze: Mit wie vielen Jahren wurde Elisabeth II. Königin von Großbritannien?|~25;;5;;60;;3;;Jahre|Sie war gerade in Kenia, als sie vom Tod ihres Vaters erfuhr.||
+Weltgeschichte|1|Welche Farbe hatte die Freiheitsstatue in New York am Anfang?|Kupferrot;;Himmelblau;;Schneeweiß;;Pechschwarz|Durch Luft und Regen wurde das Kupfer mit der Zeit grün.||
+Weltgeschichte|1|Welches Land schenkte den USA die Freiheitsstatue?|Frankreich;;Deutschland;;Italien;;Spanien|Sie kam 1885 in über 200 Kisten verpackt an.||
+Weltgeschichte|1|An welchem Tag feiern die USA ihre Unabhängigkeit?|4. Juli;;14. Juli;;1. Januar;;24. Dezember|Die Erklärung stammt aus dem Jahr 1776.||
+Weltgeschichte|2|Von welchem Land erklärten sich die USA 1776 unabhängig?|Großbritannien;;Frankreich;;Spanien;;Niederlande|Es begann mit dreizehn Kolonien an der Ostküste.||
+Weltgeschichte|2|Was warfen Bürger 1773 im Hafen von Boston aus Protest ins Wasser?|Tee;;Kaffee;;Gold;;Fisch|Sie ärgerten sich über Steuern, bei denen sie nicht mitreden durften.||
+Weltgeschichte|1|Was suchten um 1849 Tausende Menschen in Kalifornien?|Gold;;Erdöl;;Dinosaurier;;Silbermünzen|Reich wurden oft eher die Händler, die Schaufeln verkauften.||
+Weltgeschichte|2|Mit welchem Schiff segelten die „Pilgerväter“ 1620 nach Nordamerika?|Mayflower;;Santa Maria;;Bounty;;Victoria|An ihr erstes Erntefest erinnert Thanksgiving.||
+Weltgeschichte|2|Welches Gebiet kauften die USA 1867 von Russland?|Alaska;;Hawaii;;Florida;;Texas|Der Preis betrug nur 7,2 Millionen Dollar.||
+Weltgeschichte|3|Von welchem Land kauften die USA 1803 das riesige Gebiet Louisiana?|Frankreich;;Spanien;;Großbritannien;;Mexiko|Das Land der USA wurde dadurch etwa doppelt so groß.||
+Weltgeschichte|1|Welche Krieger Japans trugen zwei Schwerter?|Samurai;;Ninja;;Shogune;;Geishas|Ihr Ehrenkodex wird Bushido genannt.||
+Weltgeschichte|1|Wozu wurde die Chinesische Mauer gebaut?|Zum Schutz vor Angriffen;;Als Rennstrecke;;Als Wasserleitung;;Zum Schutz vor dem Meer|Mit allen Abschnitten ist sie über 20.000 Kilometer lang.||
+Weltgeschichte|1|Welcher kostbare Stoff gab der alten Handelsstraße von China nach Westen ihren Namen?|Seide;;Samt;;Wolle;;Leinen|Händler ritten oft nur ein Teilstück und verkauften dann weiter.||
+Weltgeschichte|1|Mit welchen Tieren zogen Händler früher durch die Sahara?|Kamele;;Elche;;Elefanten;;Rinder|Sie brachten Salz und Gold von einem Ende zum anderen.||
+Weltgeschichte|2|Welches berühmte weiße Grabmal ließ ein indischer Großmogul für seine Frau bauen?|Taj Mahal;;Rotes Fort;;Angkor Wat;;Petra|Über 20.000 Menschen sollen daran gearbeitet haben.||
+Weltgeschichte|2|Welche rätselhaften Steinfiguren stehen auf der Osterinsel?|Moai;;Totempfähle;;Obelisken;;Hinkelsteine|Es gibt dort fast tausend davon.||
+Weltgeschichte|2|Welche in Fels gehauene Stadt liegt in Jordanien?|Petra;;Palmyra;;Babylon;;Persepolis|Sie wurde von den Nabatäern gebaut.||
+Weltgeschichte|3|Welches Land schaffte 1893 als erstes ein, dass Frauen landesweit wählen dürfen?|Neuseeland;;Finnland;;Schweiz;;Frankreich|In der Schweiz ging das auf Bundesebene erst ab 1971.||
+Weltgeschichte|2|Welche Weltorganisation wurde 1945 gegründet, um den Frieden zu sichern?|Vereinte Nationen;;Europäische Union;;NATO;;Rotes Kreuz|Ihr Hauptsitz ist in New York.||
+Weltgeschichte|2|Welche dieser Länder gründeten 1957 die Europäische Wirtschaftsgemeinschaft mit?|+Deutschland;;+Frankreich;;+Italien;;-Spanien|Daraus wurde später die Europäische Union.||
+Weltgeschichte|2|In welchem Land regierten bis zur Revolution 1917 die Zaren?|Russland;;Polen;;Türkei;;Griechenland|Aus dem Reich wurde wenige Jahre später die Sowjetunion.||
+Weltgeschichte|2|Wie nennt man die lange Spannung zwischen den USA und der Sowjetunion nach 1945?|Kalter Krieg;;Stiller Krieg;;Rosenkrieg;;Sechstagekrieg|Beide Seiten bedrohten sich mit Raketen, kämpften aber nicht direkt gegeneinander.||
+Weltgeschichte|1|Im „Wilden Westen“ gab es Cowboys, die Rinderherden trieben.|W|Viele von ihnen waren Mexikaner oder Afroamerikaner.||
+Weltgeschichte|1|Piraten gab es nur in Büchern und Filmen, aber nie wirklich.|F|Echte Piraten überfielen schon in der Antike Schiffe im Mittelmeer.||
+Weltgeschichte|1|Was zeigte die typische Piratenflagge?|Totenkopf;;Herz;;Anker;;Sonne|Auf Englisch heißt sie „Jolly Roger“.||
+Weltgeschichte|2|Wie hieß der gefürchtete Pirat Edward Teach mit Spitznamen?|Blackbeard;;Käpt’n Hook;;Long John Silver;;Störtebeker|Er soll sich brennende Lunten unter den Hut gesteckt haben.||
+Weltgeschichte|2|Schätze: In welchem Jahr fanden in Athen die ersten Olympischen Spiele der Neuzeit statt?|~1896;;1700;;1980;;8|Der Franzose Pierre de Coubertin hatte sie angeregt.||
+Weltgeschichte|1|Ordne diese Zeiten von der frühesten zur spätesten.|>Dinosaurierzeit;;Steinzeit;;Altes Rom;;Ritterzeit|Zwischen den ersten beiden liegen viele Millionen Jahre.||
+Weltgeschichte|1|Ordne diese Bauwerke nach ihrem Alter, das älteste zuerst.|>Pyramiden von Gizeh;;Kolosseum;;Eiffelturm;;Berliner Fernsehturm|Alle vier können noch heute besichtigt werden.||
+Weltgeschichte|3|Welche Stadt in Italien war jahrhundertelang eine Republik mit einem Dogen an der Spitze?|Venedig;;Rom;;Neapel;;Mailand|Napoleon beendete die Selbstständigkeit der Stadt im Jahr 1797.||
+Weltgeschichte|2|Welche Blumenzwiebeln wurden im 17. Jahrhundert in den Niederlanden zu verrückten Preisen verkauft?|Tulpen;;Narzissen;;Krokusse;;Hyazinthen|Im Jahr 1637 brachen die Preise plötzlich zusammen.||
+Weltgeschichte|1|Welche italienische Stadt hat seit dem 12. Jahrhundert einen schief stehenden Glockenturm?|Pisa;;Florenz;;Siena;;Verona|Schon während des Baus sackte der weiche Boden ein.||
+Weltgeschichte|1|Menschen aus Afrika wurden früher gegen ihren Willen als Sklaven nach Amerika gebracht.|W|Sie mussten vor allem auf Feldern für Zucker und Baumwolle arbeiten.||
+Weltgeschichte|2|Welche Stadt brannte 1666 bei einem riesigen Feuer zu großen Teilen ab?|London;;Paris;;Madrid;;Wien|Es brach in einer Bäckerei aus.||
+Alltag früher|1|Womit beleuchteten die Menschen ihre Häuser, bevor es elektrisches Licht gab?|Mit Kerzen und Öllampen;;Mit Taschenlampen;;Mit Leuchtstoffröhren;;Mit Bildschirmen|Weil Kerzen teuer waren, ging man oft früh schlafen.||
+Alltag früher|1|Womit wurde früher die Wäsche sauber gerieben?|Waschbrett;;Bügelbrett;;Nudelholz;;Schneidebrett|Der Waschtag war harte Arbeit für die ganze Familie.||
+Alltag früher|1|Womit reisten Menschen vor der Erfindung der Eisenbahn oft von Stadt zu Stadt?|Mit der Postkutsche;;Mit dem Reisebus;;Mit dem Moped;;Mit der U-Bahn|Auf schlechten Wegen schaffte man nur wenige Kilometer in der Stunde.||
+Alltag früher|1|Welches Instrument blies der Postillion auf der Kutsche?|Posthorn;;Geige;;Dudelsack;;Klarinette|Es ist noch heute das Zeichen vieler Postunternehmen.||
+Alltag früher|1|Wer reinigte früher mit Besen und Leiter die Kamine und bringt angeblich Glück?|Schornsteinfeger;;Dachdecker;;Maurer;;Maler|Den Beruf gibt es bis heute.||
+Alltag früher|1|Wohin gingen viele Dorfbewohner früher, um Wasser zu holen?|Zum Brunnen;;Zum Supermarkt;;Zum Schwimmbad;;Zum Rathaus|Eimer trugen sie oft an einem Holzjoch über den Schultern.||
+Alltag früher|1|Wie nannte man die Toilette außen an der Mauer einer Burg?|Abort-Erker;;Fallgatter;;Bergfried;;Kemenate|Alles fiel einfach nach unten in den Graben oder an den Hang.||
+Alltag früher|1|Welches Spielzeug trieben Kinder früher mit einem Stock vor sich her?|Einen Reifen;;Einen Drachen;;Ein Skateboard;;Einen Teddy|Gut geeignet waren alte Fassringe.||
+Alltag früher|1|Womit spielten schon Kinder im alten Rom?|+Murmeln;;+Puppen;;+Bälle;;-Videospiele|Oft nahmen sie dafür auch einfach Nüsse.||
+Alltag früher|1|Was kam auf eine Strohmatratze, damit man darauf schlafen konnte?|Ein Laken;;Ein Teppich aus Stein;;Eine Glasplatte;;Ein Zaun|Das Stroh wurde regelmäßig ausgetauscht, auch wegen der Flöhe.||
+Alltag früher|1|Womit buken die Menschen früher im Dorf gemeinsam Brot?|Im Backhaus mit Holzofen;;In der Mikrowelle;;Im Toaster;;Im Waffeleisen|Oft hatte jede Familie einen festen Backtag.||
+Alltag früher|1|Womit mahlte man früher Getreide zu Mehl, wenn kein Bach in der Nähe war?|Mit einer Windmühle;;Mit einem Mixer;;Mit einer Säge;;Mit einem Pflug|Der Müller drehte sie je nach Wetter in die richtige Richtung.||
+Alltag früher|1|Wer beschlug früher im Dorf die Pferde mit Hufeisen?|Schmied;;Bäcker;;Schuster;;Weber|Er stellte auch Nägel, Pflüge und Werkzeuge her.||
+Alltag früher|1|Wer stellte früher Schuhe aus Leder her?|=Schuster;;Schuhmacher;;Der Schuster;;Schumacher|Er formte sie auf einem hölzernen Leisten.||
+Alltag früher|2|Was stellte ein Böttcher oder Küfer her?|Holzfässer;;Seile;;Hüte;;Kerzen|Darin lagerte man Wein, Heringe und Sauerkraut.||
+Alltag früher|2|Was stellte ein Seiler her?|Seile und Taue;;Segel;;Seife;;Siegel|Er brauchte dafür eine lange Bahn. Daher kommt der Name „Reeperbahn“.||
+Alltag früher|2|Was stellte ein Köhler im Wald her?|Holzkohle;;Kohlsuppe;;Kochtöpfe;;Kutschen|Er bewachte tagelang den rauchenden Meiler.||
+Alltag früher|2|Was machte ein Gerber?|Er machte aus Tierhäuten Leder;;Er backte Brot;;Er baute Dächer;;Er färbte Glas|Weil es stank, lagen die Werkstätten oft am Rand der Stadt.||
+Alltag früher|2|Was tat ein Türmer früher?|Er hielt vom Turm nach Feuer Ausschau;;Er baute Türme aus Karten;;Er verkaufte Turmuhren;;Er malte Kirchen an|In einigen Städten gibt es den Beruf noch heute.||
+Alltag früher|1|Womit machte man früher Lebensmittel für den Winter haltbar?|+Salzen;;+Trocknen;;+Räuchern;;-Tiefkühltruhe|So hatte man auch ohne frische Ernte etwas zu essen.||
+Alltag früher|2|Wie hielt man Lebensmittel um 1900 in einem „Eisschrank“ kalt?|Mit Blöcken aus Eis;;Mit Strom;;Mit Gas aus Flaschen;;Mit einem Ventilator|Der Eismann brachte neue Blöcke bis an die Haustür.||
+Alltag früher|1|Woher kam früher das Eis für Eiskeller im Sommer?|Aus zugefrorenen Seen;;Aus der Eisdiele;;Vom Mond;;Aus dem Gefrierschrank|Es wurde im Winter gesägt und mit Stroh abgedeckt.||
+Alltag früher|1|Früher gingen in vielen Dörfern Kinder aller Klassen gemeinsam in einen Raum zur Schule.|W|Die Großen halfen oft den Kleinen beim Lesen.||
+Alltag früher|1|Schon im Mittelalter mussten in Deutschland alle Kinder zur Schule gehen.|F|Eine Schulpflicht für alle kam erst viel später nach und nach.||
+Alltag früher|1|Vor 200 Jahren hatten die meisten Häuser schon Strom aus der Steckdose.|F|Elektrisches Licht kam erst gegen Ende des 19. Jahrhunderts in die Städte.||
+Alltag früher|1|Früher trugen Kinder oft die Kleider ihrer älteren Geschwister auf.|W|Stoff war teuer, darum wurde viel geflickt und gestopft.||
+Alltag früher|1|Um 1900 hatte fast jede Familie schon ein eigenes Auto.|F|Autos waren damals ein seltener Luxus für reiche Leute.||
+Alltag früher|1|Viele Familien badeten früher nacheinander im selben Wasser.|W|Das Wasser musste erst mühsam auf dem Herd erhitzt werden.||
+Alltag früher|1|Früher gab es noch keine Zahnbürsten aus Plastik.|W|Man nutzte zum Beispiel Kauhölzer oder Bürsten mit Schweineborsten.||
+Alltag früher|1|Eine Schreibmaschine braucht unbedingt einen Bildschirm.|F|Die Buchstaben werden direkt auf das Papier geschlagen.||
+Alltag früher|1|Früher wurden viele Briefe mit Wachs oder Siegellack verschlossen.|W|Ein Stempel im weichen Siegel zeigte, von wem der Brief kam.||
+Alltag früher|1|Wo stand früher oft ein öffentliches Telefon, für das man Münzen brauchte?|In einer Telefonzelle;;In einer Litfaßsäule;;In einem Briefkasten;;In einer Ampel|Die gelben Häuschen sind inzwischen fast ganz verschwunden.||
+Alltag früher|1|Wie wählte man bei alten Telefonen die Nummer?|Mit einer Drehscheibe;;Mit einem Touchscreen;;Mit einer Maus;;Mit einem Hebel am Boden|Bei jeder Zahl ratterte die Scheibe wieder zurück.||
+Alltag früher|2|Wer verband früher von Hand die Telefongespräche?|Das Fräulein vom Amt;;Der Postbote;;Der Türmer;;Der Bürgermeister|Sie steckte dafür Kabel in die richtigen Buchsen.||
+Alltag früher|1|Was kaufte man in den 1980er-Jahren, um Musik unterwegs im Walkman zu hören?|Kassetten;;USB-Sticks;;Streaming-Abos;;Schallplatten|War das Band verheddert, half ein Bleistift beim Aufwickeln.||
+Alltag früher|1|Welche Farben hatten die meisten Fernsehbilder in Deutschland vor 1967?|Schwarz-Weiß;;Bunt;;Nur Blau und Gelb;;Rot-Grün|Das Farbfernsehen startete auf der Funkausstellung in Berlin.||
+Alltag früher|1|Ordne, womit Menschen Musik hörten, von früher nach heute.|>Grammofon;;Kassettenrekorder;;CD-Spieler;;Streaming am Handy|Die erste CD wurde 1982 in Langenhagen bei Hannover hergestellt.||
+Alltag früher|1|Ordne die Reisemittel von früher nach heute.|>Postkutsche;;Dampfzug;;Düsenflugzeug;;ICE|Der letzte in der Reihe fährt seit 1991 im Linienverkehr.||
+Alltag früher|2|Schätze: In welchem Jahr fuhr bei Berlin die erste elektrische Straßenbahn?|~1881;;1750;;1980;;12|Vorher zogen Pferde die Wagen auf Schienen.||
+Alltag früher|1|Schätze: Wie viele Pfennige hatte eine D-Mark?|~100;;10;;500;;5;;Pfennige|Das kleinste Stück trug einen Zweig mit Eichenlaub.||
+Alltag früher|1|Schätze: Wie viele Stunden schuftete ein Fabrikarbeiter um 1850 oft an einem Tag?|~14;;4;;24;;2;;Stunden|Freie Tage gab es kaum, nur der Sonntag war oft frei.||
+Alltag früher|2|Wie hieß eine große Silbermünze, von der sich das Wort „Dollar“ ableitet?|Taler;;Heller;;Kreuzer;;Groschen|Der Name kommt von Sankt Joachimsthal im heutigen Tschechien.||
+Alltag früher|1|Womit bezahlten Menschen, bevor es Münzen gab?|Sie tauschten Waren;;Sie nutzten Bankkarten;;Sie schrieben Schecks;;Sie nutzten Briefmarken|Auch Muscheln und Salz dienten in manchen Gegenden als Zahlungsmittel.||
+Alltag früher|2|Nach welchem Gewürz bekamen reiche Händler früher einen Spottnamen, der auf „-sack“ endet?|Pfeffer;;Salz;;Kümmel;;Petersilie|Er kam auf langen Wegen aus Indien.||
+Alltag früher|1|Wie nennt man eine Uhr, bei der feiner Sand durch ein enges Glas rieselt?|=Sanduhr;;Stundenglas;;Eine Sanduhr;;Eieruhr|Seeleute und Prediger maßen damit die Zeit.||
+Alltag früher|1|Womit streute man früher frische Tinte ab, damit sie schneller trocknete?|Mit feinem Sand;;Mit Zucker;;Mit Pfeffer;;Mit Kaffeepulver|Dafür gab es eigene kleine Streudosen auf dem Schreibtisch.||
+Alltag früher|2|Was schickte man in Deutschland ab 1870 als neue, billige Art von Nachricht?|Postkarten;;E-Mails;;SMS;;Faxe|Anfangs fanden manche Leute es unhöflich, so offen zu schreiben.||
+Alltag früher|2|Wie heißt die runde Säule für Plakate, die 1855 in Berlin zuerst aufgestellt wurde?|=Litfaßsäule;;Litfass-Säule;;Litfasssäule;;Litfaß-Säule|Ihr Erfinder war Drucker und ärgerte sich über wild geklebte Zettel.||
+Alltag früher|2|Welches Kleidungsstück machte die Taille von Frauen früher künstlich schmal?|Korsett;;Poncho;;Schürze;;Schal|Oft bekam man darin kaum Luft.||
+Alltag früher|3|Wie hieß die Zeit von etwa 1815 bis 1848, in der man es sich gern zu Hause gemütlich machte?|Biedermeier;;Barock;;Jugendstil;;Romanik|Typisch waren Hausmusik, schlichte Möbel und Familienfeste.||
+Alltag früher|1|Welche Tiere hielt man früher gegen Mäuse auf dem Bauernhof?|Katzen;;Gänse;;Ziegen;;Hasen|In Scheunentoren gab es für sie sogar kleine Schlupflöcher.||
+Alltag früher|1|Welches Gerät zog ein Bauer mit Pferd oder Ochse über das Feld, um die Erde umzudrehen?|Pflug;;Sense;;Dreschflegel;;Mistgabel|Er ist eine der ältesten Erfindungen der Landwirtschaft.||
+Alltag früher|2|Womit schlug man früher die Körner aus dem Getreide?|Dreschflegel;;Sichel;;Harke;;Spaten|Meist arbeiteten mehrere Leute im gleichen Takt.||
+Alltag früher|1|Womit wurden früher Pullover und Socken für den Winter meist gemacht?|Mit Stricknadeln und Wolle;;Mit Hammer und Nägeln;;Mit einem 3D-Drucker;;Mit Schere und Papier|Auch viele Jungen lernten das Stricken schon als Kinder.||
+Alltag früher|1|Welches Gerät machte aus Wolle einen langen Faden und kommt auch bei Dornröschen vor?|Spinnrad;;Webstuhl;;Nähmaschine;;Butterfass|Abends trafen sich die Frauen dazu in der Spinnstube.||
+Alltag früher|1|Was stellte man mit einem Butterfass her, indem man lange stampfte?|Butter aus Rahm;;Käse aus Wasser;;Saft aus Äpfeln;;Mehl aus Korn|Übrig blieb die Buttermilch zum Trinken.||
+Alltag früher|2|Wozu diente ein Bettwärmer aus Kupfer mit langem Stiel?|Er wärmte mit Glut das Bett;;Er schöpfte Suppe;;Er löschte Feuer;;Er bürstete Pferde|Andere legten einfach einen heißen Ziegelstein unter die Decke.||
+Antike|1|Das Alte Ägypten, Griechenland und Rom gehören alle zur Zeit vor dem Mittelalter.|W|Das Mittelalter beginnt meist mit dem Ende Westroms um das Jahr 500.||
+Griechenland|1|Was stand in griechischen Tempeln oft in der Mitte?|Eine Götterstatue;;Ein Thron für den Kaiser;;Ein Weihnachtsbaum;;Eine Badewanne|Das Bild der Athene im Parthenon war rund zwölf Meter hoch.||
+Steinzeit|1|Mit welchem Teil des Körpers hinterließen Steinzeitmenschen oft Abdrücke an Höhlenwänden?|Mit der Hand;;Mit dem Fuß;;Mit dem Ohr;;Mit der Nase|Dafür pusteten manche Farbe um die Finger herum.||
+Altes Ägypten|1|Mit welchem Verkehrsmittel brachten die Ägypter schwere Steine zu den Pyramiden?|Mit Schiffen;;Mit Lastwagen;;Mit der Eisenbahn;;Mit Hubschraubern|An Land zog man die Blöcke auf Schlitten weiter.||
+Altes Ägypten|1|Welches gefährliche Tier lebte im Nil und wurde sogar als Gott Sobek verehrt?|Krokodil;;Hai;;Eisbär;;Tiger|In manchen Tempeln hielt man die Tiere in eigenen Becken.||
+Altes Ägypten|1|Die Pyramiden wurden von Außerirdischen gebaut.|F|Tausende Arbeiter bauten sie. Man hat sogar ihre Siedlung gefunden.||
+Griechenland|1|Welche Sportarten gab es schon bei den Olympischen Spielen der Antike?|+Ringen;;+Laufen;;+Wagenrennen;;-Basketball|Zuschauen und mitmachen durften fast nur Männer.||
+Griechenland|1|Wie heißt das Mischwesen aus Mensch und Pferd in der griechischen Sage?|Zentaur;;Sirene;;Zyklop;;Nymphe|Der weise Chiron unterrichtete sogar berühmte Helden.||
+Römisches Reich|1|Die Römer benutzten auf Reisen Meilensteine am Straßenrand.|W|Darauf stand, wie weit es bis zur nächsten Stadt war.||
+Römisches Reich|1|Welche wilden Tiere sah das Publikum in der Arena des alten Rom?|Löwen;;Pinguine;;Kängurus;;Eisfüchse|Sie wurden vor allem aus Nordafrika herbeigeschafft.||
+Wikinger|1|Aus welchem Material bauten die Wikinger ihre Schiffe?|Holz;;Eisen;;Beton;;Aluminium|Die Planken lagen wie Dachziegel übereinander.||
+Mittelalter|1|Womit aßen die meisten Menschen im Mittelalter?|Mit Löffel, Messer und Fingern;;Mit Stäbchen;;Mit der Kuchengabel;;Mit dem Strohhalm|Die Gabel setzte sich bei uns erst viel später durch.||
+Mittelalter|1|Wer unterrichtete im frühen Mittelalter meist Lesen und Schreiben?|Mönche und Nonnen;;Ritter;;Müller;;Seefahrer|Der Unterricht fand auf Latein statt.||
+Mittelalter|1|Im Mittelalter gab es auf den Märkten schon Bananen und Ananas zu kaufen.|F|Verkauft wurden dort Kohl, Rüben, Äpfel und Honig.||
+Ritter und Burgen|1|Womit verteidigten sich Ritter gegen Schläge und Pfeile?|Mit einem Schild;;Mit einer Fahne;;Mit einem Kissen;;Mit einem Fächer|Darauf war oft das Zeichen der Familie gemalt.||
+Ritter und Burgen|1|Womit schleuderte ein Armbrustschütze seine Bolzen?|Mit einem gespannten Bogen;;Mit Schießpulver;;Mit einem Gummiband;;Mit Druckluft|Die Armbrust war stark, ließ sich aber nur langsam laden.||
+Ritter und Burgen|1|Bei einem Turnier konnte ein Ritter auch das Pferd und die Rüstung des Verlierers gewinnen.|W|Manche Ritter wurden durch Turniere richtig reich.||
+Könige und Kaiser|1|Wie nennt man den Sohn eines Königs?|Prinz;;Graf;;Herzogin;;Knappe|Der älteste heißt oft Kronprinz, wenn er den Thron erben soll.||
+Könige und Kaiser|1|Was trägt ein König bei seiner Krönung meist um die Schultern?|Einen langen Mantel;;Einen Rucksack;;Eine Schwimmweste;;Ein Fischernetz|Kostbar war oft auch der Besatz aus weißem Hermelinfell.||
+Entdecker|1|Welche Himmelskörper halfen Seefahrern nachts bei der Orientierung?|Sterne;;Kometen;;Satelliten;;Sternschnuppen|Der Polarstern steht immer fast genau im Norden.||
+Entdecker|1|Marco Polo reiste mit dem Flugzeug nach China.|F|Im 13. Jahrhundert dauerte die Reise auf dem Landweg mehrere Jahre.||
+Entdecker|2|Welcher Norweger fuhr 1947 mit dem Floß „Kon-Tiki“ über den Pazifik?|Thor Heyerdahl;;Roald Amundsen;;Fridtjof Nansen;;Leif Eriksson|Das Floß aus Balsaholz war 101 Tage unterwegs.||
+Preußen|1|Wofür war das alte Preußen besonders bekannt?|Für Ordnung und Soldaten;;Für Palmenstrände;;Für Pyramiden;;Für Vulkane|Pünktlichkeit und Sparsamkeit gelten bis heute als „preußische Tugenden“.||
+Industrialisierung|1|Aus welchen Schornsteinen stieg im 19. Jahrhundert besonders viel Rauch auf?|Aus Fabrikschornsteinen;;Aus Kirchtürmen;;Aus Leuchttürmen;;Aus Windmühlen|In manchen Städten wurde die Wäsche auf der Leine schwarz.||
+Industrialisierung|2|Ordne diese Verkehrsmittel nach ihrem ersten Einsatz, das früheste zuerst.|>Dampfeisenbahn;;U-Bahn;;Zeppelin;;Raumfähre|Die Raumfähre flog erstmals 1981.||
+Weltgeschichte|1|Welches Tier nutzten Heere in Indien früher als lebenden „Panzer“?|Elefant;;Nashorn;;Büffel;;Kamel|Auf dem Rücken saßen oft mehrere Bogenschützen.||
+Weltgeschichte|1|Schätze: Wie viele Sterne hat die Flagge der USA heute?|~50;;5;;200;;3;;Sterne|Jeder Stern steht für einen Bundesstaat.||
+Weltgeschichte|1|Welche dieser Bauwerke sind älter als 1.000 Jahre?|+Kolosseum;;+Stonehenge;;-Eiffelturm;;-Freiheitsstatue|Am ältesten von ihnen ist der Steinkreis.||
+Wiedervereinigung|1|Die Wiedervereinigung Deutschlands gelang ohne Krieg.|W|Deshalb spricht man von der „Friedlichen Revolution“ in der DDR.||
+Deutsche Geschichte|1|Welche zwei deutschen Staaten gab es zwischen 1949 und 1990?|Bundesrepublik und DDR;;Bayern und Preußen;;Österreich und Schweiz;;Sachsen und Hannover|Beide schickten zeitweise eigene Mannschaften zu Olympia.||
+Alltag früher|1|Ordne, womit man Nachrichten verschickte, von früher nach heute.|>Bote zu Fuß;;Telegramm;;Fax;;WhatsApp|Eilige Nachrichten kosteten beim Telegramm nach Zahl der Wörter.||
+Alltag früher|1|Womit heizten viele Familien früher ihre Wohnung?|Mit einem Kohleofen;;Mit einer Wärmepumpe;;Mit einem Föhn;;Mit einer Solaranlage|Die Kohlen musste man oft aus dem Keller hochtragen.||
+Alltag früher|1|Früher bekamen viele Kinder in der Schule Noten, aber nie Strafen.|F|Prügel oder Eckestehen waren lange üblich. Heute ist Schlagen verboten.||

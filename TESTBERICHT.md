@@ -8,6 +8,7 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 | Bereich | Wie |
 |---|---|
 | Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 65 Tests |
+| Eigene Fragen: fünf einfache Formulare ausgefüllt, geändert, gelöscht, verschoben, allein ausprobiert und dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
 | Version 5: Trefferflächen aller Karten, volle Punkte überall in Italien, keine Lösung vor dem Ende, vier Spiele ohne Wiederholung, „Noch einmal“ mit neuen Fragen | `test/v5.test.mjs` |
 | Version 5: Landkarten-Jagd auf Handy und PC angetippt, Melodien raten mit Plattenspieler, Weltreise, Kartenfrage im Editor | `test/v5-browser.mjs` |
 | Version 4: Diagramm und Punkteliste nach der Frage, Tierrennen bis zum Zieleinlauf, Geräusche raten mit nachgestelltem Mikrofon, Wer bin ich? mit Foto, Aufnahme im Editor, Mikrofon verweigert | `test/v4-browser.mjs` |
@@ -28,7 +29,7 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 ## Noch offen
 
 - [ ] Die Lieder nach Gehör prüfen; verglichen wurden nur die Noten von 28 Liedern mit einer Notensammlung
-- [ ] Die neuen Wissensfragen einzeln nachschlagen
+- [ ] Die neuen Wissensfragen einzeln nachschlagen; gegengelesen sind sie, online nachgeschlagen nur einzelne
 - [ ] Aufnahme mit echtem Handymikrofon, vor allem auf dem iPhone, und Abspielen auf anderen Geräten
 - [ ] Version 5 auf dem Server unter der öffentlichen Adresse
 - [ ] QR-Code scannen in der App mit echter Handykamera, vor allem auf dem iPhone; der eingebaute Leser von Chrome auf Android lief hier nicht, nur jsQR
@@ -47,4 +48,6 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 Alle Fragen wurden verfasst und in einem zweiten Durchgang gegengelesen, bis auf 8 später ausgetauschte. Dabei fiel keine
 falsch markierte Lösung auf. Die 100 Fragen aus Version 3 wurden verfasst, aber nicht einzeln online nachgeschlagen. Nur ausgewählte Fakten wurden online nachgeschlagen, eine redaktionelle Prüfung durch
 Menschen fehlt. Für die drei Themenquizze der Version 2 wurden Einwohnerzahl Deutschlands, Länge des Rheins, Fläche Frankreichs und
-das Gründungsjahr Augsburgs nachgeschlagen, die übrigen Angaben nicht. Fehler lassen sich unter `/admin` korrigieren.
+das Gründungsjahr Augsburgs nachgeschlagen, die übrigen Angaben nicht. 
+Für Version 5 kamen gut 7.300 Wissensfragen dazu. Ein zweiter Durchgang hat alle gegengelesen, etwa 110 korrigiert und etwa 36 gestrichen; online nachgeschlagen wurden nur
+einzelne Fakten. Alle 294 Autokennzeichen wurden geprüft. Sportfragen gibt es nicht mehr. Fehler lassen sich unter `/admin` korrigieren.

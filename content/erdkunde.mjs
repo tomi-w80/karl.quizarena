@@ -167,3 +167,19 @@ welt|Honolulu|-157.86|21.31|3|Honolulu ist die Hauptstadt des US-Bundesstaats Ha
 welt|San Francisco|-122.42|37.77|2|San Francisco ist bekannt für die Golden Gate Bridge.
 welt|Lima|-77.04|-12.05|3|Lima, die Hauptstadt Perus, liegt an der Pazifikküste.
 `);
+// Autokennzeichen der Landkreise, je Bundesland in der Reihenfolge von core/areas.js
+export const kennzeichen = {
+  'Baden-Württemberg': 'BB ES GP LB WN HN KÜN SHA TBB HDH AA KA RA MOS HD CW PF FDS FR EM OG RW VS TUT KN LÖ WT RT TÜ BL UL BC FN RV SIG',
+  'Bayern': 'AÖ BGL TÖL DAH EBE EI ED FS FFB GAP LL MB MÜ M ND PAF RO STA TS WM DEG FRG KEH LA PA REG PAN SR DGF AS CHA NM NEW R SAD TIR BA BT CO FO HO KC KU LIF WUN AN ERH FÜ LAU NEA RH WUG AB KG NES HAS KT MIL MSP SW WÜ AIC A DLG GZ NU LI OAL MN DON OA',
+  'Brandenburg': 'BAR LDS EE HVL MOL OHV OSL LOS OPR PM PR SPN TF UM',
+  'Hessen': 'HP DA GG HG MKK MTK ERB OF RÜD FB GI LDK LM MR VB FD HEF KS HR KB ESW',
+  'Mecklenburg-Vorpommern': 'MSE LRO VR NWM VG LUP',
+  'Niedersachsen': 'GF GS HE NOM PE WF GÖ DH HM HI HOL NI SHG H CE CUX WL DAN LG OHZ ROW HK STD UE VER WST AUR CLP EL FRI NOH LER OL OS VEC BRA WTM',
+  'Nordrhein-Westfalen': 'KLE ME NE VIE WES DN BM EU HS GM GL SU AC BOR COE RE ST WAF GT HF HX LIP MI PB EN HSK MK OE SI SO UN',
+  'Rheinland-Pfalz': 'AW AK KH BIR MYK NR EMS WW COC SIM WIL BIT DAU TR AZ DÜW KIB GER KL KUS SÜW RP MZ PS',
+  'Saarland': 'SB MZG NK SLS HOM WND',
+  'Sachsen': 'BZ GR MEI PIR ERZ FG V Z L TDO',
+  'Sachsen-Anhalt': 'SAW ABI JL BK BLK HZ MSH SK SLK SDL WB',
+  'Schleswig-Holstein': 'HEI RZ NF OH PI PLÖ RD SL SE IZ OD',
+  'Thüringen': 'EIC NDH UH KYF SM GTH SÖM HBN IK AP SON SLF SHK SOK GRZ ABG WAK',
+};

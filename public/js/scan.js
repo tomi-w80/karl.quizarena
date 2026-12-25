@@ -2,8 +2,10 @@
 import { h, set, modal } from './util.js';
 // Gilt nur für Einladungen von QuizArena: ein Link mit /j/123456 oder der nackte Code
 export function codeFrom(text) { const t = String(text || '').trim(); if (/^\d{3}\s?\d{3}$/.test(t)) return t.replace(/\s/, ''); try { return /^\/j\/(\d{6})\/?$/.exec(new URL(t).pathname)?.[1] || null; } catch { return null; } }
+// Manche Bilder erkennt der Leser nur in einer anderen Größe. Darum wechseln Größe und Ausschnitt (Anteil der Bildmitte) von Bild zu Bild.
+const SICHT = [[720, 1], [480, 1], [600, .7], [360, 1]];
 async function reader() {
-  const js = async () => { const f = (await import('./vendor/jsqr.js')).default, c = document.createElement('canvas'), x = c.getContext('2d', { willReadFrequently: true }); return v => { const k = Math.min(1, 720 / Math.max(v.videoWidth, v.videoHeight)); c.width = v.videoWidth * k; c.height = v.videoHeight * k; x.drawImage(v, 0, 0, c.width, c.height); return f(x.getImageData(0, 0, c.width, c.height).data, c.width, c.height, { inversionAttempts: 'dontInvert' })?.data; }; };
+  const js = async () => { const f = (await import('./vendor/jsqr.js')).default, c = document.createElement('canvas'), x = c.getContext('2d', { willReadFrequently: true }); let n = 0; return v => { const [max, teil] = SICHT[n++ % SICHT.length], w = v.videoWidth * teil, H = v.videoHeight * teil, k = Math.min(1, max / Math.max(w, H)); c.width = w * k; c.height = H * k; x.drawImage(v, (v.videoWidth - w) / 2, (v.videoHeight - H) / 2, w, H, 0, 0, c.width, c.height); return f(x.getImageData(0, 0, c.width, c.height).data, c.width, c.height, { inversionAttempts: 'dontInvert' })?.data; }; };
   try { if (window.BarcodeDetector && (await BarcodeDetector.getSupportedFormats()).includes('qr_code')) { const d = new BarcodeDetector({ formats: ['qr_code'] }); let own = null; return async v => { if (own) return own(v); try { return (await d.detect(v))[0]?.rawValue; } catch { own = await js(); return own(v); } }; } } catch { /* eigener Leser */ }
   return js();
 }

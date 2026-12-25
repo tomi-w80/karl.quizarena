@@ -1,0 +1,762 @@
+Länder der Erde|1|Welche Sprache sprechen die meisten Menschen in Österreich?|Deutsch;;Französisch;;Italienisch;;Ungarisch|Manches heißt dort anders: Tomaten nennt man in Wien „Paradeiser“.
+Länder der Erde|1|Welche Sprache spricht man in Mexiko am meisten?|Spanisch;;Portugiesisch;;Englisch;;Französisch|Daneben sprechen viele Menschen indigene Sprachen wie Nahuatl, die Sprache der Azteken.
+Länder der Erde|1|Welches Land ist für Tulpen, Windmühlen und Holzschuhe bekannt?|Niederlande;;Norwegen;;Polen;;Portugal|Die Tulpe selbst kam erst im 16. Jahrhundert aus dem Osmanischen Reich hierher.
+Länder der Erde|1|Mit welchem Geld bezahlt man in den USA?|Dollar;;Euro;;Pfund;;Peso|Die Scheine heißen wegen ihrer grünen Rückseite auch „Greenbacks“.
+Länder der Erde|1|In der Schweiz bezahlt man mit Franken.|W|Auch das kleine Nachbarland Liechtenstein benutzt den Schweizer Franken.
+Länder der Erde|1|Welche Währung gilt in Großbritannien?|Pfund;;Euro;;Franken;;Krone|Ein Pfund Sterling hat 100 Pence.
+Länder der Erde|2|Wie heißt die Währung Indiens?|Rupie;;Yen;;Rubel;;Baht|Auch Pakistan, Nepal und Sri Lanka nennen ihr Geld Rupie.
+Länder der Erde|2|Mit welcher Währung bezahlt man in Südafrika?|Rand;;Pfund;;Dinar;;Naira|Der Name kommt vom Witwatersrand, einer Gegend mit reichen Goldvorkommen.
+Länder der Erde|2|Welches Land hat den Forint als Währung?|Ungarn;;Rumänien;;Kroatien;;Slowakei|Der Name geht auf Goldmünzen aus Florenz zurück.|2026
+Länder der Erde|2|Wie heißt die Währung Thailands?|Baht;;Won;;Ringgit;;Dong|Baht war ursprünglich ein Gewicht, mit dem man Silber abwog.
+Länder der Erde|3|Welches Land hat eine Währung namens „Quetzal“, benannt nach einem Vogel?|Guatemala;;Peru;;Panama;;Kuba|Der Quetzal ist auch das Wappentier des Landes.
+Länder der Erde|1|Womit bezahlt man in China?|Renminbi (Yuan);;Yen;;Won;;Rupie|Renminbi bedeutet „Währung des Volkes“.
+Länder der Erde|3|Welches südamerikanische Land benutzt seit dem Jahr 2000 den US-Dollar als Landeswährung?|Ecuador;;Chile;;Uruguay;;Bolivien|Vorher bezahlte man dort mit dem Sucre.
+Länder der Erde|2|Welche dieser Länder haben eine Krone als Währung?|+Schweden;;+Norwegen;;+Dänemark;;-Finnland;;-Irland|Finnland und Irland bezahlen mit dem Euro.|2026
+Länder der Erde|1|Welches Land ist der nördliche Nachbar der USA?|Kanada;;Mexiko;;Island;;Kuba|Die Grenze zwischen beiden Ländern ist fast 9000 Kilometer lang.
+Länder der Erde|1|Welches Land grenzt im Süden an die USA?|Mexiko;;Kanada;;Kuba;;Brasilien|Ein großer Teil des heutigen Westens der USA gehörte früher zu diesem Land.
+Länder der Erde|1|Welches ist das einzige Nachbarland Portugals?|Spanien;;Frankreich;;Marokko;;Italien|Im Westen und Süden liegt der Atlantik.
+Länder der Erde|2|Welches Land ist das einzige, das eine Landgrenze mit Dänemark in Europa hat?|Deutschland;;Schweden;;Norwegen;;Niederlande|Nach Schweden führt die Öresundbrücke, eine Landgrenze ist das aber nicht.
+Länder der Erde|1|Welches dieser Länder grenzt an Frankreich?|Belgien;;Portugal;;Österreich;;Dänemark|Durch Belgien führt auch der kürzeste Weg von Paris in die Niederlande.
+Länder der Erde|2|Welches Land liegt zwischen Schweden und Russland?|Finnland;;Norwegen;;Estland;;Island|Die Finnen nennen ihr Land „Suomi“.
+Länder der Erde|2|Welche zwei Länder teilen sich die Insel Hispaniola?|Haiti und Dominikanische Republik;;Kuba und Jamaika;;Trinidad und Tobago;;Bahamas und Barbados|Kolumbus landete dort auf seiner ersten Reise im Jahr 1492.
+Länder der Erde|2|Welches Land liegt fast vollständig im Senegal eingeschlossen?|Gambia;;Mali;;Guinea;;Ghana|Es ist nur ein schmaler Streifen entlang eines gleichnamigen Flusses.
+Länder der Erde|3|Welches ist das einzige Land, an das Katar über Land grenzt?|Saudi-Arabien;;Oman;;Kuwait;;Irak|Sonst ist die Halbinsel ganz vom Persischen Golf umgeben.
+Länder der Erde|3|Mit welchen zwei Ländern Südamerikas hat Brasilien keine gemeinsame Grenze?|+Chile;;+Ecuador;;-Peru;;-Bolivien;;-Uruguay|An alle anderen Staaten des südamerikanischen Festlands grenzt es.
+Länder der Erde|2|Welches Land ist auf drei Seiten von Indien umgeben?|Bangladesch;;Sri Lanka;;Pakistan;;Thailand|Bis 1971 gehörte es als Ostpakistan zu Pakistan.
+Länder der Erde|3|Welcher Staat liegt zwischen Frankreich und Spanien in den Pyrenäen?|Andorra;;San Marino;;Liechtenstein;;Monaco|Eines seiner beiden Staatsoberhäupter ist immer der Präsident Frankreichs.
+Länder der Erde|2|Welcher kleine Staat liegt an der Mittelmeerküste und ist fast ganz von Frankreich umgeben?|Monaco;;Andorra;;Malta;;San Marino|Er ist nur rund zwei Quadratkilometer groß und für seine Autorennen bekannt.
+Länder der Erde|1|San Marino ist vollständig von Italien umgeben.|W|Der Zwergstaat gilt als älteste Republik der Welt, die noch besteht.
+Länder der Erde|2|Welcher Zwergstaat liegt zwischen der Schweiz und Österreich?|Liechtenstein;;Luxemburg;;Andorra;;Monaco|Von Norden nach Süden misst er nur rund 25 Kilometer.
+Länder der Erde|1|Welches Land wird „Land der aufgehenden Sonne“ genannt?|Japan;;Indien;;Ägypten;;Kenia|Von China aus gesehen liegt es im Osten, wo morgens die Sonne aufgeht.
+Länder der Erde|1|In welchem Land liegt der Regenwald am Amazonas zum größten Teil?|Brasilien;;Argentinien;;Mexiko;;Kolumbien|Ungefähr 60 Prozent dieses Regenwaldes gehören zu diesem Land.
+Länder der Erde|1|Welches Land heißt in seiner eigenen Sprache „España“?|Spanien;;Portugal;;Italien;;Kuba|Der Buchstabe „ñ“ in dem Namen spricht sich wie „nj“.
+Länder der Erde|2|Welches Land nennt sich selbst „Magyarország“?|Ungarn;;Finnland;;Türkei;;Bulgarien|Das bedeutet „Land der Magyaren“.
+Länder der Erde|2|Welches Land heißt in der Landessprache „Hrvatska“?|Kroatien;;Serbien;;Polen;;Tschechien|Darum endet dort jede Internetadresse auf „.hr“.
+Länder der Erde|3|Welches Land nennen seine Bewohner „Shqipëria“?|Albanien;;Armenien;;Georgien;;Estland|Der Name wird oft als „Land der Adler“ gedeutet.
+Länder der Erde|1|Welches Land nennt sich selbst „Sverige“?|Schweden;;Schweiz;;Serbien;;Slowenien|Auf Autos sieht man das Länderzeichen „S“.
+Länder der Erde|1|Finnland heißt auf Finnisch „Suomi“.|W|Der Name steht auch auf den Briefmarken des Landes.
+Länder der Erde|3|Welches Land nennt sich in seiner eigenen Sprache „Sakartwelo“?|Georgien;;Armenien;;Usbekistan;;Mongolei|Seine Schrift hat 33 runde, geschwungene Buchstaben.
+Länder der Erde|3|Schweizer Autos tragen „CH“ für „… Helvetica“. Welches lateinische Wort fehlt?|Confoederatio;;Civitas;;Centralis;;Communitas|Es bedeutet „Schweizerische Eidgenossenschaft“, so wird keine Landessprache bevorzugt.
+Länder der Erde|2|Für welches Land steht das Länderkennzeichen „E“ am Auto?|Spanien;;Estland;;England;;Ecuador|Estland hat stattdessen „EST“.
+Länder der Erde|1|Auf welches Kürzel enden deutsche Internetadressen?|.de;;.ge;;.dl;;.du|Das Kürzel „.ge“ gehört zu Georgien.
+Länder der Erde|2|In welchem Land liegt der größte Teil der Insel Borneo?|Indonesien;;Malaysia;;Brunei;;Philippinen|Nur hier und auf Sumatra leben Orang-Utans noch frei.
+Länder der Erde|1|In welchem Land leben die meisten Eisbären?|Kanada;;Norwegen;;Island;;Schweden|In der kleinen Stadt Churchill kommen sie im Herbst sogar bis an die Häuser.
+Länder der Erde|1|Aus welchem Land stammen die Holzpuppen, die man ineinander stecken kann (Matrjoschkas)?|Russland;;Japan;;Finnland;;Ungarn|Die ersten entstanden erst um 1890.
+Länder der Erde|1|Aus welchem Land stammt das Sushi?|Japan;;China;;Thailand;;Indien|Das Wort bezeichnet eigentlich den gesäuerten Reis und nicht den Fisch.
+Länder der Erde|1|In welchem Land tragen Männer traditionell den Kilt, einen karierten Rock?|Schottland;;Irland;;Dänemark;;Portugal|Die Karomuster heißen Tartans, viele Familien haben ein eigenes.
+Länder der Erde|2|Aus welchen Ländern besteht das Vereinigte Königreich?|+England;;+Schottland;;+Wales;;+Nordirland;;-Irland|Das unabhängige Irland trennte sich 1922 ab.
+Länder der Erde|2|Wie viele Bundesstaaten haben die USA?|50;;48;;52;;36|Jeder Bundesstaat hat einen Stern auf der Flagge.
+Länder der Erde|2|Welcher US-Bundesstaat kam 1959 als letzter dazu?|Hawaii;;Alaska;;Texas;;Florida|Alaska war im selben Jahr nur wenige Monate früher an der Reihe.
+Länder der Erde|1|Alaska gehört zu Kanada.|F|Die USA kauften es 1867 von Russland für gut sieben Millionen Dollar.
+Länder der Erde|2|Zu welchem Königreich gehört Grönland?|Dänemark;;Norwegen;;Schweden;;Großbritannien|Es verwaltet sich aber weitgehend selbst.
+Länder der Erde|3|Welches Land war früher unter dem Namen „Ceylon“ bekannt?|Sri Lanka;;Malediven;;Myanmar;;Madagaskar|Der Ceylon-Tee trägt den alten Namen bis heute.
+Länder der Erde|3|Welches Land hieß bis 1984 „Obervolta“?|Burkina Faso;;Benin;;Togo;;Niger|Der neue Name bedeutet „Land der aufrichtigen Menschen“.
+Länder der Erde|2|Welches Land hieß früher „Birma“?|Myanmar;;Laos;;Nepal;;Bhutan|Dort stehen in Bagan Tausende alte Tempel und Pagoden.
+Länder der Erde|3|Seit wann ist der Südsudan ein unabhängiger Staat?|2011;;1991;;1975;;2001|Er ist damit einer der jüngsten Staaten der Erde.
+Länder der Erde|2|In welche zwei Staaten teilte sich die Tschechoslowakei 1993?|Tschechien und Slowakei;;Serbien und Slowenien;;Polen und Tschechien;;Slowakei und Ungarn|Weil alles friedlich ablief, spricht man von der „samtenen Scheidung“.
+Länder der Erde|2|Welche dieser Länder gehörten früher zu Jugoslawien?|+Kroatien;;+Slowenien;;+Serbien;;-Bulgarien;;-Albanien|Aus Jugoslawien gingen auch Bosnien, Montenegro, Nordmazedonien und Kosovo hervor.
+Länder der Erde|1|Welche drei Länder nennt man „baltische Staaten“?|Estland, Lettland, Litauen;;Polen, Litauen, Belarus;;Finnland, Estland, Lettland;;Dänemark, Schweden, Norwegen|Sie wurden 1991 von der Sowjetunion unabhängig.
+Länder der Erde|2|Welches Land gehört nicht zu den Benelux-Staaten?|Dänemark;;Belgien;;Niederlande;;Luxemburg|Der Name setzt sich aus den Anfängen der drei Ländernamen zusammen.
+Länder der Erde|1|In welchem Land liegt die Stadt Barcelona?|Spanien;;Portugal;;Italien;;Frankreich|Viele Menschen dort sprechen neben Spanisch auch Katalanisch.
+Länder der Erde|2|In Brasilien ist Spanisch die Amtssprache.|F|Das Land war eine portugiesische Kolonie, die meisten Nachbarländer waren spanisch.
+Länder der Erde|2|In welchem afrikanischen Land ist Portugiesisch Amtssprache?|Mosambik;;Kenia;;Ghana;;Tunesien|Auch Angola und Kap Verde waren einmal portugiesische Kolonien.
+Länder der Erde|1|Welche Sprache ist in Ägypten Amtssprache?|Arabisch;;Türkisch;;Persisch;;Hebräisch|Man schreibt und liest sie von rechts nach links.
+Länder der Erde|2|Welche Sprachen sind in Belgien Amtssprachen?|+Niederländisch;;+Französisch;;+Deutsch;;-Englisch;;-Spanisch|Deutsch spricht man im Osten des Landes rund um Eupen.
+Länder der Erde|3|In welchem Land spricht man „Māori“?|Neuseeland;;Australien;;Philippinen;;Madagaskar|Der Māori-Name des Landes ist „Aotearoa“.
+Länder der Erde|3|Welche Sprache ist in Suriname Amtssprache?|Niederländisch;;Spanisch;;Portugiesisch;;Französisch|Das Land in Südamerika war bis 1975 mit den Niederlanden verbunden.
+Länder der Erde|2|In welchem Land ist Swahili eine Amtssprache?|Kenia;;Marokko;;Ägypten;;Südafrika|Das Wort „Safari“ kommt aus dieser Sprache und bedeutet „Reise“.
+Länder der Erde|3|Wie viele Amtssprachen hatte Südafrika nach Einführung der Gebärdensprache im Jahr 2023?|12;;3;;6;;20|Dazu gehören Zulu, Xhosa, Afrikaans und Englisch.|2023
+Länder der Erde|1|In welchem Land liegt der Ort Marrakesch?|Marokko;;Tunesien;;Ägypten;;Algerien|Auf dem großen Platz Djemaa el Fna treten abends Musiker und Geschichtenerzähler auf.
+Länder der Erde|1|Welches Tier ist das bekannteste Symbol Neuseelands?|Kiwi;;Koala;;Pinguin;;Papagei|Der Vogel kann nicht fliegen und ist nachts unterwegs.
+Länder der Erde|1|Welches Blatt ist auf der kanadischen Flagge zu sehen?|Ahornblatt;;Eichenblatt;;Kleeblatt;;Lindenblatt|Aus dem Saft des Baumes kocht man süßen Sirup.
+Länder der Erde|1|Welche Pflanze ist das Zeichen Irlands?|Kleeblatt;;Distel;;Rose;;Tulpe|Die Distel gehört dagegen zu Schottland.
+Länder der Erde|2|Welcher Baum ist auf der Flagge des Libanon zu sehen?|Zeder;;Palme;;Eiche;;Tanne|Schon die alten Ägypter kauften dort Holz für Schiffe.
+Länder der Erde|1|Welches Tier ist in Indien für viele Hindus heilig?|Kuh;;Schaf;;Pferd;;Hund|Mancherorts laufen die Tiere frei durch die Straßen.
+Länder der Erde|2|Welches Land ist der größte Kaffeeproduzent der Erde (Stand 2024)?|Brasilien;;Italien;;Türkei;;Kenia|Ungefähr ein Drittel aller Kaffeebohnen kommt von dort.|2024
+Länder der Erde|2|Welches Land baut weltweit am meisten Kakao an (Stand 2024)?|Elfenbeinküste;;Schweiz;;Belgien;;Mexiko|Aus dem Kakao wird meist erst in Europa Schokolade gemacht.|2024
+Länder der Erde|2|Aus welchem Land kommt der meiste Tee (Stand 2024)?|China;;England;;Japan;;Türkei|Auch der Teestrauch selbst stammt aus dieser Gegend Asiens.|2024
+Länder der Erde|2|Welches Land liegt auf rund 17.000 Inseln?|Indonesien;;Griechenland;;Kuba;;Island|Nur auf einem Teil davon wohnen Menschen.
+Länder der Erde|1|England, Schottland und Wales liegen zusammen auf einer Insel.|W|Sie heißt Großbritannien. Im Norden liegt Schottland, im Westen Wales.
+Länder der Erde|1|In welchem Land fährt man auf der linken Straßenseite?|England;;Frankreich;;Deutschland;;Polen|Auch in Japan, Australien und Indien ist Linksverkehr.
+Länder der Erde|2|In welchen Ländern gilt Linksverkehr?|+Japan;;+Australien;;+Irland;;-USA;;-Brasilien|Ungefähr ein Drittel der Menschheit lebt in Ländern mit Linksverkehr.
+Länder der Erde|3|Welches Land stellte 1967 vom Links- auf den Rechtsverkehr um?|Schweden;;Irland;;Zypern;;Malta|Der Umstellungstag heißt „Dagen H“.
+Länder der Erde|2|Welches europäische Land hat keine eigene Armee?|Island;;Schweden;;Ungarn;;Griechenland|Trotzdem gehört es zur Nato.
+Länder der Erde|2|Costa Rica hat seine Armee 1948 abgeschafft.|W|Der Landesname bedeutet „reiche Küste“.
+Länder der Erde|2|Welches Land hat einen König oder eine Königin?|Dänemark;;Finnland;;Italien;;Portugal|Weitere Königreiche in Europa sind zum Beispiel Belgien, Norwegen und Spanien.|2026
+Länder der Erde|1|Frankreich ist ein Königreich.|F|Der letzte Kaiser wurde 1870 abgesetzt; seitdem ist das Land eine Republik.
+Länder der Erde|2|Welches Land besitzt in Afrika die meisten Pyramiden?|Sudan;;Ägypten;;Libyen;;Marokko|Die Könige von Kusch bauten dort mehr als 200 kleinere, steile Pyramiden.
+Länder der Erde|1|Wie nennt man einen Staat, der nirgends ans Meer grenzt?|Binnenstaat;;Inselstaat;;Bergstaat;;Küstenstaat|Weltweit gibt es mehr als 40 davon, zum Beispiel Österreich.
+Länder der Erde|1|Welches dieser Länder ist ein Inselstaat?|Malta;;Belgien;;Ungarn;;Peru|Er liegt im Mittelmeer südlich von Sizilien.
+Länder der Erde|2|Welches Land in Südamerika ist besonders lang und schmal?|Chile;;Bolivien;;Paraguay;;Kolumbien|Es ist über 4000 Kilometer lang, aber im Schnitt nur knapp 200 Kilometer breit.
+Länder der Erde|2|Durch welche dieser Länder verläuft der Äquator?|+Ecuador;;+Kenia;;+Indonesien;;-Mexiko;;-Ägypten|„Ecuador“ ist das spanische Wort für Äquator.
+Länder der Erde|3|Welches Land wurde nach dem Freiheitskämpfer Simón Bolívar benannt?|Bolivien;;Kolumbien;;Venezuela;;Brasilien|Er kämpfte im 19. Jahrhundert für die Unabhängigkeit vieler Länder von Spanien.
+Länder der Erde|2|Nach wem ist Kolumbien benannt?|Christoph Kolumbus;;Heiliger Kolumban;;Simón Bolívar;;Hernán Cortés|Er selbst hat das Land wahrscheinlich nie betreten.
+Länder der Erde|3|Welches Land ist nach dem spanischen König Philipp II. benannt?|Philippinen;;Kolumbien;;Mexiko;;Kuba|Es besteht aus mehr als 7000 Inseln.
+Länder der Erde|3|Was bedeutet der Name „Montenegro“?|Schwarzer Berg;;Weiße Stadt;;Rotes Land;;Tiefer Wald|In der Landessprache heißt das Land „Crna Gora“.
+Länder der Erde|3|Was bedeutet „Sierra Leone“ ungefähr?|Löwengebirge;;Goldküste;;Silberfluss;;Schlangeninsel|Portugiesische Seefahrer gaben dem westafrikanischen Land im 15. Jahrhundert den Namen.
+Länder der Erde|3|Der Name Argentinien geht auf ein lateinisches Wort zurück. Was bedeutet es?|Silber;;Gold;;Rind;;Süden|Die Spanier hofften, dort große Schätze zu finden.
+Länder der Erde|3|Wonach ist Kamerun benannt?|Garnelen;;Kamele;;Kamine;;Kameras|Portugiesen nannten einen Fluss „Rio dos Camarões“, also Garnelenfluss.
+Länder der Erde|1|Welches Land in Afrika sieht auf der Karte wie eine große Insel im Osten aus?|Madagaskar;;Marokko;;Kenia;;Namibia|Nur dort leben Lemuren in freier Natur.
+Länder der Erde|2|In welchem Land feiert man den „Día de Muertos“, den bunten Tag der Toten?|Mexiko;;Spanien;;Portugal;;Italien|Familien schmücken Anfang November Altäre mit orangefarbenen Blumen.
+Länder der Erde|2|In welchem Land leben die Massai als Hirten?|Kenia;;Ägypten;;Marokko;;Senegal|Auch im Norden Tansanias sind sie zu Hause.
+Länder der Erde|1|In welchem Land leben traditionell viele Menschen in Jurten?|Mongolei;;Vietnam;;Indonesien;;Portugal|Die runden Filzzelte lassen sich in wenigen Stunden auf- und abbauen.
+Länder der Erde|2|Welches Volk lebt im Norden Skandinaviens und ist für seine Rentierherden bekannt?|Samen;;Basken;;Inuit;;Kelten|Ihre Heimat Sápmi verteilt sich auf vier Länder.
+Länder der Erde|2|In welchen zwei Ländern liegt das Baskenland?|Spanien und Frankreich;;Italien und Schweiz;;Portugal und Spanien;;Belgien und Frankreich|Baskisch ist mit keiner anderen bekannten Sprache verwandt.
+Länder der Erde|2|In welchem Land liegt die Region Transsilvanien, die Heimat der Dracula-Sage?|Rumänien;;Ungarn;;Bulgarien;;Polen|Auf Deutsch heißt die Gegend Siebenbürgen.
+Länder der Erde|1|In welchem Land liegt die Toskana?|=Italien;;Italia|Die Region ist für Zypressen, Wein und die Stadt Florenz bekannt.
+Länder der Erde|2|In welchem Land liegt die Region Andalusien?|Spanien;;Portugal;;Italien;;Marokko|Von dort stammt der Flamenco.
+Länder der Erde|2|In welchem Land liegt die Normandie?|Frankreich;;Belgien;;England;;Norwegen|Der Name erinnert an die Nordmannen, also Wikinger, die sich dort ansiedelten.
+Länder der Erde|1|In welchem Land liegt Lappland mit dem Weihnachtsmanndorf bei Rovaniemi?|Finnland;;Island;;Dänemark;;Russland|Dort kann man auf dem Polarkreis stehen.
+Länder der Erde|2|In welchem Land liegt der Bundesstaat Queensland?|Australien;;USA;;Kanada;;Indien|Er wurde nach Königin Victoria benannt.
+Länder der Erde|2|In welchem Land liegt die Provinz Québec, in der man vor allem Französisch spricht?|Kanada;;Frankreich;;Belgien;;Schweiz|Die größte Stadt der Provinz ist Montreal.
+Länder der Erde|2|Sortiere diese Länder nach ihrer Lage – von Norden nach Süden.|>Norwegen;;Deutschland;;Italien;;Tunesien|Zwischen den letzten beiden liegt das Mittelmeer.
+Länder der Erde|2|Sortiere diese Länder nach ihrer Lage – von Westen nach Osten.|>Portugal;;Italien;;Türkei;;Iran|In Portugal liegt das Cabo da Roca, der westlichste Punkt des europäischen Festlands.
+Länder der Erde|3|Sortiere diese Länder nach ihrer Fläche – vom größten zum kleinsten.|>Australien;;Argentinien;;Frankreich;;Portugal|Australien ist etwa 80-mal so groß wie Portugal.
+Länder der Erde|2|Wie viele Mitgliedstaaten haben die Vereinten Nationen (Stand 2026)?|~193;;50;;400;;15;;Staaten|Als letztes Land kam 2011 der Südsudan dazu.|2026
+Länder der Erde|2|Wie viele Nachbarstaaten hat China?|14;;5;;8;;20|Nur Russland hat ebenso viele Nachbarn.
+Länder der Erde|2|Welches ist das bevölkerungsreichste Land Afrikas (Stand 2025)?|Nigeria;;Ägypten;;Südafrika;;Kenia|Mehr als 200 Millionen Menschen leben dort.|2025
+Länder der Erde|2|Auf den Geldscheinen welches Landes sieht man Mahatma Gandhi?|Indien;;Südafrika;;Ägypten;;Nepal|Er führte das Land gewaltlos in die Unabhängigkeit von Großbritannien.|2026
+Länder der Erde|3|Welches Land hat als einziges eine Nationalflagge, die nicht viereckig ist?|=Nepal|Sie besteht aus zwei übereinander liegenden Dreiecken.
+Länder der Erde|3|Welches Himalaya-Land misst nicht nur Wirtschaftskraft, sondern „Bruttonationalglück“?|Bhutan;;Nepal;;Indien;;Pakistan|Dort ist festgelegt, dass mindestens 60 Prozent des Landes Wald bleiben müssen.
+Deutschland|1|Welcher Fluss fließt in Berlin am Reichstag vorbei?|Spree;;Elbe;;Rhein;;Isar|Auf ihm fahren Ausflugsschiffe mitten durch das Regierungsviertel.
+Deutschland|1|Deutschland grenzt an zwei Meere: die Nordsee und die …?|Ostsee;;Südsee;;Adria;;Karibik|Der Nord-Ostsee-Kanal verbindet beide Meere miteinander.
+Deutschland|1|Welches Land grenzt im Osten an Deutschland?|Polen;;Frankreich;;Dänemark;;Belgien|Ein großer Teil der Grenze verläuft an den Flüssen Oder und Neiße.
+Deutschland|1|Welches Nachbarland liegt nördlich von Deutschland?|Dänemark;;Tschechien;;Schweiz;;Österreich|Auf beiden Seiten der Grenze lebt eine kleine Minderheit aus dem Nachbarland.
+Deutschland|1|Welche dieser Länder grenzen an Deutschland?|+Frankreich;;+Österreich;;+Niederlande;;-Ungarn;;-Spanien|Die längste Grenze hat Deutschland mit Österreich.
+Deutschland|1|Welches große Gebirge liegt ganz im Süden Deutschlands?|Alpen;;Harz;;Ural;;Pyrenäen|Nur ein kleiner Teil dieses Gebirges gehört zu Deutschland.
+Deutschland|1|Wie nennt man das Gebiet an der Nordsee, das bei Ebbe trockenfällt?|Wattenmeer;;Hochmoor;;Steppe;;Lagune|Mit einer Führerin oder einem Führer kann man dort barfuß wandern.
+Deutschland|1|Was ist ein Deich?|Ein Schutzwall gegen Hochwasser;;Ein kleines Boot;;Ein Leuchtturm;;Ein flacher See|Schafe halten das Gras darauf kurz und treten den Boden fest.
+Deutschland|1|In welcher Gegend gehört der Bollenhut mit roten Wollkugeln zur Tracht?|Schwarzwald;;Teutoburger Wald;;Spreewald;;Bayerischer Wald|Der Bollenhut wird eigentlich nur in drei Dörfern getragen.
+Deutschland|1|Welche Uhr ist typisch für den Schwarzwald?|Kuckucksuhr;;Sonnenuhr;;Sanduhr;;Taschenuhr|Zwei kleine Blasebälge erzeugen darin den Ruf des Vogels.
+Deutschland|1|Welche Region ist nach dem Fluss Ruhr benannt und war lange für Kohle bekannt?|Ruhrgebiet;;Rheingau;;Allgäu;;Emsland|2018 schloss dort die letzte Steinkohlezeche.
+Deutschland|2|Wie heißt die Heidelandschaft zwischen Hamburg und Hannover, die im August lila blüht?|Lüneburger Heide;;Dübener Heide;;Schorfheide;;Colbitz-Letzlinger Heide|Die Heidschnucken, eine Schafrasse, halten dort die Bäume klein.
+Deutschland|1|Die Insel Rügen liegt in der Nordsee.|F|Ihre weißen Kreidefelsen ragen über der Ostsee auf.
+Deutschland|1|Welcher See liegt an der Grenze von Deutschland, Österreich und der Schweiz?|=Bodensee;;Der Bodensee;;Boden-See|Über den Verlauf der Grenze mitten im See haben sich die drei Länder nie ganz geeinigt.
+Deutschland|2|Welcher Ort ist der nördlichste Deutschlands?|List auf Sylt;;Flensburg;;Westerland;;Kap Arkona|Oberstdorf ganz im Süden ist fast 900 Kilometer entfernt.
+Deutschland|2|Welcher Ort ist die südlichste Gemeinde Deutschlands?|Oberstdorf;;Garmisch-Partenkirchen;;Berchtesgaden;;Lindau|Hier beginnt jedes Jahr die Vierschanzentournee der Skispringer.
+Deutschland|3|List, Oberstdorf, Görlitz und Selfkant bilden zusammen welchen Bund?|Zipfelbund;;Eckenbund;;Grenzbund;;Kantenbund|Sie sind die äußersten Orte im Norden, Süden, Osten und Westen.
+Deutschland|1|Durch welches Mittelgebirge führt der berühmte Wanderweg Rennsteig vor allem?|Thüringer Wald;;Harz;;Rhön;;Eichsfeld|Der Rennsteig ist rund 170 Kilometer lang und wird jedes Jahr von vielen Läufern besucht.
+Deutschland|2|Welche Gebirge liegen in Deutschland?|+Harz;;+Taunus;;+Eifel;;-Vogesen;;-Apennin|Die Vogesen liegen gegenüber dem Schwarzwald auf der französischen Seite.
+Deutschland|2|Welche Kreisseen in der Eifel entstanden durch Vulkanausbrüche?|Maare;;Fjorde;;Haffe;;Priele|Die „Augen der Eifel“ entstanden, als heißes Magma auf Wasser traf.
+Deutschland|2|Wo ragt der Loreley-Felsen auf?|Am Rhein;;An der Mosel;;Am Main;;An der Donau|Der Sage nach lenkte dort eine Frau mit goldenem Haar die Schiffer ab.
+Deutschland|2|Welche Kanalverbindung führt von Brunsbüttel nach Kiel?|Nord-Ostsee-Kanal;;Mittellandkanal;;Elbe-Seitenkanal;;Dortmund-Ems-Kanal|Schiffe sparen sich damit den langen Weg um die Nordspitze Dänemarks.
+Deutschland|3|Welcher Kanal in Bayern verbindet Nordsee und Schwarzes Meer miteinander?|Main-Donau-Kanal;;Mittellandkanal;;Rhein-Herne-Kanal;;Oder-Havel-Kanal|Schon Karl der Große versuchte im Jahr 793, dort einen Graben zu bauen.
+Deutschland|1|Wie nennt man die Menschen, die auf den Halligen und Inseln vor Nordfriesland leben?|Friesen;;Schwaben;;Sorben;;Franken|Ihre eigene Sprache ist mit dem Englischen verwandt.
+Deutschland|2|Welche slawische Minderheit lebt in der Lausitz?|Sorben;;Friesen;;Dänen;;Basken|In ihrer Heimat sind die Straßenschilder zweisprachig.
+Deutschland|2|Wie nennt man die kleinen, flachen Inseln vor der Nordseeküste, die bei Sturmflut überspült werden?|Halligen;;Atolle;;Schären;;Klippen|Die Häuser stehen auf künstlichen Hügeln, den Warften.
+Deutschland|2|Was ist eine Warft?|Ein aufgeschütteter Wohnhügel;;Ein kleines Fischerboot;;Ein Graben im Watt;;Ein Strandkorb|Bei „Land unter“ schauen nur noch diese Hügel aus dem Wasser.
+Deutschland|1|Worin kann man es sich an der Ostsee windgeschützt gemütlich machen?|Im Strandkorb;;In der Hängematte;;Im Iglu;;In der Gondel|Der erste wurde 1882 in Rostock für eine Dame mit Rheuma gebaut.
+Deutschland|2|Welcher Fluss fließt durch Stuttgart, Heilbronn und Heidelberg?|Neckar;;Main;;Donau;;Lahn|An seinen steilen Ufern wächst viel Wein.
+Deutschland|2|In welcher Region Deutschlands liegt der Kaiserstuhl, eine der wärmsten Gegenden des Landes?|Am Oberrhein;;An der Ostsee;;Im Harz;;Im Erzgebirge|Der kleine Gebirgszug ist ein alter Vulkan und voller Weinberge.
+Deutschland|3|Welcher Berg ist mit 1215 Metern der höchste Sachsens?|Fichtelberg;;Brocken;;Wasserkuppe;;Arber|Auf ihn fährt seit 1924 eine Seilbahn, die älteste in Deutschland.
+Deutschland|3|Wie heißt der höchste Berg der Rhön, auf dem viel Segelflug betrieben wird?|Wasserkuppe;;Kahler Asten;;Großer Beerberg;;Feldberg|Schon um 1920 trafen sich dort junge Leute mit selbst gebauten Gleitern.
+Deutschland|3|Welcher Berg ist der höchste Nordrhein-Westfalens?|Langenberg;;Kahler Asten;;Drachenfels;;Brocken|Der bekanntere Kahle Asten ist nur gut einen Meter niedriger.
+Deutschland|2|Wie heißt der See, in dem die Insel Herrenchiemsee mit einem Schloss liegt?|Chiemsee;;Königssee;;Tegernsee;;Ammersee|König Ludwig II. ließ dort ein zweites Versailles bauen.
+Deutschland|1|Welches Mittelgebirge ist für Hexen und Walpurgisnacht auf dem Brocken bekannt?|Harz;;Eifel;;Odenwald;;Taunus|In der Nacht zum 1. Mai verkleiden sich dort viele Leute.
+Deutschland|2|Durch das Elbsandsteingebirge führt der Malerweg. Wie heißt der deutsche Teil dieses Gebirges noch?|Sächsische Schweiz;;Fränkische Schweiz;;Holsteinische Schweiz;;Märkische Schweiz|Zwei Schweizer Maler verglichen die Landschaft im 18. Jahrhundert mit ihrer Heimat.
+Deutschland|2|Welche Felsbrücke ist das Wahrzeichen der Sächsischen Schweiz?|Basteibrücke;;Rakotzbrücke;;Teufelsbrücke;;Göltzschtalbrücke|Von dort sieht man fast 200 Meter tief auf die Elbe hinunter.
+Deutschland|1|Der Spreewald ist vor allem bekannt für Kähne und …?|Gurken;;Äpfel;;Spargel;;Kirschen|In manchen Orten bringt im Sommer sogar die Post die Briefe mit dem Kahn.
+Deutschland|2|Welche Region südlich von Hamburg ist eines der größten Obstanbaugebiete Nordeuropas?|Altes Land;;Allgäu;;Uckermark;;Hunsrück|Zur Apfelblüte im Frühling kommen viele Besucher.
+Deutschland|2|In welchem Gebiet Bayerns wird besonders viel Hopfen für Bier angebaut?|Hallertau;;Allgäu;;Spessart;;Chiemgau|Die Pflanzen klettern dort an bis zu sieben Meter hohen Gerüsten.
+Deutschland|1|Deutschland grenzt direkt an Italien.|F|Dazwischen liegen Österreich und die Schweiz, der Weg führt oft über den Brenner.
+Deutschland|2|Das Saarland gehörte nach dem Zweiten Weltkrieg nicht sofort zur Bundesrepublik.|W|Erst 1957 kam es dazu, vorher war es wirtschaftlich mit Frankreich verbunden.
+Deutschland|2|Mit welchem Land hat Deutschland die kürzeste Grenze?|Dänemark;;Luxemburg;;Belgien;;Polen|Sie ist nur knapp 70 Kilometer lang.
+Deutschland|1|Welche Insel ist die nördlichste Deutschlands und bei Urlaubern sehr beliebt?|Sylt;;Borkum;;Usedom;;Fehmarn|Mit dem Zug fährt man über den Hindenburgdamm hinüber.
+Deutschland|2|Welcher Strom beginnt dort, wo die Schwarzwaldbäche Brigach und Breg zusammenfließen?|Donau;;Rhein;;Neckar;;Lech|Schulkinder lernen: „Brigach und Breg bringen die Donau zuweg.“
+Deutschland|3|Wo versickert die junge Donau an vielen Tagen im Jahr vollständig im Boden?|Bei Immendingen;;Bei Passau;;Bei Ulm;;Bei Regensburg|Ihr Wasser taucht zwölf Kilometer weiter am Aachtopf wieder auf und fließt zum Rhein.
+Deutschland|3|Welche Höhle in Deutschland zählt mit dem „Löwenmenschen“ zum Welterbe Eiszeitkunst?|Hohlenstein-Stadel;;Atta-Höhle;;Baumannshöhle;;Bärenhöhle|Die Figur aus Mammutelfenbein ist etwa 40.000 Jahre alt.
+Deutschland|2|In welchem Tal wurden 1856 Knochen eines urzeitlichen Menschen gefunden, der danach benannt ist?|Neandertal;;Ahrtal;;Altmühltal;;Lahntal|Es liegt in der Nähe von Düsseldorf.
+Deutschland|3|Welcher Teil Deutschlands wurde vor etwa 15 Millionen Jahren von einem Asteroiden getroffen?|Nördlinger Ries;;Münsterland;;Lüneburger Heide;;Oderbruch|In dem fast runden Krater übten Apollo-Astronauten das Sammeln von Gestein.
+Deutschland|2|Welche Insel gehört nicht zu den Ostfriesischen Inseln?|Amrum;;Juist;;Langeoog;;Norderney|Sie liegt weiter nördlich bei Föhr und Sylt.
+Deutschland|1|Wie heißt die rote Felseninsel weit draußen in der Nordsee?|Helgoland;;Rügen;;Hiddensee;;Mainau|Der frei stehende Felsen dort heißt „Lange Anna“.
+Deutschland|3|Gegen welche Insel vor Ostafrika soll Deutschland 1890 Helgoland angeblich getauscht haben?|Sansibar;;Madagaskar;;Mauritius;;Réunion|In Wirklichkeit ging es im Vertrag mit Großbritannien um viele Gebiete.
+Deutschland|2|Wie heißt die Blumeninsel im Bodensee?|=Mainau;;Insel Mainau;;Die Mainau|Dort wachsen wegen des milden Klimas sogar Palmen und Zitronenbäume.
+Deutschland|2|Wie heißt die längste Bundesautobahn Deutschlands?|A7;;A1;;A3;;A9|Sie führt fast 1000 Kilometer von Dänemark bis zur österreichischen Grenze.
+Deutschland|2|Wie viele Kilometer sind es in Luftlinie ungefähr vom nördlichsten zum südlichsten Punkt Deutschlands?|~876;;200;;2500;;120;;km|Von Westen nach Osten sind es an der breitesten Stelle rund 640 Kilometer.
+Deutschland|2|Der Wald bedeckt ungefähr welchen Anteil von Deutschland?|Etwa ein Drittel;;Etwa ein Zehntel;;Etwa die Hälfte;;Etwa zwei Drittel|Die häufigsten Bäume sind Kiefer, Fichte, Buche und Eiche.
+Deutschland|1|Sortiere von Norden nach Süden.|>Nordsee;;Harz;;Donau;;Alpen|Vom Meer bis zu den Bergen wird das Land nach Süden hin immer höher.
+Deutschland|2|Welches Mittelgebirge liegt an der Grenze zwischen Sachsen und Tschechien?|Erzgebirge;;Rothaargebirge;;Fichtelgebirge;;Siebengebirge|Von dort kommen Räuchermännchen, Schwibbögen und Nussknacker.
+Deutschland|3|In welchem Gebirge entspringen Main, Saale, Eger und Naab?|Fichtelgebirge;;Erzgebirge;;Thüringer Wald;;Frankenwald|Ihr Wasser fließt am Ende in Nordsee und Schwarzes Meer.
+Deutschland|1|Welches Gemüse nennt man in Deutschland das „weiße Gold“ und erntet es im Frühling?|Spargel;;Blumenkohl;;Rettich;;Kohlrabi|Traditionell endet die Ernte am 24. Juni, dem Johannistag.
+Bundesländer|1|Welches Bundesland hat die größte Fläche?|Bayern;;Hessen;;Sachsen;;Brandenburg|Es ist sogar etwas größer als der ganze Staat Irland.
+Bundesländer|1|Welche Stadt ist zugleich ein Bundesland?|Hamburg;;München;;Köln;;Leipzig|Der volle Name lautet „Freie und Hansestadt“, so steht „HH“ auf den Autos.
+Bundesländer|1|In welchem Bundesland findet das Oktoberfest statt?|Bayern;;Hessen;;Sachsen;;Thüringen|Es beginnt meistens schon im September.
+Bundesländer|1|In welchem Bundesland liegt die Insel Sylt?|Schleswig-Holstein;;Niedersachsen;;Bremen;;Mecklenburg-Vorpommern|Hier liegt der Ort Westerland mit seinem langen Sandstrand.
+Bundesländer|1|Welches Bundesland umschließt Berlin vollständig?|Brandenburg;;Sachsen;;Thüringen;;Hessen|Es hat über 3000 Seen und damit besonders viele.
+Bundesländer|2|Welches Bundesland grenzt an Bremen?|Niedersachsen;;Hamburg;;Hessen;;Schleswig-Holstein|Es ist das einzige Nachbarland der Stadt Bremen.
+Bundesländer|2|Welches Bundesland hat die meisten Nachbar-Bundesländer?|Niedersachsen;;Bayern;;Hessen;;Thüringen|Es sind neun, darunter Hamburg, Bremen und Mecklenburg-Vorpommern.
+Bundesländer|3|Welches Bundesland grenzt an nur ein anderes Bundesland, aber an zwei Staaten?|Saarland;;Sachsen;;Schleswig-Holstein;;Bayern|Die zwei Staaten sind Frankreich und Luxemburg.
+Bundesländer|1|Welches Bundesland liegt nicht am Meer?|Hessen;;Schleswig-Holstein;;Niedersachsen;;Mecklenburg-Vorpommern|Mitten durch das Land fließt die Fulda.
+Bundesländer|1|Welches Bundesland liegt zwischen Nordsee und Ostsee?|Schleswig-Holstein;;Sachsen;;Brandenburg;;Rheinland-Pfalz|Es ist das nördlichste Bundesland.
+Bundesländer|2|Welche Bundesländer grenzen an Polen?|+Brandenburg;;+Sachsen;;+Mecklenburg-Vorpommern;;-Thüringen;;-Sachsen-Anhalt|Auf der Insel Usedom kann man am Strand über die Grenze spazieren.
+Bundesländer|2|Welche Bundesländer grenzen an Österreich?|+Bayern;;+Baden-Württemberg;;-Sachsen;;-Hessen;;-Thüringen|Bei Baden-Württemberg liegt die Grenze am und im Bodensee.
+Bundesländer|3|Wie viele Bundesländer grenzen an Tschechien?|Zwei;;Eins;;Drei;;Vier|Es sind Bayern und Sachsen.
+Bundesländer|2|Welche Bundesländer gehörten bis 1990 zum Gebiet der DDR?|+Thüringen;;+Sachsen;;+Brandenburg;;-Hessen;;-Niedersachsen|Die fünf Länder entstanden im Osten 1990 neu.
+Bundesländer|2|Welches Bundesland wird „Ländle“ genannt?|Baden-Württemberg;;Saarland;;Hessen;;Bayern|In Österreich heißt so auch das Bundesland Vorarlberg.
+Bundesländer|2|Welches Tier ist auf dem Wappen von Niedersachsen und von Westfalen zu sehen?|Pferd;;Bär;;Löwe;;Stier|Das springende Tier wird Sachsenross genannt.
+Bundesländer|1|Welches Tier ist das Wappentier von Berlin?|Bär;;Adler;;Löwe;;Wolf|Nach ihm heißt auch der Preis beim Berliner Filmfestival.
+Bundesländer|2|Was zeigt das Wappen von Bremen?|Einen Schlüssel;;Ein Schiff;;Eine Burg;;Einen Esel|Er gehört zum heiligen Petrus, dem Schutzpatron des Doms.
+Bundesländer|2|Was zeigt das Wappen von Hamburg?|Eine Burg mit drei Türmen;;Einen Anker;;Einen Schlüssel;;Einen Fisch|Das Tor der Burg ist auf dem Landeswappen geschlossen.
+Bundesländer|2|Welches Bundesland entstand 1952 aus drei kleineren Ländern?|Baden-Württemberg;;Niedersachsen;;Hessen;;Bayern|Vorher stimmten die Bürgerinnen und Bürger darüber ab.
+Bundesländer|3|Welches Bundesland trägt den offiziellen Zusatz „Freistaat“ nicht?|Hessen;;Bayern;;Sachsen;;Thüringen|„Freistaat“ ist einfach ein altes deutsches Wort für Republik.
+Bundesländer|2|Im Jahr 1996 stimmten die Menschen über den Zusammenschluss von Berlin und welchem Land ab?|Brandenburg;;Sachsen-Anhalt;;Mecklenburg-Vorpommern;;Sachsen|Er scheiterte, weil im zweiten Land die Mehrheit dagegen war.
+Bundesländer|1|In welchem Bundesland liegt der größte Teil des Schwarzwalds?|Baden-Württemberg;;Hessen;;Sachsen;;Niedersachsen|Genauer gesagt liegt er sogar vollständig dort.
+Bundesländer|2|In welchem Bundesland liegt der größte Teil der Eifel?|Rheinland-Pfalz;;Hessen;;Thüringen;;Bayern|Der nördliche Teil gehört zu Nordrhein-Westfalen.
+Bundesländer|2|Drei Bundesländer teilen sich den Harz: Niedersachsen, Sachsen-Anhalt und …?|Thüringen;;Hessen;;Brandenburg;;Sachsen|Der Brocken liegt in Sachsen-Anhalt.
+Bundesländer|2|In welchem Bundesland liegt die Mecklenburgische Seenplatte?|=Mecklenburg-Vorpommern;;Mecklenburg Vorpommern;;Meck-Pomm;;MV|Mit Hausboot oder Kanu kann man dort tagelang von See zu See fahren.
+Bundesländer|1|In welchem Bundesland liegt die Insel Rügen?|Mecklenburg-Vorpommern;;Schleswig-Holstein;;Niedersachsen;;Brandenburg|Eine Brücke und ein Damm führen von Stralsund hinüber.
+Bundesländer|2|In welchem Bundesland wird der meiste deutsche Wein angebaut?|Rheinland-Pfalz;;Thüringen;;Bayern;;Sachsen|Dort liegen unter anderem die Weinbaugebiete Mosel, Pfalz und Rheinhessen.
+Bundesländer|2|Welches ist das dünnst besiedelte Bundesland (Stand 2024)?|Mecklenburg-Vorpommern;;Saarland;;Hessen;;Nordrhein-Westfalen|Auf einem Quadratkilometer wohnen dort im Schnitt nur rund 70 Menschen.|2024
+Bundesländer|3|Welches ist das nach Einwohnern kleinste Bundesland (Stand 2024)?|Bremen;;Saarland;;Hamburg;;Thüringen|Dort leben rund 700.000 Menschen.|2024
+Bundesländer|1|In welchem Bundesland liegt Schloss Neuschwanstein?|Bayern;;Sachsen;;Hessen;;Niedersachsen|Es ist innen nie ganz fertig geworden.
+Bundesländer|2|In welchem Bundesland steht die Wartburg?|Thüringen;;Sachsen;;Hessen;;Brandenburg|Martin Luther übersetzte dort das Neue Testament ins Deutsche.
+Bundesländer|2|In welchem Bundesland liegt die Lutherstadt Wittenberg?|Sachsen-Anhalt;;Sachsen;;Thüringen;;Brandenburg|Auch der Ort Eisleben, in dem Luther geboren wurde, gehört dazu.
+Bundesländer|2|In welchem Bundesland liegt die Universitätsstadt Heidelberg?|Baden-Württemberg;;Hessen;;Bayern;;Rheinland-Pfalz|Die Universität von 1386 ist die älteste in Deutschland.
+Bundesländer|2|In welchem Bundesland liegt der Nürburgring?|Rheinland-Pfalz;;Nordrhein-Westfalen;;Hessen;;Saarland|Seinen Namen hat er von der Ruine Nürburg.
+Bundesländer|1|Die Stadt Kassel gehört zu welchem Bundesland?|Hessen;;Niedersachsen;;Thüringen;;Nordrhein-Westfalen|Hier sammelten die Brüder Grimm viele ihrer Märchen.
+Bundesländer|3|Zu welchem Bundesland gehört die Nordseeinsel Neuwerk?|Hamburg;;Bremen;;Niedersachsen;;Schleswig-Holstein|Sie liegt rund 100 Kilometer vom Rathaus der Stadt entfernt.
+Bundesländer|2|Der Ort Bremerhaven gehört zum Land Niedersachsen.|F|Die Stadt gehört zum Land Bremen und hat einen der größten Containerhäfen Europas.
+Bundesländer|1|Sachsen und Sachsen-Anhalt sind zwei verschiedene Bundesländer.|W|Anhalt war früher ein eigenes kleines Fürstentum.
+Bundesländer|1|Thüringen liegt am Meer.|F|Das Land liegt fast in der Mitte Deutschlands und wird „grünes Herz“ genannt.
+Bundesländer|2|Sortiere die Bundesländer von Norden nach Süden.|>Schleswig-Holstein;;Niedersachsen;;Hessen;;Baden-Württemberg|Durch alle vier führt die Autobahn A7.
+Bundesländer|3|Welche zwei Landeshauptstädte liegen sich am Rhein fast direkt gegenüber?|Mainz und Wiesbaden;;Köln und Bonn;;Worms und Speyer;;Trier und Koblenz|Einige Stadtteile Wiesbadens tragen noch „Mainz“ im Namen, etwa Mainz-Kastel.
+Bundesländer|3|Welche Landeshauptstadt hat die wenigsten Einwohner (Stand 2024)?|Schwerin;;Potsdam;;Saarbrücken;;Mainz|Dort leben knapp 100.000 Menschen.|2024
+Bundesländer|3|Wie heißt das Parlament des Landes Hamburg?|Bürgerschaft;;Landtag;;Abgeordnetenhaus;;Stadtkammer|So heißt es auch in Bremen, in Berlin dagegen Abgeordnetenhaus.
+Bundesländer|2|Was meinen Menschen in Berlin, wenn sie „Pfannkuchen“ sagen?|Gefülltes Fettgebäck;;Dünner Eierkuchen;;Warme Waffel;;Kleines Brötchen|In Hessen sagt man Kreppel, in Bayern Krapfen und im Norden Berliner.
+Städte|1|Welche ist die größte Stadt Deutschlands?|Berlin;;München;;Köln;;Frankfurt am Main|Ungefähr 3,7 Millionen Menschen leben dort.|2025
+Städte|1|In welcher Stadt steht der Alexanderplatz mit dem Fernsehturm?|Berlin;;Hamburg;;München;;Dresden|Benannt ist der Platz nach dem russischen Zaren Alexander I.
+Städte|1|In welcher deutschen Stadt liegt der größte Seehafen des Landes?|Hamburg;;Kiel;;Rostock;;Lübeck|Bis zum Meer müssen die Schiffe noch gut 100 Kilometer auf der Elbe fahren.
+Städte|1|In welche Stadt wollten Esel, Hund, Katze und Hahn im Märchen der Brüder Grimm?|Bremen;;Hameln;;Lübeck;;Kassel|Im Märchen kommen die vier Tiere dort aber nie an.
+Städte|1|In welcher Stadt lockte der Rattenfänger der Sage nach die Kinder fort?|Hameln;;Bremen;;Goslar;;Celle|Die Stadt liegt an der Weser und zeigt die Sage im Sommer als Freilichtspiel.
+Städte|1|Welche Stadt ist für den Karneval und den Ruf „Alaaf“ berühmt?|Köln;;Stuttgart;;Hannover;;Leipzig|Im benachbarten Düsseldorf ruft man dagegen „Helau“.
+Städte|1|Welche Stadt ist für ihr Marzipan bekannt?|Lübeck;;Nürnberg;;Aachen;;Dresden|Hinter ihrem Wahrzeichen, dem Holstentor, stehen alte Salzspeicher.
+Städte|2|Aus welcher Stadt stammen die Printen, ein würziges Gebäck?|Aachen;;Ulm;;Leipzig;;Kassel|Im Dom dieser Stadt wurden viele deutsche Könige gekrönt.
+Städte|2|Welche deutsche Stadt hat den höchsten Kirchturm im Land (Stand 2025)?|Ulm;;Köln;;Freiburg;;Regensburg|Der Turm des Münsters misst gut 161 Meter.|2025
+Städte|2|In welcher Stadt steht das Völkerschlachtdenkmal?|Leipzig;;Dresden;;Jena;;Magdeburg|Es erinnert an die Schlacht gegen Napoleon im Jahr 1813.
+Städte|1|In welcher Stadt fährt die berühmte Schwebebahn?|Wuppertal;;Dortmund;;Essen;;Bochum|Sie fährt seit 1901, meistens hoch über einem Fluss.
+Städte|2|Welche Stadt hat die Fuggerei, die älteste bestehende Sozialsiedlung der Welt?|Augsburg;;Nürnberg;;München;;Ulm|Die Miete kostet dort noch immer weniger als einen Euro im Jahr.
+Städte|2|In welcher Stadt steht die Porta Nigra, ein altes Römertor?|Trier;;Mainz;;Köln;;Xanten|Die Stadt gilt als eine der ältesten Deutschlands.
+Städte|2|Welche mittelalterliche Stadt liegt oberhalb der Tauber und ist ganz von einer Mauer umgeben?|Rothenburg;;Bamberg;;Coburg;;Fulda|Man kann auf der Stadtmauer spazieren gehen.
+Städte|3|Welche Stadt trägt den Beinamen „Fränkisches Rom“, weil sie auf sieben Hügeln liegt?|Bamberg;;Würzburg;;Bayreuth;;Ansbach|Ihr altes Rathaus steht mitten im Fluss Regnitz.
+Städte|2|In welcher Stadt finden jedes Jahr die Richard-Wagner-Festspiele statt?|Bayreuth;;Weimar;;Salzburg;;Kassel|Wagner ließ das Festspielhaus dort eigens für seine Opern bauen.
+Städte|2|In welcher Stadt lebten die Dichter Goethe und Schiller?|Weimar;;Potsdam;;Hannover;;Rostock|Vor dem Theater stehen beide als Doppeldenkmal.
+Städte|1|In welcher Stadt ist das VW-Stammwerk?|Wolfsburg;;Ingolstadt;;Zwickau;;Emden|Die Stadt wurde erst 1938 gegründet.
+Städte|1|In welcher Stadt hat der Autobauer BMW seinen Hauptsitz?|München;;Berlin;;Hamburg;;Köln|Das Hochhaus der Firma sieht aus wie vier Zylinder.
+Städte|2|In welcher Stadt sitzt der Autobauer Audi?|Ingolstadt;;Stuttgart;;Wolfsburg;;Rüsselsheim|Die Stadt liegt an der Donau, fast in der Mitte Bayerns.
+Städte|2|Welche dieser Städte liegen am Bodensee?|+Konstanz;;+Lindau;;+Friedrichshafen;;-Ulm;;-Freiburg|In Friedrichshafen baute Graf Zeppelin seine Luftschiffe.
+Städte|2|Welche dieser Städte liegen im Ruhrgebiet?|+Essen;;+Dortmund;;+Bochum;;-Bonn;;-Bielefeld|Über fünf Millionen Menschen leben in dieser Region.
+Städte|1|Über welche Stadt sagt man im Scherz: „Die gibt es gar nicht“?|Bielefeld;;Paderborn;;Göttingen;;Osnabrück|2019 bot die Stadt eine Million Euro für den Beweis an. Niemand gewann.
+Städte|2|Welche Städte waren wichtige Hansestädte?|+Lübeck;;+Hamburg;;+Stralsund;;-München;;-Stuttgart|Die Hanse war im Mittelalter ein mächtiger Bund von Kaufleuten und Städten.
+Städte|2|Welche Stadt hat eine Frauenkirche mit zwei Haubentürmen als Wahrzeichen?|München;;Augsburg;;Passau;;Regensburg|Im Eingang der Kirche sieht man den geheimnisvollen „Teufelstritt“.
+Städte|2|Welche Stadt heißt „Dreiflüssestadt“, weil dort Donau, Inn und Ilz zusammenfließen?|Passau;;Koblenz;;Regensburg;;Ulm|Bei Hochwasser steht das Wasser oft in den Gassen der Altstadt.
+Städte|2|In welcher Stadt treffen sich Rhein und Mosel am Deutschen Eck?|Koblenz;;Trier;;Mainz;;Bonn|Dort steht ein riesiges Reiterdenkmal von Kaiser Wilhelm I.
+Städte|2|Die Innenstadt von Mannheim ist in Quadrate statt Straßennamen eingeteilt.|W|Adressen heißen dort zum Beispiel „Q7, 24“.
+Städte|3|In welcher Stadt laufen die Straßen fächerförmig vom Schloss aus auseinander?|Karlsruhe;;Mannheim;;Ludwigsburg;;Darmstadt|Dort sitzt auch das Bundesverfassungsgericht.
+Städte|3|In welcher deutschen Stadt hat der Internationale Seegerichtshof seinen Sitz?|Hamburg;;Kiel;;Bremen;;Rostock|Das Gericht entscheidet Streit zwischen Staaten über die Nutzung der Meere.
+Städte|1|Wie heißt die größte Stadt Österreichs?|Wien;;Linz;;Graz;;Salzburg|Mehr als zwei Millionen Menschen leben dort.|2025
+Städte|1|In welcher Stadt steht der Petersdom?|=Rom;;Vatikanstadt;;Vatikan|Er steht im kleinen Staat Vatikanstadt, der ganz von der Stadt umgeben ist.
+Städte|1|Welche Stadt wird „Stadt der Liebe“ genannt?|Paris;;London;;Berlin;;Warschau|Viele Paare hängten dort Schlösser an eine Brücke, bis das Geländer zu schwer wurde.
+Städte|1|In welcher Stadt fahren rote Doppeldeckerbusse und schwarze Taxis?|London;;Paris;;Rom;;Madrid|Wer dort Taxi fahren will, muss Tausende Straßen auswendig lernen.
+Städte|1|In welcher Stadt kann man mit dem Boot durch Grachten fahren und das Anne-Frank-Haus besuchen?|Amsterdam;;Brüssel;;Hamburg;;Kopenhagen|Die Häuser stehen auf Millionen von Holzpfählen.
+Städte|1|Barcelona liegt am Mittelmeer.|W|Für die Olympischen Spiele 1992 wurde dort der Stadtstrand neu angelegt.
+Städte|2|In welcher Stadt steht der Wawel, die Burg der polnischen Könige?|Krakau;;Warschau;;Danzig;;Posen|Unter der Burg soll der Sage nach ein Drache gelebt haben.
+Städte|2|Welche Stadt nennt man „Goldene Stadt“ und „Stadt der hundert Türme“?|Prag;;Bratislava;;Budapest;;Krakau|An ihrer Rathausuhr erscheinen zu jeder vollen Stunde die zwölf Apostel.
+Städte|2|Welche Hauptstadt ist auf 14 Inseln gebaut?|Stockholm;;Oslo;;Helsinki;;Reykjavík|Dort werden im Dezember fast alle Nobelpreise verliehen.
+Städte|2|In welcher schottischen Stadt findet jedes Jahr ein riesiges Theaterfestival rund um eine Felsenburg statt?|Edinburgh;;Glasgow;;Aberdeen;;Inverness|Die Burg steht auf dem Rest eines erloschenen Vulkans.
+Städte|2|Welche Stadt hat Kaiser Konstantin im Jahr 330 zur neuen Hauptstadt des Römischen Reichs gemacht?|Byzanz;;Mailand;;Karthago;;Athen|Später trug sie seinen Namen, heute ist sie die größte Stadt der Türkei.
+Städte|2|In welcher Stadt steht der Palast „Alhambra“?|Granada;;Sevilla;;Córdoba;;Madrid|Maurische Herrscher bauten ihn mit prächtigen Höfen und Brunnen.
+Städte|2|In welcher Stadt sieht man die Straßenbahnlinie 28 durch enge, steile Gassen fahren?|Lissabon;;Madrid;;Rom;;Athen|Ein Erdbeben zerstörte 1755 große Teile dieser Stadt.
+Städte|2|Nach welcher Stadt in Portugal ist der Portwein benannt?|Porto;;Lissabon;;Faro;;Coimbra|Eine Brücke dort baute ein Partner von Gustave Eiffel.
+Städte|2|In welcher Stadt steht die Basilius-Kathedrale mit ihren bunten Zwiebeltürmen?|Moskau;;Sankt Petersburg;;Kiew;;Minsk|Zar Iwan der Schreckliche ließ sie im 16. Jahrhundert bauen.
+Städte|3|Welche russische Stadt hieß von 1924 bis 1991 Leningrad?|=Sankt Petersburg;;St. Petersburg;;Petersburg;;St Petersburg|Zar Peter der Große ließ sie 1703 im Sumpf an der Newa gründen.
+Städte|3|Welche Stadt hieß bis 1976 „Saigon“?|Ho-Chi-Minh-Stadt;;Hanoi;;Bangkok;;Phnom Penh|Sie ist die größte Stadt Vietnams.
+Städte|2|Welche indische Stadt hieß früher „Bombay“?|Mumbai;;Kolkata;;Chennai;;Neu-Delhi|Dort entstehen viele Bollywood-Filme.
+Städte|2|Wie hieß New York, als es noch den Niederländern gehörte?|Neu-Amsterdam;;Neu-Rotterdam;;Neu-London;;Neu-Holland|Auch der Name des Stadtteils Harlem kommt aus den Niederlanden.
+Städte|2|Welche Stadtteile gehören zu New York?|+Brooklyn;;+Queens;;+Manhattan;;-Beverly Hills;;-Montmartre|Insgesamt hat die Stadt fünf große Bezirke, dazu gehören auch die Bronx und Staten Island.
+Städte|1|In welcher Stadt liegt der Central Park?|New York;;Chicago;;Miami;;Boston|Er ist größer als das Fürstentum Monaco.
+Städte|1|Welche US-Stadt ist für ihre Spielkasinos mitten in der Wüste bekannt?|Las Vegas;;Miami;;Seattle;;Boston|Der Name ist Spanisch und bedeutet „die Wiesen“.
+Städte|1|In welcher Stadt überquert man die Golden Gate Bridge?|San Francisco;;New York;;Los Angeles;;San Diego|Die Farbe der Brücke heißt „International Orange“ und ist im Nebel gut zu sehen.
+Städte|2|Welche US-Stadt hat den Beinamen „Windy City“ (windige Stadt)?|Chicago;;Seattle;;Houston;;Denver|Sie liegt am Michigansee.
+Städte|2|In welcher kanadischen Stadt steht der CN Tower?|Toronto;;Vancouver;;Montreal;;Calgary|Mit 553 Metern war der Turm lange das höchste frei stehende Bauwerk der Erde.
+Städte|2|Auf den Ruinen welcher Aztekenstadt wurde Mexiko-Stadt gebaut?|Tenochtitlan;;Chichén Itzá;;Cusco;;Palenque|Sie lag auf einer Insel in einem See; deshalb sinkt der Boden bis heute ab.
+Städte|3|Welche brasilianische Stadt wurde ab 1956 am Reißbrett als neue Hauptstadt geplant?|Brasília;;São Paulo;;Salvador;;Manaus|Von oben erinnert der Grundriss an ein Flugzeug.
+Städte|3|Welche große Stadt liegt mitten im brasilianischen Regenwald und hat ein berühmtes Opernhaus?|Manaus;;Recife;;Curitiba;;Fortaleza|Reich wurde sie im 19. Jahrhundert durch Kautschuk.
+Städte|3|Welche südamerikanische Stadt gilt mit rund 3600 Metern als höchster Regierungssitz der Erde?|La Paz;;Quito;;Bogotá;;Lima|Viele Leute fahren dort mit Seilbahnen statt mit der U-Bahn.
+Städte|1|In welchem Land liegt die Stadt Dubai?|Vereinigte Arabische Emirate;;Ägypten;;Türkei;;Marokko|In einem Einkaufszentrum der Stadt gibt es sogar eine Skihalle.
+Städte|2|In welcher Stadt steht die Klagemauer?|Jerusalem;;Damaskus;;Kairo;;Mekka|Viele Gläubige stecken Zettel mit Gebeten in die Ritzen der Steine.
+Städte|1|Zu welcher Stadt pilgern Muslime beim Haddsch?|Mekka;;Bagdad;;Istanbul;;Kairo|Dort steht die Kaaba, ein würfelförmiges Gebäude.
+Städte|2|In welcher Stadt liegt der Tafelberg?|Kapstadt;;Johannesburg;;Nairobi;;Durban|Wolken über dem flachen Gipfel nennen die Leute dort „Tischdecke“.
+Städte|2|Welche Stadt ist die größte Australiens (Stand 2024)?|Sydney;;Perth;;Canberra;;Adelaide|Melbourne ist fast genauso groß.|2024
+Städte|3|Weil sich zwei Städte um den Titel stritten, baute Australien Canberra. Welche waren es?|Sydney und Melbourne;;Perth und Darwin;;Brisbane und Cairns;;Hobart und Adelaide|Canberra liegt zwischen den beiden Städten.
+Städte|2|Welche japanische Stadt war mehr als tausend Jahre lang Sitz des Kaisers?|Kyoto;;Osaka;;Sapporo;;Hiroshima|Dort stehen rund 2000 Tempel und Schreine.
+Städte|2|In welcher Stadt liegt die Verbotene Stadt?|Peking;;Shanghai;;Hongkong;;Seoul|Fast 500 Jahre lang durften einfache Leute den Kaiserpalast nicht betreten.
+Städte|2|Welche dieser Städte liegen in Italien?|+Florenz;;+Bologna;;+Verona;;-Sevilla;;-Marseille|In Verona spielt „Romeo und Julia“.
+Städte|2|Sortiere die Städte von Westen nach Osten.|>Lissabon;;Paris;;Berlin;;Moskau|Zwischen der ersten und der letzten Stadt liegen fast 4000 Kilometer.
+Städte|3|Sortiere die Städte von Norden nach Süden.|>Stockholm;;Berlin;;Rom;;Kairo|Kairo liegt schon näher am Äquator als am Polarkreis.
+Städte|3|Welche Stadt in Norwegen heißt „Tor zur Arktis“ und liegt nördlich des Polarkreises?|Tromsø;;Bergen;;Oslo;;Stavanger|Im Winter kommen viele Reisende, um Polarlichter zu sehen.
+Städte|3|Welche norwegische Stadt ist für ihre bunten Hansehäuser „Bryggen“ bekannt?|Bergen;;Tromsø;;Trondheim;;Narvik|Dort regnet es an mehr als 200 Tagen im Jahr.
+Städte|2|Welche belgische Stadt ist für ihre Altstadt mit Kanälen, für Spitze und Pralinen bekannt?|Brügge;;Lüttich;;Charleroi;;Namur|Im Mittelalter war sie einer der wichtigsten Handelsplätze Europas.
+Flüsse|1|Wie nennt man die Stelle, an der ein Fluss beginnt?|Quelle;;Mündung;;Ufer;;Strudel|Manchmal sprudelt dort nur ein winziges Rinnsal aus dem Boden.
+Flüsse|1|Wie heißt die Stelle, an der ein Fluss ins Meer fließt?|Mündung;;Quelle;;Bucht;;Staudamm|Dort mischen sich Süßwasser und Salzwasser zu Brackwasser.
+Flüsse|1|Das Wasser in den meisten Flüssen ist salzig.|F|Flüsse führen Süßwasser. Winzige Mengen gelöster Salze machen mit der Zeit das Meer salzig.
+Flüsse|1|Flüsse fließen immer bergab.|W|Darum liegt die Quelle stets höher als die Mündung.
+Flüsse|1|Wie nennt man einen kleinen Fluss, über den man oft springen kann?|Bach;;Strom;;Kanal;;Teich|In sauberem Wasser leben dort Forellen und Flusskrebse.
+Flüsse|1|Wie heißt ein Wasserweg, den Menschen gegraben haben?|Kanal;;Bach;;Strom;;Fjord|Schleusen helfen den Schiffen dabei, Höhenunterschiede zu überwinden.
+Flüsse|1|Was hilft Schiffen auf einem Fluss, wie im Fahrstuhl höher oder tiefer zu kommen?|Schleuse;;Fähre;;Brücke;;Anlegesteg|Die Kammer wird dazu mit Wasser gefüllt oder geleert.
+Flüsse|2|Wie nennt man eine fächerförmige Flussmündung mit vielen Armen?|Delta;;Ästuar;;Lagune;;Haff|Den Namen gaben die Griechen, weil die Nilmündung aussieht wie ihr dreieckiger Buchstabe.
+Flüsse|1|Wie heißen die Schlingen, in denen sich ein Fluss durch die Ebene windet?|Mäander;;Deltas;;Canyons;;Priele|Der Name kommt von einem kurvenreichen Fluss in der heutigen Türkei.
+Flüsse|1|Was ist ein Nebenfluss?|Ein Fluss, der in einen anderen mündet;;Ein ausgetrockneter Fluss;;Ein Fluss ohne Fische;;Ein unterirdischer Fluss|Beim Zusammenfluss behält meist der größere Fluss seinen Namen.
+Flüsse|1|In welchem Erdteil fließt der Amazonas?|Südamerika;;Afrika;;Asien;;Australien|In ihm leben rosa Flussdelfine und Piranhas.
+Flüsse|1|An welchem Fluss bauten die alten Ägypter ihre Städte und Felder?|Nil;;Euphrat;;Kongo;;Donau|Jedes Jahr brachte das Hochwasser fruchtbaren Schlamm auf die Felder.
+Flüsse|2|Wie heißen die beiden Quellflüsse, die sich in Khartum zum Nil vereinigen?|Weißer und Blauer Nil;;Roter und Gelber Nil;;Großer und Kleiner Nil;;Oberer und Unterer Nil|Der Blaue kommt aus Äthiopien, der Weiße aus dem Gebiet des Viktoriasees.
+Flüsse|2|Wie heißt der große Staudamm am Nil in Ägypten?|Assuan-Staudamm;;Hoover-Damm;;Itaipú-Damm;;Kariba-Damm|Wegen des Stausees musste der Tempel von Abu Simbel Stein für Stein versetzt werden.
+Flüsse|3|An welchem Fluss liegt die gewaltige Drei-Schluchten-Talsperre?|Jangtsekiang;;Mekong;;Ganges;;Gelber Fluss|Sie ist das leistungsstärkste Wasserkraftwerk der Erde.|2025
+Flüsse|2|Welche Länder berührt der Rhein auf seinem Weg?|+Schweiz;;+Frankreich;;+Niederlande;;-Dänemark;;-Polen|Dazu kommen Deutschland, Liechtenstein und Österreich.
+Flüsse|2|Welche Städte liegen an der Elbe?|+Dresden;;+Magdeburg;;+Hamburg;;-Leipzig;;-Hannover|Auf ihrem Weg zum Meer legt sie rund 1100 Kilometer zurück.
+Flüsse|2|Welche dieser Flüsse münden in den Rhein?|+Main;;+Neckar;;+Mosel;;-Weser;;-Isar|Auch Lahn, Ruhr und Sieg gehören zu seinen Nebenflüssen.
+Flüsse|1|In welchen Fluss mündet die Isar?|Donau;;Rhein;;Inn;;Main|Das geschieht bei Deggendorf in Niederbayern.
+Flüsse|2|In welchen Fluss fließt die Havel?|Elbe;;Oder;;Weser;;Donau|Vorher bildet sie bei Berlin und Potsdam viele Seen, zum Beispiel den Wannsee.
+Flüsse|2|Der Merkspruch sagt: „Iller, Lech, Isar, Inn fließen rechts zur …“?|Donau hin;;Mosel hin;;Oder hin;;Weser hin|Weiter geht es mit: „Altmühl, Naab und Regen kommen ihr von links entgegen.“
+Flüsse|1|Bei welcher Stadt stürzt der Rheinfall in die Tiefe?|Schaffhausen;;Basel;;Konstanz;;Straßburg|Er ist etwa 150 Meter breit und 23 Meter hoch.
+Flüsse|2|Welcher Fluss fließt durch Florenz?|Arno;;Tiber;;Po;;Piave|Über ihn führt die Brücke Ponte Vecchio mit ihren Schmuckläden.
+Flüsse|2|Welcher Fluss teilt Budapest in zwei Hälften?|Donau;;Theiß;;Moldau;;Save|Früher waren Buda und Pest zwei getrennte Städte.
+Flüsse|2|An welchem Fluss liegt Warschau?|Weichsel;;Oder;;Memel;;Warthe|Er mündet bei Danzig in die Ostsee.
+Flüsse|3|An welchem Fluss liegt die Stadt Lyon neben der Rhône noch?|Saône;;Seine;;Loire;;Dordogne|Beide Flüsse vereinigen sich am Ende der Halbinsel Presqu’île.
+Flüsse|3|Welcher Fluss mündet bei Bordeaux in den Mündungstrichter Gironde?|Garonne;;Loire;;Seine;;Rhône|Hier trifft er auf die Dordogne.
+Flüsse|2|Welcher Fluss ist für die vielen Schlösser wie Chambord und Chenonceau in seinem Tal berühmt?|Loire;;Seine;;Rhein;;Maas|In Chambord gibt es eine doppelte Wendeltreppe, auf der man sich nicht begegnet.
+Flüsse|2|Welcher Fluss ist für Hindus heilig, sodass viele Pilger darin baden?|Ganges;;Indus;;Mekong;;Jordan|Besonders viele Menschen kommen dafür in die Stadt Varanasi.
+Flüsse|2|In welchem Fluss wurde Jesus nach der Bibel getauft?|Jordan;;Euphrat;;Tigris;;Nil|Der Fluss mündet ins Tote Meer.
+Flüsse|2|Welcher Fluss in Nordamerika wird auch „Ol’ Man River“ genannt?|Mississippi;;Hudson;;Yukon;;Colorado|Früher fuhren auf ihm viele Schaufelraddampfer.
+Flüsse|2|An welchem Fluss gab es ab 1896 einen berühmten Goldrausch?|Klondike;;Missouri;;Hudson;;Ohio|Er liegt in Kanada, und auch Dagobert Duck fand in den Comics dort sein Gold.
+Flüsse|2|Welcher Fluss bildet die Victoriafälle?|Sambesi;;Kongo;;Niger;;Nil|Die Einheimischen nennen sie „Rauch, der donnert“.
+Flüsse|3|Durch wie viele Länder fließt die Donau oder berührt sie?|~10;;2;;25;;2;;Länder|Der Rhein kommt nur auf sechs.
+Flüsse|2|Wie lang ist die Donau ungefähr?|~2850;;500;;8000;;250;;km|Bei Flüssen misst man die Donau ungewöhnlicherweise von der Mündung zur Quelle.
+Flüsse|2|Sortiere die Flüsse nach ihrer Länge – vom längsten zum kürzesten.|>Nil;;Donau;;Rhein;;Neckar|Der Neckar ist mit rund 360 Kilometern noch immer länger als die Themse.
+Flüsse|3|Sortiere die Städte an der Donau flussabwärts, beginnend nahe der Quelle.|>Ulm;;Regensburg;;Wien;;Belgrad|Von Ulm fuhren Auswanderer früher mit Holzbooten, den „Ulmer Schachteln“, bis nach Ungarn.
+Flüsse|3|Sortiere die Städte am Rhein flussabwärts, beginnend in der Schweiz.|>Basel;;Mainz;;Köln;;Rotterdam|Ab Basel können große Güterschiffe den Rhein befahren.
+Flüsse|2|Wie heißt der Fluss, der durch Dublin fließt?|Liffey;;Themse;;Shannon;;Severn|Am Saint Patrick’s Day färbt man nicht ihn, sondern den Fluss in Chicago grün.
+Flüsse|3|Welcher Fluss fließt durch Turin und mündet südlich von Venedig in die Adria?|Po;;Tiber;;Arno;;Etsch|In seiner Ebene wächst viel Reis für Risotto.
+Flüsse|3|Welcher Fluss ist der längste Asiens?|Jangtsekiang;;Ganges;;Mekong;;Ob|Er ist über 6000 Kilometer lang und fließt ganz durch China.
+Flüsse|2|Auf der Themse rudern die Universitäten Oxford und Cambridge jedes Jahr um die Wette.|W|Das erste Rennen gab es schon 1829.
+Flüsse|2|Die Weser mündet in die Ostsee.|F|Sie erreicht bei Bremerhaven die Nordsee.
+Seen|1|Was unterscheidet einen See von einem Meer?|Ein See ist ganz von Land umgeben;;Ein See hat immer Salzwasser;;Ein See ist immer tiefer;;Ein See hat keine Fische|Trotzdem heißen manche Seen „Meer“, zum Beispiel das Zwischenahner Meer.
+Seen|1|Das Steinhuder Meer in Niedersachsen ist über 100 Meter tief.|F|An den meisten Stellen ist der See so flach, dass Erwachsene darin stehen können.
+Seen|1|Was entsteht oft, wenn man einen Fluss mit einer Mauer aufstaut?|Stausee;;Gletscher;;Geysir;;Oase|Mit dem Wasser kann man Strom gewinnen oder Städte versorgen.
+Seen|2|Wie heißt der größte See, der ganz in Deutschland liegt?|Müritz;;Chiemsee;;Bodensee;;Schweriner See|Der Name kommt aus dem Slawischen und bedeutet „kleines Meer“.
+Seen|2|Auf welchem bayerischen See spielen Bootsführer Trompete, damit man das Echo der Felsen hört?|Königssee;;Ammersee;;Müritz;;Wannsee|Die Boote dort fahren schon seit 1909 mit Elektromotor.
+Seen|1|Welcher ist der größte See Italiens?|Gardasee;;Comer See;;Lago Maggiore;;Trasimenischer See|Am Nachmittag weht dort oft der Wind „Ora“, den Surfer lieben.
+Seen|1|In welchem See soll das Ungeheuer Nessie leben?|Loch Ness;;Bodensee;;Gardasee;;Plattensee|Der See ist über 200 Meter tief und sein Wasser vom Torf ganz dunkel.
+Seen|1|In welchem Land liegt der See Loch Ness?|Schottland;;Irland;;Norwegen;;Island|„Loch“ ist dort einfach das gälische Wort für See.
+Seen|2|Welcher See ist als „ungarisches Meer“ bekannt?|Plattensee;;Neusiedler See;;Ohridsee;;Gardasee|Auf Ungarisch heißt er Balaton.
+Seen|2|Welcher flache Steppensee liegt an der Grenze von Österreich und Ungarn?|Neusiedler See;;Wörthersee;;Attersee;;Traunsee|Er ist von einem breiten Schilfgürtel umgeben, in dem viele Vögel brüten.
+Seen|2|Welcher Strom speist den Bodensee und verlässt ihn am anderen Ende wieder?|Rhein;;Donau;;Inn;;Aare|Bei Bregenz fließt er hinein, bei Stein am Rhein wieder hinaus.
+Seen|2|Welcher See ist der größte Afrikas?|Viktoriasee;;Tanganjikasee;;Malawisee;;Tschadsee|Kenia, Uganda und Tansania teilen ihn sich.
+Seen|3|Welcher See gilt nach dem Baikalsee als zweittiefster der Erde?|Tanganjikasee;;Viktoriasee;;Oberer See;;Genfer See|Er liegt in Ostafrika im Großen Grabenbruch und ist fast 1500 Meter tief.
+Seen|3|Welcher See in Afrika ist seit den 1960er-Jahren sehr stark geschrumpft?|Tschadsee;;Tanganjikasee;;Kivusee;;Malawisee|Trockenheit und Bewässerung der Felder sind Gründe dafür.
+Seen|3|Welcher See zwischen Kasachstan und Usbekistan ist fast ausgetrocknet?|Aralsee;;Baikalsee;;Balchaschsee;;Issyk-Kul|Wo früher Wasser war, liegen heute rostige Schiffe in der Wüste.
+Seen|2|Welche dieser Seen gehören zu den fünf Großen Seen Nordamerikas?|+Eriesee;;+Michigansee;;+Huronsee;;-Bodensee;;-Titicacasee|Dazu kommen der Obere See und der Ontariosee.
+Seen|2|Zwischen welchen zwei Großen Seen liegen die Niagarafälle?|Eriesee und Ontariosee;;Michigansee und Huronsee;;Oberer See und Huronsee;;Michigansee und Eriesee|Die Fälle liegen an der Grenze zwischen den USA und Kanada.
+Seen|3|Welcher der fünf Großen Seen liegt ganz in den USA?|Michigansee;;Eriesee;;Huronsee;;Ontariosee|Die anderen vier teilen sich die USA mit Kanada.
+Seen|2|Welcher See in den Anden liegt auf 3800 Metern Höhe zwischen Peru und Bolivien?|Titicacasee;;Maracaibo-See;;Baikalsee;;Nicaraguasee|Dort leben Menschen auf schwimmenden Inseln aus Schilf.
+Seen|1|Warum kann man sich im Toten Meer aufs Wasser legen, ohne unterzugehen?|Es ist extrem salzig;;Es ist sehr warm;;Es ist sehr flach;;Es ist voller Algen|Das Wasser ist etwa zehnmal so salzig wie das der Ozeane.
+Seen|2|Wie viele Meter tief ist der Baikalsee an der tiefsten Stelle ungefähr?|~1640;;100;;5000;;150;;m|Dort lebt die Baikalrobbe, die einzige Robbenart, die nur im Süßwasser vorkommt.
+Seen|1|Welches Land heißt „Land der tausend Seen“?|=Finnland;;Suomi|In Wirklichkeit sind es sogar mehr als 180.000.
+Seen|3|Welcher See ist der größte der Alpen?|Genfer See;;Bodensee;;Gardasee;;Zürichsee|Auf Französisch heißt er Lac Léman.
+Seen|1|Wie heißt ein See, der sich in der Öffnung eines Vulkans gebildet hat?|Kratersee;;Moorsee;;Baggersee;;Haff|Ein berühmtes Beispiel ist der tiefblaue Crater Lake in den USA.
+Seen|1|Wie heißt ein See, der entsteht, wenn man Kies oder Sand ausgräbt?|Baggersee;;Bergsee;;Kratersee;;Stausee|Wenn die Grube tief genug ist, füllt das Grundwasser sie von selbst.
+Seen|2|Wie heißt der größte See in Schweden?|Vänern;;Mälaren;;Vättern;;Inari|Er ist etwa zehnmal so groß wie der Bodensee.
+Seen|2|Sortiere die Seen nach ihrer Fläche – vom größten zum kleinsten.|>Kaspisches Meer;;Viktoriasee;;Bodensee;;Chiemsee|Der Viktoriasee ist fast so groß wie Bayern.
+Meere|1|Wie schmeckt Meerwasser?|Salzig;;Süß;;Bitter;;Sauer|In einem Liter Meerwasser sind im Schnitt etwa 35 Gramm Salz gelöst.
+Meere|1|Wie nennt man es, wenn das Wasser an der Nordsee zurückgeht?|Ebbe;;Flut;;Brandung;;Strudel|Von einem Hochwasser bis zum nächsten vergehen etwa zwölfeinhalb Stunden.
+Meere|1|Welcher Himmelskörper ist vor allem für Ebbe und Flut verantwortlich?|Mond;;Mars;;Venus;;Polarstern|Auch die Sonne hilft mit; stehen beide in einer Linie, gibt es eine Springflut.
+Meere|1|Wie viele Ozeane zählt man meistens, wenn man das Südpolarmeer mitrechnet?|5;;3;;7;;10|Alle Ozeane sind miteinander verbunden und bilden zusammen das Weltmeer.
+Meere|1|Welcher Ozean liegt rund um den Nordpol?|Arktischer Ozean;;Indischer Ozean;;Pazifischer Ozean;;Atlantischer Ozean|Ein großer Teil davon ist mit Meereis bedeckt, auf dem Eisbären jagen.
+Meere|1|An welchem Meer macht man Urlaub, wenn man nach Mallorca fährt?|Mittelmeer;;Nordsee;;Ostsee;;Rotes Meer|Mehr als 20 Länder haben eine Küste an diesem Meer.
+Meere|1|Welches Meer trägt eine Farbe im Namen?|Schwarzes Meer;;Nordsee;;Mittelmeer;;Ostsee|Es liegt zwischen der Türkei und der Ukraine.
+Meere|1|Wie nennt man ein Stück Meer, das weit ins Land hineinreicht?|Bucht;;Insel;;Halbinsel;;Klippe|Schiffe finden dort bei Sturm Schutz.
+Meere|1|Wie heißen die langen, schmalen Meeresarme mit steilen Felsen in Norwegen?|Fjorde;;Deltas;;Lagunen;;Atolle|Gletscher haben diese Täler ausgehobelt, später lief das Meer hinein.
+Meere|1|Was zeigt Schiffen in der Nacht mit Licht den Weg an der Küste?|Leuchtturm;;Kirchturm;;Windrad;;Wasserturm|Jeder hat ein eigenes Blinkmuster, damit man ihn erkennt.
+Meere|1|Meerwasser kann man gut trinken, wenn man Durst hat.|F|Durch das Salz verliert der Körper dabei sogar noch mehr Wasser.
+Meere|1|Warum sieht das Meer an sonnigen Tagen oft blau aus?|Wasser schluckt vor allem rotes Licht;;Es enthält blauen Farbstoff;;Der Boden ist blau;;Die Fische sind blau|Viele Algen können es dagegen grünlich färben.
+Meere|1|Wie nennt man eine sehr hohe Flut, die ein Sturm an die Küste drückt?|Sturmflut;;Springflut;;Tsunami;;Ebbe|1962 traf eine besonders schwere Hamburg.
+Meere|2|Wodurch entsteht ein Tsunami meistens?|Durch ein Seebeben;;Durch starken Regen;;Durch den Vollmond;;Durch Schiffsverkehr|Das Wort ist japanisch und bedeutet „Hafenwelle“.
+Meere|2|Wie heißt die Meeresströmung, die warmes Wasser Richtung Europa bringt?|Golfstrom;;Humboldtstrom;;Labradorstrom;;Benguelastrom|Auch deshalb wachsen an Teilen der irischen Küste Palmen.
+Meere|3|Nach welchem deutschen Forscher ist eine kalte Meeresströmung vor Peru benannt?|Alexander von Humboldt;;Alfred Wegener;;Heinrich Barth;;Georg Forster|Sie bringt viele Nährstoffe und damit riesige Fischschwärme mit.
+Meere|1|Wie heißt die tiefste Rinne im Meer, der tiefste Ort der Erde?|Marianengraben;;Grand Canyon;;Bodensee;;Rheingraben|1960 tauchten Jacques Piccard und Don Walsh als Erste hinab.
+Meere|2|Welche Meerenge trennt Asien von Nordamerika?|Beringstraße;;Straße von Gibraltar;;Bosporus;;Magellanstraße|In der Eiszeit konnten Menschen dort zu Fuß hinüberwandern.
+Meere|2|Welche Meerenge verläuft mitten durch Istanbul?|Bosporus;;Ärmelkanal;;Skagerrak;;Straße von Hormus|Mehrere Brücken und Tunnel verbinden dort Europa und Asien.
+Meere|3|Welche Wasserstraße trennt Dänemark und Norwegen?|Skagerrak;;Öresund;;Großer Belt;;Bosporus|Bei Skagen treffen dort sichtbar Nordsee und Ostsee aufeinander.
+Meere|2|Wie heißt die Meerenge zwischen Kopenhagen und Malmö, über die eine lange Brücke führt?|Öresund;;Skagerrak;;Fehmarnbelt;;Kattegat|Ein Teil der Strecke verläuft in einem Tunnel unter Wasser.
+Meere|1|Welches Meer liegt zwischen Italien und Kroatien?|Adria;;Ägäis;;Nordsee;;Schwarzes Meer|An seinem nördlichen Ende liegt Venedig.
+Meere|2|In welchem Meer liegen Griechenlands Inseln Santorin, Mykonos und Rhodos?|Ägäis;;Adria;;Ostsee;;Tyrrhenisches Meer|Der Sage nach ist es nach König Aigeus benannt.
+Meere|2|Welche dieser Meere sind Teile des Mittelmeers?|+Adria;;+Ägäis;;-Nordsee;;-Karibik|Auch das Ionische und das Tyrrhenische Meer zählen dazu.
+Meere|1|Wo liegt das Great Barrier Reef, das größte Korallenriff der Erde?|Vor Australien;;Vor Spanien;;Vor Norwegen;;Vor Island|Es ist über 2000 Kilometer lang und sogar aus dem All zu sehen.
+Meere|1|Wer baut die großen Riffe in warmen Meeren?|Korallen;;Krebse;;Delfine;;Seesterne|Es sind winzige Tiere, deren Kalkskelette übereinander wachsen.
+Meere|2|Welche Ozeane berühren Südafrika?|+Atlantischer Ozean;;+Indischer Ozean;;-Arktischer Ozean;;-Pazifischer Ozean|Der südlichste Punkt Afrikas heißt Kap Agulhas, nicht Kap der Guten Hoffnung.
+Meere|1|An welchem Ozean liegen Kalifornien, Japan und Chile?|Pazifischer Ozean;;Atlantischer Ozean;;Indischer Ozean;;Arktischer Ozean|Der Seefahrer Magellan nannte ihn den „friedlichen“, weil er ihn ruhig erlebte.
+Meere|2|Wie viele Meter ist der Ozean im Durchschnitt ungefähr tief?|~3700;;200;;10000;;500;;m|Mit einem Aufzug bräuchte man für diese Strecke viele Minuten.
+Meere|2|Sortiere die Ozeane nach ihrer Fläche – vom größten zum kleinsten.|>Pazifischer Ozean;;Atlantischer Ozean;;Indischer Ozean;;Arktischer Ozean|Der erste ist größer als alle Landflächen der Erde zusammen.
+Meere|3|Wie viele Kilometer lang ist der Nord-Ostsee-Kanal ungefähr?|~99;;10;;500;;20;;km|Er wurde 1895 eröffnet und hieß früher Kaiser-Wilhelm-Kanal.
+Meere|3|Wie heißt die stürmische Meeresstraße zwischen Südamerika und der Antarktis?|Drakestraße;;Beringstraße;;Bass-Straße;;Davisstraße|Sie ist nach einem englischen Seefahrer benannt.
+Meere|3|Vor welchem Kap am Südzipfel Südamerikas fürchteten sich Seeleute besonders?|Kap Hoorn;;Kap Arkona;;Nordkap;;Kap Verde|Benannt ist es nach der niederländischen Stadt Hoorn.
+Meere|1|Eisberge ragen nur zu einem kleinen Teil aus dem Wasser.|W|Etwa neun Zehntel des Eises sind unter der Oberfläche verborgen.
+Meere|1|Eisberge bestehen aus gefrorenem Salzwasser.|F|Sie brechen von Gletschern ab, und diese bestehen aus Schnee, also Süßwasser.
+Meere|2|Wie heißt der Teil des Atlantiks vor Westfrankreich und Nordspanien?|Golf von Biskaya;;Golf von Neapel;;Golf von Aden;;Golf von Alaska|Seeleute kennen ihn wegen seiner hohen Wellen.
+Meere|2|Wie heißt eine flache Bucht, die durch einen schmalen Landstreifen vom Meer getrennt ist?|Lagune;;Fjord;;Priel;;Klippe|Die bekannteste liegt bei Venedig.
+Meere|2|Wie heißen die Wasserläufe im Watt, die auch bei Ebbe Wasser führen?|=Priele;;Priel|Bei steigender Flut füllen sie sich schnell und können Wanderern den Weg abschneiden.
+Gebirge|1|Wie heißt der höchste Punkt eines Berges?|Gipfel;;Tal;;Fuß;;Hang|In den Alpen steht dort oft ein Kreuz.
+Gebirge|1|Was liegt zwischen zwei Bergen?|Tal;;Gipfel;;Klippe;;Insel|Sehr oft hat ein Fluss oder ein Gletscher die Vertiefung geformt.
+Gebirge|1|Wie heißt ein riesiger Strom aus Eis, der langsam einen Berg hinunterfließt?|Gletscher;;Lawine;;Eisberg;;Geysir|Er entsteht, wenn viel Schnee jahrelang liegen bleibt und zusammengepresst wird.
+Gebirge|1|Wie nennt man Schneemassen, die plötzlich einen Hang hinabstürzen?|Lawine;;Gletscher;;Lava;;Geröll|Suchhunde können verschüttete Menschen unter dem Schnee riechen.
+Gebirge|1|Auf hohen Bergen ist es meistens kälter als im Tal.|W|Pro 100 Meter Höhe wird es im Schnitt etwa 0,6 Grad kälter.
+Gebirge|1|Wie heißt der Berg, der mit seinem Gipfel höher über dem Meer liegt als jeder andere?|Mount Everest;;Mont Blanc;;Zugspitze;;Kilimandscharo|In Nepal nennt man ihn Sagarmatha.
+Gebirge|1|Wie heißt das Gebirge, in dem viele Deutsche Ski fahren und das bis Slowenien reicht?|Alpen;;Anden;;Ural;;Himalaya|Es entstand, weil Afrika gegen Europa drückt.
+Gebirge|1|Welche dieser Länder haben Anteil an den Alpen?|+Österreich;;+Italien;;+Slowenien;;-Belgien;;-Ungarn|Auch Deutschland, Frankreich, Liechtenstein, Monaco und die Schweiz gehören dazu.
+Gebirge|1|Wie heißt das lange Gebirge im Westen Nordamerikas?|Rocky Mountains;;Anden;;Karpaten;;Pyrenäen|Hier leben Grizzlybären und Dickhornschafe.
+Gebirge|1|In welchem Erdteil liegen die Anden?|Südamerika;;Europa;;Asien;;Afrika|Hier leben Lamas, Alpakas und der Kondor.
+Gebirge|2|Welches Gebirge verläuft wie ein Rückgrat durch ganz Italien?|Apennin;;Karpaten;;Vogesen;;Atlas|In seinen Wäldern leben noch Wölfe und einige Bären.
+Gebirge|2|Welches Gebirge liegt in Marokko?|Atlas;;Himalaya;;Kaukasus;;Ural|In der griechischen Sage trug ein Riese gleichen Namens den Himmel auf den Schultern.
+Gebirge|2|Welches Gebirge zieht sich in einem Bogen durch Rumänien, die Slowakei und Polen?|Karpaten;;Pyrenäen;;Apennin;;Dolomiten|Hier leben die meisten Braunbären der EU.
+Gebirge|3|Welcher Berg im Kaukasus wird oft als höchster Berg Europas genannt?|Elbrus;;Ararat;;Olymp;;Musala|Zählt man den Kaukasus nicht zu Europa, ist der Mont Blanc der höchste.
+Gebirge|1|Auf welchem Berg wohnten nach griechischer Sage Zeus und die anderen Götter?|Olymp;;Ätna;;Ararat;;Parnass|Er ist mit 2918 Metern auch der höchste Berg des Landes.
+Gebirge|3|Auf welchem Berg soll nach der Bibel die Arche Noah gelandet sein?|Ararat;;Sinai;;Olymp;;Elbrus|Der erloschene Vulkan liegt in der Türkei nahe der Grenze zu Armenien.
+Gebirge|2|Wie heißt der zweithöchste Berg der Erde?|K2;;Lhotse;;Makalu;;Nanga Parbat|Er liegt im Karakorum und gilt als viel schwieriger als der höchste Berg.
+Gebirge|3|Wie viele Berge der Erde sind über 8000 Meter hoch?|~14;;2;;60;;3;;Berge|Reinhold Messner stand 1986 als erster Mensch auf allen.
+Gebirge|2|Wie heißt der höchste Berg der Schweizer Alpen?|Dufourspitze;;Matterhorn;;Eiger;;Säntis|Er liegt im Monte-Rosa-Massiv an der Grenze zu Italien.
+Gebirge|2|Welcher berühmte Schweizer Berg hat eine gefürchtete „Nordwand“?|Eiger;;Pilatus;;Rigi;;Säntis|Er steht neben Mönch und Jungfrau.
+Gebirge|2|Wie heißt der höchste Berg Nordamerikas?|Denali;;Mount Rainier;;Mount Whitney;;Pikes Peak|Er liegt in Alaska und hieß lange Mount McKinley, seit 2025 nennt ihn die US-Regierung wieder so.
+Gebirge|2|Wie heißt der höchste Berg Südamerikas?|Aconcagua;;Chimborazo;;Cotopaxi;;Huascarán|Er liegt in Argentinien und ist mit 6961 Metern der höchste Berg außerhalb Asiens.
+Gebirge|3|Welcher Gipfel ist am weitesten vom Erdmittelpunkt entfernt?|Chimborazo;;Mount Everest;;K2;;Aconcagua|Die Erde ist am Äquator dicker, darum steht der Berg in Ecuador weiter draußen.
+Gebirge|2|Welches Volk ist dafür bekannt, Bergsteiger am Mount Everest zu begleiten?|Sherpas;;Massai;;Samen;;Inka|Tenzing Norgay gehörte dazu und stand 1953 mit Edmund Hillary auf dem Gipfel.
+Gebirge|2|Wie hoch ist die Zugspitze ungefähr?|~2962;;900;;6000;;150;;m|Auf das Gipfelplateau fahren Seilbahnen und eine Zahnradbahn.
+Gebirge|2|Welche Berge in Südtirol leuchten abends rosa und gehören zum Welterbe?|Dolomiten;;Pyrenäen;;Karpaten;;Vogesen|Das Gestein entstand aus Korallenriffen in einem uralten Meer.
+Gebirge|1|Wie heißt ein Gebirge, das nicht so hoch ist wie die Alpen, etwa der Harz?|Mittelgebirge;;Hochgebirge;;Flachland;;Tiefebene|Diese Gebirge sind meist sehr alt, Wind und Wasser haben sie abgerundet.
+Gebirge|1|Berge können mit der Zeit wachsen oder schrumpfen.|W|Der Himalaya hebt sich noch heute jedes Jahr um einige Millimeter.
+Gebirge|2|Wie heißt das Gebirge zwischen dem Schwarzen und dem Kaspischen Meer?|Kaukasus;;Ural;;Karpaten;;Altai|In Georgien stehen dort in Swanetien Hunderte alte Wehrtürme.
+Gebirge|2|Welcher Pass verbindet Österreich und Italien und ist ein wichtiger Weg nach Süden?|Brenner;;Gotthard;;Simplon;;Großer Sankt Bernhard|Unter ihm wird ein Eisenbahntunnel von mehr als 50 Kilometern Länge gebaut.|2026
+Vulkane|1|Wie heißt das flüssige, glühende Gestein, das aus einem Vulkan fließt?|Lava;;Granit;;Asche;;Kreide|Es kann über 1000 Grad heiß sein.
+Vulkane|2|Wie nennt man das flüssige Gestein, solange es noch unter der Erde ist?|Magma;;Lava;;Basalt;;Asche|Weil es leichter ist als das feste Gestein, steigt es nach oben.
+Vulkane|1|Wie heißt die Öffnung oben auf einem Vulkan?|Krater;;Gipfelkreuz;;Schacht;;Geysir|Auch Einschläge von Meteoriten hinterlassen solche runden Vertiefungen.
+Vulkane|1|Es gibt Vulkane, die unter dem Meer liegen.|W|Wachsen sie bis über das Wasser, entsteht eine neue Insel.
+Vulkane|1|Alle Vulkane der Erde sind für immer erloschen.|F|Jedes Jahr brechen rund 50 Vulkane aus.
+Vulkane|1|Welcher Vulkan ist das Wahrzeichen Japans?|=Fuji;;Fujiyama;;Fudschijama;;Mount Fuji;;Fudschi;;Fujisan|Er brach zuletzt im Jahr 1707 aus.
+Vulkane|2|Wie heißt der höchste aktive Vulkan Europas, wenn man den Kaukasus nicht mitzählt?|Ätna;;Vesuv;;Stromboli;;Hekla|Er spuckt fast jedes Jahr Lava und raucht an vielen Tagen.
+Vulkane|2|Welcher Vulkan auf einer italienischen Insel wird „Leuchtturm des Mittelmeers“ genannt?|Stromboli;;Vesuv;;Vulcano;;Santorin|Er schleudert seit Jahrhunderten mehrmals pro Stunde glühende Brocken in die Luft.
+Vulkane|2|Nach welcher italienischen Insel sind alle Vulkane der Welt benannt?|Vulcano;;Stromboli;;Lipari;;Sizilien|Die alten Römer glaubten, dort liege die Schmiede des Feuergottes.
+Vulkane|2|Welcher Vulkan auf Island legte 2010 mit seiner Asche Europas Flugverkehr lahm?|Eyjafjallajökull;;Hekla;;Katla;;Krafla|Rund 100.000 Flüge fielen damals aus.
+Vulkane|1|Wie heißt der Vulkangürtel rund um den Pazifik?|Feuerring;;Lavakette;;Glutkreis;;Aschegürtel|Dort liegt der größte Teil aller aktiven Vulkane der Erde.
+Vulkane|1|Wie heißt eine heiße Quelle, die Wasser in die Luft spritzt?|Geysir;;Gletscher;;Krater;;Oase|Der Name kommt vom „Großen Geysir“ auf Island.
+Vulkane|1|Welche Inselgruppe der USA besteht aus Vulkanen?|Hawaii;;Bahamas;;Florida Keys;;Bermuda|Unter ihr liegt ein heißer Fleck, über den die Erdplatte langsam hinwegwandert.
+Vulkane|3|Welcher Vulkan ist vom Meeresboden aus gemessen über 10.000 Meter hoch?|Mauna Kea;;Kilimandscharo;;Fuji;;Ätna|Auf seinem Gipfel stehen große Sternwarten.
+Vulkane|3|Auf welcher Insel brach 1815 der Tambora so stark aus, dass 1816 der Sommer ausfiel?|Sumbawa;;Java;;Sumatra;;Island|Weltweit gab es schlechte Ernten. Mary Shelley schrieb im Regensommer „Frankenstein“.
+Vulkane|2|Welcher Vulkan in Indonesien explodierte 1883 und war Tausende Kilometer weit zu hören?|Krakatau;;Tambora;;Merapi;;Pinatubo|Aus dem Meer wächst dort seit 1927 ein neuer Vulkan, das „Kind“ des alten.
+Vulkane|2|Wie heißt der vulkanische See in der Eifel mit einem berühmten Kloster?|Laacher See;;Edersee;;Rursee;;Bostalsee|Der Vulkan darunter brach vor rund 13.000 Jahren aus; Gasblasen steigen noch heute auf.
+Vulkane|1|Der Kilimandscharo ist ein Vulkan.|W|Obwohl er nahe am Äquator steht, liegt auf seinem Gipfel Eis.
+Vulkane|3|Welches glasartige, schwarze Vulkangestein nutzten Steinzeitmenschen für scharfe Klingen?|Obsidian;;Bimsstein;;Tuff;;Sandstein|Es entsteht, wenn Lava so schnell abkühlt, dass keine Kristalle wachsen.
+Vulkane|2|Welche Inseln sind durch Vulkane entstanden?|+Teneriffa;;+Island;;+Santorin;;-Rügen;;-Sylt|Rügen besteht dagegen zum großen Teil aus Kreide.
+Vulkane|3|Welcher US-Vulkan verlor 1980 bei einem Ausbruch seine Spitze?|Mount St. Helens;;Mount Rainier;;Mauna Loa;;Mount Shasta|Er war danach rund 400 Meter niedriger.
+Vulkane|1|Der Boden rund um viele Vulkane ist sehr fruchtbar.|W|Darum leben trotz der Gefahr viele Bauern an ihren Hängen.
+Wüsten|1|Was fehlt in einer Wüste vor allem?|Wasser;;Sonne;;Luft;;Wind|Manchmal regnet es dort jahrelang nicht.
+Wüsten|1|Wie nennt man eine Stelle in der Wüste, an der es Wasser und Palmen gibt?|=Oase;;Eine Oase;;Oasis|Dort wachsen oft Dattelpalmen, und Karawanen machten hier Rast.
+Wüsten|1|Welches Tier trägt seit Jahrhunderten Lasten durch die Wüste?|Kamel;;Esel;;Elch;;Yak|In seinen Höckern speichert es Fett und kein Wasser.
+Wüsten|1|Wie heißen die Sandberge, die der Wind auftürmt?|Dünen;;Klippen;;Deiche;;Gletscher|Der Wind bläst den Sand weiter, darum wandern sie langsam.
+Wüsten|1|In der Wüste ist es auch nachts immer heiß.|F|Ohne Wolken entweicht die Wärme schnell, manchmal gibt es sogar Frost.
+Wüsten|1|Auf welchem Kontinent liegt die Sahara?|Afrika;;Asien;;Australien;;Südamerika|Sie ist fast so groß wie die USA.
+Wüsten|1|Die Sahara besteht zum größten Teil aus Sanddünen.|F|Den größten Teil machen Stein, Fels und Kies aus.
+Wüsten|3|Wie heißt eine Wüste aus Kies und Geröll in der Sahara?|Serir;;Erg;;Wadi;;Schott|Eine Sandwüste nennt man dagegen Erg.
+Wüsten|2|Wie heißt ein ausgetrocknetes Flusstal in der Wüste?|Wadi;;Fjord;;Delta;;Priel|Nach einem Gewitter kann es sich in Minuten in einen reißenden Fluss verwandeln.
+Wüsten|2|Die Wüste Gobi liegt in China und welchem Land?|Mongolei;;Indien;;Iran;;Japan|Dort fanden Forscher in den 1920er-Jahren berühmte Nester mit Dinosauriereiern.
+Wüsten|2|In welchem Land liegt die Atacama, eine der trockensten Wüsten der Erde?|Chile;;Namibia;;Mexiko;;Australien|Wegen der klaren Luft stehen dort riesige Teleskope.
+Wüsten|2|Welche Wüste zieht sich an der Küste des südlichen Afrikas entlang und gab einem Land den Namen?|Namib;;Sahara;;Kalahari;;Karoo|Manche Käfer trinken dort das Wasser, das der Nebel auf ihrem Rücken hinterlässt.
+Wüsten|3|Streng genommen ist die größte Wüste der Erde eine Kältewüste. Wo liegt sie?|In der Antarktis;;In Sibirien;;In Tibet;;In Kanada|Dort fällt extrem wenig Niederschlag, und Wüsten erkennt man an der Trockenheit.
+Wüsten|2|In welchem Land liegt das „Tal des Todes“ (Death Valley)?|USA;;Australien;;Mexiko;;Ägypten|Der tiefste Punkt dort liegt 86 Meter unter dem Meeresspiegel.
+Wüsten|2|Welche Wüste liegt in Israel?|Negev;;Gobi;;Namib;;Thar|Mehr als die Hälfte der Fläche des Landes gehört zu ihr.
+Wüsten|3|Welche Wüste liegt an der Grenze zwischen Indien und Pakistan?|Thar;;Gobi;;Negev;;Namib|Dort liegt auch die Stadt Jaisalmer aus gelbem Sandstein.
+Wüsten|3|Welche Sandwüste im Süden der Arabischen Halbinsel heißt übersetzt „Leeres Viertel“?|Rub al-Chali;;Nefud;;Negev;;Sinai|Sie gilt als größte zusammenhängende Sandwüste der Erde.
+Wüsten|2|In welchen Ländern liegen Teile der Sahara?|+Algerien;;+Libyen;;+Niger;;-Südafrika;;-Kenia|Insgesamt teilen sich etwa zehn Länder und die Westsahara dieses Gebiet.
+Wüsten|1|Welche Pflanze speichert in amerikanischen Wüsten Wasser in ihrem dicken Stamm?|Kaktus;;Farn;;Palme;;Birke|Der Saguaro kann über zwölf Meter hoch werden.
+Wüsten|1|Wie nennt man das Trugbild, wenn in der Hitze scheinbar Wasser flimmert?|Fata Morgana;;Polarlicht;;Regenbogen;;Abendrot|Heiße Luft über dem Boden lenkt dabei das Licht um.
+Wüsten|2|Welches Volk zieht traditionell mit Kamelen und blauen Gewändern durch die Sahara?|Tuareg;;Massai;;Zulu;;Samen|Bei ihnen tragen die Männer einen Schleier vor dem Gesicht.
+Inseln|1|Was ist eine Insel?|Land, das ganz von Wasser umgeben ist;;Ein Berg im Wald;;Ein besonders tiefer See;;Ein Hafen für große Schiffe|Eine kleine Insel nennt man auch Eiland.
+Inseln|1|Wie nennt man Land, das auf fast allen Seiten von Wasser umgeben ist?|Halbinsel;;Insel;;Hafen;;Hochebene|Italien, Spanien und Dänemark liegen auf solchen Flächen.
+Inseln|1|Wie heißt die größte Insel im Mittelmeer?|Sizilien;;Mallorca;;Kreta;;Malta|Zwischen ihr und dem italienischen Festland liegen nur gut drei Kilometer Wasser.
+Inseln|1|Zu welchem Land gehört Mallorca?|Spanien;;Portugal;;Italien;;Griechenland|Zusammen mit Menorca, Ibiza und Formentera gehört sie zu den Balearen.
+Inseln|2|Welche Inseln gehören zu den Kanaren?|+Teneriffa;;+Gran Canaria;;+Lanzarote;;-Mallorca;;-Madeira|Ihr Name kommt wohl vom lateinischen Wort für Hund, nicht vom Kanarienvogel.
+Inseln|2|Die Kanarischen Inseln liegen näher an Afrika als an Spaniens Festland.|W|Bis zur Küste Marokkos sind es nur rund 100 Kilometer.
+Inseln|2|Zu welchem Land gehört die Insel Madeira?|Portugal;;Spanien;;Frankreich;;Marokko|In Funchal rutscht man in Korbschlitten die Straßen hinunter.
+Inseln|2|Zu welchem Land gehören die Azoren?|Portugal;;Spanien;;Irland;;Dänemark|Die neun Inseln liegen mitten im Atlantik, und oft kommt von dort schönes Wetter.
+Inseln|2|Zu welchem Königreich gehören die Färöer-Inseln?|Dänemark;;Schweden;;Großbritannien;;Norwegen|Der Name bedeutet wahrscheinlich „Schafsinseln“.
+Inseln|1|Zu welchem Land gehören die Inseln Rhodos und Korfu?|Griechenland;;Italien;;Türkei;;Spanien|Auf der ersten stand in der Antike der Koloss, eines der sieben Weltwunder.
+Inseln|2|Zu welchem Land gehört die Insel Bornholm?|Dänemark;;Schweden;;Polen;;Deutschland|Näher liegt sie aber an Schweden.
+Inseln|2|Zu welchem Land gehört die Insel Gotland?|Schweden;;Finnland;;Dänemark;;Estland|In ihrer Hauptstadt Visby wurden Szenen für Pippi Langstrumpf gedreht.
+Inseln|2|Welche Inseln erforschte Charles Darwin 1835 und beobachtete dort Finken und Riesenschildkröten?|Galápagos-Inseln;;Kanarische Inseln;;Seychellen;;Fidschi-Inseln|Sie gehören zu Ecuador und liegen rund 1000 Kilometer vor der Küste.
+Inseln|1|Welche ist die größte Insel der Karibik?|Kuba;;Jamaika;;Barbados;;Puerto Rico|Von oben ähnelt sie ein wenig einem Krokodil.
+Inseln|1|Auf welcher Insel liegt die Hauptstadt Reykjavík?|Island;;Grönland;;Irland;;Malta|Viele Häuser werden dort mit heißem Wasser aus der Erde geheizt.
+Inseln|1|Welche Insel im Norden ist fast ganz von Eis bedeckt, heißt aber „Grünland“?|Grönland;;Island;;Irland;;Spitzbergen|Der Wikinger Erik der Rote soll mit dem Namen Siedler angelockt haben.
+Inseln|2|Welche Mittelmeerinsel ist seit 1974 in einen griechischen und einen türkischen Teil getrennt?|Zypern;;Kreta;;Malta;;Rhodos|Der Sage nach stieg dort die Göttin Aphrodite aus dem Meer.
+Inseln|1|Aus welchen zwei großen Inseln besteht Neuseeland vor allem?|Nord- und Südinsel;;Ost- und Westinsel;;Java und Bali;;Große und Kleine Insel|Dazwischen liegt die windige Cookstraße.
+Inseln|2|Auf welcher Insel liegt Tokio?|Honshu;;Hokkaido;;Kyushu;;Shikoku|Dort steht auch der höchste Berg des Landes.
+Inseln|2|Welche Insel gehört zu Australien und ist die Heimat des „Teufels“, eines schwarzen Beuteltiers?|Tasmanien;;Neuguinea;;Fidschi;;Sri Lanka|Benannt ist sie nach dem Niederländer Abel Tasman.
+Inseln|2|Welcher Inselstaat im Indischen Ozean liegt so niedrig, dass ihn der Meeresanstieg bedroht?|Malediven;;Madagaskar;;Sri Lanka;;Kuba|Kein Punkt des Landes liegt von Natur aus viel höher als zwei Meter.
+Inseln|1|Wie heißt eine ringförmige Koralleninsel mit einer Lagune in der Mitte?|Atoll;;Hallig;;Schäre;;Düne|Meist war dort früher ein Vulkan, der langsam im Meer versank.
+Inseln|3|Wie heißen die Tausenden kleinen Felsinseln vor den Küsten Schwedens und Finnlands?|Schären;;Atolle;;Halligen;;Priele|Eiszeitliche Gletscher haben sie rund geschliffen.
+Inseln|3|Welche Insel gehört heute zu Großbritannien und war Napoleons letzter Verbannungsort?|St. Helena;;Elba;;Korsika;;Malta|Von Elba war er vorher schon einmal entkommen.
+Inseln|1|Welche Insel vor San Francisco war ein berüchtigtes Gefängnis?|Alcatraz;;Robben Island;;Ellis Island;;Elba|Heute kommen Touristen freiwillig mit der Fähre hin.
+Inseln|3|Auf welcher Insel vor Kapstadt war Nelson Mandela viele Jahre gefangen?|Robben Island;;Sansibar;;St. Helena;;Alcatraz|Heute führen dort ehemalige Gefangene durch das Museum.
+Inseln|3|Welche ist die zweitgrößte Insel der Erde?|Neuguinea;;Madagaskar;;Borneo;;Sumatra|Auf ihr werden mehr als 800 verschiedene Sprachen gesprochen.
+Inseln|2|Sortiere die Inseln nach ihrer Fläche – von der größten zur kleinsten.|>Grönland;;Madagaskar;;Sizilien;;Rügen|Rügen misst knapp 1000 Quadratkilometer.
+Inseln|2|Welche deutsche Insel teilt sich Deutschland mit Polen?|Usedom;;Rügen;;Fehmarn;;Poel|Der polnische Ort dort heißt Swinemünde.
+Inseln|1|Über welche deutsche Insel fährt man auf dem Weg nach Dänemark zur Fähre in Puttgarden?|Fehmarn;;Rügen;;Sylt;;Borkum|Wegen ihrer Form wird die Brücke zur Insel „Kleiderbügel“ genannt.|2026
+Inseln|2|Welche ostfriesische Insel trägt den Beinamen „Töwerland“, also Zauberland?|Juist;;Borkum;;Norderney;;Wangerooge|Autos sind dort verboten, stattdessen fahren Pferdekutschen.
+Inseln|1|Auf der Insel Madagaskar leben wilde Löwen.|F|Das größte Raubtier dort ist die Fossa, eine Verwandte der Mangusten.
+Kontinente|1|Wie viele Kontinente zählt man in deutschen Schulen meistens?|=7;;sieben|Manche zählen Nord- und Südamerika zusammen und kommen auf sechs.
+Kontinente|1|Auf welchem Kontinent liegt Deutschland?|Europa;;Asien;;Afrika;;Nordamerika|Der Name stammt von einer Königstochter aus der griechischen Sage.
+Kontinente|1|Auf welchem Kontinent leben die meisten Menschen?|Asien;;Afrika;;Europa;;Nordamerika|Mehr als die Hälfte der Menschheit ist dort zu Hause.
+Kontinente|1|Welcher Kontinent ist zugleich fast ein einziges Land?|Australien;;Afrika;;Europa;;Asien|Zur Fläche gehört nur noch die Insel Tasmanien dazu.
+Kontinente|1|Auf welchem Kontinent leben Pinguine, aber keine Eisbären und keine Bäume?|Antarktika;;Europa;;Asien;;Nordamerika|Der Kaiserpinguin brütet dort mitten im eiskalten Winter.
+Kontinente|1|Auf welchem Kontinent leben Elefanten, Giraffen und Zebras zusammen in der Savanne?|Afrika;;Südamerika;;Australien;;Europa|Elefanten gibt es auch in Asien, Giraffen dagegen nur hier.
+Kontinente|1|Am Südpol leben Eisbären.|F|Eisbären leben nur im hohen Norden und treffen Pinguine nie in freier Natur.
+Kontinente|1|Zu welchem Kontinent gehört China?|Asien;;Europa;;Afrika;;Australien|Auf demselben Kontinent liegen auch Indien und Japan.
+Kontinente|1|Auf welchem Kontinent liegt Kanada?|Nordamerika;;Südamerika;;Europa;;Asien|Auch Mexiko und sogar Grönland zählen geografisch zu ihm.
+Kontinente|1|Welche Linie teilt die Erde in Nord- und Südhalbkugel?|Äquator;;Nullmeridian;;Polarkreis;;Datumsgrenze|Sie ist rund 40.000 Kilometer lang.
+Kontinente|2|Durch welchen Ort verläuft der Nullmeridian?|Greenwich;;Paris;;Rom;;New York|Der Londoner Stadtteil hat eine Sternwarte, in deren Hof die Linie markiert ist.
+Kontinente|2|Welcher Kontinent hat Anteil an allen vier Himmelshalbkugeln (Nord, Süd, Ost und West)?|Afrika;;Europa;;Australien;;Südamerika|Durch ihn laufen sowohl der Äquator als auch der Nullmeridian.
+Kontinente|2|Wie hieß der Urkontinent, in dem früher alle Landmassen zusammenhingen?|Pangäa;;Atlantis;;Gondor;;Eurasien|Er zerbrach vor rund 200 Millionen Jahren.
+Kontinente|2|Welcher deutsche Forscher hatte 1912 die Idee, dass sich Kontinente bewegen?|Alfred Wegener;;Alexander von Humboldt;;Robert Koch;;Albert Einstein|Lange glaubten ihm die meisten Fachleute nicht.
+Kontinente|1|Die Kontinente bewegen sich jedes Jahr ein paar Zentimeter.|W|Etwa so schnell wachsen auch unsere Fingernägel.
+Kontinente|2|Die Küsten welcher zwei Kontinente passen fast wie Puzzleteile zusammen?|Südamerika und Afrika;;Europa und Australien;;Asien und Südamerika;;Antarktika und Europa|Man fand auf beiden Seiten auch die gleichen Fossilien.
+Kontinente|2|Wie nennt man Europa und Asien zusammen?|Eurasien;;Orient;;Ozeanien;;Abendland|Die beiden Erdteile bilden eine einzige große Landmasse.
+Kontinente|1|Welcher Kontinent ist der trockenste, kälteste und windigste?|Antarktika;;Asien;;Europa;;Nordamerika|Dort liegen rund 90 Prozent des Eises der Erde.
+Kontinente|2|Ein Vertrag von 1959 bestimmt, dass die Antarktis friedlich genutzt wird.|W|Militärübungen und Bergbau sind dort verboten.
+Kontinente|3|Wie heißt die deutsche Forschungsstation, die das ganze Jahr in der Antarktis besetzt ist?|Neumayer-Station III;;Polarstern-Haus;;Humboldt-Station;;Wegener-Camp II|Sie steht auf Stützen, die man mit dem wachsenden Schnee hochfahren kann.
+Kontinente|2|Wie heißt der schmalste Teil zwischen Nord- und Südamerika?|Landenge von Panama;;Landenge von Suez;;Halbinsel Florida;;Landenge von Korinth|An der engsten Stelle ist das Land nur rund 50 Kilometer breit.
+Kontinente|2|Welcher Kanal gilt als Grenze zwischen Afrika und Asien?|Suezkanal;;Panamakanal;;Nord-Ostsee-Kanal;;Ärmelkanal|Die Halbinsel Sinai gehört daher schon zu Asien, aber zum Staat Ägypten.
+Kontinente|2|Welche Länder liegen in Südamerika?|+Peru;;+Uruguay;;+Paraguay;;-Honduras;;-Panama|Insgesamt gibt es dort zwölf unabhängige Staaten.
+Kontinente|1|Welches Land liegt nicht in Europa?|Marokko;;Polen;;Schweden;;Belgien|Es ist an der schmalsten Stelle aber nur 14 Kilometer von Spanien entfernt.
+Kontinente|2|Wie viele Kilometer sind es ungefähr einmal rund um den Äquator?|~40075;;5000;;100000;;4000;;km|Ein Auto bräuchte mit Tempo 100 ohne Pause mehr als 16 Tage.
+Kontinente|3|Ordne die Erdteile nach der Höhe ihres höchsten Berges, den höchsten zuerst.|>Asien;;Südamerika;;Europa;;Australien|Auf dem australischen Festland ist der Mount Kosciuszko mit 2228 Metern der höchste.
+Klima und Wetter|1|Bringe die Jahreszeiten in die richtige Reihenfolge und beginne mit dem Frühling.|>Frühling;;Sommer;;Herbst;;Winter|Sie entstehen, weil die Achse der Erde schräg steht.
+Klima und Wetter|1|Womit misst man die Temperatur?|Thermometer;;Barometer;;Kompass;;Lineal|In Deutschland gibt man das Ergebnis in Grad Celsius an.
+Klima und Wetter|1|Was sieht man, wenn die Sonne auf Regentropfen scheint?|Regenbogen;;Polarlicht;;Sternschnuppe;;Mondfinsternis|Man muss dafür die Sonne im Rücken haben.
+Klima und Wetter|1|Man sieht den Blitz, bevor man den Donner hört.|W|Licht ist fast eine Million Mal schneller als der Schall.
+Klima und Wetter|1|Wie viele Ecken oder Arme haben Schneekristalle meistens?|6;;4;;5;;8|Das liegt an der Form, in der sich Wasserteilchen beim Gefrieren anordnen.
+Klima und Wetter|1|Wie heißen die Wassertropfen, die morgens auf dem Gras liegen, obwohl es nicht geregnet hat?|Tau;;Hagel;;Nebel;;Graupel|Sie entstehen, wenn sich feuchte Luft nachts abkühlt.
+Klima und Wetter|1|Welches Wetter kommt im Winter oft vor, wenn Regen auf eiskaltem Boden gefriert?|Glatteis;;Hitzefrei;;Morgentau;;Sandsturm|Streusalz lässt das Eis schmelzen, weil Salzwasser erst bei tieferer Temperatur gefriert.
+Klima und Wetter|1|Wann ist es in Australien Sommer?|Im Dezember;;Im Juli;;Im Juni;;Im August|Viele Familien feiern dort Weihnachten am Strand.
+Klima und Wetter|1|Wie heißt ein Wirbelsturm mit einem Rüssel, der bis zum Boden reicht?|Tornado;;Monsun;;Passat;;Föhn|Die meisten dieser Stürme gibt es in den USA.
+Klima und Wetter|2|Wie heißen tropische Wirbelstürme in Ostasien?|Taifune;;Hurrikane;;Tornados;;Monsune|Über dem Atlantik nennt man die gleichen Stürme Hurrikane.
+Klima und Wetter|1|Wie heißt die windstille Mitte eines Hurrikans?|Auge;;Ohr;;Herz;;Nase|Dort kann sogar die Sonne scheinen, bevor der Sturm wieder losbricht.
+Klima und Wetter|3|Welcher heiße Wind bringt manchmal Saharastaub nach Europa?|Schirokko;;Mistral;;Bora;;Blizzard|Der Staub färbt den Himmel gelblich und liegt danach auf den Autos.
+Klima und Wetter|2|Welcher Wind bringt Indien im Sommer die große Regenzeit?|Monsun;;Passat;;Mistral;;Schirokko|Für die Reisbauern ist er lebenswichtig.
+Klima und Wetter|1|Was misst ein Barometer?|Luftdruck;;Windstärke;;Regenmenge;;Temperatur|Sinkt der Wert schnell, kommt oft schlechtes Wetter.
+Klima und Wetter|2|Bis zu welcher Zahl reicht die Beaufort-Skala für die Windstärke üblicherweise?|12;;5;;10;;20|Ab Stufe 12 spricht man von einem Orkan.
+Klima und Wetter|2|Welche hohen, dünnen Wolken bestehen aus Eiskristallen und sehen aus wie Federn?|Cirruswolken;;Cumuluswolken;;Stratuswolken;;Nebelbänke|Oft kündigen sie an, dass sich das Wetter ändert.
+Klima und Wetter|1|Polarlichter kann man besonders gut in Norwegen und Island sehen.|W|Sie entstehen, wenn Teilchen von der Sonne auf die Lufthülle der Erde treffen.
+Klima und Wetter|1|Was passiert am Nordpol im Sommer?|Die Sonne geht monatelang nicht unter;;Es ist ständig dunkel;;Es schneit rote Flocken;;Es wird über 30 Grad warm|Dafür ist es dort im Winter fast ein halbes Jahr lang dunkel.
+Klima und Wetter|1|Wie heißt es, wenn im hohen Norden die Sonne auch um Mitternacht scheint?|Mitternachtssonne;;Polarnacht;;Morgenrot;;Sonnenwende|Weil es so hell ist, haben viele Menschen dort sehr dichte Vorhänge.
+Klima und Wetter|2|Wann ist auf der Nordhalbkugel der längste Tag des Jahres?|Um den 21. Juni;;Um den 21. März;;Um den 1. August;;Um den 21. Mai|In Schweden feiert man dann ausgelassen Mittsommer.
+Klima und Wetter|2|Wie nennt man das durchschnittliche Wetter eines Ortes über viele Jahrzehnte?|Klima;;Vorhersage;;Jahreszeit;;Atmosphäre|Fachleute nehmen meistens einen Zeitraum von 30 Jahren.
+Klima und Wetter|2|Welches Klima herrscht am Äquator meistens?|Heiß und feucht;;Kalt und trocken;;Kühl und windig;;Vier Jahreszeiten|Dort regnet es häufig am Nachmittag, und Regenwälder können wachsen.
+Klima und Wetter|2|Wie nennt man baumlose Gebiete im hohen Norden, deren Boden in der Tiefe ständig gefroren ist?|Tundra;;Savanne;;Steppe;;Prärie|Im kurzen Sommer blühen dort Moose, Flechten und kleine Sträucher.
+Klima und Wetter|2|Wie heißt die weite Graslandschaft in Argentinien, in der Gauchos Rinder hüten?|Pampa;;Tundra;;Prärie;;Taiga|Das Wort stammt aus der Sprache Quechua und bedeutet „Ebene“.
+Klima und Wetter|2|Wie heißt das Wetterphänomen im Pazifik, das spanisch „das Christkind“ heißt?|El Niño;;La Paz;;El Dorado;;La Ola|Fischer in Peru gaben ihm den Namen, weil es um Weihnachten auftritt.
+Klima und Wetter|3|Wo wurden 1983 minus 89,2 Grad gemessen, der tiefste Wert an einer Wetterstation?|Station Wostok, Antarktis;;Oimjakon, Russland;;Zugspitze, Deutschland;;Nordpol, Arktis|Die russische Station liegt auf fast 3500 Metern Höhe.
+Klima und Wetter|2|In Deutschland werden Hochs und Tiefs mit Vornamen benannt.|W|Man kann an der Freien Universität Berlin eine Patenschaft für einen Namen kaufen.
+Klima und Wetter|1|Was lässt Gletscher weltweit schmelzen und den Meeresspiegel steigen?|Die Erderwärmung;;Die Erddrehung;;Der Vollmond;;Die Gezeiten|Hauptursache ist Kohlendioxid aus Kohle, Öl und Gas.
+Sehenswürdigkeiten|1|Welches Schloss in Bayern sieht aus wie im Märchen und war Vorbild für das Disney-Schloss?|Neuschwanstein;;Sanssouci;;Herrenhausen;;Nymphenburg|König Ludwig II. wohnte nur rund ein halbes Jahr darin.
+Sehenswürdigkeiten|1|Aus welchem Material besteht der Eiffelturm?|Eisen;;Holz;;Beton;;Glas|Alle paar Jahre wird er mit rund 60 Tonnen Farbe neu gestrichen.
+Sehenswürdigkeiten|1|Die Freiheitsstatue war ein Geschenk aus welchem Land?|Frankreich;;England;;Spanien;;Italien|Sie reiste 1885 in mehr als 200 Kisten verpackt über den Atlantik.
+Sehenswürdigkeiten|1|Was hält die Freiheitsstatue in ihrer rechten Hand hoch?|Fackel;;Schwert;;Buch;;Fahne|In der anderen Hand trägt sie eine Tafel mit dem Datum der Unabhängigkeit.
+Sehenswürdigkeiten|1|Was ist der „Big Ben“ eigentlich genau?|Eine Glocke;;Eine Uhr;;Ein Turm;;Eine Brücke|Der Turm selbst heißt seit 2012 Elizabeth Tower.
+Sehenswürdigkeiten|1|Was wurde im Kolosseum früher gezeigt?|Gladiatorenkämpfe;;Skirennen;;Kinofilme;;Autorennen|Mehr als 50.000 Menschen fanden in dem Bau Platz.
+Sehenswürdigkeiten|1|Wozu bauten die alten Ägypter ihre großen Pyramiden?|Als Gräber für Könige;;Als Getreidespeicher;;Als Festungen;;Als Wohnhäuser|Die Große Pyramide war fast 4000 Jahre lang das höchste Bauwerk der Welt.
+Sehenswürdigkeiten|1|Welches Wesen mit Löwenkörper und Menschenkopf liegt neben den Pyramiden?|Sphinx;;Zentaur;;Greif;;Drache|Der Figur fehlt die Nase.
+Sehenswürdigkeiten|2|In welcher Stadt steht der Dogenpalast neben dem Markusplatz?|Venedig;;Florenz;;Rom;;Genua|Dort beginnt auch die Seufzerbrücke, über die Gefangene geführt wurden.
+Sehenswürdigkeiten|2|In welchen Brunnen in Rom werfen Besucher Münzen über die Schulter?|Trevi-Brunnen;;Neptunbrunnen;;Vierströmebrunnen;;Tritonenbrunnen|Das Geld wird regelmäßig herausgeholt und für Bedürftige gespendet.
+Sehenswürdigkeiten|2|Welcher Tempel steht auf der Akropolis in Athen?|Parthenon;;Pantheon;;Petersdom;;Poseidontempel|Er war der Göttin Athene geweiht.
+Sehenswürdigkeiten|2|In welcher Stadt steht die Kirche Sagrada Família, an der seit 1882 gebaut wird?|=Barcelona|Entworfen hat sie vor allem Antoni Gaudí.
+Sehenswürdigkeiten|2|Welches berühmte Schloss bei Paris hat einen Spiegelsaal?|Versailles;;Chambord;;Schönbrunn;;Windsor|1871 wurde dort das Deutsche Kaiserreich ausgerufen.
+Sehenswürdigkeiten|1|In welcher Stadt steht der Buckingham-Palast?|London;;Edinburgh;;Oxford;;Manchester|Weht die Königsflagge auf dem Dach, ist der König gerade dort.
+Sehenswürdigkeiten|2|Woraus bestehen die rund 8000 Krieger am Grab des ersten Kaisers von China?|Aus Ton;;Aus Gold;;Aus Holz;;Aus Marmor|Bauern entdeckten die Terrakotta-Armee 1974 beim Graben eines Brunnens.
+Sehenswürdigkeiten|2|Warum ließ Großmogul Schah Dschahan das Taj Mahal bauen?|Als Grab für seine Frau;;Als Sommerschloss;;Als Festung;;Als Rathaus|Rund 20.000 Menschen arbeiteten daran.
+Sehenswürdigkeiten|2|Von welchem Volk stammt die Stadt Machu Picchu?|Inka;;Maya;;Azteken;;Wikinger|Sie liegt auf rund 2400 Metern Höhe zwischen steilen Bergen.
+Sehenswürdigkeiten|2|In welchem Land steht die Maya-Pyramide von Chichén Itzá?|Mexiko;;Peru;;Ägypten;;Brasilien|Zweimal im Jahr sieht es dort aus, als krieche eine Schlange aus Schatten die Treppe hinab.
+Sehenswürdigkeiten|2|Welcher US-Präsident ist am Mount Rushmore in den Fels gehauen?|Abraham Lincoln;;John F. Kennedy;;Barack Obama;;Richard Nixon|Neben ihm sieht man Washington, Jefferson und Theodore Roosevelt.
+Sehenswürdigkeiten|2|In welcher Stadt steht das Atomium mit seinen neun Kugeln?|Brüssel;;Amsterdam;;Paris;;Zürich|Es zeigt ein Stück Eisenkristall, 165 Milliarden Mal vergrößert.
+Sehenswürdigkeiten|1|Wie heißt die Brunnenfigur eines kleinen Jungen in Brüssel?|Manneken Pis;;Max und Moritz;;Peter Pan;;Pinocchio|Er besitzt mehr als 1000 Kostüme und wird oft verkleidet.
+Sehenswürdigkeiten|1|In welcher Stadt liegt das Schloss Schönbrunn?|Wien;;Graz;;Salzburg;;Berlin|Im Park befindet sich der älteste Zoo der Welt.
+Sehenswürdigkeiten|1|In welcher Stadt dreht sich seit 1897 das Riesenrad im Prater?|Wien;;London;;Paris;;Zürich|Statt Gondeln hat es große rote Kabinen, die man für Feiern mieten kann.
+Sehenswürdigkeiten|2|In welcher Stadt steht das „Goldene Dachl“?|Innsbruck;;Wien;;Salzburg;;Bregenz|Es ist mit über 2600 vergoldeten Kupferschindeln gedeckt.
+Sehenswürdigkeiten|2|In welcher Stadt steht die Hagia Sophia?|Istanbul;;Athen;;Jerusalem;;Kairo|Sie war erst Kirche, dann Moschee, dann Museum und ist seit 2020 wieder Moschee.
+Sehenswürdigkeiten|3|In welchem Land liegt die Felsenlandschaft Kappadokien mit ihren „Feenkaminen“?|Türkei;;Griechenland;;Jordanien;;Iran|Dort gibt es ganze unterirdische Städte und morgens Hunderte Heißluftballons.
+Sehenswürdigkeiten|1|Der Schiefe Turm von Pisa ist ein Glockenturm.|W|Schon während des Baus im 12. Jahrhundert sackte der weiche Boden ab.
+Sehenswürdigkeiten|1|Der Eiffelturm sollte eigentlich nur 20 Jahre lang stehen bleiben.|W|Als Antennenturm für den Funk war er dann aber zu nützlich zum Abreißen.
+Sehenswürdigkeiten|2|Der Kölner Dom wurde in weniger als 50 Jahren fertig gebaut.|F|Von 1248 bis 1880 dauerte es 632 Jahre, mit einer sehr langen Pause.
+Sehenswürdigkeiten|1|Welche Fluss-Brücke in London lässt sich für große Schiffe hochklappen?|Tower Bridge;;London Bridge;;Westminster Bridge;;Millennium Bridge|Das geschieht rund 800-mal im Jahr.
+Sehenswürdigkeiten|2|Welche Sehenswürdigkeiten stehen in Berlin?|+Reichstagsgebäude;;+Siegessäule;;+Checkpoint Charlie;;-Zwinger;;-Holstentor|Der Zwinger steht in Dresden, das Holstentor in Lübeck.
+Sehenswürdigkeiten|2|Welche Sehenswürdigkeiten gibt es in Paris?|+Triumphbogen;;+Notre-Dame;;+Sacré-Cœur;;-Kolosseum;;-Tower Bridge|Notre-Dame brannte 2019 und wurde Ende 2024 wieder eröffnet.
+Sehenswürdigkeiten|2|Sortiere die Bauwerke nach ihrem Alter – vom ältesten zum jüngsten.|>Pyramiden von Gizeh;;Kolosseum;;Kölner Dom;;Eiffelturm|Zwischen dem ersten und dem letzten liegen rund 4400 Jahre.
+Sehenswürdigkeiten|2|Welches Gebäude in Dubai ist über 800 Meter hoch?|=Burj Khalifa;;Burdsch Chalifa;;Burj Chalifa;;Burj Kalifa|Im 124. Stock gibt es eine Aussichtsplattform.
+Sehenswürdigkeiten|3|Welche Burg am Fuß der Eifel blieb seit dem Mittelalter unzerstört und zierte den 500-Mark-Schein?|Burg Eltz;;Burg Hohenzollern;;Marksburg;;Wartburg|Sie gehört seit über 800 Jahren derselben Familie.
+Sehenswürdigkeiten|2|Wie hoch sind die Türme des Kölner Doms ungefähr?|~157;;40;;500;;15;;m|Um auf den Südturm zu steigen, muss man mehr als 500 Stufen gehen.
+Nationalparks|1|Was ist in einem Nationalpark besonders wichtig?|Die Natur wird geschützt;;Es gibt viele Achterbahnen;;Dort stehen Fabriken;;Dort parken Autos|Besucher sollen deshalb auf den markierten Wegen bleiben.
+Nationalparks|1|In einem Nationalpark darf man Blumen pflücken und Tiere jagen, wie man will.|F|Rangerinnen und Ranger passen auf und erklären Besuchern die Natur.
+Nationalparks|2|Wie heißt der älteste Nationalpark der Welt, gegründet 1872?|Yellowstone;;Serengeti;;Krüger;;Yosemite|Hier spuckt der Geysir „Old Faithful“ ungefähr alle 90 Minuten Wasser.
+Nationalparks|2|Welcher deutsche Nationalpark schützt die Kreidefelsen auf Rügen?|Jasmund;;Müritz;;Hainich;;Kellerwald-Edersee|Es ist der kleinste Nationalpark des Landes.
+Nationalparks|3|In welchem Bundesland liegt der Nationalpark Hainich mit seinem Baumkronenpfad?|Thüringen;;Hessen;;Bayern;;Sachsen|Seine alten Buchenwälder gehören zum Weltnaturerbe.
+Nationalparks|2|In welchem Land liegt der Serengeti-Nationalpark?|Tansania;;Südafrika;;Namibia;;Ägypten|Über eine Million Gnus ziehen dort jedes Jahr dem Regen hinterher.
+Nationalparks|2|In welchem Land liegt der Kruger-Nationalpark?|Südafrika;;Kenia;;Botsuana;;Uganda|Er ist fast so groß wie Rheinland-Pfalz.
+Nationalparks|1|Welches Tier gehört nicht zu den „Big Five“, den fünf berühmten Großtieren Afrikas?|Giraffe;;Löwe;;Nashorn;;Leopard|Die anderen beiden sind Elefant und Büffel.
+Nationalparks|2|Welches Land hat den Etosha-Nationalpark mit einer riesigen Salzpfanne?|Namibia;;Kenia;;Marokko;;Ghana|An den Wasserlöchern kann man nachts Elefanten und Nashörner beobachten.
+Nationalparks|2|In welchem US-Bundesstaat liegt der Nationalpark Everglades mit seinen Alligatoren?|Florida;;Alaska;;Colorado;;Maine|Nur dort leben Alligatoren und Krokodile nebeneinander.
+Nationalparks|2|In welchem Land liegt der Nationalpark Plitvicer Seen, Drehort der Winnetou-Filme?|Kroatien;;Slowenien;;Griechenland;;Rumänien|16 Seen sind dort durch Wasserfälle miteinander verbunden.
+Nationalparks|2|Welcher Nationalpark liegt in Österreich?|Hohe Tauern;;Triglav;;Vanoise;;Berchtesgaden|Er ist der größte Nationalpark der Alpen.
+Nationalparks|3|Wie heißt der einzige Nationalpark der Schweiz (Stand 2026)?|Schweizerischer Nationalpark;;Nationalpark Aletsch;;Nationalpark Eiger;;Nationalpark Säntis|Er liegt im Engadin und wurde schon 1914 gegründet.|2026
+Nationalparks|2|In welchem Land steht der rote Felsen Uluru, auch Ayers Rock genannt?|Australien;;Namibia;;USA;;Neuseeland|Für die Anangu ist er heilig, seit 2019 darf man ihn nicht mehr besteigen.
+Nationalparks|1|Zu welchem Gebiet in Deutschland gehören gleich drei Nationalparks an der Nordseeküste?|Wattenmeer;;Alpenrand;;Spreewald;;Schwarzwald|Es ist seit 2009 UNESCO-Weltnaturerbe.
+Nationalparks|3|In welchem Land liegt der Virunga-Nationalpark, in dem Berggorillas leben?|DR Kongo;;Südafrika;;Senegal;;Madagaskar|Er wurde 1925 gegründet und ist der älteste Nationalpark Afrikas.
+Nationalparks|1|In welchem Land liegt der Grand-Canyon-Nationalpark?|USA;;Kanada;;Mexiko;;Australien|Die Schlucht ist an manchen Stellen mehr als 1800 Meter tief.
+Essen aus aller Welt|1|Aus welchem Land kommen Spaghetti und Lasagne?|Italien;;Schweden;;Mexiko;;Türkei|Spaghetti heißt übersetzt „kleine Schnüre“.
+Essen aus aller Welt|1|Aus welchem Land stammt die Paella, eine Reispfanne?|Spanien;;Griechenland;;Türkei;;Portugal|Sie kommt aus der Gegend um Valencia.
+Essen aus aller Welt|1|Aus welchem Land stammen Croissants und Baguette, wie man sie heute kennt?|Frankreich;;England;;Spanien;;Polen|Das Handwerk rund ums Baguette gehört seit 2022 zum immateriellen Kulturerbe.
+Essen aus aller Welt|1|Aus welchem Land kommt der Gouda-Käse?|Niederlande;;Italien;;Schweiz;;Griechenland|Er ist nach einer Stadt benannt, auf deren Markt er verkauft wurde.
+Essen aus aller Welt|1|Aus welchem Land kommt der Feta-Käse?|Griechenland;;Frankreich;;Dänemark;;Deutschland|Er wird aus Schafsmilch gemacht und reift in Salzlake.
+Essen aus aller Welt|1|Womit isst man in China und Japan traditionell?|Mit Stäbchen;;Mit Gabel;;Mit Zahnstochern;;Mit Strohhalm|In Japan gilt es als unhöflich, sie senkrecht in den Reis zu stecken.
+Essen aus aller Welt|1|Aus welchem Land kommen Tacos?|Mexiko;;Italien;;Indien;;Griechenland|Die Fladen dafür heißen Tortillas und werden oft aus Mais gebacken.
+Essen aus aller Welt|1|Für welches Käsegericht tunkt man in der Schweiz Brotstücke in einen Topf?|Fondue;;Raclette;;Rösti;;Birchermüesli|Der Name kommt vom französischen Wort für „geschmolzen“.
+Essen aus aller Welt|1|Was isst man in England gern mit Pommes: „Fish and …“?|Chips;;Rice;;Bread;;Beans|Früher wurde das Gericht in Zeitungspapier eingewickelt.
+Essen aus aller Welt|1|Aus welchem Land kommt das Wiener Schnitzel dem Namen nach?|Österreich;;Ungarn;;Schweiz;;Italien|Das echte ist immer aus Kalbfleisch, sonst heißt es „nach Wiener Art“.
+Essen aus aller Welt|2|Zu welchem Land gehört die Kochkultur der Rote-Bete-Suppe Borschtsch, die die UNESCO 2022 schützte?|Ukraine;;Spanien;;Norwegen;;Griechenland|Auch in Polen und Russland kocht man die Suppe gern.
+Essen aus aller Welt|2|Aus welchem Land stammt das Gulasch?|Ungarn;;Schweden;;Portugal;;Irland|Das Wort kommt von den Rinderhirten der Puszta.
+Essen aus aller Welt|1|Aus welchem Land kommen Köttbullar, kleine Hackbällchen?|Schweden;;Finnland;;Island;;Niederlande|Dort isst man sie gern mit Preiselbeeren.
+Essen aus aller Welt|2|Welches scharfe, eingelegte Gemüse gehört in Korea zu fast jeder Mahlzeit?|Kimchi;;Tofu;;Sauerkraut;;Wasabi|Meistens wird es aus Chinakohl gemacht.
+Essen aus aller Welt|2|Welche grüne, scharfe Paste isst man in Japan zu Sushi?|Wasabi;;Pesto;;Guacamole;;Hummus|Sie wird aus einer Pflanze gerieben, die am liebsten in kaltem Bachwasser wächst.
+Essen aus aller Welt|2|Aus welchem Land stammt die kalte Gemüsesuppe Gazpacho?|Spanien;;Finnland;;Polen;;Indien|An heißen Tagen trinkt man sie in Andalusien sogar aus dem Glas.
+Essen aus aller Welt|2|Aus welchem Land kommt die gefüllte Fleischspezialität „Haggis“?|Schottland;;Irland;;Belgien;;Dänemark|Es besteht aus Innereien vom Schaf und Hafer und wird mit Gedichten gefeiert.
+Essen aus aller Welt|2|Welcher Eintopf aus Bohnen und Fleisch gilt als Nationalgericht Brasiliens?|Feijoada;;Ceviche;;Moussaka;;Gulasch|Oft isst man ihn am Samstag mit Reis und Orangenscheiben.
+Essen aus aller Welt|2|Aus welchem Land kommt Ceviche, roher Fisch in Limettensaft?|Peru;;Russland;;Österreich;;Türkei|Die Säure macht den Fisch fest und hell, fast wie beim Garen.
+Essen aus aller Welt|2|Was ist „Baklava“?|Süßes Blätterteiggebäck mit Nüssen;;Scharfe Fischsuppe;;Saurer Joghurt;;Gegrilltes Lamm|In der Türkei und in Griechenland wird es mit Sirup übergossen.
+Essen aus aller Welt|2|Welche dieser Zutaten kamen erst nach Kolumbus aus Amerika nach Europa?|+Kartoffeln;;+Tomaten;;+Mais;;-Äpfel;;-Weizen|Auch Kakao, Paprika und Vanille stammen von dort.
+Essen aus aller Welt|1|Reis wächst auf Bäumen.|F|Er ist eine Graspflanze, die oft auf überfluteten Feldern steht.
+Essen aus aller Welt|2|Pommes frites heißen auf Englisch „French fries“, viele Belgier sehen sich aber als Erfinder.|W|In Belgien isst man sie gern vom Stand, der dort „Frituur“ heißt.
+Essen aus aller Welt|2|In welchem Land liegt der Ort Parma, nach dem ein Schinken benannt ist?|Italien;;Spanien;;Frankreich;;Kroatien|Auch der Parmesan hat seinen Namen von dort.
+Essen aus aller Welt|2|Aus welcher Stadt kommt die Pizza Margherita?|Neapel;;Mailand;;Venedig;;Turin|Rot, weiß und grün steht sie für die Farben der Landesflagge.
+Essen aus aller Welt|2|Aus welchem Land kommt das weiche Fladenbrot „Injera“, das gleichzeitig als Teller dient?|Äthiopien;;Norwegen;;Mexiko;;Japan|Man macht es aus dem winzigen Getreide Teff.
+Essen aus aller Welt|2|In welchem Topf mit spitzem Deckel kocht man in Marokko?|Tajine;;Wok;;Samowar;;Kasserolle|Durch die Form läuft das Wasser vom Dampf wieder ins Essen zurück.
+Essen aus aller Welt|1|In welcher runden Pfanne kocht man in China oft?|Wok;;Tajine;;Waffeleisen;;Bräter|Durch die Hitze am Boden ist das Gemüse in wenigen Minuten gar.
+Essen aus aller Welt|2|Aus welchem Land stammt das Nationalgericht Bibimbap, eine Schale Reis mit Gemüse und Ei?|Korea;;Indien;;Mongolei;;Vietnam|Der Name bedeutet „gemischter Reis“.
+Essen aus aller Welt|2|Welche Nudelsuppe isst man in Vietnam oft schon zum Frühstück?|Pho;;Ramen;;Minestrone;;Borschtsch|Sie wird mit frischen Kräutern und Limette gegessen.
+Essen aus aller Welt|1|Aus welcher Region kommen Maultaschen?|Schwaben;;Ostfriesland;;Rheinland;;Sachsen|Im Scherz heißen sie „Herrgottsbscheißerle“, weil das Fleisch in der Fastenzeit versteckt ist.
+Essen aus aller Welt|1|Welche Wurst mit Soße und Gewürzpulver ist in Berlin besonders beliebt?|Currywurst;;Weißwurst;;Bratwurst;;Blutwurst|Herta Heuwer soll die Soße 1949 zum ersten Mal gemischt haben.
+Essen aus aller Welt|1|Welche Wurst isst man in München traditionell vor dem Mittagsläuten?|Weißwurst;;Leberwurst;;Currywurst;;Salami|Dazu gehören süßer Senf und eine Breze.
+Essen aus aller Welt|2|Was ist „Labskaus“, das man in Norddeutschland isst?|Brei aus Kartoffeln und Pökelfleisch;;Süßer Kuchen;;Geräucherter Aal;;Salat aus Algen|Früher war es ein Essen für Seeleute, dazu gibt es oft Spiegelei und Rollmops.
+Essen aus aller Welt|2|Aus welcher Stadt kommt der berühmte Christstollen mit eigenem Fest?|Dresden;;Hamburg;;Köln;;Stuttgart|Beim Stollenfest wird ein mehrere Tonnen schwerer Riesenstollen angeschnitten.
+Geografische Rekorde|1|Welches ist das höchste Gebirge der Erde?|Himalaya;;Alpen;;Ural;;Pyrenäen|Der Name bedeutet auf Sanskrit „Ort des Schnees“.
+Geografische Rekorde|1|Der größte Regenwald der Erde liegt am Amazonas.|W|Er ist etwa 15-mal so groß wie Deutschland.
+Geografische Rekorde|1|Australien ist der kleinste Kontinent.|W|Trotzdem ist es mehr als 20-mal so groß wie Deutschland.
+Geografische Rekorde|1|Russland liegt auf zwei Kontinenten.|W|Der größere Teil gehört zu Asien, aber die meisten Menschen wohnen im europäischen Teil.
+Geografische Rekorde|1|Der Nordpol liegt auf dem Festland.|F|Dort schwimmt Eis auf einem mehr als 4000 Meter tiefen Ozean.
+Geografische Rekorde|1|Der Südpol liegt auf dem Festland.|W|Er liegt auf einer fast 3000 Meter dicken Eisschicht.
+Geografische Rekorde|2|Wie viele Kilometer lang ist die Transsibirische Eisenbahn von Moskau nach Wladiwostok?|~9288;;2000;;25000;;1000;;km|Die Fahrt dauert etwa eine Woche und führt durch acht Zeitzonen.
+Geografische Rekorde|2|In welchem Land steht die längste Eisenbahnbrücke der Welt?|China;;USA;;Frankreich;;Russland|Die Große Brücke Danyang–Kunshan ist rund 165 Kilometer lang.|2025
+Geografische Rekorde|2|Wie lang ist der Gotthard-Basistunnel, der längste Eisenbahntunnel der Welt?|~57;;5;;200;;8;;km|Der Bau dauerte 17 Jahre, seit 2016 fahren dort Züge.|2025
+Geografische Rekorde|3|Welche bewohnte Insel gilt als die abgelegenste der Erde?|Tristan da Cunha;;Osterinsel;;Helgoland;;Hawaii|Rund 240 Menschen leben dort im Südatlantik, das Schiff braucht etwa eine Woche.
+Geografische Rekorde|3|Welches Land hat die längste Küste der Erde?|Kanada;;Australien;;Norwegen;;Indonesien|Sie ist mit allen Inseln über 200.000 Kilometer lang.
+Geografische Rekorde|2|Welches Land hat die meisten Zeitzonen, wenn man Überseegebiete nicht mitzählt?|Russland;;China;;Kanada;;Brasilien|Es sind elf. In China gilt dagegen überall dieselbe Uhrzeit.
+Geografische Rekorde|3|Welche Hauptstadt ist die südlichste eines unabhängigen Staates?|Wellington;;Canberra;;Buenos Aires;;Kapstadt|Sie gilt auch als eine der windigsten Städte der Welt.
+Geografische Rekorde|2|In welchem Gebirge liegt Oberwiesenthal, die höchstgelegene Stadt Deutschlands?|Erzgebirge;;Harz;;Schwarzwald;;Allgäu|Der Ort liegt auf 914 Metern am Fuß des Fichtelbergs.
+Geografische Rekorde|2|Von welchem Land liegt rund ein Viertel unter dem Meeresspiegel?|Niederlande;;Dänemark;;Belgien;;Estland|Deiche und Pumpen halten das Land trocken, früher erledigten das Windmühlen.
+Geografische Rekorde|1|Welche Stadt hat die älteste U-Bahn der Welt?|London;;Paris;;Berlin;;New York|1863 fuhren die ersten Züge noch mit Dampflokomotiven.
+Geografische Rekorde|3|Wo liegt die tiefste Landstelle der Erde, die nicht von Wasser oder Eis bedeckt ist?|Am Toten Meer;;Am Kaspischen Meer;;Am Aralsee;;Am Tschadsee|Das Ufer liegt mehr als 430 Meter unter dem Meeresspiegel.
+Europäische Union|1|Welche Farbe hat der Hintergrund der Europaflagge?|Blau;;Rot;;Grün;;Weiß|Die goldenen Sterne darauf bilden einen Kreis als Zeichen der Einheit.
+Europäische Union|1|Wie heißt die Währung, mit der man in vielen EU-Ländern bezahlt?|=Euro;;Der Euro;;€|Scheine und Münzen gibt es seit dem 1. Januar 2002.
+Europäische Union|1|Deutschland gehört zur Europäischen Union.|W|Es war schon 1957 bei der Gründung der Vorgängergemeinschaft dabei.
+Europäische Union|1|Die Menschen in Norwegen stimmten zweimal gegen einen EU-Beitritt.|W|Das war 1972 und 1994. Trotzdem reist man ohne Passkontrolle dorthin.|2026
+Europäische Union|2|In welcher französischen Stadt tagt das Europäische Parlament?|Straßburg;;Paris;;Lyon;;Marseille|Viele Sitzungen finden auch in Brüssel statt, deshalb ziehen die Abgeordneten oft um.
+Europäische Union|2|Welches Land trat der EU als bisher letztes bei (Stand 2026)?|Kroatien;;Serbien;;Albanien;;Ukraine|Der Beitritt war am 1. Juli 2013.|2026
+Europäische Union|2|Welches EU-Land bezahlt nicht mit dem Euro (Stand 2026)?|Dänemark;;Finnland;;Irland;;Slowakei|Die Menschen dort stimmten im Jahr 2000 dagegen.|2026
+Europäische Union|2|Welche Melodie ist die Europahymne?|„Ode an die Freude“;;„Für Elise“;;„Die Moldau“;;„Kleine Nachtmusik“|Sie stammt aus Beethovens neunter Sinfonie und wird offiziell ohne Text gespielt.
+Europäische Union|2|An welchem Tag feiert die EU den Europatag?|9. Mai;;3. Oktober;;1. Januar;;14. Juli|An diesem Tag schlug Robert Schuman 1950 eine enge Zusammenarbeit vor.
+Europäische Union|3|Wie heißt das Abkommen, durch das man zwischen vielen Ländern Europas ohne Passkontrolle reist?|Schengener Abkommen;;Kyoto-Protokoll;;Westfälischer Friede;;Genfer Konvention|Benannt ist es nach einem kleinen Ort in Luxemburg an der Mosel.
+Europäische Union|3|In welcher Stadt sitzt der Gerichtshof der Europäischen Union?|Luxemburg;;Straßburg;;Den Haag;;Wien|Der Europäische Gerichtshof für Menschenrechte sitzt dagegen in Straßburg.
+Europäische Union|2|Welche Länder gehören zur Europäischen Union?|+Irland;;+Malta;;+Finnland;;-Island;;-Serbien|Malta ist das kleinste Land der EU.|2026
+Europäische Union|3|Wie viele Amtssprachen hat die Europäische Union (Stand 2026)?|~24;;3;;60;;3;;Sprachen|Dazu gehören auch Irisch und Maltesisch.|2026
+Europäische Union|2|Welches EU-Land hat die größte Fläche?|Frankreich;;Deutschland;;Spanien;;Schweden|Dazu zählen auch Gebiete in Übersee, zum Beispiel in Südamerika.
+Europäische Union|1|Welches Land hat die meisten Einwohner in der EU?|Deutschland;;Frankreich;;Polen;;Portugal|Darum darf es auch die meisten Abgeordneten ins Europaparlament wählen.|2025
+Europäische Union|3|Sortiere die Länder danach, wann sie der EU oder ihrer Vorgängerin beitraten – das früheste zuerst.|>Italien;;Dänemark;;Österreich;;Polen|Die Jahre waren 1957, 1973, 1995 und 2004.
+Europäische Union|1|Auf jeder Euromünze sieht eine Seite in allen Ländern gleich aus.|W|Die andere Seite gestaltet jedes Land selbst, zum Beispiel mit einer Harfe in Irland.
+Europäische Union|2|Was zeigen die ersten Euroscheine ab 2002 auf ihren Vorder- und Rückseiten?|Fenster, Tore und Brücken;;Tiere und Pflanzen;;Könige und Präsidenten;;Berge und Seen|Die Bauwerke darauf sind erfunden, damit sich kein Land benachteiligt fühlt.
+Österreich und Schweiz|1|Welche Farben hat die österreichische Flagge?|Rot und Weiß;;Blau und Weiß;;Grün und Gelb;;Schwarz und Gold|Sie gilt als eine der ältesten Flaggen der Welt.
+Österreich und Schweiz|1|Wie viele Bundesländer hat Österreich?|=9;;neun|Eines davon ist die Hauptstadt Wien.
+Österreich und Schweiz|2|Welche dieser Namen sind österreichische Bundesländer?|+Tirol;;+Kärnten;;+Steiermark;;-Tessin;;-Wallis|Tessin und Wallis sind Kantone in der Schweiz.
+Österreich und Schweiz|2|Welches österreichische Bundesland liegt ganz im Westen?|Vorarlberg;;Burgenland;;Kärnten;;Steiermark|Dort spricht man einen Dialekt, der dem Schweizerdeutschen ähnelt.
+Österreich und Schweiz|2|Wie heißt die Hauptstadt der Steiermark?|Graz;;Linz;;Klagenfurt;;Eisenstadt|Ihr Wahrzeichen ist ein Uhrturm, bei dem der große Zeiger die Stunden anzeigt.
+Österreich und Schweiz|2|Wie heißt die Hauptstadt von Tirol?|Innsbruck;;Bregenz;;Salzburg;;St. Pölten|Dort fanden 1964 und 1976 Olympische Winterspiele statt.
+Österreich und Schweiz|3|Wie heißt die Hauptstadt von Niederösterreich?|St. Pölten;;Linz;;Wien;;Krems|Bis 1986 wurde das Land von Wien aus regiert.
+Österreich und Schweiz|2|Welcher Ort am See in Österreich wurde in China in Originalgröße nachgebaut?|Hallstatt;;Kitzbühel;;Bad Ischl;;Zell am See|Dort baut man seit über 3000 Jahren Salz ab.
+Österreich und Schweiz|1|In welchem Land liegt Kitzbühel, bekannt für ein gefährliches Skirennen?|Österreich;;Schweiz;;Italien;;Deutschland|Die Strecke heißt „Streif“ und ist an manchen Stellen steiler als ein Hausdach.
+Österreich und Schweiz|2|Welches Pferd zeigt in der Wiener Hofreitschule seine Kunststücke?|Lipizzaner;;Haflinger;;Shetlandpony;;Friese|Die Tiere kommen dunkel zur Welt und werden erst später weiß.
+Österreich und Schweiz|1|Wie nennt man in Österreich Kartoffeln?|Erdäpfel;;Paradeiser;;Marillen;;Karfiol|Marillen sind Aprikosen und Karfiol ist Blumenkohl.
+Österreich und Schweiz|1|Welche Form hat die Schweizer Flagge?|Quadrat;;Dreieck;;Kreis;;Langes Rechteck|Außer der Schweiz hat nur noch der Vatikan solch eine Staatsflagge.
+Österreich und Schweiz|1|Welcher Schweizer Held schoss der Sage nach einen Apfel vom Kopf seines Sohnes?|Wilhelm Tell;;Robin Hood;;Siegfried;;Peter Schlemihl|Friedrich Schiller machte aus der Geschichte ein Theaterstück.
+Österreich und Schweiz|1|Welches Kinderbuch-Mädchen lebt beim Großvater auf einer Schweizer Alm?|Heidi;;Pippi;;Momo;;Ronja|Die Autorin Johanna Spyri schrieb die Geschichte 1880.
+Österreich und Schweiz|2|Wie heißen die Teile der Schweiz, die unseren Bundesländern entsprechen?|=Kantone;;Kanton|Insgesamt gibt es davon 26, und jeder hat ein eigenes Parlament.
+Österreich und Schweiz|2|Welche ist die größte Stadt der Schweiz (Stand 2024)?|Zürich;;Bern;;Genf;;Basel|Viele Leute halten sie fälschlich für die Hauptstadt.|2024
+Österreich und Schweiz|2|In welchen Städten der Schweiz spricht man vor allem Französisch?|+Genf;;+Lausanne;;-Zürich;;-Luzern;;-Lugano|In Lugano spricht man Italienisch.
+Österreich und Schweiz|3|Welche Sprache sprechen in der Schweiz weniger als ein Prozent der Menschen als Hauptsprache?|Rätoromanisch;;Italienisch;;Französisch;;Deutsch|Man hört sie vor allem im Kanton Graubünden.
+Österreich und Schweiz|2|Welche berühmte Schweizer Schokolade hat die Form von spitzen Bergen?|Toblerone;;Ovomaltine;;Ricola;;Rivella|Im Namen stecken der Erfinder Tobler und das italienische Wort „Torrone“.
+Österreich und Schweiz|2|Welche internationale Hilfsorganisation wurde 1863 in Genf gegründet?|Rotes Kreuz;;Greenpeace;;Unicef;;Feuerwehr|Ihr Zeichen ist die umgekehrte Schweizer Flagge.
+Österreich und Schweiz|2|Welche Stadt ist für ihre alte Holzbrücke „Kapellbrücke“ bekannt?|Luzern;;Bern;;Zürich;;Chur|Die Brücke brannte 1993 und wurde schnell wieder aufgebaut.
+Österreich und Schweiz|2|In der Schweiz stimmen die Bürger mehrmals im Jahr über einzelne Fragen ab.|W|In zwei Kantonen treffen sich die Menschen dafür sogar noch unter freiem Himmel.|2026
+Österreich und Schweiz|1|Die Schweiz hat eine Küste am Mittelmeer.|F|Eine Hochseeflotte besitzt sie trotzdem, ihr Heimathafen ist Basel.
+Österreich und Schweiz|1|In Österreich bezahlt man mit dem Euro.|W|Vor 2002 hieß die Währung dort Schilling.
+Österreich und Schweiz|2|Auf welchem Schweizer Pass züchteten Mönche große Rettungshunde?|Großer Sankt Bernhard;;Gotthard;;Furka;;Simplon|Der Hund Barry soll um 1800 rund 40 Menschen gerettet haben.
+Entdecker|1|Mit wie vielen Schiffen segelte Kolumbus 1492 los?|3;;1;;10;;50|Sie hießen Santa María, Pinta und Niña.
+Entdecker|1|Welches Volk aus dem Norden kam schon lange vor Kolumbus nach Amerika?|Wikinger;;Römer;;Ägypter;;Griechen|Ihre Siedlung fand man in L’Anse aux Meadows in Kanada.
+Entdecker|2|Unter wessen Führung begann 1519 die erste Weltumsegelung?|Ferdinand Magellan;;James Cook;;Vasco da Gama;;Henry Hudson|Er starb unterwegs, nur eines von fünf Schiffen kam 1522 zurück.
+Entdecker|2|Welcher Händler aus Venedig reiste im 13. Jahrhundert bis nach China?|Marco Polo;;Christoph Kolumbus;;Amerigo Vespucci;;Galileo Galilei|Seine Erlebnisse diktierte er später im Gefängnis einem Mitgefangenen.
+Entdecker|2|Welcher britische Kapitän erforschte im 18. Jahrhundert die Küsten Neuseelands und Ostaustraliens?|James Cook;;Walter Raleigh;;Horatio Nelson;;John Franklin|Damit seine Mannschaft gesund blieb, nahm er Sauerkraut mit.
+Entdecker|2|Der Forscher David Livingstone gab welchen Wasserfällen ihren Namen?|Victoriafälle;;Niagarafälle;;Iguazú-Fälle;;Rheinfall|Er benannte sie nach der britischen Königin.
+Entdecker|3|Welcher Forscher begrüßte Livingstone 1871 in Afrika mit „Dr. Livingstone, nehme ich an?“|Henry Morton Stanley;;Richard Burton;;John Speke;;Mungo Park|Er war Reporter und sollte den Vermissten für eine Zeitung suchen.
+Entdecker|1|Wer stand 1953 mit Tenzing Norgay als Erster auf dem Mount Everest?|Edmund Hillary;;Reinhold Messner;;George Mallory;;Luis Trenker|Von Beruf war der Neuseeländer Imker.
+Entdecker|1|Früher richteten sich Seeleute nachts nach den Sternen.|W|Der Polarstern steht fast genau im Norden.
+Entdecker|2|Was suchten Entdecker mit der „Nordwestpassage“?|Einen Seeweg nördlich um Amerika;;Einen Tunnel unter den Alpen;;Eine Straße nach Rom;;Einen Pass im Himalaya|Roald Amundsen durchfuhr sie von 1903 bis 1906 als Erster ganz.
+Entdecker|3|Sortiere die Reisen nach der Zeit – die früheste zuerst.|>Marco Polo reist nach China;;Kolumbus erreicht Amerika;;Cook segelt nach Neuseeland;;Amundsen am Südpol|Zwischen der ersten und der letzten liegen mehr als 600 Jahre.
+Entdecker|2|In welchem Jahr starb der Seefahrer Kolumbus ungefähr?|~1506;;1300;;1800;;20|Er war viermal über den Atlantik nach Amerika gesegelt.
+Entdecker|1|Kolumbus war der erste Mensch, der in Amerika lebte.|F|Dort lebten schon seit vielen Tausend Jahren Menschen.
+Länder der Erde|1|In Brasilien leben mehr Menschen als in Portugal.|W|In Brasilien sind es ungefähr 20-mal so viele.
+Länder der Erde|1|Dänemark ist größer als Deutschland, wenn man Grönland nicht mitzählt.|F|Dann ist Dänemark sogar kleiner als Niedersachsen.
+Länder der Erde|2|Der Vatikan ist ein eigener Staat mitten in Rom.|W|Bewacht wird er von der Schweizergarde in bunten Uniformen.
+Deutschland|1|Der Schwarzwald liegt im Norden Deutschlands.|F|Er liegt im Südwesten nahe der Grenze zu Frankreich und der Schweiz.
+Deutschland|1|Die Zugspitze liegt an der Grenze zu Österreich.|W|Oben kann man zu Fuß von einem Land ins andere gehen.
+Deutschland|2|Frankfurt gibt es in Deutschland zweimal, einmal am Main und einmal an der Oder.|W|Die Stadt an der Oder liegt direkt an der Grenze zu Polen.
+Bundesländer|1|In Köln leben mehr Menschen als in der Landeshauptstadt Düsseldorf.|W|Köln hat über eine Million Einwohner, Düsseldorf nur gut 600.000.
+Städte|1|Rom wurde der Sage nach von den Zwillingen Romulus und Remus gegründet.|W|Eine Wölfin soll die beiden als Babys gesäugt haben.
+Städte|1|In Venedig fahren in der Altstadt viele Autos.|F|Dort gibt es nur Boote und Fußwege, sogar die Müllabfuhr kommt mit dem Schiff.
+Städte|2|In Istanbul fährt eine Bahn unter dem Meer hindurch von Europa nach Asien.|W|Sie heißt Marmaray und fährt seit 2013 unter dem Bosporus.
+Flüsse|1|Lachse schwimmen zum Laichen aus dem Meer die Flüsse hinauf.|W|Sie finden den Fluss, in dem sie geboren wurden, am Geruch wieder.
+Flüsse|1|Der Rhein fließt durch Berlin.|F|Durch die Hauptstadt fließen Spree und Havel.
+Seen|1|Der Bodensee friert jeden Winter komplett zu.|F|Zuletzt war das 1963 der Fall, man nennt es „Seegfrörne“.
+Meere|2|Im Roten Meer kann man bunte Korallenriffe sehen.|W|Es gehört zu den wärmsten und salzigsten Meeren der Erde.
+Meere|1|Wale sind Fische, die im Meer leben.|F|Sie sind Säugetiere und müssen zum Atmen auftauchen.
+Gebirge|1|In den Alpen leben wilde Steinböcke.|W|Um 1800 waren sie fast ausgerottet, heute klettern dort wieder viele Tausend.
+Gebirge|2|Auf dem Mount Everest ist die Luft viel dünner als am Meer.|W|Darum benutzen die meisten Bergsteiger dort Flaschen mit Sauerstoff.
+Vulkane|2|In Deutschland gibt es Gegenden mit erloschenen oder schlafenden Vulkanen.|W|Der Vogelsberg in Hessen ist sogar das größte Vulkangebiet Mitteleuropas.
+Wüsten|1|In der Sahara kann es auch einmal schneien.|W|In der algerischen Stadt Aïn Sefra lag schon mehrmals Schnee auf den Dünen.
+Inseln|1|Irland ist eine Insel.|W|Wegen des vielen Regens und der Wiesen heißt sie „Grüne Insel“.
+Inseln|1|Auf Island gibt es wild lebende Pinguine.|F|Dort leben Papageitaucher, die ihnen ein wenig ähneln, aber fliegen können.
+Kontinente|1|Die Erde ist genau rund wie eine perfekte Kugel.|F|Sie ist an den Polen etwas abgeplattet und am Äquator dicker.
+Klima und Wetter|1|Im Sommer sind die Tage bei uns kürzer als im Winter.|F|Ende Juni ist es in Deutschland rund 16 bis 17 Stunden hell.
+Klima und Wetter|2|Im Regenwald am Äquator gibt es einen kalten Winter mit Schnee.|F|Dort ist es das ganze Jahr über etwa gleich warm.
+Essen aus aller Welt|1|Chili con Carne bedeutet „Chili mit Fleisch“.|W|Das Gericht wurde vor allem in Texas bekannt.
+Essen aus aller Welt|2|Döner Kebab im Fladenbrot wurde vor allem in Berlin bekannt.|W|Das Wort „Döner“ bedeutet auf Türkisch „sich drehend“.
+Österreich und Schweiz|1|Genf ist eine Stadt in Österreich.|F|Sie liegt in der Schweiz an einem großen See mit einer 140 Meter hohen Fontäne.
+Klima und Wetter|2|Wie viele Tage dauert es ungefähr, bis sich die Erde einmal um die Sonne bewegt hat?|~365;;30;;1000;;10;;Tage|Weil es knapp sechs Stunden länger ist, gibt es alle vier Jahre ein Schaltjahr.
+Klima und Wetter|3|Wie heiß war es am 10. Juli 1913 im Death Valley, dem anerkannten Weltrekord, in Grad Celsius?|~56.7;;30;;95;;4;;Grad|Der Ort heißt passend „Furnace Creek“, also Ofenbach.|2025
+Städte|2|Wie viele Meter hoch ist der Berliner Fernsehturm ungefähr?|~368;;80;;900;;30;;m|In über 200 Metern Höhe dreht sich dort ein Restaurant im Kreis.
+Sehenswürdigkeiten|3|Wie hoch war die Cheops-Pyramide ursprünglich ungefähr?|~147;;30;;500;;15;;m|Heute fehlen an der Spitze einige Meter.
+Inseln|3|Wie lang ist die Insel Sylt von Norden nach Süden ungefähr?|~38;;5;;200;;6;;km|An der schmalsten Stelle ist sie nur wenige Hundert Meter breit.
+Deutschland|3|Wie viele Kilometer lang ist die deutsche Grenze zu Österreich ungefähr?|~815;;100;;3000;;120;;km|Sie ist die längste aller deutschen Landgrenzen.
+Bundesländer|3|Sortiere die Bundesländer nach ihrer Einwohnerzahl – von den meisten zu den wenigsten.|>Nordrhein-Westfalen;;Baden-Württemberg;;Hessen;;Bremen|In Nordrhein-Westfalen wohnen rund 18 Millionen Menschen.|2024
+Gebirge|3|Sortiere die deutschen Berge nach ihrer Höhe – vom höchsten zum niedrigsten.|>Zugspitze;;Watzmann;;Feldberg;;Brocken|Der Watzmann ist laut Sage ein versteinerter, grausamer König.
+Entdecker|2|Sortiere die Etappen einer Reise von Europa nach Indien um Afrika herum.|>Lissabon;;Kapverdische Inseln;;Kap der Guten Hoffnung;;Mombasa|So ungefähr segelte Vasco da Gama; der ganze Weg dauerte rund zehn Monate.

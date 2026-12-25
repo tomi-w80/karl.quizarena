@@ -49,7 +49,7 @@ export function sanitizeQuestion(raw) {
   const r = raw && typeof raw === 'object' ? raw : {};
   const type = Object.hasOwn(TYPES, r.type) ? r.type : 'choice', T = TYPES[type];
   const q = {
-    id: /^[a-z0-9]{6,20}$/.test(r.id) ? r.id : newId(), type,
+    id: typeof r.id === 'string' && /^[a-z0-9]{6,20}$/.test(r.id) ? r.id : newId(), type,
     text: clean(r.text, type === 'slide' ? 200 : 300),
     image: mediaUrl(r.image), audio: mediaUrl(r.audio), video: mediaUrl(r.video),
     time: Math.round(num(r.time, 30, 0, 600)), points: Math.round(num(r.points, type === 'estimate' ? 2000 : 1000, 0, type === 'estimate' ? 2000 : 1000)), bonus: !!r.bonus,

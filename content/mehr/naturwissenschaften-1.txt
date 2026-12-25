@@ -1,0 +1,767 @@
+Biologie|1|Welcher Teil einer Pflanze nimmt Wasser aus dem Boden auf?|Wurzel;;Blüte;;Blatt;;Frucht|Feine Wurzelhaare vergrößern dabei die Oberfläche enorm.
+Biologie|1|Was wächst aus einer Eichel?|Eine Eiche;;Eine Buche;;Eine Kastanie;;Eine Birke|Oft vergraben Eichelhäher die Früchte und vergessen einige davon.
+Biologie|1|Welche Farbe hat der Blattfarbstoff Chlorophyll?|Grün;;Rot;;Blau;;Gelb|Im Herbst baut der Baum ihn ab, dann werden andere Farben sichtbar.
+Biologie|1|Welche Tiere bestäuben besonders viele Obstblüten?|Bienen;;Ameisen;;Spinnen;;Regenwürmer|Ohne Bestäubung gäbe es viel weniger Äpfel und Kirschen.
+Biologie|1|Wie heißt das Tier, aus dem ein Frosch wird?|Kaulquappe;;Raupe;;Küken;;Made|Sie atmet anfangs mit Kiemen und lebt nur im Wasser.
+Biologie|1|Woran erkennt man das Alter eines gefällten Baumes?|An den Jahresringen;;An den Blättern;;An der Rindenfarbe;;An den Wurzeln|Breite Ringe stehen für gute Wachstumsjahre.
+Biologie|1|Was wird aus einer Raupe?|Ein Schmetterling;;Ein Käfer;;Eine Spinne;;Ein Regenwurm|Die Umwandlung in der Puppe heißt Metamorphose.
+Biologie|1|Alle Pflanzen brauchen zum Wachsen unbedingt Erde.|F|Manche wachsen in Wasser mit Nährstoffen, andere sitzen auf Bäumen.
+Biologie|1|Welche dieser Lebewesen sind Pflanzen?|+Moos;;+Farn;;-Koralle;;-Champignon|Korallen sind Tiere, der Champignon ist ein Pilz.
+Biologie|2|Wie nennt man Tiere, die Pflanzen und Fleisch fressen?|Allesfresser;;Aasfresser;;Raubtiere;;Wiederkäuer|Dazu gehören zum Beispiel Wildschweine, Bären und auch Menschen.
+Biologie|2|Wie heißt die Wissenschaft von den Pflanzen?|Botanik;;Zoologie;;Geologie;;Ökologie|In botanischen Gärten wachsen Arten aus aller Welt.
+Biologie|2|Was fressen Koalas fast ausschließlich?|Eukalyptusblätter;;Bambussprossen;;Ameisen;;Seetang|Die Blätter sind nährstoffarm, deshalb schlafen Koalas sehr viel.
+Biologie|2|Was entsteht bei der Fotosynthese außer Sauerstoff noch?|Traubenzucker;;Kochsalz;;Eiweiß;;Alkohol|Die Pflanze speichert ihn oft in Form von Stärke.
+Biologie|2|Wie nennt man eine Partnerschaft, von der beide Arten profitieren?|Symbiose;;Mutation;;Mimikry;;Evolution|Clownfisch und Seeanemone sind ein bekanntes Beispiel.
+Biologie|2|Welches Lebewesen steckt in Hefeteig und lässt ihn aufgehen?|Ein Pilz;;Eine Alge;;Ein Wurm;;Ein Moos|Hefe erzeugt Kohlendioxid, das den Teig mit Bläschen füllt.
+Biologie|2|Woraus besteht eine Flechte?|Aus Pilz und Alge;;Aus Moos und Farn;;Aus Gras und Moos;;Aus Tang und Farn|Flechten wachsen sogar auf nacktem Fels.
+Biologie|2|Viren können sich ohne fremde Zellen vermehren.|F|Sie schleusen ihr Erbgut in Zellen ein, die dann neue Viren bauen.
+Biologie|2|Der Bambus gehört zu den Gräsern.|W|Manche Arten wachsen an einem Tag mehrere Dutzend Zentimeter.
+Biologie|2|Botanisch gesehen ist die Banane eine Beere.|W|Die Erdbeere ist dagegen botanisch gar keine Beere.
+Biologie|2|Wie heißen Tiere ohne Wirbelsäule?|=Wirbellose;;wirbellose Tiere;;Wirbelloser;;die Wirbellosen|Sie machen weit über 90 Prozent aller Tierarten aus.
+Biologie|2|Welche Tiere sind wechselwarm?|+Eidechsen;;+Frösche;;-Amseln;;-Mäuse|Ihre Körpertemperatur richtet sich weitgehend nach der Umgebung.
+Biologie|2|Welcher Teil der Kartoffelpflanze landet auf dem Teller?|Knolle;;Blüte;;Samen;;Blatt|Die Knolle ist ein verdickter unterirdischer Spross, keine Wurzel.
+Biologie|2|Wie heißt die Wissenschaft von der Vererbung?|Genetik;;Anatomie;;Botanik;;Virologie|Sie untersucht, wie Merkmale an Nachkommen weitergegeben werden.
+Biologie|2|Womit fängt eine Venusfliegenfalle ihre Beute?|Mit zuklappenden Blättern;;Mit klebrigen Wurzeln;;Mit giftigen Dornen;;Mit einer Blüte|Sie schnappt erst zu, wenn Fühlhaare mehrmals berührt werden.
+Biologie|2|Welches Wildtier ist mit dem Haushund am engsten verwandt?|Wolf;;Fuchs;;Hyäne;;Luchs|Menschen zähmten seine Vorfahren schon in der Steinzeit.
+Biologie|2|Regenwürmer verbessern den Boden im Garten.|W|Ihre Gänge lockern die Erde, und ihr Kot ist guter Dünger.
+Biologie|3|Welcher Stoff macht die Zellwände von Holz fest?|Lignin;;Chitin;;Keratin;;Kollagen|Bei der Papierherstellung wird er meist herausgelöst.
+Biologie|3|Wie heißen die Spaltöffnungen an Blättern, durch die Gase strömen, in der Fachsprache?|Stomata;;Ribosomen;;Vakuolen;;Neuronen|Die Pflanze kann sie bei Trockenheit schließen.
+Biologie|3|Wer führte die zweiteiligen lateinischen Artnamen konsequent ein?|Carl von Linné;;Charles Darwin;;Ernst Haeckel;;Gregor Mendel|Der Schwede gab auch dem Menschen den Namen Homo sapiens.
+Biologie|3|Welche vier Buchstaben stehen für die Bausteine der DNA?|A, C, G und T;;A, B, C und D;;D, N, S und A;;H, O, N und C|Sie stehen für Adenin, Cytosin, Guanin und Thymin.
+Biologie|3|Wie heißt die Zellteilung, bei der zwei Zellen mit gleichem Erbgut entstehen?|Mitose;;Meiose;;Osmose;;Diffusion|So wachsen wir und ersetzen täglich viele alte Zellen.
+Biologie|3|Welches Tier legt Eier und säugt trotzdem seine Jungen?|Schnabeltier;;Känguru;;Biber;;Fischotter|Auch die Ameisenigel gehören zu diesen eierlegenden Säugetieren.
+Biologie|2|Wie viele Chromosomen hat eine normale menschliche Körperzelle?|~46;;10;;100;;4;;Chromosomen|Je zur Hälfte stammen sie von Mutter und Vater.
+Biologie|2|Wie nennt man das Überwintern von Fröschen und Eidechsen in starrem Zustand?|Winterstarre;;Winterruhe;;Winterfell;;Winterflucht|Anders als Winterschläfer können sie sich nicht von selbst aufwärmen.
+Chemie|1|Was passiert mit Zucker, wenn man ihn in heißen Tee rührt?|Er löst sich auf;;Er verdampft;;Er wird zu Salz;;Er verbrennt|Die Zuckerteilchen verteilen sich zwischen den Wasserteilchen.
+Chemie|1|Welches Gas steckt in den Bläschen von Sprudelwasser?|Kohlendioxid;;Sauerstoff;;Helium;;Stickstoff|Beim Öffnen der Flasche sinkt der Druck, und es sprudelt.
+Chemie|1|Welcher dieser Stoffe schmeckt sauer?|Zitronensaft;;Honig;;Milch;;Olivenöl|Verantwortlich ist vor allem die Zitronensäure.
+Chemie|1|Was entsteht, wenn Holz im Lagerfeuer verbrennt?|Asche;;Sand;;Kalk;;Lehm|Sie besteht aus den Mineralstoffen, die nicht brennen.
+Chemie|1|Was schwimmt oben, wenn man Öl und Wasser zusammengießt?|Öl;;Wasser;;Beides abwechselnd;;Nichts davon|Fette und Wasser mischen sich nicht, und Öl ist leichter.
+Chemie|1|Welche drei Zustände kann Wasser annehmen?|Fest, flüssig, gasförmig;;Hart, weich, klebrig;;Süß, sauer, salzig;;Hell, dunkel, bunt|Die Fachleute nennen das Aggregatzustände.
+Chemie|1|Woraus wird Glas vor allem hergestellt?|Aus Sand;;Aus Holz;;Aus Kreide;;Aus Salz|Dazu kommen Soda und Kalk, geschmolzen bei über 1400 Grad.
+Chemie|1|Zucker und Salz sehen ähnlich aus, sind aber verschiedene Stoffe.|W|Zucker schmilzt und bräunt beim Erhitzen, Salz bleibt weiß.
+Chemie|1|Salzwasser gefriert erst bei tieferen Temperaturen als Süßwasser.|W|Deshalb streut man im Winter Salz auf vereiste Straßen.
+Chemie|1|Was entfernt man mit Essig aus dem Wasserkocher?|Kalk;;Rost;;Fett;;Zucker|Die Säure löst den Belag und setzt dabei Kohlendioxid frei.
+Chemie|1|Aus welchem Rohstoff werden Benzin und Diesel meist gewonnen?|Erdöl;;Steinkohle;;Holz;;Meerwasser|In Raffinerien wird er durch Erhitzen in Bestandteile getrennt.
+Chemie|1|Welche dieser Stoffe lösen sich gut in Wasser?|+Kochsalz;;+Zucker;;-Sand;;-Kerzenwachs|Sand sinkt zu Boden, und Wachs schwimmt obenauf.
+Chemie|2|Welcher pH-Wert ist neutral?|7;;0;;10;;14|Reines Wasser liegt bei 25 Grad genau in dieser Mitte.
+Chemie|2|Wie heißen die kleinsten Teilchen eines chemischen Elements?|Atome;;Moleküle;;Kristalle;;Zellen|Das Wort stammt vom griechischen „atomos“, unteilbar.
+Chemie|2|Welche Säure ist im Magen des Menschen?|Salzsäure;;Schwefelsäure;;Essigsäure;;Zitronensäure|Eine Schleimschicht schützt die Magenwand vor ihr.
+Chemie|2|Aus welchen Metallen besteht Bronze hauptsächlich?|Kupfer und Zinn;;Eisen und Blei;;Gold und Silber;;Zink und Nickel|Nach dieser Mischung ist sogar eine ganze Epoche benannt.
+Chemie|2|Messing ist eine Mischung aus Kupfer und welchem Metall?|Zink;;Zinn;;Blei;;Eisen|Trompeten und Posaunen werden meist daraus gebaut.
+Chemie|2|Wie nennt man eine Mischung aus mehreren Metallen?|Legierung;;Lösung;;Emulsion;;Kristall|Sie ist oft härter als die reinen Metalle.
+Chemie|2|Was ist Trockeneis?|Gefrorenes Kohlendioxid;;Gefrorener Stickstoff;;Sehr kaltes Salz;;Getrockneter Schnee|Es ist knapp minus 79 Grad kalt und wird nicht flüssig.
+Chemie|2|Welche Formel hat Kohlendioxid?|=CO2;;CO₂;;C O 2|Ein Kohlenstoffatom ist darin mit zwei Sauerstoffatomen verbunden.
+Chemie|2|Welche Farbe nimmt der Saft von Rotkohl an, wenn man Zitronensaft dazugibt?|Rot;;Gelb;;Grün;;Schwarz|Mit Natron wird er dagegen blau bis grün.
+Chemie|2|Wofür steht das „C“ in chemischen Formeln?|Kohlenstoff;;Chlor;;Calcium;;Kupfer|Der lateinische Name lautet „Carboneum“.
+Chemie|2|Welches Gas riecht nach faulen Eiern?|Schwefelwasserstoff;;Sauerstoff;;Kohlendioxid;;Helium|An manchen Vulkanen und Heilquellen kann man es riechen.
+Chemie|2|Kohlenmonoxid ist gefährlich, weil man es weder sehen noch riechen kann.|W|Warnmelder schlagen in Wohnungen rechtzeitig Alarm.
+Chemie|2|Eine Seifenlauge ist eine starke Säure.|F|Laugen sind das Gegenteil von Säuren und haben einen pH-Wert über 7.
+Chemie|2|Edelgase reagieren sehr leicht mit anderen Stoffen.|F|Sie reagieren kaum und dienen deshalb oft als Schutzgas.
+Chemie|2|Womit trennt man Sand am einfachsten von Wasser?|Mit einem Filter;;Mit einem Magneten;;Mit einem Mixer;;Mit einer Lupe|Gelöstes Salz läuft dagegen durch das Papier hindurch.
+Chemie|2|Wie gewinnt man in Salinen Salz aus Salzwasser?|Durch Verdunsten;;Durch Einfrieren;;Durch Schütteln;;Durch Magnete|Das Wasser verschwindet in die Luft, und Kristalle bleiben zurück.
+Chemie|2|Welches Metall macht Feuerwerk grün?|Barium;;Natrium;;Strontium;;Calcium|Verwendet werden Verbindungen des Metalls, nicht das reine Metall.
+Chemie|2|Aus welchem Stoff bestehen Kreidefelsen hauptsächlich?|Kalk;;Gips;;Quarz;;Salz|Sie entstanden aus den Schalen winziger Meereslebewesen.
+Chemie|3|Wie heißen Teilchen mit elektrischer Ladung, die aus Atomen entstehen?|Ionen;;Isotope;;Neutronen;;Photonen|Kochsalz besteht aus positiven und negativen Teilchen dieser Art.
+Chemie|3|Wie heißt Vitamin C chemisch?|Ascorbinsäure;;Folsäure;;Milchsäure;;Ameisensäure|Der Name erinnert an die Mangelkrankheit Skorbut.
+Chemie|3|Was beschleunigt eine Reaktion, ohne dabei verbraucht zu werden?|Katalysator;;Indikator;;Isolator;;Generator|In Autos macht er Abgase weniger schädlich.
+Chemie|3|Welcher Stoff hat die Formel NH₃?|Ammoniak;;Methan;;Salpetersäure;;Ozon|Er wird in riesigen Mengen für Dünger hergestellt.
+Chemie|3|Welches Gas ist der Hauptbestandteil von Erdgas?|Methan;;Propan;;Wasserstoff;;Ammoniak|Es entsteht auch in Sümpfen und in Kuhmägen.
+Chemie|3|Welche Teilchen im Atomkern haben keine elektrische Ladung?|Neutronen;;Protonen;;Elektronen;;Ionen|James Chadwick wies sie 1932 nach.
+Chemie|3|Ordne diese Stoffe nach dem pH-Wert, der niedrigste zuerst.|>Zitronensaft;;Reines Wasser;;Seifenlauge;;Rohrreiniger|Sehr niedrige und sehr hohe Werte sind beide ätzend.
+Chemie|2|Bei wie viel Grad Celsius schmilzt Gold ungefähr?|~1064;;200;;3000;;100;;Grad Celsius|Silber schmilzt schon rund 100 Grad früher.
+Physik|1|Was passiert, wenn man zwei gleiche Magnetpole zusammenhält?|Sie stoßen sich ab;;Sie ziehen sich an;;Sie werden heiß;;Sie leuchten|Nordpol und Südpol ziehen sich dagegen an.
+Physik|1|Was macht eine schiefe Ebene, zum Beispiel eine Rampe, leichter?|Lasten nach oben bringen;;Schneller lesen;;Wasser kochen;;Strom sparen|Man braucht weniger Kraft, hat aber den längeren Weg.
+Physik|1|Welche Kraft bremst einen Schlitten auf Asphalt?|Reibung;;Auftrieb;;Magnetkraft;;Fliehkraft|Auf Schnee ist sie viel kleiner, darum gleitet er dort.
+Physik|1|Was passiert mit den meisten Stoffen, wenn sie warm werden?|Sie dehnen sich aus;;Sie werden schwerer;;Sie verschwinden;;Sie werden magnetisch|Deshalb haben Brücken kleine Lücken, die Dehnungsfugen.
+Physik|1|Warum schwimmt ein Holzstück auf Wasser?|Es ist weniger dicht als Wasser;;Es stammt von einem Baum;;Es ist innen trocken;;Es hat eine braune Farbe|Sehr dichte Holzarten wie Ebenholz gehen dagegen unter.
+Physik|1|Welches Spielgerät ist ein Hebel?|Wippe;;Sandkasten;;Rutsche;;Trampolin|Wer weiter außen sitzt, braucht weniger Gewicht zum Ausgleich.
+Physik|1|Warme Luft steigt nach oben.|W|Deshalb hebt ein Heißluftballon ab, wenn der Brenner läuft.
+Physik|1|Ein schwerer Metalltopf wird durch Erhitzen auf dem Herd zu einem Magneten.|F|Starke Hitze zerstört Magnetismus sogar.
+Physik|1|Was hält uns im Auto beim Bremsen auf dem Sitz?|Sicherheitsgurt;;Hupe;;Handbremse;;Lenkrad|Ohne ihn würde sich der Körper wegen der Trägheit weiterbewegen.
+Physik|1|Was wird schneller, wenn es einen steilen Hang hinunterrollt?|+Ein Ball;;+Ein Rad;;-Ein angewachsener Baum;;-Ein Berg|Dabei wird Höhenenergie in Bewegungsenergie umgewandelt.
+Physik|1|Womit kann man schwere Eimer an einem Seil bequem nach oben ziehen?|Mit einer Rolle;;Mit einer Feder;;Mit einem Keil;;Mit einem Spiegel|Mehrere davon ergeben zusammen einen Flaschenzug.
+Physik|2|In welcher Einheit misst man die Kraft?|Newton;;Joule;;Watt;;Pascal|Mit etwa einer dieser Einheiten drückt eine Tafel Schokolade auf die Hand.
+Physik|2|Wer beschrieb im 17. Jahrhundert die Gesetze der Schwerkraft?|Isaac Newton;;Albert Einstein;;Michael Faraday;;Werner Heisenberg|Ein fallender Apfel soll ihn zum Nachdenken gebracht haben.
+Physik|2|Wie nennt man die Kraft, die ein Schiff im Wasser trägt?|=Auftrieb;;Auftriebskraft;;der Auftrieb;;statischer Auftrieb|Sie ist so groß wie das Gewicht des verdrängten Wassers.
+Physik|2|Welcher antike Gelehrte soll in der Badewanne „Heureka“ gerufen haben?|Archimedes;;Aristoteles;;Platon;;Euklid|Das griechische Wort bedeutet: „Ich habe es gefunden!“
+Physik|2|Bei welcher Temperatur hat Wasser seine größte Dichte?|4 Grad Celsius;;0 Grad Celsius;;50 Grad Celsius;;100 Grad Celsius|Deshalb überleben Fische im Winter am Grund tiefer Seen.
+Physik|2|Welche Energie steckt in einem gespannten Bogen?|Spannenergie;;Schallenergie;;Lichtenergie;;Kernenergie|Beim Loslassen wird sie auf den Pfeil übertragen.
+Physik|2|Auf dem Mond wiegt man weniger als auf der Erde, die Masse bleibt aber gleich.|W|Eine Federwaage zeigt dort nur etwa ein Sechstel an.
+Physik|2|Ein Gegenstand bewegt sich ohne einwirkende Kräfte immer gleichmäßig weiter.|W|Dieses Trägheitsgesetz erklärt, warum Raumsonden ohne Antrieb weiterfliegen.
+Physik|2|Energie kann einfach verschwinden, wenn man sie verbraucht.|F|Sie wird nur in eine andere Form umgewandelt, oft in Wärme.
+Physik|2|Auf hohen Bergen ist der Luftdruck höher als am Meer.|F|Oben lastet weniger Luft auf uns, deshalb sinkt der Druck.
+Physik|2|Mit welchem Gerät misst man den Luftdruck?|Barometer;;Thermometer;;Tachometer;;Hygrometer|Evangelista Torricelli baute das erste im 17. Jahrhundert.
+Physik|2|Was zeigte Otto von Guericke mit seinen Magdeburger Halbkugeln?|Die Kraft des Luftdrucks;;Die Kraft der Magnete;;Die Kraft des Dampfes;;Die Kraft des Lichts|Zwei Pferdegespanne konnten die leer gepumpten Kugeln nicht trennen.
+Physik|2|Warum kann ein Wasserläufer auf dem Wasser stehen?|Wegen der Oberflächenspannung;;Wegen seiner Schwimmhäute;;Wegen des Windes;;Wegen der Strömung|Schon ein Tropfen Spülmittel würde ihn einsinken lassen.
+Physik|2|Wie nennt man Stoffe, die Wärme schlecht weiterleiten?|Dämmstoffe;;Leiter;;Magnete;;Säuren|Styropor, Wolle und Luft halten Wärme besonders gut zurück.
+Physik|2|Ordne diese Stoffe nach ihrer Dichte, der leichteste zuerst.|>Kork;;Wasser;;Eisen;;Gold|Ein Liter Gold würde mehr als 19 Kilogramm wiegen.
+Physik|3|Wie heißt die Kraft, die bewegte Körper auf der drehenden Erde ablenkt?|Corioliskraft;;Auftriebskraft;;Haftreibung;;Schwerkraft|Sie sorgt dafür, dass sich große Tiefdruckgebiete drehen.
+Physik|3|Wie heißt der Zustand, in dem Gas so heiß ist, dass Elektronen frei werden?|Plasma;;Dampf;;Gel;;Aerosol|Die Sonne besteht daraus, auch Blitze gehören dazu.
+Physik|3|Welcher Effekt lässt eine vorbeifahrende Sirene erst höher, dann tiefer klingen?|Dopplereffekt;;Echo;;Treibhauseffekt;;Placeboeffekt|Mit demselben Effekt misst die Polizei Geschwindigkeiten.
+Physik|3|Wer führte die Quantenhypothese im Jahr 1900 ein?|Max Planck;;Niels Bohr;;Otto Hahn;;Heinrich Hertz|Ein großer deutscher Forschungsverbund trägt heute seinen Namen.
+Physik|3|Welches Teilchen trägt eine negative elektrische Ladung?|Elektron;;Proton;;Neutron;;Photon|Joseph John Thomson wies es 1897 nach.
+Physik|3|Wie viele Bewegungsgesetze stellte Isaac Newton auf?|Drei;;Zwei;;Fünf;;Sieben|Eines davon lautet: Zu jeder Kraft gibt es eine Gegenkraft.
+Physik|2|Wie heißt die Temperatur, bei der ein fester Stoff flüssig wird?|Schmelzpunkt;;Siedepunkt;;Taupunkt;;Brennpunkt|Bei Schokolade liegt er knapp unter der Körpertemperatur.
+Physik|2|Wie viele Meter fällt ein Stein ohne Luftwiderstand in der ersten Sekunde?|~5;;1;;50;;1;;Meter|In der zweiten Sekunde sind es schon rund 15 Meter.
+Physik|1|Was dreht sich beim Fahrrad und verringert so die Reibung?|Räder;;Sattel;;Klingel;;Schutzblech|In den Lagern rollen zusätzlich kleine Stahlkugeln.
+Physik|2|Warum hält ein Saugnapf an der Fliese?|Der äußere Luftdruck presst ihn an;;Er ist magnetisch;;Er enthält Klebstoff;;Er ist elektrisch geladen|Ist die Fläche rau, strömt Luft hinein und er fällt ab.
+Astronomie|1|Wie heißt die Bewegung, durch die auf der Erde Tag und Nacht entstehen?|Drehung um sich selbst;;Flug zum Mond;;Lauf um den Mars;;Schwanken der Sonne|Eine volle Drehung dauert knapp 24 Stunden.
+Astronomie|1|Was leuchtet nachts am hellsten am Himmel?|Der Mond;;Der Mars;;Der Polarstern;;Die Milchstraße|Er strahlt nicht selbst, sondern wirft Sonnenlicht zurück.
+Astronomie|1|Wie nennt man eine Sternschnuppe in der Fachsprache?|Meteor;;Komet;;Planet;;Satellit|Meist verglüht dabei nur ein staubkorngroßes Teilchen.
+Astronomie|1|Wie heißt die Mondphase, in der man den Mond gar nicht sieht?|Neumond;;Vollmond;;Halbmond;;Blutmond|Dann steht der Mond ungefähr zwischen Erde und Sonne.
+Astronomie|1|Mit welchem Gerät schaut man sich ferne Sterne an?|Teleskop;;Mikroskop;;Stethoskop;;Kaleidoskop|Große Geräte stehen oft auf Bergen, wo die Luft klar ist.
+Astronomie|1|Welche bekannte Sternfigur ähnelt einem Gefährt mit Deichsel?|Großer Wagen;;Orion;;Kassiopeia;;Schwan|Über zwei seiner Sterne findet man den Polarstern.
+Astronomie|1|Wie heißt ein Gebäude, in dem man Sterne beobachtet?|Sternwarte;;Leuchtturm;;Wetterstation;;Kraftwerk|Die Kuppel öffnet sich nachts für das Fernrohr.
+Astronomie|1|Die Sterne sind auch am Tag da, man sieht sie nur nicht.|W|Das helle Tageslicht überstrahlt ihr schwaches Leuchten.
+Astronomie|1|Der Mond ist größer als die Erde.|F|Sein Durchmesser beträgt nur etwa ein Viertel des Erddurchmessers.
+Astronomie|1|In welcher Himmelsrichtung geht die Sonne auf?|Im Osten;;Im Westen;;Im Norden;;Im Süden|Mittags steht sie bei uns im Süden.
+Astronomie|2|In welcher Himmelsrichtung steht der Polarstern?|Norden;;Süden;;Osten;;Westen|Seefahrer nutzten ihn jahrhundertelang zur Orientierung.
+Astronomie|2|Woraus bestehen Kometen vor allem?|Aus Eis und Staub;;Aus Gold und Eisen;;Aus Lava;;Aus Sand und Glas|In Sonnennähe verdampft Eis, und der Schweif entsteht.
+Astronomie|2|Welche Farbe haben die heißesten Sterne?|Blau;;Rot;;Gelb;;Orange|Rote Sterne sind mit rund 3000 Grad vergleichsweise kühl.
+Astronomie|2|Wie heißt der nächste Stern nach der Sonne?|Proxima Centauri;;Sirius;;Beteigeuze;;Wega|Sein Licht ist gut vier Jahre zu uns unterwegs.
+Astronomie|2|Was verursacht Ebbe und Flut vor allem?|Die Anziehung des Mondes;;Der Wind;;Die Wärme der Sonne;;Erdbeben|Auch die Sonne wirkt mit, aber schwächer.
+Astronomie|2|Was geschieht bei einer Mondfinsternis?|Der Mond steht im Erdschatten;;Die Sonne verdeckt den Mond;;Wolken verdecken den Mond;;Der Mond steht im Marsschatten|Der Mond schimmert dann oft kupferrot.
+Astronomie|2|Warum gibt es auf der Erde Jahreszeiten?|Weil die Erdachse schräg steht;;Weil die Sonne flackert;;Weil der Mond wandert;;Weil die Erde wächst|Ist bei uns Winter, haben die Menschen in Australien Sommer.
+Astronomie|2|Ein Lichtjahr ist ein Maß für die Zeit.|F|Es ist eine Entfernung von rund 9,5 Billionen Kilometern.
+Astronomie|2|Von der Erde aus sehen wir immer dieselbe Seite des Mondes.|W|Die Rückseite wurde erst 1959 von einer Raumsonde fotografiert.
+Astronomie|2|Wie lange dauert es ungefähr von Vollmond zu Vollmond?|~30;;5;;90;;2;;Tage|Davon leitet sich unser Wort „Monat“ ab.
+Astronomie|2|Ordne diese Himmelskörper nach ihrer Größe, der kleinste zuerst.|>Mond;;Erde;;Jupiter;;Sonne|In die Sonne würde die Erde mehr als eine Million Mal passen.
+Astronomie|2|Wie heißen die dunklen, kühleren Stellen auf der Sonne?|Sonnenflecken;;Sonnenringe;;Sonnenmeere;;Sonnenlöcher|Ihre Zahl schwankt in einem Rhythmus von etwa elf Jahren.
+Astronomie|2|Welche dieser Himmelskörper leuchten von selbst?|+Sonne;;+Polarstern;;-Mond;;-Venus|Planeten und Monde werfen nur das Licht ihres Sterns zurück.
+Astronomie|3|Wie heißt ein Gebiet im All, aus dem nicht einmal Licht entkommt?|Schwarzes Loch;;Weißer Zwerg;;Roter Riese;;Dunkler Nebel|2019 wurde das erste Bild vom Schatten eines solchen Objekts gezeigt.
+Astronomie|3|Wie heißt die gewaltige Explosion am Ende eines massereichen Sterns?|Supernova;;Urknall;;Protuberanz;;Polarlicht|Sie kann kurzzeitig heller strahlen als eine ganze Galaxie.
+Astronomie|3|Welche Form hat unsere Heimatgalaxie?|Balkenspirale;;Kugel;;Würfel;;Dreieck|Unser Sonnensystem liegt etwa auf halbem Weg nach außen.
+Astronomie|3|Vor wie vielen Jahren entstand das Universum ungefähr?|13,8 Milliarden;;4,6 Milliarden;;65 Millionen;;2 Millionen|Der Anfang wird als Urknall bezeichnet.
+Astronomie|3|Wer erklärte 1543 in einem Buch, dass die Erde um die Sonne kreist?|Nikolaus Kopernikus;;Tycho Brahe;;Ptolemäus;;Edmond Halley|Das Werk erschien in Nürnberg kurz vor seinem Tod.
+Astronomie|3|Alle wie viele Jahre kehrt der Halleysche Komet ungefähr zurück?|~76;;10;;500;;5;;Jahre|Zuletzt kam er 1986, das nächste Mal wird er 2061 erwartet.
+Astronomie|3|Welcher helle Stern gehört zum Sternbild Orion?|Beteigeuze;;Wega;;Polarstern;;Antares|Der Überriese bildet eine Schulter des Himmelsjägers.
+Astronomie|2|Woraus besteht die Sonne hauptsächlich?|Aus Wasserstoff und Helium;;Aus Lava und Eisen;;Aus Sauerstoff und Stickstoff;;Aus Kohle und Öl|In ihrem Inneren verschmelzen Atomkerne und setzen Energie frei.
+Astronomie|2|Wie heißt der hellste Stern am Nachthimmel?|=Sirius;;Syrius;;Hundsstern;;der Sirius|Er steht im Sternbild Großer Hund und ist im Winter gut zu sehen.
+Astronomie|1|Wie nennt man Bilder, die Menschen aus Sternen am Himmel zusammensetzen?|Sternbilder;;Mondbilder;;Sonnenbilder;;Wolkenbilder|Offiziell gibt es 88 davon.
+Astronomie|2|Wie heißen die großen dunklen Flächen auf dem Mond?|Meere;;Wälder;;Wüsten;;Seen|Wasser gibt es dort nicht, es sind Ebenen aus erstarrter Lava.
+Astronomie|1|Wodurch entstanden die meisten Krater auf dem Mond?|Durch Einschläge aus dem All;;Durch Regen;;Durch Bagger;;Durch starken Wind|Ohne Luft und Wetter bleiben sie Milliarden Jahre erhalten.
+Astronomie|2|In welcher Jahreszeit steht die Sonne bei uns mittags am höchsten?|Im Sommer;;Im Winter;;Im Herbst;;Im Frühling|Der längste Tag des Jahres ist um den 21. Juni.
+Menschlicher Körper|1|Wo sitzt das Gehirn?|Im Kopf;;Im Bauch;;In der Brust;;Im Rücken|Die harten Schädelknochen schützen es wie ein Helm.
+Menschlicher Körper|1|Wohin gelangt das Essen, nachdem du es geschluckt hast, zuerst?|In die Speiseröhre;;In die Lunge;;In das Herz;;In die Leber|Muskeln schieben es weiter, sogar im Handstand.
+Menschlicher Körper|1|Was tun wir, wenn uns sehr heiß ist?|Schwitzen;;Niesen;;Gähnen;;Husten|Verdunstender Schweiß kühlt die Haut ab.
+Menschlicher Körper|1|Wovor schützen die Wimpern?|Das Auge vor Staub;;Das Ohr vor Lärm;;Die Nase vor Kälte;;Den Mund vor Hitze|Sie lösen bei Berührung sofort ein Blinzeln aus.
+Menschlicher Körper|1|Welche Farbe hat Blut?|Rot;;Blau;;Grün;;Gelb|Die Farbe kommt von einem eisenhaltigen Stoff, dem Hämoglobin.
+Menschlicher Körper|1|Wie nennt man das Gelenk zwischen Oberarm und Unterarm?|Ellenbogen;;Knie;;Schulter;;Handgelenk|Stößt man sich dort den „Musikknochen“, kribbelt es bis in die Finger.
+Menschlicher Körper|1|Woraus bestehen Haare und Fingernägel?|Aus Horn;;Aus Knochen;;Aus Muskeln;;Aus Zahnschmelz|Der Fachbegriff für den Stoff lautet Keratin.
+Menschlicher Körper|1|Das Schneiden der Haare tut nicht weh, weil in ihnen keine Nerven sind.|W|Nur an der Haarwurzel spürt man, wenn jemand zieht.
+Menschlicher Körper|1|Alle Menschen haben die gleichen Fingerabdrücke.|F|Sogar eineiige Zwillinge unterscheiden sich in den Rillen.
+Menschlicher Körper|1|Was bekommt man oft, wenn man friert?|Gänsehaut;;Schluckauf;;Muskelkater;;Sonnenbrand|Kleine Muskeln richten dabei die Härchen auf.
+Menschlicher Körper|1|Wozu brauchen wir den Speichel?|Damit Essen rutschig wird;;Damit wir hören;;Damit Haare wachsen;;Damit das Herz schlägt|Er enthält auch Stoffe, die Stärke in Zucker spalten.
+Menschlicher Körper|2|Wie heißen die feinsten Blutgefäße?|Kapillaren;;Venen;;Arterien;;Aorten|Sie sind viel dünner als ein Haar.
+Menschlicher Körper|2|Welche Blutgefäße führen vom Herzen weg?|Arterien;;Venen;;Lymphbahnen;;Nerven|An ihnen kann man den Puls fühlen.
+Menschlicher Körper|2|Welche Blutzellen wehren Krankheitserreger ab?|Weiße Blutkörperchen;;Rote Blutkörperchen;;Blutplättchen;;Nervenzellen|Bei einer Infektion steigt ihre Zahl oft an.
+Menschlicher Körper|2|Was sorgt dafür, dass eine kleine Wunde aufhört zu bluten?|Blutplättchen;;Rote Blutkörperchen;;Schweißdrüsen;;Hautfett|Sie verkleben, und es bildet sich schließlich Schorf.
+Menschlicher Körper|2|Wie viele Kammern und Vorhöfe hat das menschliche Herz zusammen?|Vier;;Zwei;;Drei;;Sechs|Die rechte Seite pumpt zur Lunge, die linke in den Körper.
+Menschlicher Körper|2|Wie heißt der Muskel, der uns beim Einatmen am meisten hilft?|=Zwerchfell;;das Zwerchfell;;Zwergfell;;Diaphragma|Zuckt er plötzlich, bekommen wir Schluckauf.
+Menschlicher Körper|2|Welches Organ ist die größte Drüse und baut Giftstoffe ab?|Leber;;Milz;;Niere;;Blinddarm|Sie wiegt etwa 1,5 Kilogramm und kann nachwachsen.
+Menschlicher Körper|2|Was speichert die Gallenblase?|Gallenflüssigkeit;;Urin;;Blut;;Magensäure|Die Flüssigkeit hilft bei der Verdauung von Fett.
+Menschlicher Körper|2|Wie viel Liter Blut hat ein Erwachsener ungefähr?|~5;;1;;20;;1;;Liter|Bei einer Blutspende gibt man rund einen halben Liter ab.
+Menschlicher Körper|2|Wie nennt man die farbige Haut im Auge rund um die Pupille?|Iris;;Netzhaut;;Hornhaut;;Linse|Ihr Muster ist bei jedem Menschen einzigartig.
+Menschlicher Körper|2|Die linke Gehirnhälfte steuert vor allem die rechte Körperseite.|W|Die Nervenbahnen kreuzen sich auf dem Weg zum Körper.
+Menschlicher Körper|2|Der Mensch besteht nur zu etwa zehn Prozent aus Wasser.|F|Bei Erwachsenen sind es ungefähr 50 bis 65 Prozent.
+Menschlicher Körper|2|Welche dieser Organe liegen im Bauchraum?|+Magen;;+Leber;;-Lunge;;-Herz|Lunge und Herz liegen oberhalb des Zwerchfells im Brustkorb.
+Menschlicher Körper|2|Ordne diese Körperteile von oben nach unten.|>Kiefer;;Schlüsselbein;;Becken;;Kniescheibe|Das Schlüsselbein verbindet Schulterblatt und Brustbein.
+Menschlicher Körper|2|Wie heißt der härteste Stoff im menschlichen Körper?|Zahnschmelz;;Knorpel;;Knochenmark;;Fingernagel|Er kann nicht nachwachsen, deshalb ist Zähneputzen wichtig.
+Menschlicher Körper|2|Wo werden die roten Blutkörperchen gebildet?|Im Knochenmark;;Im Herzen;;Im Magen;;In der Lunge|Jede Sekunde entstehen dort mehr als zwei Millionen neue.
+Menschlicher Körper|2|Wie nennt man die zweiten Zähne, die nach den Milchzähnen kommen?|Bleibende Zähne;;Wackelzähne;;Ersatzzähne;;Goldzähne|Die ersten davon erscheinen meist mit etwa sechs Jahren.
+Menschlicher Körper|3|Welche Drüse am Hals steuert mit Hormonen den Stoffwechsel?|Schilddrüse;;Tränendrüse;;Speicheldrüse;;Schweißdrüse|Sie braucht dafür Jod und hat die Form eines Schmetterlings.
+Menschlicher Körper|3|Welches Hormon wird bei Schreck und Stress ausgeschüttet?|Adrenalin;;Insulin;;Melatonin;;Thyroxin|Es lässt das Herz schneller schlagen und macht Kräfte frei.
+Menschlicher Körper|3|Welches Hormon macht uns abends müde?|Melatonin;;Adrenalin;;Insulin;;Cortison|Helles Licht am Abend bremst seine Bildung.
+Menschlicher Körper|3|Wie heißen die winzigen Bläschen in der Lunge?|Alveolen;;Bronchien;;Kapillaren;;Stimmlippen|Ausgebreitet hätten sie eine Fläche von rund 100 Quadratmetern.
+Menschlicher Körper|3|Was entdeckte Karl Landsteiner um 1900?|Die Blutgruppen;;Die Vitamine;;Die Hormone;;Die Gene|Für die Entdeckung bekam er 1930 den Nobelpreis.
+Menschlicher Körper|3|Wie heißt der Teil des Gehirns, der vor allem Gleichgewicht und Bewegung abstimmt?|Kleinhirn;;Großhirn;;Zwischenhirn;;Hirnhaut|Es sitzt hinten unten im Schädel.
+Menschlicher Körper|2|Warum gähnen Menschen häufig?|Weil sie müde sind;;Weil sie Hunger auf Süßes haben;;Weil ihnen zu heiß ist;;Weil sie gut hören wollen|Gähnen steckt an, oft reicht schon das Lesen darüber.
+Menschlicher Körper|1|Wie nennt man die Stelle am Bauch, an der früher die Nabelschnur saß?|Bauchnabel;;Bauchfell;;Leiste;;Zwerchfell|Durch die Schnur wurde das Baby vor der Geburt versorgt.
+Technik|1|Welches Gerät hält Lebensmittel kalt?|Kühlschrank;;Toaster;;Mixer;;Staubsauger|Die Wärme aus dem Inneren gibt er an der Rückseite ab.
+Technik|1|Womit wird ein Fahrrad normalerweise angetrieben?|Mit Muskelkraft;;Mit Benzin;;Mit Dampf;;Mit Windkraft|Die Kette überträgt die Kraft der Beine auf das Hinterrad.
+Technik|1|Wozu dient ein Thermostat an der Heizung?|Zum Regeln der Raumwärme;;Zum Messen der Lautstärke;;Zum Reinigen der Luft;;Zum Zählen der Zeit|Stufe 3 bedeutet meist ungefähr 20 Grad.
+Technik|1|Welches Fahrzeug fährt auf Schienen in vielen Städten?|Straßenbahn;;Omnibus;;Taxi;;Motorroller|In manchen Regionen sagt man auch Tram dazu.
+Technik|1|Was braucht ein Segelboot, um vorwärtszukommen?|Wind;;Strom;;Benzin;;Kohle|Geschickt gesteuert fährt es sogar schräg gegen ihn an.
+Technik|1|Welches Werkzeug braucht man, um eine Schraube festzudrehen?|Schraubendreher;;Hammer;;Säge;;Feile|Viele sagen dazu auch Schraubenzieher.
+Technik|1|Womit hebt man auf Baustellen schwere Teile nach oben?|Mit einem Kran;;Mit einer Walze;;Mit einem Bagger;;Mit einer Leiter|Ein Gegengewicht verhindert, dass er umkippt.
+Technik|1|Was macht ein Rauchmelder, wenn es brennt?|Er piept laut;;Er löscht das Feuer;;Er öffnet die Fenster;;Er schaltet das Licht aus|In Deutschland sind die Geräte in Wohnungen Pflicht.
+Technik|1|Ein Hubschrauber kann in der Luft stehen bleiben.|W|Auch senkrecht starten und landen ist mit ihm möglich.
+Technik|1|Einen Akku kann man wie eine normale Einwegbatterie nur ein einziges Mal benutzen.|F|Akkus lassen sich Hunderte Male wieder aufladen.
+Technik|1|Welche Fahrzeuge haben normalerweise zwei Räder?|+Fahrrad;;+Motorrad;;-Traktor;;-Einrad|Schnell drehende Räder und Lenken helfen beim Gleichgewicht.
+Technik|1|Was zeigt ein Tachometer im Auto an?|Geschwindigkeit;;Temperatur;;Reifendruck;;Uhrzeit|Er darf bei uns etwas zu viel, aber nie zu wenig anzeigen.
+Technik|2|Wie nennt man Maschinen, die Arbeiten selbstständig ausführen, etwa beim Autobau?|Roboter;;Generatoren;;Turbinen;;Traktoren|Der Name kommt vom tschechischen Wort „robota“ für Arbeit.
+Technik|2|Was baut ein 3D-Drucker Schicht für Schicht auf?|Einen räumlichen Gegenstand;;Ein Hologramm;;Eine Tonaufnahme;;Ein Farbfoto|Häufig wird dafür geschmolzener Kunststoff verwendet.
+Technik|2|Welches Teil im Auto bläst sich bei einem Unfall blitzschnell auf?|=Airbag;;Luftkissen;;der Airbag;;Air Bag|Das dauert nur wenige Hundertstelsekunden.
+Technik|2|Wo wird schmutziges Abwasser gereinigt?|In einer Kläranlage;;In einem Wasserwerk;;In einem Heizwerk;;In einer Raffinerie|Bakterien fressen dort einen großen Teil des Schmutzes.
+Technik|2|Was wird bei einer Funkuhr per Funk übertragen?|Die genaue Zeit;;Der Strom;;Die Musik;;Das Wetter|Das Signal kommt aus Mainflingen bei Frankfurt am Main.
+Technik|2|Welches Material leitet im Glasfaserkabel die Daten weiter?|Glas;;Kupfer;;Gummi;;Silber|Die Informationen reisen darin als Lichtblitze.
+Technik|2|Womit lenkt man ein Schiff nach links oder rechts?|Ruder;;Anker;;Mast;;Reling|Auf alten Schiffen saß es rechts, daher kommt der Name Steuerbord.
+Technik|2|Zu welcher Brückenart gehört die Golden Gate Bridge?|Hängebrücke;;Bogenbrücke;;Zugbrücke;;Balkenbrücke|Die Fahrbahn hängt an zwei mächtigen Stahlseilen.
+Technik|2|Was macht Beton besonders stabil gegen Zugkräfte?|Eingelegter Stahl;;Eingelegtes Papier;;Mehr Wasser;;Rote Farbe|Das Ergebnis nennt man Stahlbeton.
+Technik|2|Womit erhitzt eine Mikrowelle das Essen?|Mit elektromagnetischen Wellen;;Mit Ultraschall;;Mit heißem Dampf;;Mit einer Flamme|Sie versetzen vor allem Wassermoleküle in Bewegung.
+Technik|2|Ein Dieselmotor zündet seinen Kraftstoff mit Zündkerzen.|F|Die Luft wird so stark verdichtet, dass er sich selbst entzündet.
+Technik|2|Ein Flugzeug fliegt, weil seine Tragflächen Auftrieb erzeugen.|W|Die Form und der Winkel der Flügel lenken Luft nach unten.
+Technik|2|Was ist wie schnell? Ordne vom langsamsten zum schnellsten.|>Fußgänger;;Mofa;;ICE-Zug;;Passagierflugzeug|Große Passagierflugzeuge fliegen meist etwa 900 Kilometer pro Stunde.
+Technik|2|Welche dieser Geräte wandeln Strom vor allem in Wärme um?|+Toaster;;+Föhn;;-Ventilator;;-Radio|Solche Geräte brauchen vergleichsweise viel Strom.
+Technik|2|Wozu dient eine Schleuse?|Schiffe überwinden Höhenunterschiede;;Schiffe werden repariert;;Schiffe werden beladen;;Schiffe werden gewaschen|Dabei wird eine Kammer mit Wasser gefüllt oder geleert.
+Technik|2|Wie heißt die Technik, mit der man kontaktlos an der Kasse bezahlt?|NFC;;GPS;;LED;;USB|Sie funktioniert nur über wenige Zentimeter.
+Technik|3|Wie viele Takte hat ein üblicher Automotor pro Arbeitsspiel?|Vier;;Zwei;;Acht;;Zwölf|Sie heißen Ansaugen, Verdichten, Arbeiten und Ausstoßen.
+Technik|3|Nach welchem Prinzip schweben Magnetschwebebahnen über der Trasse?|Mit starken Elektromagneten;;Mit Luftballons;;Mit Wasserdruck;;Mit Raketenantrieb|In Shanghai fährt eine solche Bahn mit deutscher Technik.
+Technik|3|Womit arbeitet das Sonar eines Schiffes?|Schallwellen;;Radiowellen;;Laserlicht;;Röntgenstrahlen|Auch Fledermäuse und Delfine orten auf ähnliche Weise.
+Technik|2|Welches Getriebe wechselt im Auto die Gänge von selbst?|Automatikgetriebe;;Handgetriebe;;Schneckengetriebe;;Kettengetriebe|In den USA haben es die allermeisten Autos.
+Technik|3|Mit welcher Spurweite fahren die meisten Züge in Europa?|~1435;;600;;2500;;60;;Millimeter|In Spanien und Finnland sind viele Gleise breiter.
+Technik|1|Wozu braucht ein Fallschirmspringer den Fallschirm?|Um langsamer zu fallen;;Um höher zu fliegen;;Um wärmer zu bleiben;;Um besser zu sehen|Die große Fläche fängt viel Luft ein und bremst.
+Technik|2|Womit blickt man aus einem getauchten U-Boot über das Wasser?|Periskop;;Mikroskop;;Stethoskop;;Kaleidoskop|Es lenkt das Licht mit Spiegeln oder Prismen um.
+Chemische Elemente|1|Aus welchem Edelmetall sind viele Eheringe?|Gold;;Blei;;Zinn;;Nickel|Weil es rein sehr weich ist, mischt man andere Metalle dazu.
+Chemische Elemente|1|Welches Element atmen wir ein, weil der Körper es zum Leben braucht?|Sauerstoff;;Helium;;Neon;;Schwefel|Etwa ein Fünftel der Luft besteht daraus.
+Chemische Elemente|1|Welche Farbe hat reiner Schwefel?|Gelb;;Blau;;Rot;;Schwarz|Er lagert sich zum Beispiel an Vulkanschloten ab.
+Chemische Elemente|1|Aus welchem leichten Metall bestehen viele Getränkedosen?|Aluminium;;Blei;;Gold;;Quecksilber|Recycling spart rund 95 Prozent der Energie gegenüber der Neuherstellung.
+Chemische Elemente|1|Welches Metall schimmert rötlich und steckt in Stromkabeln?|Kupfer;;Silber;;Zink;;Aluminium|An der Luft kann es mit der Zeit eine grüne Schicht bilden.
+Chemische Elemente|1|Welches Gas aus Ballons lässt die Stimme piepsig klingen?|Helium;;Sauerstoff;;Neon;;Chlor|Schall ist darin schneller, einatmen sollte man es aber nicht.
+Chemische Elemente|1|Welches Element riecht man im Schwimmbad, weil es das Wasser sauber hält?|Chlor;;Eisen;;Helium;;Silber|Typisch riecht es erst, wenn es mit Schmutz und Schweiß reagiert.
+Chemische Elemente|1|Welche dieser Stoffe sind Metalle?|+Silber;;+Eisen;;-Sauerstoff;;-Schwefel|Etwa vier Fünftel aller Elemente sind Metalle.
+Chemische Elemente|1|Silber glänzt und leitet den Strom besonders gut.|W|Es ist sogar der beste elektrische Leiter unter allen Metallen.
+Chemische Elemente|1|Luft ist ein chemisches Element.|F|Sie ist ein Gemisch verschiedener Gase.
+Chemische Elemente|1|Aus welchem Metall besteht Stahl zum größten Teil?|Eisen;;Gold;;Kupfer;;Silber|Ein wenig Kohlenstoff macht ihn besonders fest.
+Chemische Elemente|2|Welches Element hat das Symbol Ag?|Silber;;Gold;;Argon;;Aluminium|Argentinien verdankt dem lateinischen Wort „argentum“ seinen Namen.
+Chemische Elemente|2|Welches Element hat das Symbol H?|Wasserstoff;;Helium;;Holmium;;Sauerstoff|Der lateinische Name „Hydrogenium“ bedeutet Wasserbildner.
+Chemische Elemente|2|Welches Element hat das Symbol N?|Stickstoff;;Natrium;;Neon;;Nickel|Flüssig ist es fast minus 196 Grad kalt.
+Chemische Elemente|3|Welches Element hat das Symbol Na?|Natrium;;Nickel;;Stickstoff;;Neon|Im Englischen heißt es ganz anders, nämlich „sodium“.
+Chemische Elemente|3|Welches Element hat das Symbol K?|Kalium;;Kupfer;;Kohlenstoff;;Kobalt|Bananen enthalten recht viel davon.
+Chemische Elemente|3|Welches Element hat das Symbol Pb?|Blei;;Platin;;Phosphor;;Palladium|Das Symbol kommt vom lateinischen Namen „plumbum“.
+Chemische Elemente|3|Welches Element hat das Symbol Hg?|Quecksilber;;Wasserstoff;;Helium;;Hafnium|Der alte Name „hydrargyrum“ bedeutet flüssiges Silber.
+Chemische Elemente|3|Welches Element hat das Symbol Sn?|Zinn;;Zink;;Silizium;;Schwefel|Daraus goss man früher gern kleine Soldatenfiguren.
+Chemische Elemente|2|Welches Element hat das Symbol Ca?|Calcium;;Kohlenstoff;;Chrom;;Cadmium|In Milch und Käse steckt viel davon.
+Chemische Elemente|2|Welches Element hat das Symbol U?|Uran;;Wolfram;;Titan;;Radium|Es wurde nach dem Planeten Uranus benannt.
+Chemische Elemente|2|Welches Symbol hat das Element Kupfer?|Cu;;Ku;;Kr;;Cr|Es leitet sich vom lateinischen Namen der Insel Zypern ab.
+Chemische Elemente|2|Welches Symbol hat das Element Helium?|=He;;HE|Entdeckt wurde es zuerst im Licht der Sonne.
+Chemische Elemente|2|Welches Symbol hat Silizium?|Si;;S;;Sl;;Sz|Computerchips und Quarzsand enthalten dieses Element.
+Chemische Elemente|2|Wie heißt die Übersichtstafel aller chemischen Elemente?|Periodensystem;;Einmaleins;;Alphabet;;Koordinatensystem|2019 wurde das 150-jährige Jubiläum der Tafel gefeiert.
+Chemische Elemente|2|Welches Gas leuchtet in den klassischen roten Werbereklamen?|Neon;;Helium;;Chlor;;Stickstoff|Andere Farben entstehen durch andere Gase oder Leuchtstoffe.
+Chemische Elemente|2|Welches dieser Elemente ist ein Edelgas?|Argon;;Chlor;;Sauerstoff;;Wasserstoff|Fast ein Prozent unserer Luft besteht daraus.
+Chemische Elemente|2|Welches Element ist wichtig für die Schilddrüse und wird Speisesalz zugesetzt?|Jod;;Blei;;Gold;;Neon|Auch Seefisch enthält viel davon.
+Chemische Elemente|2|Welches Element ist nach dem Planeten Neptun benannt?|Neptunium;;Uran;;Plutonium;;Selen|Im Periodensystem steht es direkt neben dem Uran.
+Chemische Elemente|2|Welches Element ist nach Europa benannt?|Europium;;Francium;;Americium;;Polonium|Verbindungen davon leuchten in Euro-Scheinen unter UV-Licht.
+Chemische Elemente|2|Welches Element erinnert an das Land Polen?|Polonium;;Germanium;;Francium;;Scandium|Marie Curie benannte es nach ihrer Heimat.
+Chemische Elemente|2|Blei ist leichter als Aluminium, wenn beide Stücke gleich groß sind.|F|Blei ist rund viermal so schwer.
+Chemische Elemente|2|Germanium wurde nach Deutschland benannt.|W|Clemens Winkler entdeckte es 1886 in Freiberg in Sachsen.
+Chemische Elemente|2|Welches Element bringt Streichhölzer an der Reibefläche zum Zünden?|Phosphor;;Silber;;Neon;;Calcium|Die rote Form steckt in der Reibefläche, nicht im Zündkopf.
+Chemische Elemente|2|Ordne diese Elemente nach ihrer Ordnungszahl, die kleinste zuerst.|>Wasserstoff;;Helium;;Kohlenstoff;;Sauerstoff|Die Zahl gibt an, wie viele Protonen im Atomkern sitzen.
+Chemische Elemente|3|Wer stellte 1869 ein Periodensystem auf und sagte unbekannte Elemente voraus?|Dmitri Mendelejew;;Robert Bunsen;;Justus von Liebig;;John Dalton|Das Element 101 heißt ihm zu Ehren Mendelevium.
+Chemische Elemente|3|Welches Element außer Quecksilber ist bei 20 Grad Celsius flüssig?|Brom;;Jod;;Chlor;;Schwefel|Es ist rotbraun und bildet stechend riechende Dämpfe.
+Chemische Elemente|3|Welches Element ist nach Albert Einstein benannt und hat die Ordnungszahl 99?|Einsteinium;;Fermium;;Bohrium;;Curium|Es wurde 1952 in den Überresten eines Bombentests gefunden.
+Chemische Elemente|3|Wie viele chemische Elemente stehen im Periodensystem?|~118;;50;;300;;4;;Elemente|In der Natur kommen davon nur gut 90 vor.|2024
+Chemische Elemente|2|Welches Element kommt in der Erdkruste am häufigsten vor?|Sauerstoff;;Eisen;;Gold;;Wasserstoff|Es ist dort fest in Gesteinen gebunden.
+Planeten|1|Auf welchem Planeten leben wir?|Erde;;Mars;;Venus;;Jupiter|Sie ist der einzige bekannte Ort mit Leben.
+Planeten|1|Welche Farbe überwiegt, wenn man die Erde vom Weltall aus sieht?|Blau;;Rot;;Gelb;;Lila|Den Beinamen „Blauer Planet“ verdankt sie ihren Ozeanen.
+Planeten|1|Welcher dieser Himmelskörper ist kein Planet?|Mond;;Mars;;Saturn;;Uranus|Er kreist um die Erde und nicht direkt um die Sonne.
+Planeten|1|Welcher Planet ist nach der römischen Göttin der Liebe benannt?|Venus;;Saturn;;Merkur;;Neptun|Nach Sonne und Mond ist sie das hellste Objekt am Himmel.
+Planeten|1|Nach welchem Gott heißt der sonnenfernste Planet?|Neptun, Gott des Meeres;;Mars, Gott des Krieges;;Jupiter, Göttervater;;Merkur, Götterbote|Zu seiner blauen Farbe passt der Name gut.
+Planeten|1|Was macht ein Planet?|Er kreist um einen Stern;;Er leuchtet selbst;;Er steht immer still;;Er kreist um einen Mond|Das Wort kommt vom griechischen Begriff für „Wanderer“.
+Planeten|1|Der Mars ist kleiner als die Erde.|W|Sein Durchmesser ist etwa halb so groß.
+Planeten|1|Alle Planeten im Sonnensystem haben einen Mond.|F|Merkur und Venus haben keinen einzigen.
+Planeten|1|Auf dem Mars ist es im Durchschnitt wärmer als auf der Erde.|F|Im Durchschnitt herrschen auf dem Mars rund minus 60 Grad.
+Planeten|1|Welche dieser Planeten sind Nachbarn der Erde?|+Venus;;+Mars;;-Neptun;;-Saturn|Zeitweise kommt uns die Venus von allen am nächsten.
+Planeten|1|Welcher Zwergplanet galt bis 2006 als neunter Planet?|Pluto;;Ceres;;Eris;;Titan|Er ist kleiner als unser Mond.
+Planeten|2|Welcher Planet ist der kleinste im Sonnensystem?|Merkur;;Mars;;Venus;;Erde|Zwei Monde anderer Planeten sind im Durchmesser größer als er.
+Planeten|2|Auf welchem Planeten ist der Olympus Mons, der höchste bekannte Vulkan?|Mars;;Venus;;Erde;;Merkur|Mit über 20 Kilometern überragt er den Mount Everest deutlich.
+Planeten|2|Wie heißt der größte Mond des Saturn?|Titan;;Ganymed;;Phobos;;Triton|Er hat eine dichte Lufthülle und Seen aus flüssigem Methan.
+Planeten|2|Zu welchem Planeten gehören die Monde Phobos und Deimos?|Mars;;Jupiter;;Saturn;;Uranus|Ihre Namen bedeuten Furcht und Schrecken.
+Planeten|2|Zu welchem Planeten gehören Io, Europa, Ganymed und Kallisto?|Jupiter;;Saturn;;Neptun;;Mars|Galileo Galilei sah sie 1610 durch sein Fernrohr.
+Planeten|2|Welcher Planet liegt mit seiner Drehachse fast auf der Seite?|Uranus;;Mars;;Erde;;Jupiter|Dadurch dauern Tag und Nacht an den Polen jeweils Jahrzehnte.
+Planeten|2|Was liegt zwischen den Bahnen von Mars und Jupiter?|Der Asteroidengürtel;;Die Milchstraße;;Der Orionnebel;;Der Kuipergürtel|Das größte Objekt darin ist der Zwergplanet Ceres.
+Planeten|2|Wie nennt man Planeten, die um andere Sterne als die Sonne kreisen?|=Exoplaneten;;Exoplanet;;extrasolare Planeten;;die Exoplaneten|Der erste bei einem sonnenähnlichen Stern wurde 1995 bekannt.
+Planeten|2|Welcher Planet wird oft „Morgenstern“ und „Abendstern“ genannt?|Venus;;Mars;;Jupiter;;Saturn|Man sieht sie nur in den Stunden nach Sonnenuntergang oder vor Sonnenaufgang.
+Planeten|2|Welche dieser Planeten sind Gasriesen?|+Jupiter;;+Saturn;;-Merkur;;-Mars|Eine feste Oberfläche zum Landen gibt es dort nicht.
+Planeten|2|Ordne diese Planeten nach ihrer Größe, der kleinste zuerst.|>Merkur;;Erde;;Neptun;;Jupiter|Neptun hat fast den vierfachen Durchmesser der Erde.
+Planeten|2|Saturn würde in einer riesigen Wanne Wasser schwimmen, weil seine Dichte so klein ist.|W|Kein anderer Planet hat eine geringere Dichte als Wasser.
+Planeten|2|Nur der Saturn hat Ringe.|F|Auch Jupiter, Uranus und Neptun haben welche, sie sind aber schwach.
+Planeten|2|Welcher Planet dreht sich am schnellsten um sich selbst?|Jupiter;;Erde;;Venus;;Mars|Eine Drehung dauert nur knapp zehn Stunden.
+Planeten|2|Wie viele Erdjahre braucht der Jupiter ungefähr für eine Runde um die Sonne?|~12;;1;;100;;2;;Jahre|Ungefähr so lange dauert auch ein Durchgang des chinesischen Tierkreises.
+Planeten|2|Was macht die Atmosphäre des Mars für Menschen unbrauchbar?|Sie besteht fast nur aus Kohlendioxid;;Sie ist viel zu dicht;;Sie besteht aus Wasser;;Sie enthält nur Sauerstoff|Außerdem ist sie sehr dünn, Raumanzüge wären Pflicht.
+Planeten|3|Auf welchem Planeten dauert eine Drehung länger als ein Umlauf um die Sonne?|Venus;;Mars;;Saturn;;Erde|Sie dreht sich außerdem andersherum als die meisten Planeten.
+Planeten|3|Welcher Mond ist der größte im Sonnensystem?|Ganymed;;Titan;;Erdmond;;Europa|Er ist sogar größer als der Planet Merkur.
+Planeten|3|Welcher Planet wurde 1846 anhand von Berechnungen gefunden?|Neptun;;Uranus;;Saturn;;Jupiter|Johann Gottfried Galle entdeckte ihn an der Berliner Sternwarte.
+Planeten|3|Wer entdeckte 1781 den Planeten Uranus?|Wilhelm Herschel;;Galileo Galilei;;Johannes Kepler;;Tycho Brahe|Er stammte aus Hannover und war eigentlich Musiker.
+Planeten|3|Welche Form haben die Planetenbahnen nach Johannes Kepler?|Ellipsen;;Perfekte Kreise;;Spiralen;;Quadrate|Dieses Gesetz veröffentlichte er 1609.
+Planeten|3|Auf welchem Mond vermuten Forscher einen Ozean unter einer Eiskruste?|Europa;;Phobos;;Deimos;;Erdmond|Die Raumsonde Europa Clipper startete 2024 dorthin.
+Planeten|2|Warum ist es auf dem Neptun so kalt?|Er ist sehr weit von der Sonne entfernt;;Er hat keine Luft;;Er steht im Schatten des Mondes;;Er besteht aus Schnee|Trotzdem toben dort die schnellsten Winde aller Planeten.
+Planeten|1|Mit welchem Merksatz lernt man die Reihenfolge der Planeten?|Mein Vater erklärt mir jeden Sonntag …;;Eine alte Dame geht heute einkaufen;;Nie ohne Seife waschen;;Drei, drei, drei, Issos Keilerei|Die Anfangsbuchstaben stehen für Merkur, Venus, Erde, Mars und so weiter.
+Raumfahrt|1|Wie nennt man Menschen, die ins Weltall fliegen?|Astronauten;;Kapitäne;;Lokführer;;Taucher|In Russland heißen sie Kosmonauten.
+Raumfahrt|1|Womit fliegt man ins Weltall?|Mit einer Rakete;;Mit einem Heißluftballon;;Mit einem Segelflugzeug;;Mit einem Hubschrauber|Sie braucht keine Luft zum Abstoßen und nimmt ihren Sauerstoff mit.
+Raumfahrt|1|Was tragen Astronauten draußen im All?|Einen Raumanzug;;Einen Taucheranzug;;Einen Bademantel;;Eine Ritterrüstung|Er liefert Luft zum Atmen und schützt vor Hitze und Kälte.
+Raumfahrt|1|Wie heißt der künstliche Himmelskörper, der um die Erde kreist und zum Beispiel Fernsehen überträgt?|Satellit;;Komet;;Planet;;Meteorit|Tausende davon umrunden inzwischen unseren Planeten.
+Raumfahrt|1|Was ist die ISS?|Eine Raumstation;;Eine Mondbasis;;Ein Sternbild;;Eine Rakete|Mehrere Nationen haben sie gemeinsam gebaut.
+Raumfahrt|1|In der Raumstation schweben Astronauten umher.|W|Zum Schlafen befestigen sie ihren Schlafsack an der Wand.
+Raumfahrt|1|Auf dem Mars sind schon Menschen spazieren gegangen.|F|Bisher waren nur unbemannte Sonden und Fahrzeuge dort.|2025
+Raumfahrt|1|Welches Tier flog 1957 mit Sputnik 2 ins All?|Eine Hündin;;Eine Katze;;Ein Papagei;;Ein Pferd|Sie hieß Laika und war das erste Lebewesen in einer Erdumlaufbahn.
+Raumfahrt|1|Wie heißt das Runterzählen vor einem Raketenstart?|Countdown;;Comeback;;Checkpoint;;Cockpit|Bekannt wurde es auch durch den Stummfilm „Frau im Mond“.
+Raumfahrt|1|Wie heißt die Weltraumbehörde der USA?|NASA;;ESA;;FBI;;NATO|Gegründet wurde sie 1958.
+Raumfahrt|2|Wie heißt die europäische Weltraumorganisation?|=ESA;;Esa;;European Space Agency;;Europäische Weltraumorganisation|Ihre Raketen starten in Kourou in Südamerika.
+Raumfahrt|2|Wie heißt das Raumfahrtprogramm, das Menschen zum Mond brachte?|Apollo;;Sojus;;Gemini;;Voyager|Zwölf Astronauten liefen dabei über den Mond.
+Raumfahrt|2|Wie hieß der erste künstliche Satellit im All?|Sputnik 1;;Apollo 11;;Voyager 1;;Hubble|Die Sowjetunion startete die piepsende Kugel im Oktober 1957.
+Raumfahrt|2|Welcher Deutsche war 2018 Kommandant der Raumstation ISS?|Alexander Gerst;;Matthias Maurer;;Thomas Reiter;;Ulf Merbold|Der Geophysiker stammt aus Künzelsau.
+Raumfahrt|2|Wie heißt das bekannte Weltraumteleskop, das 1990 ins All gebracht wurde?|Hubble;;Kepler;;Galileo;;Cassini|Benannt ist es nach einem amerikanischen Astronomen.
+Raumfahrt|2|Wie lange braucht die ISS für eine Erdumrundung ungefähr?|~90;;10;;1440;;10;;Minuten|Die Besatzung erlebt so etwa 16 Sonnenaufgänge am Tag.
+Raumfahrt|2|Welches wiederverwendbare Raumfahrzeug landete wie ein Flugzeug?|Spaceshuttle;;Sojus-Kapsel;;Saturn V;;Mondfähre|Von 1981 bis 2011 flogen fünf Stück davon ins All.
+Raumfahrt|2|Mit welcher Rakete flogen die ersten Menschen zum Mond?|Saturn V;;Ariane 5;;Falcon 9;;Sojus|Sie war rund 110 Meter hoch.
+Raumfahrt|2|Wer blieb 1969 in der Kapsel, während zwei Kollegen auf dem Mond landeten?|Michael Collins;;Buzz Aldrin;;Neil Armstrong;;James Lovell|Er umkreiste den Mond allein und machte berühmte Fotos.
+Raumfahrt|2|Astronauten auf dem Mond brauchten Funkgeräte, um miteinander zu sprechen.|W|Ohne Luft kann sich der Schall dort nicht ausbreiten.
+Raumfahrt|2|Die ISS fliegt so hoch wie der Mond.|F|Sie kreist in nur rund 400 Kilometern Höhe.
+Raumfahrt|2|Ordne diese Ereignisse der Raumfahrt, das früheste zuerst.|>Erster Satellit;;Erster Mensch im All;;Erste Mondlandung;;Start des Baus der ISS|Vom ersten Satelliten bis zur Mondlandung vergingen nur zwölf Jahre.
+Raumfahrt|2|Welche dieser Fahrzeuge fuhren auf dem Mars?|+Curiosity;;+Perseverance;;-Apollo 11;;-Sputnik|Curiosity landete 2012, Perseverance 2021.
+Raumfahrt|2|Wie heißt ein ferngesteuertes Fahrzeug auf einem fremden Planeten?|Rover;;Shuttle;;Orbiter;;Booster|Signale von der Erde zum Mars brauchen mehrere Minuten.
+Raumfahrt|2|Woher bekommt die ISS ihren Strom?|Von Solarflächen;;Von Windrädern;;Von Benzinmotoren;;Über ein langes Kabel|Die Flächen sind zusammen größer als mehrere Tennisplätze.
+Raumfahrt|3|Welche Raumsonde ist am weitesten von der Erde entfernt?|Voyager 1;;Cassini;;Rosetta;;New Horizons|Sie startete 1977 und trägt eine goldene Schallplatte an Bord.|2025
+Raumfahrt|3|Wie hieß der kleine Lander, der 2014 auf einem Kometen aufsetzte?|Philae;;Huygens;;Beagle 2;;Eagle|Er gehörte zur europäischen Mission Rosetta.
+Raumfahrt|3|Wie hieß die erste Raumstation, die 1971 startete?|Saljut 1;;Mir;;Skylab;;Tiangong 1|Sie wurde von der Sowjetunion gebaut.
+Raumfahrt|3|Welcher Kosmonaut schwebte 1965 als Erster frei im All?|Alexei Leonow;;Juri Gagarin;;German Titow;;Wladimir Komarow|Sein Anzug blähte sich auf und passte kaum noch durch die Luke.
+Raumfahrt|3|Welche Raumsonde flog 2015 am Pluto vorbei?|New Horizons;;Voyager 2;;Galileo;;Juno|Sie zeigte eine riesige helle Ebene in Herzform.
+Raumfahrt|3|Wie hieß die Mondlandefähre von Apollo 11?|Eagle;;Columbia;;Orion;;Discovery|Der Name bedeutet auf Deutsch Adler.
+Raumfahrt|1|Was essen Astronauten im All oft aus Beuteln und Dosen, damit nichts umherfliegt?|Fertig verpacktes Essen;;Frische Suppe aus Tellern;;Popcorn aus Tüten;;Eis aus der Waffel|Krümel könnten in empfindliche Geräte geraten.
+Raumfahrt|2|Mit wie viel Kilometern pro Stunde fliegt die ISS ungefähr um die Erde?|28.000;;280;;2.800;;280.000|Man kann sie abends als hellen Punkt über den Himmel ziehen sehen.
+Wetter|1|Was fällt im Winter in weißen Flocken vom Himmel?|Schnee;;Hagel;;Tau;;Nebel|Jeder Kristall entsteht hoch oben in einer kalten Wolke.
+Wetter|1|Woraus bestehen Wolken?|Aus Wasser und Eis;;Aus Rauch und Asche;;Aus Watte und Luft;;Aus Zucker und Dampf|Die Tröpfchen sind so winzig, dass sie in der Luft schweben.
+Wetter|1|Was hört man bei einem Gewitter nach dem Blitz?|Donner;;Glocken;;Sirenen;;Echo|Der Blitz erhitzt die Luft so stark, dass sie sich schlagartig ausdehnt.
+Wetter|1|Was braucht es außer Regen für einen Regenbogen?|Sonnenschein;;Schnee;;Vollmond;;Sturm|Man sieht ihn nur, wenn man die Sonne im Rücken hat.
+Wetter|1|Wie heißt eine Wolke, die am Boden liegt?|Nebel;;Tau;;Reif;;Hagel|Von Nebel spricht man bei einer Sichtweite unter einem Kilometer.
+Wetter|1|Wie nennt man Eiskugeln, die bei Gewittern vom Himmel fallen?|Hagel;;Schnee;;Raureif;;Tau|Sie können in seltenen Fällen so groß wie Tennisbälle werden.
+Wetter|1|Was hängt im Winter oft spitz von Dachrinnen herab?|Eiszapfen;;Schneebälle;;Raureif;;Hagelkörner|Sie wachsen, wenn Schmelzwasser beim Tropfen wieder gefriert.
+Wetter|1|Wie nennt man die Tropfen, die morgens auf der Wiese liegen, ohne dass es regnete?|Tau;;Hagel;;Niesel;;Schauer|Nachts kühlt der Boden ab, und Wasserdampf wird flüssig.
+Wetter|1|Aus welcher Richtung kommt ein Westwind?|Aus Westen;;Aus Osten;;Aus Norden;;Aus Süden|Winde benennt man immer danach, woher sie wehen.
+Wetter|1|Wie nennt man die Vorhersage für Sonne, Regen und Wind?|Wetterbericht;;Stundenplan;;Fahrplan;;Horoskop|Für einen Tag im Voraus trifft sie meistens zu.
+Wetter|1|Wo sollte man bei Gewitter auf keinen Fall sein?|Im Badesee;;Im Auto;;Im Haus;;Im Zug|Wasser leitet den Strom eines Blitzes weiter.
+Wetter|1|Unter einem einzelnen Baum ist man bei Gewitter sicher.|F|Blitze schlagen bevorzugt in hohe, einzeln stehende Dinge ein.
+Wetter|1|Bei Regenwetter ist die Sonne hinter den Wolken trotzdem da.|W|Im Flugzeug über den Wolken scheint sie tagsüber weiter.
+Wetter|1|Was misst man mit einem Regenmesser?|Die Niederschlagsmenge;;Die Windstärke;;Die Temperatur;;Die Uhrzeit|Ein Millimeter bedeutet einen Liter pro Quadratmeter.
+Wetter|1|Was schützt den Kopf am besten vor starker Sonne?|Sonnenhut;;Stirnband;;Haarreif;;Kopfhörer|Mittags zwischen 11 und 15 Uhr ist die Strahlung am stärksten.
+Wetter|1|Was kann der Wind?|+Drachen steigen lassen;;+Wäsche trocknen;;-Regen schwarz färben;;-Die Sonne verschieben|Wind entsteht durch Unterschiede im Luftdruck.
+Wetter|2|Wie heißt die Wissenschaft vom Wetter?|=Meteorologie;;Wetterkunde;;Metereologie;;die Meteorologie|Ihr Name kommt vom griechischen Wort für Dinge in der Luft.
+Wetter|2|Bis zu welcher Stärke reicht die Beaufort-Skala in ihrer klassischen Form?|12;;5;;8;;20|Die höchste Stufe steht für einen Orkan.
+Wetter|2|Welches Wetter bringt ein Hochdruckgebiet meistens?|Ruhig und trocken;;Stürmisch und nass;;Neblig mit Hagel;;Gewitter mit Starkregen|Die Luft sinkt darin ab, und Wolken lösen sich auf.
+Wetter|2|Wie heißt ein Wirbelsturm über dem Atlantik?|Hurrikan;;Taifun;;Föhn;;Passat|In seiner Mitte, dem Auge, ist es fast windstill.
+Wetter|2|Wie nennt man tropische Wirbelstürme in Ostasien?|Taifun;;Hurrikan;;Mistral;;Schirokko|Es handelt sich um dieselbe Art von Sturm wie im Atlantik, nur mit anderem Namen.
+Wetter|2|Wie heißt der warme Fallwind am Nordrand der Alpen?|Föhn;;Mistral;;Monsun;;Bora|Er kann die Temperatur im Winter schnell um viele Grad erhöhen.
+Wetter|2|Welche Wolken sehen aus wie dicke Wattebäusche?|Haufenwolken;;Schleierwolken;;Schichtwolken;;Federwolken|Ihr Fachname lautet Cumulus.
+Wetter|2|Wie viele Ecken hat ein typischer Schneestern?|Sechs;;Fünf;;Acht;;Vier|Das liegt an der Anordnung der Wassermoleküle im Eis.
+Wetter|2|Es kann bei Temperaturen über null Grad schneien.|W|Die Flocken schaffen es bis zum Boden, ohne ganz zu schmelzen.
+Wetter|2|Wie viele Kilometer ist ein Gewitter entfernt, wenn der Donner nach neun Sekunden folgt?|Etwa 3;;Etwa 9;;Etwa 30;;Etwa 1|Man teilt die Sekunden einfach durch drei.
+Wetter|2|Was ist der Unterschied zwischen Wetter und Klima?|Klima gilt über Jahrzehnte;;Klima gibt es nur im Süden;;Wetter gibt es nur im Winter;;Es gibt keinen|Üblich ist ein Zeitraum von mindestens 30 Jahren.
+Wetter|2|Welches Gas gilt als wichtigste Ursache der menschengemachten Erderwärmung?|Kohlendioxid;;Sauerstoff;;Stickstoff;;Argon|Es entsteht vor allem beim Verbrennen von Kohle, Öl und Gas.
+Wetter|2|Womit messen Meteorologen die Windgeschwindigkeit?|Anemometer;;Barometer;;Thermometer;;Seismograf|Häufig drehen sich dabei kleine Halbschalen im Kreis.
+Wetter|2|Ordne diese Winde nach ihrer Stärke, der schwächste zuerst.|>Leichte Brise;;Starker Wind;;Sturm;;Orkan|Ein Orkan weht mit mindestens 118 Kilometern pro Stunde.
+Wetter|2|Welche Niederschläge bestehen aus Eis?|+Hagel;;+Graupel;;-Nieselregen;;-Landregen|Graupelkörner sind kleiner und weicher als Hagel.
+Wetter|3|Welcher starke, kalte Wind weht im französischen Rhonetal?|Mistral;;Schirokko;;Föhn;;Passat|Er fegt den Himmel oft wolkenlos und weht bis ans Mittelmeer.
+Wetter|3|Wie heißt die Wolkenart, aus der Gewitter kommen?|Cumulonimbus;;Cirrus;;Stratus;;Altocumulus|Solche Türme können über zehn Kilometer hoch werden.
+Wetter|3|Wie hoch kann die Temperatur in einem Blitzkanal ungefähr werden?|30.000 Grad;;300 Grad;;3 Millionen Grad;;1.000 Grad|Das ist etwa fünfmal so heiß wie die Sonnenoberfläche.
+Wetter|3|Wie heißt die Temperatur, bei der Wasserdampf in der Luft zu Tropfen wird?|Taupunkt;;Siedepunkt;;Schmelzpunkt;;Nullpunkt|Deshalb beschlagen kalte Fenster von innen.
+Wetter|3|In welcher Schicht der Lufthülle spielt sich fast das ganze Wetter ab?|Troposphäre;;Stratosphäre;;Mesosphäre;;Thermosphäre|Sie reicht bei uns etwa zehn bis zwölf Kilometer hoch.
+Wetter|2|Welche Mindesttemperatur muss an einem „heißen Tag“ erreicht werden?|~30;;10;;50;;1;;Grad Celsius|Ab 25 Grad sprechen Meteorologen von einem Sommertag.
+Energie und Strom|1|Was darf man niemals in eine Steckdose stecken?|Einen Nagel;;Einen Lampenstecker;;Ein Ladegerät;;Eine Zeitschaltuhr|Schon ein kurzer Stromschlag kann lebensgefährlich sein.
+Energie und Strom|1|Was macht ein Lichtschalter beim Einschalten?|Er schließt den Stromkreis;;Er erzeugt Strom;;Er speichert Licht;;Er kühlt die Lampe|Nur in einem geschlossenen Kreis kann Strom fließen.
+Energie und Strom|1|Was dreht sich im Wind und erzeugt Strom?|Windrad;;Schornstein;;Solarzelle;;Staumauer|Seine Flügel sind heute oft länger als 60 Meter.
+Energie und Strom|1|Wohin gehören leere Batterien?|In die Sammelbox;;In den Restmüll;;In die Biotonne;;Ins Altpapier|Viele Supermärkte und Drogerien nehmen sie kostenlos zurück.
+Energie und Strom|1|Wie viele Pole hat eine gewöhnliche Batterie?|Zwei;;Einen;;Drei;;Vier|Sie sind mit Plus und Minus gekennzeichnet.
+Energie und Strom|1|Was hilft beim Stromsparen?|Licht beim Rausgehen ausschalten;;Kühlschrank offen lassen;;Den Fernseher immer laufen lassen;;Fenster beim Heizen öffnen|Kleine Gewohnheiten summieren sich über das Jahr.
+Energie und Strom|1|Welche dieser Geräte brauchen Strom?|+Fernseher;;+Waschmaschine;;-Schere;;-Fahrradpumpe|Die Waschmaschine nutzt ihn vor allem zum Aufheizen des Wassers.
+Energie und Strom|1|Womit schützt man Häuser vor Blitzeinschlägen?|Mit einem Blitzableiter;;Mit einem Regenrohr;;Mit einer Fahne;;Mit einem Schornstein|Er leitet den Strom außen am Gebäude in die Erde.
+Energie und Strom|1|Woher bekommt der Mensch seine Energie?|Aus der Nahrung;;Aus der Steckdose;;Aus dem Mondlicht;;Aus dem Schlafanzug|Auf Verpackungen steht sie in Kilojoule und Kilokalorien.
+Energie und Strom|1|Holz leitet Strom genauso gut wie Kupfer.|F|Trockenes Holz ist ein Isolator, nasses leitet aber etwas.
+Energie und Strom|1|Kabel haben außen Kunststoff, damit man den Strom nicht berührt.|W|Kunststoff lässt praktisch keinen Strom durch.
+Energie und Strom|1|Welche Energie nutzt ein Staudamm mit Kraftwerk?|Wasserkraft;;Windkraft;;Kohle;;Erdgas|Das Wasser fällt durch Rohre und dreht unten Turbinen.
+Energie und Strom|1|Was sträubt sich, wenn man einen Luftballon daran reibt und ihn hochhält?|Die Haare;;Die Fingernägel;;Die Schuhe;;Die Zähne|Die elektrischen Ladungen ziehen sich gegenseitig an.
+Energie und Strom|1|Welche Lampen verbrauchen am wenigsten Strom?|LED-Lampen;;Glühlampen;;Halogenlampen;;Heizlampen|Bei Glühlampen wird fast die ganze Energie zu Wärme.
+Energie und Strom|2|In welcher Einheit misst man die elektrische Stromstärke?|=Ampere;;Ampère;;A;;Amper|Sie ist nach einem französischen Physiker benannt.
+Energie und Strom|2|In welcher Einheit gibt man den elektrischen Widerstand an?|Ohm;;Volt;;Joule;;Hertz|Als Zeichen dient der griechische Buchstabe Omega.
+Energie und Strom|2|Wie viel Volt Spannung liegt in Deutschland an einer normalen Steckdose an?|~230;;12;;1000;;10;;Volt|In den USA sind es nur etwa 120 Volt.
+Energie und Strom|2|In welcher Einheit wird der Stromverbrauch auf der Rechnung angegeben?|Kilowattstunden;;Kilovolt;;Kilogramm;;Kilometer|Mit einer davon kann man etwa zehn Liter Wasser zum Kochen bringen.
+Energie und Strom|2|Welches Bauteil verwandelt hohe Spannung in niedrige?|Transformator;;Kondensator;;Batterie;;Schalter|Er besteht meist aus zwei Drahtspulen auf einem Eisenkern.
+Energie und Strom|2|Welche dieser Stoffe leiten Strom gut?|+Kupfer;;+Aluminium;;-Gummi;;-Porzellan|Porzellan nutzt man an Strommasten gerade zum Isolieren.
+Energie und Strom|2|Woraus gewinnt ein Atomkraftwerk seine Energie?|Aus der Spaltung von Atomkernen;;Aus dem Verbrennen von Kohle;;Aus Sonnenlicht;;Aus Erdwärme|Deutschland schaltete seine letzten drei im April 2023 ab.
+Energie und Strom|2|Was macht ein Generator im Kraftwerk?|Er macht aus Bewegung Strom;;Er macht aus Strom Wasser;;Er kühlt den Dampf;;Er reinigt die Abgase|Darin bewegen sich Spulen und Magnete gegeneinander.
+Energie und Strom|2|Was kommt aus einer Haushaltssteckdose?|Wechselstrom;;Gleichstrom|Er ändert 100-mal pro Sekunde seine Richtung.
+Energie und Strom|2|Was schaltet den Strom ab, wenn zu viel davon durch eine Leitung fließt?|Die Sicherung;;Der Zähler;;Die Klingel;;Der Trafo|Sonst könnten Kabel heiß werden und brennen.
+Energie und Strom|2|Kohle, Erdöl und Erdgas entstanden aus Resten von Lebewesen.|W|Vor allem Pflanzen und winzige Meeresorganismen steckten darin.
+Energie und Strom|2|Vögel auf einer Hochspannungsleitung bekommen immer einen Schlag.|F|Sie berühren nur ein Kabel, der Strom fließt nicht durch sie hindurch.
+Energie und Strom|2|Welche Energiequelle nutzen Kraftwerke auf Island besonders stark?|Erdwärme;;Braunkohle;;Kernkraft;;Gezeiten|Heiße Quellen und Vulkane machen das dort einfach.
+Energie und Strom|2|Welcher Forscher wollte mit einem Drachen beweisen, dass Blitze elektrisch sind?|Benjamin Franklin;;Thomas Edison;;Alessandro Volta;;Nikola Tesla|Er wirkte auch an der Unabhängigkeitserklärung der USA mit.
+Energie und Strom|2|Ordne diese Geräte nach ihrem Leistungsbedarf, das sparsamste zuerst.|>LED-Lampe;;Laptop;;Staubsauger;;Elektroherd|Ein Herd mit allen Platten kann mehrere Tausend Watt ziehen.
+Energie und Strom|2|Worin hebt man Solarstrom für die Nacht auf?|In einem Batteriespeicher;;In einem Wassertank;;In einem Lichtschalter;;In einem Stromzähler|Überschüsse kann man auch ins öffentliche Netz einspeisen.
+Energie und Strom|3|Wie heißt das Verschmelzen von Atomkernen, wie es in der Sonne geschieht?|Kernfusion;;Kernspaltung;;Elektrolyse;;Fotosynthese|An Kraftwerken nach diesem Vorbild wird weltweit geforscht.
+Energie und Strom|3|Wer entdeckte 1820, dass elektrischer Strom eine Kompassnadel ablenkt?|Hans Christian Ørsted;;Georg Simon Ohm;;James Watt;;Heinrich Hertz|Der Däne bemerkte es während einer Vorlesung.
+Energie und Strom|3|Welcher Zusammenhang wird durch das Ohmsche Gesetz beschrieben?|Spannung, Strom und Widerstand;;Kraft, Masse und Weg;;Druck, Volumen und Wärme;;Licht, Farbe und Zeit|Georg Simon Ohm veröffentlichte es 1827.
+Energie und Strom|3|Wie heißt das Aufspalten von Wasser mithilfe von Strom?|Elektrolyse;;Destillation;;Filtration;;Verdunstung|Dabei entstehen die Gase Wasserstoff und Sauerstoff.
+Energie und Strom|3|Welcher Erfinder setzte sich besonders für den Wechselstrom ein?|Nikola Tesla;;Thomas Edison;;Alessandro Volta;;Samuel Morse|Er arbeitete dabei mit George Westinghouse zusammen.
+Energie und Strom|1|Was braucht ein Spielzeugauto mit Fernsteuerung, damit es fährt?|Geladene Batterien;;Benzin;;Wasser;;Wind|Der Sender in der Hand schickt die Befehle per Funk.
+Licht und Schall|1|Was entsteht hinter dir, wenn die Sonne von vorn scheint?|Ein Schatten;;Ein Regenbogen;;Ein Echo;;Eine Pfütze|Morgens und abends ist er besonders lang.
+Licht und Schall|1|Wie nennt man es, wenn der eigene Ruf von einer Bergwand zurückkommt?|Echo;;Schatten;;Spiegelung;;Gewitter|Auch in leeren Hallen kann man diesen Effekt hören.
+Licht und Schall|1|Worin siehst du dein eigenes Gesicht?|Im Spiegel;;In der Lupe;;Im Teppich;;Im Kompass|Hinter dem Glas liegt eine hauchdünne Metallschicht.
+Licht und Schall|1|Welche Farbe entsteht aus roter und gelber Malfarbe?|Orange;;Grün;;Blau;;Schwarz|Künstler nennen Rot, Gelb und Blau traditionell Grundfarben.
+Licht und Schall|1|Was wirft das meiste Licht zurück?|Weißes Papier;;Schwarzer Stoff;;Brauner Karton;;Dunkelgrünes Blatt|Schwarze Kleidung wird deshalb in der Sonne schneller warm.
+Licht und Schall|1|Womit macht ein Trommler den Ton?|Er lässt ein Fell schwingen;;Er bläst in ein Rohr;;Er streicht über Saiten;;Er drückt eine Taste|Jeder Klang beginnt mit einer schnellen Bewegung.
+Licht und Schall|1|Welche dieser Dinge sind Lichtquellen?|+Kerze;;+Taschenlampe;;-Spiegel;;-Fenster|Spiegel werfen Licht nur zurück, Fenster lassen es nur hindurch.
+Licht und Schall|1|Durch welches Material kann man hindurchsehen?|Glas;;Holz;;Pappe;;Blech|Das Fachwort für diese Eigenschaft heißt „transparent“.
+Licht und Schall|1|Katzenaugen am Fahrrad leuchten nur mit einer Batterie.|F|Sie werfen das Licht der Autoscheinwerfer zurück.
+Licht und Schall|1|Je dünner eine Gitarrensaite ist, desto höher klingt sie bei gleicher Länge und Spannung.|W|Dünne Saiten schwingen schneller hin und her.
+Licht und Schall|1|Wozu trägt man auf lauten Baustellen Kopfhörer aus dickem Kunststoff?|Zum Schutz der Ohren;;Zum Musikhören;;Zum Wärmen;;Zum Telefonieren|Zerstörte Hörzellen wachsen nicht nach.
+Licht und Schall|1|Wie klingt eine Flöte, wenn man alle Löcher schließt?|Am tiefsten;;Am höchsten;;Gar nicht;;Wie eine Trommel|Je länger die schwingende Luftsäule ist, desto tiefer wird der Ton.
+Licht und Schall|1|Wann ist der Schatten eines Baumes am kürzesten?|Mittags;;Morgens;;Abends;;Um Mitternacht|Dann steht die Sonne am höchsten.
+Licht und Schall|2|In welcher Einheit gibt man an, wie oft etwas pro Sekunde schwingt?|Hertz;;Dezibel;;Lux;;Newton|Der Kammerton a′ schwingt 440-mal pro Sekunde.
+Licht und Schall|2|Wie heißt Schall, der für Menschen zu hoch zum Hören ist?|Ultraschall;;Infraschall;;Überschall;;Nachhall|Ärzte nutzen ihn, um Babys im Bauch sichtbar zu machen.
+Licht und Schall|2|Womit kann man weißes Licht in seine Farben zerlegen?|Mit einem Prisma;;Mit einem Magneten;;Mit einem Sieb;;Mit einer Batterie|Isaac Newton machte dazu berühmte Versuche.
+Licht und Schall|2|Welche Grundfarben des Lichts nutzt ein Bildschirm?|Rot, Grün, Blau;;Rot, Gelb, Blau;;Gelb, Grün, Lila;;Schwarz, Weiß, Grau|Alle drei zusammen ergeben Weiß.
+Licht und Schall|2|Warum sieht ein Strohhalm im Wasserglas geknickt aus?|Weil Licht gebrochen wird;;Weil er weich wird;;Weil Wasser drückt;;Weil das Glas ihn biegt|Beim Übergang vom Wasser in die Luft ändert Licht seine Richtung.
+Licht und Schall|2|Warum ist der Himmel tagsüber blau?|Blaues Licht wird stärker gestreut;;Das Meer spiegelt sich;;Die Luft ist blau gefärbt;;Das All ist blau|Abends hat das Licht einen längeren Weg, dann bleibt Rot übrig.
+Licht und Schall|2|Licht braucht Luft, um sich auszubreiten.|F|Es reist mühelos durch das leere Weltall bis zu uns.
+Licht und Schall|2|Schall breitet sich in Wasser schneller aus als in Luft.|W|Dort schafft er rund 1500 Meter pro Sekunde.
+Licht und Schall|2|Welche unsichtbare Strahlung der Sonne macht Sonnenbrand?|UV-Strahlung;;Infrarotstrahlung;;Radiostrahlung;;Mikrowellen|Sonnencreme und Kleidung halten einen Großteil davon ab.
+Licht und Schall|2|Welche Strahlung spürst du als Wärme und siehst sie in Spezialkameras?|Infrarotstrahlung;;UV-Strahlung;;Röntgenstrahlung;;Radiowellen|Auch viele Fernbedienungen senden damit ihre Befehle.
+Licht und Schall|2|Welche Linse sammelt Licht in einem Punkt?|Eine nach außen gewölbte Linse;;Eine flache Scheibe;;Eine nach innen gewölbte Linse;;Eine schwarze Linse|Brillen für Weitsichtige haben solche Gläser.
+Licht und Schall|2|Welcher Knall entsteht, wenn ein Flugzeug schneller als der Schall fliegt?|Überschallknall;;Urknall;;Peitschenlaut;;Donnerschlag|Auch die Spitze einer knallenden Peitsche ist so schnell.
+Licht und Schall|2|Ordne diese Geräusche nach ihrer Lautstärke, das leiseste zuerst.|>Blätterrauschen;;Normales Gespräch;;Staubsauger;;Startendes Flugzeug|Ab etwa 85 Dezibel auf Dauer drohen Hörschäden.
+Licht und Schall|2|Welche Farben liegen im Regenbogen direkt nebeneinander?|Gelb und Grün;;Rot und Blau;;Orange und Violett;;Rot und Grün|Zwischen ihnen gibt es fließende Übergänge.
+Licht und Schall|3|Bis zu welcher Frequenz können junge Menschen etwa hören?|~20000;;1000;;100000;;2000;;Hertz|Im Alter geht die Fähigkeit für hohe Töne zurück.
+Licht und Schall|3|Wie nennt man stark gebündeltes, einfarbiges Licht?|Laser;;Blitz;;Neon;;Polarlicht|Theodore Maiman baute 1960 das erste funktionierende Gerät.
+Licht und Schall|3|Wie heißen die Lichtteilchen in der Physik?|Photonen;;Protonen;;Neutronen;;Ionen|Für Arbeiten zu ihnen erhielt Einstein den Nobelpreis.
+Licht und Schall|3|Welche Farbe hat im sichtbaren Licht die kürzeste Wellenlänge?|Violett;;Rot;;Gelb;;Grün|Dahinter schließt sich das unsichtbare Ultraviolett an.
+Licht und Schall|3|Wie heißt die Wissenschaft vom Schall?|Akustik;;Optik;;Mechanik;;Statik|Sie hilft auch beim Bau guter Konzertsäle.
+Licht und Schall|3|Wie nennt man eine Kiste mit kleinem Loch, die ein umgedrehtes Bild zeigt?|Camera obscura;;Laterna magica;;Kaleidoskop;;Periskop|Der lateinische Name bedeutet „dunkle Kammer“.
+Licht und Schall|1|Welches Tier kann selbst leuchten?|Glühwürmchen;;Marienkäfer;;Hummel;;Grashüpfer|Eigentlich ist es ein Käfer, der so in Sommernächten Partner anlockt.
+Maßeinheiten|1|Wie viele Gramm hat ein Kilogramm?|1000;;100;;500;;10|Ein Liter Wasser wiegt ziemlich genau so viel.
+Maßeinheiten|1|Wie viele Minuten hat eine Stunde?|60;;100;;24;;30|Die Einteilung geht auf die alten Babylonier zurück.
+Maßeinheiten|1|Wie viele Stunden hat ein Tag?|24;;12;;60;;20|Schon die Ägypter teilten Tag und Nacht in je zwölf Teile.
+Maßeinheiten|1|Womit misst man, wie schwer etwas ist?|Mit einer Waage;;Mit einem Lineal;;Mit einer Uhr;;Mit einem Thermometer|Schon vor Jahrtausenden wog man damit Waren auf Märkten.
+Maßeinheiten|1|In welcher Einheit steht der Inhalt auf einer Milchpackung?|Liter;;Meter;;Kilogramm;;Grad|Ein Würfel mit zehn Zentimetern Kantenlänge fasst genau einen davon.
+Maßeinheiten|1|Wie viele Stück sind ein Dutzend?|Zwölf;;Zehn;;Zwanzig;;Sechs|Ein Zehnerpack Eier ist also kein ganzes.
+Maßeinheiten|1|Womit misst du am besten die Länge eines Bleistifts?|Mit einem Lineal;;Mit einer Waage;;Mit einer Stoppuhr;;Mit einem Messbecher|Schulexemplare sind meist 30 Zentimeter lang.
+Maßeinheiten|1|Ein Kilometer ist länger als eine englische Meile.|F|Eine Meile entspricht gut 1,6 Kilometern.
+Maßeinheiten|1|Eine Minute hat 60 Sekunden.|W|Ganz selten wurde sogar eine zusätzliche Schaltsekunde eingefügt.
+Maßeinheiten|1|Ordne diese Längen, die kürzeste zuerst.|>Millimeter;;Zentimeter;;Meter;;Kilometer|Sie alle bauen auf der Zahl Zehn auf.
+Maßeinheiten|1|Welche dieser Einheiten sind Zeiteinheiten?|+Sekunde;;+Stunde;;-Liter;;-Gramm|Die Sekunde ist heute über die Schwingung von Cäsium-Atomen festgelegt.
+Maßeinheiten|1|Wie viele Meter hat eine übliche Laufbahnrunde im Stadion?|400;;100;;1000;;250|Für einen Kilometer braucht man also zweieinhalb Runden.
+Maßeinheiten|1|Wie viele Kilogramm hat eine Tonne?|1000;;100;;10.000;;500|Ein kleines Auto wiegt ungefähr so viel.
+Maßeinheiten|2|Wie viele Milliliter hat ein Liter?|=1000;;1.000;;tausend;;eintausend|In einen Teelöffel passen etwa fünf davon.
+Maßeinheiten|2|Wofür steht die Vorsilbe „Kilo“?|Tausend;;Hundert;;Million;;Zehn|Sie stammt vom griechischen Wort „chilioi“.
+Maßeinheiten|2|Wofür steht die Vorsilbe „Mega“?|Million;;Tausend;;Milliarde;;Hundert|Im Griechischen bedeutet das Wort einfach „groß“.
+Maßeinheiten|2|Wie viele Zentimeter misst ein Zoll?|2,54;;1;;5;;10|Die Größe von Bildschirmen und Fahrradreifen gibt man darin an.
+Maßeinheiten|2|In welcher Einheit misst man auf See die Geschwindigkeit?|Knoten;;Faden;;Anker;;Ellen|Früher zählte man dafür Markierungen an einer auslaufenden Leine.
+Maßeinheiten|2|Wie lang ist eine Seemeile?|1852 Meter;;1000 Meter;;1609 Meter;;2500 Meter|Sie leitet sich vom Umfang der Erdkugel ab.
+Maßeinheiten|2|Wie viele Quadratmeter hat ein Hektar?|10.000;;1000;;100;;100.000|Das ist rund 1,4-mal so viel wie ein übliches Fußballfeld.
+Maßeinheiten|2|Wie viele Gramm hat ein deutsches Pfund?|500;;100;;250;;1000|Ein englisches Pfund ist mit rund 454 Gramm etwas leichter.
+Maßeinheiten|2|Bei wie viel Grad Fahrenheit gefriert Wasser?|32;;0;;100;;12|Der Siedepunkt liegt auf dieser Skala bei 212 Grad.
+Maßeinheiten|2|In welcher Einheit gibt man das Gewicht von Diamanten an?|Karat;;Unze;;Gramm;;Pfund|Eine davon entspricht nur 0,2 Gramm.
+Maßeinheiten|2|Kilogramm und Meter gehören zum Internationalen Einheitensystem.|W|Es umfasst insgesamt sieben Basiseinheiten.
+Maßeinheiten|2|Ein Nanometer ist größer als ein Millimeter.|F|In einen Millimeter passen eine Million Nanometer.
+Maßeinheiten|2|Mit welchem Gerät misst man die Luftfeuchtigkeit?|Hygrometer;;Barometer;;Amperemeter;;Tachometer|In Wohnräumen gelten 40 bis 60 Prozent als angenehm.
+Maßeinheiten|2|Welche dieser Einheiten messen eine Länge?|+Zoll;;+Meile;;-Pfund;;-Karat|Der englische Fuß gehört ebenfalls zu den Längenmaßen.
+Maßeinheiten|2|Ordne diese Gewichte, das leichteste zuerst.|>Milligramm;;Gramm;;Kilogramm;;Tonne|Von Stufe zu Stufe wird es hier tausendmal schwerer.
+Maßeinheiten|3|In welcher Einheit misst man die Energie im internationalen System?|Joule;;Newton;;Ampere;;Pascal|Eine Kilokalorie entspricht rund 4184 davon.
+Maßeinheiten|3|Wie heißt die Einheit für den Druck, benannt nach einem Franzosen?|Pascal;;Ampere;;Coulomb;;Becquerel|Er baute als junger Mann auch eine Rechenmaschine.
+Maßeinheiten|3|Was misst man mit der Einheit Lux?|Beleuchtungsstärke;;Lautstärke;;Magnetismus;;Luftdruck|Sonnenlicht im Sommer erreicht bis zu 100.000 davon.
+Maßeinheiten|3|Welche Einheit misst radioaktive Zerfälle pro Sekunde?|Becquerel;;Sievert;;Tesla;;Kelvin|Henri Becquerel entdeckte die Radioaktivität 1896.
+Maßeinheiten|3|In welcher Stadt lag das „Urkilogramm“, das bis 2019 als Vergleich galt?|Sèvres bei Paris;;London;;Genf;;Berlin|Heute ist das Kilogramm über eine Naturkonstante festgelegt.
+Maßeinheiten|3|Was misst eine „Astronomische Einheit“?|Den Abstand von Erde und Sonne;;Den Durchmesser des Mondes;;Das Alter des Universums;;Die Masse der Sonne|Sie beträgt rund 150 Millionen Kilometer.
+Maßeinheiten|1|Wie viele Monate haben genau 31 Tage?|Sieben;;Fünf;;Sechs;;Zwölf|An den Knöcheln der Faust lassen sie sich abzählen.
+Mathematik|1|Wie viele Ecken hat ein Dreieck?|Drei;;Vier;;Zwei;;Fünf|Diese Form ist besonders stabil, darum steckt sie in vielen Brücken.
+Mathematik|1|Wie heißt ein Viereck mit vier gleich langen Seiten und rechten Winkeln?|Quadrat;;Trapez;;Drachen;;Kreis|Es ist zugleich ein besonderes Rechteck.
+Mathematik|1|Wie nennt man das Ergebnis, wenn man zwei Zahlen zusammenzählt?|Summe;;Differenz;;Produkt;;Quotient|Die Zahlen, die man addiert, heißen Summanden.
+Mathematik|1|Welche dieser Zahlen ist gerade?|18;;7;;21;;35|Gerade Zahlen lassen sich ohne Rest durch zwei teilen.
+Mathematik|1|Wie viele Flächen hat ein Würfel?|Sechs;;Vier;;Acht;;Zwölf|Beim Spielwürfel ergeben gegenüberliegende Seiten zusammen immer sieben.
+Mathematik|1|Wie viele Ecken hat ein Kreis?|Keine;;Eine;;Vier;;Hundert|Alle Punkte am Rand sind gleich weit von der Mitte entfernt.
+Mathematik|1|Was ist die Hälfte von 90?|45;;40;;50;;35|Ein halber rechter Winkel hat genauso viele Grad.
+Mathematik|1|Welche Form hat ein Fußball ungefähr?|Kugel;;Würfel;;Kegel;;Zylinder|Der klassische Ball ist aus Fünfecken und Sechsecken genäht.
+Mathematik|1|Mit welcher Zahl kann man malnehmen, ohne dass sich etwas ändert?|Eins;;Null;;Zwei;;Zehn|Beim Zusammenzählen ist es die Null, die nichts verändert.
+Mathematik|1|Welche Zahl kommt als Nächstes: 2, 4, 8, 16, …?|=32;;zweiunddreißig|Durch das Verdoppeln wächst die Reihe rasend schnell.
+Mathematik|1|Welche Form hat eine Eistüte ohne Eis?|Kegel;;Kugel;;Würfel;;Pyramide|Auch viele Vulkane haben ungefähr diese Form.
+Mathematik|1|Ein Rechteck hat vier rechte Winkel.|W|Türen, Hefte und Bildschirme sind meistens so geformt.
+Mathematik|1|Die Zahl 100 ist größer als die Zahl 99,9.|W|Der Unterschied beträgt nur ein Zehntel.
+Mathematik|1|Ein halber Kuchen ist kleiner als ein Viertel desselben Kuchens.|F|In eine Hälfte passen genau zwei Viertel.
+Mathematik|1|Ordne diese Zahlen von klein nach groß.|>Ein Viertel;;Ein Halb;;Drei Viertel;;Ein Ganzes|Als Kommazahlen sind es 0,25, 0,5, 0,75 und 1.
+Mathematik|1|Wie viele Cent sind ein Viertel von einem Euro?|25;;20;;50;;40|In den USA gibt es dafür eine eigene Münze, den Quarter.
+Mathematik|2|Wie heißt die Zahl, mit der man Umfang und Durchmesser eines Kreises verbindet?|Pi;;Eulersche Zahl;;Goldener Schnitt;;Primzahl|Am 14. März wird ihr zu Ehren gefeiert.
+Mathematik|2|Wie nennt man Zahlen, die nur durch eins und sich selbst teilbar sind?|=Primzahlen;;Primzahl;;die Primzahlen|Schon Euklid bewies, dass es unendlich viele davon gibt.
+Mathematik|2|Welche dieser Zahlen sind Primzahlen?|+7;;+13;;-9;;-15|Die einzige gerade Zahl dieser Art ist die Zwei.
+Mathematik|2|Wie viel Grad ergeben die Winkel eines Dreiecks zusammen?|180;;90;;360;;270|Reißt man die Ecken ab und legt sie aneinander, entsteht eine Gerade.
+Mathematik|2|Wie viel Grad hat ein voller Kreis?|360;;180;;100;;400|Die Zahl lässt sich besonders gut teilen.
+Mathematik|2|Was ist die Quadratwurzel aus 81?|9;;8;;40,5;;18|Gesucht ist die positive Zahl, die mit sich selbst malgenommen 81 ergibt.
+Mathematik|2|Nach welchem Griechen ist der Satz a² + b² = c² benannt?|Pythagoras;;Archimedes;;Thales;;Euklid|Er gilt nur in Dreiecken mit einem rechten Winkel.
+Mathematik|2|Wie viel sind 20 Prozent von 50 Euro?|10 Euro;;5 Euro;;20 Euro;;2,50 Euro|„Prozent“ bedeutet „von hundert“.
+Mathematik|2|Wie nennt man das Ergebnis einer Multiplikation?|Produkt;;Summe;;Quotient;;Differenz|Die beiden Zahlen, die man malnimmt, heißen Faktoren.
+Mathematik|2|Welche Zahl steht für das römische Zeichen X?|10;;5;;50;;100|Eine Null kannten die Römer in ihrem System nicht.
+Mathematik|2|Wie hoch ist die Chance, mit einem Würfel eine Sechs zu werfen?|1 von 6;;1 von 2;;1 von 3;;1 von 12|Der Würfel merkt sich nicht, was vorher gefallen ist.
+Mathematik|2|Wie viele Nullen hat eine Milliarde?|~9;;3;;15;;1;;Nullen|Im Englischen heißt diese Zahl „billion“.
+Mathematik|2|Eins ist eine Primzahl.|F|Primzahlen haben genau zwei Teiler, die Eins hat aber nur einen.
+Mathematik|2|Minus mal minus ergibt plus.|W|Das Produkt aus −3 und −4 ist zum Beispiel 12.
+Mathematik|2|Wie viele Kanten hat ein Würfel?|Zwölf;;Acht;;Sechs;;Zehn|Um ihn als Drahtmodell zu bauen, braucht man also so viele Stäbe.
+Mathematik|2|Welcher Mathematiker soll als Schüler blitzschnell 1 bis 100 addiert haben?|Carl Friedrich Gauß;;Leonhard Euler;;Adam Ries;;Gottfried Wilhelm Leibniz|Sein Trick: Er bildete 50 Paare mit der Summe 101.
+Mathematik|2|Welcher Rechenmeister steckt in der Redewendung „Das macht nach …“?|Adam Ries;;Carl Friedrich Gauß;;Johannes Kepler;;Albert Einstein|Seine Rechenbücher aus dem 16. Jahrhundert waren sehr beliebt.
+Mathematik|3|Welche Zahlenfolge beginnt mit 1, 1, 2, 3, 5, 8?|Fibonacci-Folge;;Primzahlfolge;;Quadratzahlfolge;;Euler-Folge|Man findet sie auch in den Spiralen von Sonnenblumen.
+Mathematik|3|Wie heißt die längste Seite im rechtwinkligen Dreieck?|Hypotenuse;;Kathete;;Diagonale;;Tangente|Sie liegt immer dem rechten Winkel gegenüber.
+Mathematik|3|Wie nennt man das Band mit nur einer Seite und einer Kante?|Möbiusband;;Gummiband;;Fließband;;Eulerband|Man bastelt es, indem man einen Papierstreifen verdreht zusammenklebt.
+Mathematik|3|Welcher Körper hat genau zwanzig gleiche Dreiecke als Flächen?|Ikosaeder;;Oktaeder;;Tetraeder;;Dodekaeder|Er gehört zu den fünf platonischen Körpern.
+Mathematik|3|Aus welcher Kultur stammen die Ziffern von 0 bis 9 ursprünglich?|Aus Indien;;Aus Rom;;Aus Griechenland;;Aus Ägypten|Über arabische Gelehrte kamen sie später nach Europa.
+Gesundheit|1|Wie oft am Tag sollte man mindestens Zähne putzen?|Zweimal;;Einmal pro Woche;;Zehnmal;;Einmal im Monat|Zahnärzte empfehlen jeweils mindestens zwei Minuten.
+Gesundheit|1|Was sollte man vor dem Essen tun?|Hände waschen;;Haare waschen;;Schuhe putzen;;Zähne ziehen|Seife entfernt dabei auch viele Krankheitserreger.
+Gesundheit|1|Wohin sollte man niesen, wenn man kein Taschentuch hat?|In die Armbeuge;;In die Hand;;In die Luft;;Auf den Tisch|So landen weniger Keime auf Türklinken.
+Gesundheit|1|Welche Telefonnummer wählt man in Deutschland bei einem medizinischen Notfall?|112;;110;;115;;911|Sie gilt in allen Ländern der Europäischen Union.
+Gesundheit|1|Was gilt als bester Durstlöscher?|Wasser;;Cola;;Kakao;;Limonade|Kinder sollten etwa einen Liter pro Tag trinken, bei Hitze mehr.
+Gesundheit|1|Was klebt man auf eine kleine Schürfwunde?|Ein Pflaster;;Ein Klebeband;;Einen Aufkleber;;Eine Briefmarke|Das bekannte Hansaplast gibt es seit 1922.
+Gesundheit|1|Was hat man, wenn die Körpertemperatur auf 39 Grad steigt?|Fieber;;Schluckauf;;Schnupfen;;Heißhunger|Mit der höheren Temperatur wehrt sich der Körper gegen Erreger.
+Gesundheit|1|Wer untersucht und behandelt kranke Zähne?|Zahnarzt;;Augenarzt;;Kinderarzt;;Hautarzt|Zweimal im Jahr ist eine Kontrolle sinnvoll.
+Gesundheit|1|Was schützt beim Fahrradfahren den Kopf?|Ein Helm;;Eine Mütze;;Ein Stirnband;;Eine Kapuze|Nach einem heftigen Sturz sollte man ihn ersetzen.
+Gesundheit|1|Welche Lebensmittel enthalten viele Vitamine?|+Paprika;;+Orangen;;-Gummibärchen;;-Limonade|Rote Paprika enthält sogar mehr Vitamin C als Orangen.
+Gesundheit|1|Bewegung an der frischen Luft ist gut für den Körper.|W|Für Kinder wird mindestens eine Stunde am Tag empfohlen.
+Gesundheit|1|Bonbons sind gut für die Zähne.|F|Bakterien verwandeln Zucker in Säure, die den Zahnschmelz angreift.
+Gesundheit|1|Was ist bei einer Erkältung oft verstopft?|Die Nase;;Das Knie;;Der Magen;;Das Auge|Viel trinken hält die Schleimhäute feucht.
+Gesundheit|1|Wie viele Stunden Schlaf brauchen Grundschulkinder etwa pro Nacht?|9 bis 12;;3 bis 4;;5 bis 6;;16 bis 18|Im Schlaf verarbeitet das Gehirn, was man gelernt hat.
+Gesundheit|1|Womit hört die Ärztin das Herz ab?|=Stethoskop;;Stetoskop;;mit einem Stethoskop;;Hörrohr;;Stethoskob|Das erste bestand 1816 aus einem zusammengerollten Papierbogen.
+Gesundheit|1|Was sollte man tun, bevor man in die pralle Sonne geht?|Sich eincremen;;Sich abtrocknen;;Haare föhnen;;Zähne putzen|Nach dem Baden sollte man den Schutz erneuern.
+Gesundheit|2|Welcher Nährstoff ist besonders wichtig für den Aufbau von Muskeln?|Eiweiß;;Zucker;;Salz;;Koffein|Er steckt in Eiern, Milch, Fisch und Hülsenfrüchten.
+Gesundheit|2|Wogegen helfen Antibiotika?|Gegen Bakterien;;Gegen Viren;;Gegen Knochenbrüche;;Gegen Sonnenbrand|Bei einer gewöhnlichen Erkältung sind sie deshalb nutzlos.
+Gesundheit|2|Was trainiert eine Impfung?|Das Immunsystem;;Die Muskeln;;Die Augen;;Die Stimme|Der Körper merkt sich, wie er den Erreger bekämpfen kann.
+Gesundheit|2|Wer führte 1796 die erste Impfung mit Kuhpocken durch?|Edward Jenner;;Louis Pasteur;;Robert Koch;;Emil von Behring|Seit 1980 gelten die Pocken weltweit als ausgerottet.
+Gesundheit|2|Welche Krankheit bekamen Seeleute früher durch fehlendes Vitamin C?|Skorbut;;Malaria;;Masern;;Diphtherie|Zitronen und Sauerkraut an Bord halfen dagegen.
+Gesundheit|2|Welche Tiere übertragen Malaria?|Stechmücken;;Zecken;;Flöhe;;Fliegen|Nur Weibchen der Gattung Anopheles geben den Erreger weiter.
+Gesundheit|2|Welches Insekt springt, sticht und plagt häufig Hunde und Katzen?|Floh;;Biene;;Libelle;;Ohrwurm|Er springt mehr als das Hundertfache seiner Körperlänge.
+Gesundheit|2|Wo lauern Zecken meistens?|In Gras und Gebüsch;;Auf hohen Baumwipfeln;;Im Kühlschrank;;Im Meer|Nach einem Waldausflug sollte man den Körper absuchen.
+Gesundheit|2|Wofür ist der Mineralstoff Eisen im Körper wichtig?|Für den Sauerstofftransport;;Für die Haarfarbe;;Für das Sehen;;Für die Stimme|Linsen, Haferflocken und Fleisch enthalten recht viel davon.
+Gesundheit|2|Wie nennt man Menschen, die kein Fleisch essen?|Vegetarier;;Diabetiker;;Allergiker;;Statiker|Wer auch auf Milch und Eier verzichtet, lebt vegan.
+Gesundheit|2|Wie hoch ist die normale Körpertemperatur ungefähr?|~37;;25;;50;;1;;Grad Celsius|Frühmorgens ist sie meist am niedrigsten.
+Gesundheit|2|Ein Muskelkater entsteht durch winzige Risse in Muskelfasern.|W|Nach ein paar Tagen ist er von allein verschwunden.
+Gesundheit|2|Wer friert, bekommt allein dadurch ohne Viren eine Grippe.|F|Die Krankheit wird immer durch Influenzaviren ausgelöst.
+Gesundheit|2|Worauf reagieren Menschen mit Heuschnupfen?|Auf Pollen;;Auf Hühnereier;;Auf Schokolade;;Auf Staubzucker|Hasel und Erle blühen oft schon im Januar oder Februar.
+Gesundheit|2|Ordne die Schritte beim gründlichen Händewaschen.|>Hände nass machen;;Hände einseifen;;Seife abspülen;;Hände abtrocknen|Das Einseifen sollte mindestens 20 Sekunden dauern.
+Gesundheit|2|Welche dieser Krankheiten werden durch Viren ausgelöst?|+Masern;;+Windpocken;;-Karies;;-Knochenbruch|Gegen beide gibt es eine Impfung.
+Gesundheit|2|In welcher Stellung lagert man einen Bewusstlosen, der normal atmet?|In der stabilen Seitenlage;;Im Kopfstand;;Sitzend auf einem Stuhl;;Auf dem Bauch|So kann nichts in die Atemwege laufen.
+Gesundheit|3|Wie nennt man eine Krankheitswelle, die sich über Kontinente ausbreitet?|Pandemie;;Allergie;;Therapie;;Anämie|Die Spanische Grippe ab 1918 war eine der schwersten.
+Gesundheit|3|Wie heißt der Fachbegriff für Bluthochdruck?|Hypertonie;;Hypotonie;;Hypothermie;;Anämie|Salzarmes Essen und Bewegung können ihn senken.
+Gesundheit|3|Ab welcher Zahl von Herzschlägen pro Minute spricht man in Ruhe von Herzrasen?|Über 100;;Über 40;;Über 60;;Über 300|Ausdauersportler haben oft einen Ruhepuls unter 60.
+Sinne|1|Wie viele klassische Sinne hat der Mensch?|Fünf;;Drei;;Sieben;;Zehn|Forscher zählen weitere hinzu, etwa den Gleichgewichtssinn.
+Sinne|1|Womit nehmen wir Musik wahr?|Mit den Ohren;;Mit den Augen;;Mit der Zunge;;Mit der Nase|Tiefe Bässe kann man zusätzlich im Bauch spüren.
+Sinne|1|Womit schmecken wir hauptsächlich?|Mit der Zunge;;Mit den Zähnen;;Mit den Lippen;;Mit dem Kinn|Auf ihr sitzen Tausende Geschmacksknospen.
+Sinne|1|Wie schmeckt Zucker?|Süß;;Salzig;;Sauer;;Bitter|Schon Neugeborene mögen diesen Geschmack.
+Sinne|1|Welcher Geschmack ist typisch für dunklen Kakao ohne Zucker?|Bitter;;Süß;;Salzig;;Sauer|In der Natur warnt er oft vor giftigen Pflanzen.
+Sinne|1|Was hilft Menschen, die schlecht sehen?|Eine Brille;;Ein Hörgerät;;Ein Gehstock;;Ein Mundschutz|Die ersten entstanden im 13. Jahrhundert in Italien.
+Sinne|1|Was benutzen viele schwerhörige Menschen?|Ein Hörgerät;;Eine Brille;;Eine Lupe;;Eine Zahnspange|Es verstärkt Geräusche mit einem winzigen Mikrofon.
+Sinne|1|Wie heißt die Schrift aus fühlbaren Punkten für blinde Menschen?|Brailleschrift;;Keilschrift;;Morseschrift;;Runenschrift|Louis Braille entwickelte sie als Jugendlicher in Frankreich.
+Sinne|1|Welcher Sinn sitzt in der Haut?|Tastsinn;;Hörsinn;;Sehsinn;;Geruchssinn|Besonders empfindlich sind Fingerspitzen und Lippen.
+Sinne|1|Was passiert mit der Pupille, wenn es sehr hell wird?|Sie wird kleiner;;Sie wird größer;;Sie wird blau;;Sie verschwindet|So kommt weniger Licht ins Augeninnere.
+Sinne|1|Mit zugehaltener Nase schmeckt man Speisen genauso gut wie sonst.|F|Ein großer Teil des Geschmacks entsteht durch Gerüche.
+Sinne|1|Hunde können viel besser riechen als Menschen.|W|Darum helfen sie bei der Suche nach vermissten Personen.
+Sinne|1|Wozu blinzeln wir ständig?|Damit das Auge feucht bleibt;;Damit wir besser hören;;Damit wir wach werden;;Damit die Wimpern wachsen|Das geschieht etwa 10- bis 20-mal in der Minute.
+Sinne|1|Womit fühlt man am besten, ob ein Stoff weich ist?|Mit den Fingerspitzen;;Mit dem Ellenbogen;;Mit den Haaren;;Mit den Zähnen|Dort liegen besonders viele Tastkörperchen dicht beieinander.
+Sinne|1|Woraus bestehen Tränen vor allem?|Aus Salzwasser;;Aus Zuckerwasser;;Aus Öl;;Aus Milch|Sie spülen Staub aus dem Auge und töten Keime ab.
+Sinne|1|Was kann man riechen?|+Den Duft von Rosen;;+Verbrannten Toast;;-Einen Regenbogen;;-Magnetismus|Gerüche wecken oft besonders starke Erinnerungen.
+Sinne|2|Wie heißt die fünfte Geschmacksrichtung neben süß, sauer, salzig und bitter?|=Umami;;umami;;Umammi;;herzhaft|Das japanische Wort bedeutet so viel wie „Köstlichkeit“.
+Sinne|2|In welchem Teil des Auges sitzen die lichtempfindlichen Zellen?|Netzhaut;;Hornhaut;;Lederhaut;;Bindehaut|Das Bild kommt dort auf dem Kopf stehend an.
+Sinne|2|Welche Sinneszellen im Auge sind für das Farbsehen da?|Zapfen;;Stäbchen;;Härchen;;Knospen|Drei verschiedene Sorten reichen für Millionen Farbtöne.
+Sinne|2|Warum sehen wir nachts fast nur Grautöne?|Die Farbzellen brauchen viel Licht;;Die Farben verschwinden;;Die Pupille schließt sich;;Das Gehirn schläft|Die empfindlichen Stäbchen können keine Farben unterscheiden.
+Sinne|2|Wie nennt man jemanden, der Dinge nur in der Nähe scharf sieht?|Kurzsichtig;;Weitsichtig;;Farbenblind;;Nachtblind|Häufig ist der Augapfel dann etwas zu lang.
+Sinne|2|Wo liegt der Gleichgewichtssinn?|Im Innenohr;;In der Nase;;In den Fußsohlen;;Im Magen|Drei Bogengänge melden jede Drehung des Kopfes.
+Sinne|2|Welcher Teil des Ohrs beginnt zu schwingen, wenn Schall eintrifft?|Trommelfell;;Ohrläppchen;;Ohrmuschel;;Gehörgang|Es ist nur etwa einen Zehntelmillimeter dick.
+Sinne|2|Warum haben wir zwei Augen nebeneinander?|Damit wir räumlich sehen;;Damit wir Farben sehen;;Damit wir weniger blinzeln;;Damit wir im Dunkeln sehen|Das Gehirn vergleicht die beiden leicht verschobenen Bilder.
+Sinne|2|Die Haut spürt Druck, Wärme, Kälte und Schmerz.|W|Dafür gibt es jeweils eigene Sensoren.
+Sinne|2|Süß schmeckt man nur an der Zungenspitze.|F|Alle Geschmacksrichtungen nimmt man auf der gesamten Zunge wahr.
+Sinne|2|Scharf ist eigentlich kein Geschmack, sondern ein Schmerzreiz.|W|Der Stoff Capsaicin in Chilis reizt Wärmesensoren.
+Sinne|2|Womit kann eine Schlange riechen?|Mit der Zunge;;Mit dem Schwanz;;Mit den Schuppen;;Mit den Ohren|Sie führt Duftstoffe an ein Organ im Gaumendach.
+Sinne|2|Welche Tiere orientieren sich nachts mit Ultraschallrufen?|Fledermäuse;;Eulen;;Igel;;Marder|Am Echo erkennen sie sogar die Größe eines Insekts.
+Sinne|2|Welche Lichtart können Bienen sehen, Menschen aber nicht?|Ultraviolettes Licht;;Rotes Licht;;Grünes Licht;;Gelbes Licht|Viele Blüten tragen darin sichtbare Muster als Wegweiser.
+Sinne|2|Ordne den Weg des Lichts durch das Auge von außen nach innen.|>Hornhaut;;Pupille;;Linse;;Netzhaut|Danach schickt der Sehnerv die Signale ins Gehirn.
+Sinne|2|Welche dieser Teile gehören zum Ohr?|+Hammer;;+Amboss;;-Iris;;-Netzhaut|Beides sind winzige Knöchelchen im Mittelohr.
+Sinne|3|Wie heißt die schneckenförmige Struktur im Innenohr, in der Hören entsteht?|Cochlea;;Cornea;;Retina;;Trachea|Der lateinische Name bedeutet tatsächlich Schnecke.
+Sinne|3|Wie nennt man die Stelle der Netzhaut, an der man nichts sieht?|Blinder Fleck;;Gelber Fleck;;Toter Winkel;;Grauer Star|Dort verlässt der Sehnerv das Auge.
+Sinne|3|Welche Eintrübung der Augenlinse kommt oft im Alter vor?|Grauer Star;;Grüner Star;;Schielen;;Bindehautentzündung|Bei einer kurzen Operation wird eine künstliche Linse eingesetzt.
+Sinne|3|Wie heißt die Fähigkeit, bei der jemand zum Beispiel Töne als Farben erlebt?|Synästhesie;;Amnesie;;Anästhesie;;Akustik|Meist ist sie angeboren und kommt in Familien gehäuft vor.
+Sinne|1|Welches Tier ist für seine besonders scharfen Augen bekannt?|Adler;;Maulwurf;;Igel;;Regenwurm|Beutetiere entdeckt er aus großer Höhe.
+Knochen und Muskeln|1|Was schützt das Herz und die Lunge?|Der Brustkorb;;Der Schädel;;Das Becken;;Die Kniescheibe|Beim Einatmen hebt und weitet er sich.
+Knochen und Muskeln|1|Wie heißt die Reihe von Knochen in der Mitte des Rückens?|Wirbelsäule;;Schulterblatt;;Brustbein;;Schlüsselbein|Zwischen den einzelnen Knochen liegen elastische Bandscheiben.
+Knochen und Muskeln|1|Womit bewegen wir unseren Körper?|Mit den Muskeln;;Mit den Haaren;;Mit den Nägeln;;Mit der Leber|Sie können nur ziehen, nicht schieben.
+Knochen und Muskeln|1|Was macht der Arzt häufig bei einem gebrochenen Arm?|Er legt einen Gips an;;Er setzt eine Brille auf;;Er bohrt einen Zahn;;Er verordnet Hustensaft|Vorher zeigt ein Röntgenbild, wo die Bruchstelle liegt.
+Knochen und Muskeln|1|Wie nennt man das ganze Knochengerüst des Körpers?|Skelett;;Muskulatur;;Gelenk;;Gebiss|Es macht nur etwa ein Achtel des Körpergewichts aus.
+Knochen und Muskeln|1|Welches Mineral aus Milch und Käse macht Knochen fest?|Calcium;;Kochsalz;;Gold;;Kupfer|Auch Brokkoli und manche Mineralwässer liefern viel davon.
+Knochen und Muskeln|1|Wo befindet sich der Bizeps?|Am Oberarm;;Am Rücken;;Am Unterschenkel;;Am Bauch|Sein Name bedeutet, dass er zwei Köpfe hat.
+Knochen und Muskeln|1|Was verbindet zwei Knochen beweglich miteinander?|Ein Gelenk;;Ein Nerv;;Eine Ader;;Eine Drüse|Knorpel und eine Flüssigkeit sorgen dafür, dass nichts reibt.
+Knochen und Muskeln|1|Das Herz ist ein Muskel.|W|Anders als Arm- und Beinmuskeln ermüdet es nicht.
+Knochen und Muskeln|1|Gebrochene Knochen können nie wieder zusammenwachsen.|F|Bei Kindern heilt ein Bruch oft schon in wenigen Wochen.
+Knochen und Muskeln|1|Regenwürmer haben viele kleine Knochen.|F|Sie bewegen sich nur mit Muskeln und Flüssigkeit im Körper.
+Knochen und Muskeln|1|Welche dieser Tiere haben ein Skelett aus Knochen?|+Frosch;;+Pferd;;-Schnecke;;-Qualle|Quallen bestehen fast vollständig aus Wasser.
+Knochen und Muskeln|1|Welche Farbe haben die Knochen auf einem Röntgenbild?|Weiß;;Rot;;Grün;;Blau|Sie halten mehr Strahlung zurück als weiches Gewebe.
+Knochen und Muskeln|1|Wie viele Zehen hat ein Mensch gewöhnlich an einem Fuß?|Fünf;;Vier;;Sechs;;Zehn|Der große Zeh hat nur zwei Knochen, die anderen haben drei.
+Knochen und Muskeln|1|Was tut man, um Muskeln stärker zu machen?|Regelmäßig trainieren;;Nur schlafen;;Viele Süßigkeiten essen;;Lange fernsehen|In den Pausen danach wächst der Muskel.
+Knochen und Muskeln|1|Welches Gelenk wird vorn von einer eigenen Knochenscheibe geschützt?|Knie;;Ellenbogen;;Handgelenk;;Schulter|Säuglinge haben dort zunächst nur Knorpel.
+Knochen und Muskeln|1|Aus welchem Material ist die Ohrmuschel innen?|Knorpel;;Knochen;;Horn;;Holz|Deshalb lässt sie sich verbiegen und springt wieder zurück.
+Knochen und Muskeln|2|Wie heißt die kräftige Sehne hinten über der Ferse?|=Achillessehne;;Achilles-Sehne;;die Achillessehne;;Achilessehne|Sie trägt den Namen eines Helden der griechischen Sage.
+Knochen und Muskeln|2|Welche zwei Knochen liegen im Unterarm?|Elle und Speiche;;Schien- und Wadenbein;;Hammer und Amboss;;Atlas und Axis|Beim Drehen der Hand überkreuzen sie sich.
+Knochen und Muskeln|2|Welche zwei Knochen liegen im Unterschenkel?|Schien- und Wadenbein;;Elle und Speiche;;Becken und Kreuzbein;;Rippe und Brustbein|Der dünnere von beiden sitzt an der Außenseite.
+Knochen und Muskeln|2|Wie viele Rippen haben die meisten Menschen?|~24;;6;;60;;2;;Rippen|Die beiden untersten Paare enden frei und heißen fliegende Rippen.
+Knochen und Muskeln|2|Welcher Muskel streckt den Arm und ist der Gegenspieler des Bizeps?|Trizeps;;Quadrizeps;;Deltamuskel;;Wadenmuskel|Muskeln arbeiten fast immer als solche Paare.
+Knochen und Muskeln|2|Welche Art von Gelenk ist die Hüfte?|Kugelgelenk;;Scharniergelenk;;Sattelgelenk;;Drehgelenk|Es erlaubt Bewegungen in fast alle Richtungen.
+Knochen und Muskeln|2|Welche Art von Gelenk verbindet die Fingerglieder?|Scharniergelenk;;Kugelgelenk;;Sattelgelenk;;Drehgelenk|Es bewegt sich wie eine Tür nur in eine Richtung hin und her.
+Knochen und Muskeln|2|Was verbindet Muskeln mit Knochen?|Sehnen;;Nerven;;Venen;;Bandscheiben|Bänder verbinden dagegen Knochen mit Knochen.
+Knochen und Muskeln|2|Wie viele Halswirbel hat eine Giraffe?|Sieben;;Vierzehn;;Zwanzig;;Fünfzig|Der Mensch hat genauso viele, nur sind sie viel kürzer.
+Knochen und Muskeln|2|Menschen sind morgens etwas größer als abends.|W|Tagsüber werden die Bandscheiben zusammengedrückt.
+Knochen und Muskeln|2|Haie haben ein Skelett aus harten Knochen.|F|Bei ihnen besteht es aus Knorpel, das spart Gewicht.
+Knochen und Muskeln|2|Welche dieser Knochen gehören zum Schädel?|+Unterkiefer;;+Stirnbein;;-Speiche;;-Wadenbein|Er setzt sich aus mehr als zwanzig Teilen zusammen.
+Knochen und Muskeln|2|Ordne diese Gelenke des Beins und Fußes von oben nach unten.|>Hüftgelenk;;Kniegelenk;;Sprunggelenk;;Zehengelenk|Das Kniegelenk ist das größte Gelenk des Körpers.
+Knochen und Muskeln|2|Was machen Muskeln beim Zittern vor Kälte?|Sie erzeugen Wärme;;Sie speichern Fett;;Sie kühlen das Blut;;Sie bilden Schweiß|Sie spannen und lockern sich dabei viele Male pro Sekunde.
+Knochen und Muskeln|2|Welcher Körperteil besteht aus 27 einzelnen Knochen?|Die Hand;;Der Oberarm;;Das Knie;;Die Schulter|So sind feine Bewegungen wie Schreiben möglich.
+Knochen und Muskeln|3|Wie heißt der größte Muskel des Menschen?|Großer Gesäßmuskel;;Zungenmuskel;;Wadenmuskel;;Kaumuskel|Er richtet uns beim Aufstehen und Treppensteigen auf.
+Knochen und Muskeln|3|Wie heißt der oberste Halswirbel, der den Kopf trägt?|Atlas;;Axis;;Herkules;;Steißbein|Namensgeber ist ein Riese, der den Himmel tragen musste.
+Knochen und Muskeln|3|Wie nennt man den Abbau von Knochenmasse, der oft im Alter auftritt?|Osteoporose;;Arthrose;;Gicht;;Rheuma|Sport und Calcium beugen vor.
+Knochen und Muskeln|3|Wie heißt das Eiweiß, das Knochen und Haut elastisch hält?|Kollagen;;Hämoglobin;;Insulin;;Lignin|Es ist das häufigste Eiweiß im menschlichen Körper.
+Knochen und Muskeln|3|Welcher Knochen am Ende der Wirbelsäule ist ein Rest des Schwanzes?|Steißbein;;Kreuzbein;;Brustbein;;Zungenbein|Es besteht aus mehreren verschmolzenen Wirbeln.
+Erfindungen und Forscher|1|Welches Gerät nutzt man, um Wäsche ohne Handarbeit zu waschen?|Waschmaschine;;Bügeleisen;;Spülmaschine;;Nähmaschine|Früher dauerte der Waschtag oft wirklich den ganzen Tag.
+Erfindungen und Forscher|1|Welche Erfindung aus der Jungsteinzeit machte Wagen möglich?|Das Rad;;Die Säge;;Der Kompass;;Das Papier|Anfangs bestand es oft aus massiven Holzscheiben.
+Erfindungen und Forscher|1|Was erfanden die Brüder Montgolfier im Jahr 1783?|Heißluftballon;;Fahrrad;;Eisenbahn;;Unterseeboot|Die ersten Passagiere waren ein Schaf, eine Ente und ein Hahn.
+Erfindungen und Forscher|1|Wer war Leonardo da Vinci außer Erfinder noch?|Ein berühmter Maler;;Ein König;;Ein Seeräuber;;Ein Rennfahrer|Er zeichnete schon um 1500 Fluggeräte und Zahnradmaschinen.
+Erfindungen und Forscher|1|Welche Frau erforschte das Element Radium?|Marie Curie;;Florence Nightingale;;Ada Lovelace;;Jane Goodall|Der Name des Elements bedeutet „das Strahlende“.
+Erfindungen und Forscher|1|Welche Tiere erforschte Jane Goodall in Afrika?|Schimpansen;;Elefanten;;Löwen;;Nashörner|Sie entdeckte, dass sie Werkzeuge herstellen und benutzen.
+Erfindungen und Forscher|1|Woran erkennt man oft einen Forscher im Labor?|Am weißen Kittel;;Am roten Umhang;;Am Cowboyhut;;An Schwimmflossen|Er schützt Kleidung und Haut vor Spritzern.
+Erfindungen und Forscher|1|Was ließ sich Levi Strauss 1873 mit einem Schneider patentieren?|Jeans mit Nieten;;Gummistiefel;;Krawatten;;Turnschuhe|Er wurde in Bayern geboren und wanderte nach Amerika aus.
+Erfindungen und Forscher|1|Mit welchem Gerät tippte man Briefe, bevor es Computer gab?|=Schreibmaschine;;Schreibmaschiene;;mit der Schreibmaschine;;Schreibmaschine mit Farbband|Ihre Tastenanordnung QWERTZ lebt auf heutigen Tastaturen weiter.
+Erfindungen und Forscher|1|Wie nennt man das Recht, das eine Erfindung vor Nachahmern schützt?|Patent;;Führerschein;;Zeugnis;;Rezept|In Deutschland gilt es höchstens 20 Jahre.
+Erfindungen und Forscher|1|Welche Dinge gab es im Mittelalter noch nicht?|+Handy;;+Kühlschrank;;-Kerze;;-Pflug|Mit elektrischem Strom konnte man damals noch nichts anfangen.
+Erfindungen und Forscher|1|Das Fahrrad wurde vor dem Smartphone erfunden.|W|Dazwischen lagen weit über hundert Jahre.
+Erfindungen und Forscher|1|Galileo Galilei schrieb seine Notizen auf einem Computer.|F|Er lebte vor rund 400 Jahren und benutzte Feder und Tinte.
+Erfindungen und Forscher|1|Welche Erfindung hilft, Hosen und Jacken schnell zu schließen?|Reißverschluss;;Schnürsenkel;;Sicherheitsnadel;;Gürtelschnalle|Kleine Zähne greifen dabei wie Zahnräder ineinander.
+Erfindungen und Forscher|1|Was erfand Melitta Bentz im Jahr 1908 in Dresden?|Den Kaffeefilter aus Papier;;Den Teebeutel;;Die Thermoskanne;;Den Toaster|Für den ersten Versuch nahm sie Löschpapier aus einem Schulheft.
+Erfindungen und Forscher|2|Wer entwickelte um 1800 die erste Batterie?|Alessandro Volta;;Luigi Galvani;;Michael Faraday;;André-Marie Ampère|Sie bestand aus gestapelten Metallscheiben und feuchter Pappe.
+Erfindungen und Forscher|2|Wer entwickelte das Verfahren, Milch durch Erhitzen haltbar zu machen?|Louis Pasteur;;Robert Koch;;Justus von Liebig;;Alexander Fleming|Auch einen Impfstoff gegen Tollwut entwickelte er.
+Erfindungen und Forscher|2|Wer baute im 19. Jahrhundert Gleitflugzeuge und machte Tausende Flüge?|Otto Lilienthal;;Ferdinand von Zeppelin;;Hugo Junkers;;Carl Benz|Sein Vorbild waren Störche, deren Flügel er genau vermaß.
+Erfindungen und Forscher|2|Welchen Motor erfand ein Ingenieur mit dem Vornamen Rudolf?|Dieselmotor;;Ottomotor;;Elektromotor;;Wankelmotor|Sein erstes laufendes Modell entstand in den 1890er-Jahren in Augsburg.
+Erfindungen und Forscher|2|Was entwickelte Werner von Siemens 1866 entscheidend weiter?|Dynamomaschine;;Dampflok;;Fernrohr;;Fotoapparat|Seine Firma baute 1881 bei Berlin auch die erste elektrische Straßenbahn.
+Erfindungen und Forscher|2|Was erfanden die Brüder Lumière in Frankreich?|Einen Filmprojektor;;Eine Rakete;;Ein Telefon;;Ein Auto|1895 zeigten sie in Paris öffentlich kurze Filme.
+Erfindungen und Forscher|2|Wofür ist der Forscher Alexander von Humboldt berühmt?|Für seine Amerikareise;;Für die Mondlandung;;Für den Buchdruck;;Für den Bau von Autos|Nach ihm sind eine Meeresströmung und eine Pinguinart benannt.
+Erfindungen und Forscher|2|Wer schrieb um 1843 das erste veröffentlichte Computerprogramm?|Ada Lovelace;;Marie Curie;;Grace Hopper;;Lise Meitner|Die Mathematikerin war die Tochter des Dichters Lord Byron.
+Erfindungen und Forscher|2|Wer entdeckte mit dem Fernrohr Gebirge auf dem Mond und verteidigte das neue Weltbild?|Galileo Galilei;;Isaac Newton;;Christoph Kolumbus;;Leonardo da Vinci|Die Kirche stellte ihn deshalb unter Hausarrest.
+Erfindungen und Forscher|2|Welcher Preis geht seit 1901 an herausragende Forscher?|Nobelpreis;;Oscar;;Grammy;;Bambi|Überreicht wird er jedes Jahr am 10. Dezember.
+Erfindungen und Forscher|2|In welcher Stadt werden die Nobelpreise für Physik und Chemie verliehen?|Stockholm;;Oslo;;Kopenhagen;;Paris|Nur der Friedenspreis wird in Oslo überreicht.
+Erfindungen und Forscher|2|Albert Einstein wurde in Ulm geboren.|W|Später lebte er in der Schweiz, in Berlin und in den USA.
+Erfindungen und Forscher|2|Galileo Galilei hat das Fernrohr erfunden.|F|Es stammt aus den Niederlanden, er baute es nach und verbesserte es.
+Erfindungen und Forscher|2|Ordne diese Erfindungen, die älteste zuerst.|>Rad;;Buchdruck in Europa;;Dampflokomotive;;Fernseher|Zwischen Rad und Fernseher liegen mehr als 5000 Jahre.
+Erfindungen und Forscher|2|Ordne diese Forscher nach ihrer Lebenszeit, den frühesten zuerst.|>Archimedes;;Galileo Galilei;;Charles Darwin;;Stephen Hawking|Archimedes lebte im 3. Jahrhundert vor Christus auf Sizilien.
+Erfindungen und Forscher|2|Welche dieser Personen waren Naturwissenschaftler?|+Isaac Newton;;+Robert Koch;;-Claude Monet;;-Friedrich Schiller|Newton leitete später auch die königliche Münzanstalt.
+Erfindungen und Forscher|3|Wer entdeckte 1938 zusammen mit Fritz Straßmann die Kernspaltung?|Otto Hahn;;Max Planck;;Werner Heisenberg;;Robert Bunsen|Lise Meitner lieferte die physikalische Erklärung dazu.
+Erfindungen und Forscher|3|Wer wies in den 1880er-Jahren in Karlsruhe Radiowellen nach?|Heinrich Hertz;;Guglielmo Marconi;;Ferdinand Braun;;Nikola Tesla|Er selbst hielt sie für praktisch nutzlos.
+Erfindungen und Forscher|3|Wem gelang im Labor die Herstellung von Ammoniak aus Luftstickstoff für Dünger?|Fritz Haber;;Justus von Liebig;;Friedrich Wöhler;;Emil Fischer|Carl Bosch machte daraus ein Verfahren für Fabriken.
+Erfindungen und Forscher|3|Wie hieß das geklonte Schaf, das 1996 in Schottland geboren wurde?|Dolly;;Molly;;Polly;;Shaun|Es war das erste Säugetier, das aus einer erwachsenen Körperzelle geklont wurde.
+Erfindungen und Forscher|3|In welchem Jahr wurden die ersten Nobelpreise verliehen?|~1901;;1800;;2000;;5|Den ersten Preis für Physik bekam Wilhelm Conrad Röntgen.
+Computer|1|Womit tippt man am Computer Texte ein?|Mit der Tastatur;;Mit dem Drucker;;Mit dem Lautsprecher;;Mit dem Bildschirm|Kleine Erhebungen auf F und J helfen beim Blindschreiben.
+Computer|1|Mit welchem „Tier“ bewegt man den Zeiger auf dem Bildschirm?|=Maus;;die Maus;;Computermaus;;mit der Maus|Das erste Modell war aus Holz und hatte Räder.
+Computer|1|Welches Gerät bringt Texte und Bilder vom Computer auf Papier?|Drucker;;Scanner;;Monitor;;Router|Viele Modelle mischen die Farben aus Cyan, Magenta, Gelb und Schwarz.
+Computer|1|Welches Zeichen steckt in jeder E-Mail-Adresse?|At-Zeichen (@);;Raute (#);;Paragraf (§);;Prozent (%)|Im Deutschen sagen manche auch „Klammeraffe“ dazu.
+Computer|1|Was braucht man zum Einloggen außer dem Benutzernamen meist noch?|Ein Passwort;;Einen Stempel;;Eine Briefmarke;;Einen Schlüsselbund|Lange Passwörter sind sicherer als kurze.
+Computer|1|Was ist das sicherste dieser Passwörter?|Blau7!Tukan-Leiter;;123456;;passwort;;Name des Haustiers|„123456“ gehört jedes Jahr zu den häufigsten Passwörtern der Welt.
+Computer|1|Wie nennt man ein Programm auf dem Smartphone?|App;;Chip;;Akku;;SIM|Das Wort ist die Kurzform des englischen „application“.
+Computer|1|Was macht ein Lautsprecher am Computer?|Er gibt Töne wieder;;Er zeigt Bilder;;Er speichert Daten;;Er kühlt das Gerät|Darin bewegt sich eine Membran schnell hin und her.
+Computer|1|Wie nennt man kleine Bildchen wie lachende Gesichter in Nachrichten?|Emojis;;Pixel;;Cookies;;Links|Der Begriff stammt aus Japan und bedeutet „Bildschriftzeichen“.
+Computer|1|Welche dieser Geräte sind Computer oder enthalten einen?|+Smartphone;;+Tablet;;-Holzlineal;;-Bleistift|Auch in Waschmaschinen und Autos rechnen kleine Chips.
+Computer|1|Persönliche Daten wie Adresse und Telefonnummer sollte man Fremden im Netz nicht verraten.|W|Im Zweifel fragt man am besten vorher die Eltern.
+Computer|1|Alles, was im Internet steht, ist wahr.|F|Es hilft, mehrere zuverlässige Quellen zu vergleichen.
+Computer|1|Ein Tablet kann man mit dem Finger auf dem Bildschirm bedienen.|W|Der Bildschirm spürt die elektrische Leitfähigkeit der Haut.
+Computer|1|Was macht die Taste mit dem Mülleimer in vielen Programmen?|Etwas löschen;;Etwas drucken;;Etwas vergrößern;;Etwas abspielen|Oft kann man die Datei danach noch eine Zeit lang zurückholen.
+Computer|1|Womit verbindet man Geräte zu Hause kabellos mit dem Internet?|WLAN;;USB-Kabel;;Steckdosenleiste;;Antennenmast|Im Englischen nennt man es meist „Wi-Fi“.
+Computer|1|Womit macht man bei einer Videokonferenz das eigene Bild sichtbar?|Mit einer Webcam;;Mit einem Mikrofon;;Mit einem Drucker;;Mit einem Kopfhörer|Eine der ersten überwachte 1991 eine Kaffeemaschine in Cambridge.
+Computer|1|Was tun viele Menschen mit einer Suchmaschine?|Informationen im Internet finden;;Verlorene Socken suchen;;Metall im Boden aufspüren;;Autos reparieren|Sie durchsucht dafür riesige vorbereitete Verzeichnisse.
+Computer|1|Welche Abkürzung steht für einen kleinen Speicherstift zum Einstecken?|USB-Stick;;WWW-Stick;;GPS-Stick;;LED-Stick|Er behält seine Daten auch ohne Strom.
+Computer|1|Wie nennt man heimlich verbreitete Schadprogramme, die nach Krankheitserregern heißen?|Viren;;Pilze;;Bakterien;;Zecken|Aktuelle Updates schließen viele Sicherheitslücken.
+Computer|2|Wie nennt man die einzelnen Bildpunkte eines Bildschirms?|Pixel;;Byte;;Ikone;;Cookie|Das Wort ist aus „picture“ und „element“ zusammengesetzt.
+Computer|2|Welches Bauteil gilt als „Gehirn“ des Computers?|Prozessor;;Netzteil;;Gehäuse;;Lüfter|Er enthält heute viele Milliarden winziger Schalter.
+Computer|2|Wie heißt das Zahlensystem, das nur Nullen und Einsen kennt?|Binärsystem;;Dezimalsystem;;Römisches System;;Hexadezimalsystem|Die Zahl Fünf schreibt man darin als 101.
+Computer|2|Was ist Software?|Programme und Daten;;Kabel und Stecker;;Ein weiches Gehäuse;;Ein Bildschirmtuch|Alles zum Anfassen heißt dagegen Hardware.
+Computer|2|Was ist ein Algorithmus?|Eine genaue Schritt-für-Schritt-Anleitung;;Ein schneller Bildschirm;;Ein Virus im Speicher;;Ein Musikstil|Auch ein Kochrezept funktioniert nach diesem Prinzip.
+Computer|2|Welches Programm steuert die Grundfunktionen eines Computers?|Betriebssystem;;Browser;;Tabellenkalkulation;;Virenscanner|Beispiele sind Windows, macOS und Linux.
+Computer|2|Welche dieser Namen sind Programmiersprachen?|+Python;;+Java;;-Firefox;;-Bluetooth|Python wurde nach der Komikergruppe Monty Python benannt.
+Computer|2|Womit surft man auf Internetseiten?|=Browser;;Webbrowser;;Internetbrowser;;mit einem Browser|Das englische Wort „to browse“ bedeutet stöbern.
+Computer|2|Welche Programmiersprache für Kinder arbeitet mit bunten Blöcken und einer Katze?|Scratch;;Python;;Cobol;;Fortran|Sie wurde an der Hochschule MIT in den USA entwickelt.
+Computer|2|Nach wem ist die Funktechnik Bluetooth benannt?|Nach einem Wikingerkönig;;Nach einem Zahnarzt;;Nach einem Blauwal;;Nach einem Piraten|König Harald Blauzahn vereinte Dänemark und Teile Norwegens.
+Computer|2|Wer gründete zusammen mit Paul Allen die Firma Microsoft?|Bill Gates;;Steve Jobs;;Tim Berners-Lee;;Konrad Zuse|Das geschah 1975.
+Computer|2|Ordne diese Datenmengen, die kleinste zuerst.|>Kilobyte;;Megabyte;;Gigabyte;;Terabyte|Jede Stufe ist rund tausendmal so groß wie die vorige.
+Computer|3|Wie viele verschiedene Werte lassen sich mit zehn Bit darstellen?|~1024;;10;;3000;;60;;Werte|Jedes weitere Bit verdoppelt die Anzahl der Möglichkeiten.
+Computer|2|Die ersten elektronischen Computer waren so groß wie ein Zimmer.|W|Der ENIAC von 1945 wog fast 30 Tonnen.
+Computer|1|Ohne Internet funktioniert ein Computer überhaupt nicht.|F|Schreiben, rechnen und malen kann man auch offline.
+Computer|2|Wie nennt man betrügerische Nachrichten, die Passwörter stehlen sollen?|Phishing;;Streaming;;Chatten;;Scrollen|Das Kunstwort erinnert an das englische Wort für Angeln.
+Computer|2|Was bedeutet die Abkürzung KI?|Künstliche Intelligenz;;Kabelloses Internet;;Kleine Information;;Kopierte Idee|Der englische Begriff dafür wurde 1956 bekannt.
+Computer|3|Welcher Supercomputer besiegte 1997 den Schachweltmeister Garri Kasparow?|Deep Blue;;AlphaGo;;Watson;;ENIAC|Er stammte von der Firma IBM.
+Computer|3|Welcher britische Mathematiker half, die Verschlüsselung der Enigma zu knacken?|Alan Turing;;Charles Babbage;;George Boole;;Isaac Newton|Ein bekannter Test für maschinelles Denken trägt seinen Namen.
+Computer|3|Wofür steht die Abkürzung RAM beim Computer?|Arbeitsspeicher;;Grafikkarte;;Festplatte;;Netzwerkkabel|Beim Ausschalten verliert er seinen gesamten Inhalt.
+Gesteine und Erde|1|Wie heißt flüssiges Gestein, das aus einem Vulkan austritt?|Lava;;Lehm;;Teer;;Schlamm|Solange es noch unter der Erde ist, heißt es Magma.
+Gesteine und Erde|1|Wie nennt man versteinerte Überreste von Lebewesen?|=Fossilien;;Fossil;;Versteinerungen;;Fossile;;Versteinerung|Ammoniten gehören zu den bekanntesten Funden.
+Gesteine und Erde|1|Was passiert bei einem Erdbeben?|Der Boden wackelt;;Es regnet Steine;;Die Sonne verschwindet;;Das Meer gefriert|Ursache sind meist ruckartige Bewegungen tief im Gestein.
+Gesteine und Erde|1|Welcher Stein ist so leicht, dass er schwimmen kann?|Bimsstein;;Granit;;Marmor;;Schiefer|Er entsteht aus schaumiger Lava voller Luftblasen.
+Gesteine und Erde|1|Welche Farbe hat ein Smaragd?|Grün;;Rot;;Blau;;Gelb|Spuren von Chrom oder Vanadium färben ihn.
+Gesteine und Erde|1|Welche Farbe hat ein Rubin?|Rot;;Grün;;Blau;;Weiß|Er gehört zum selben Mineral wie der Saphir.
+Gesteine und Erde|1|Wo findet man Tropfsteine?|In Höhlen;;Auf Bäumen;;In Wolken;;In Sanddünen|Sie wachsen oft nur wenige Millimeter in hundert Jahren.
+Gesteine und Erde|1|Woraus besteht ein Sandstrand hauptsächlich?|Aus kleinen Steinchen;;Aus grobem Salz;;Aus altem Mehl;;Aus grauer Asche|Manche tropischen Strände bestehen dagegen aus Korallenresten.
+Gesteine und Erde|1|Welche Form hat die Erde?|Fast eine Kugel;;Eine Scheibe;;Ein Würfel;;Ein Kegel|An den Polen ist sie ein wenig abgeplattet.
+Gesteine und Erde|1|Womit schrieben Kinder früher auf Schiefertafeln?|Mit Griffeln;;Mit Füllern;;Mit Pinseln;;Mit Filzstiften|Schiefer lässt sich leicht in dünne Platten spalten.
+Gesteine und Erde|1|Was fand man oft beim Sieben von Flusssand während des Goldrauschs?|Goldkörnchen;;Goldmünzen;;Goldbarren;;Goldringe|Gold bleibt in der Pfanne liegen, weil es so schwer ist.
+Gesteine und Erde|1|Im Inneren der Erde ist es sehr heiß.|W|Pro hundert Meter Tiefe wird es im Schnitt etwa drei Grad wärmer.
+Gesteine und Erde|1|Steine können niemals schmelzen.|F|Bei Hitze ab ungefähr 700 bis 1200 Grad werden sie flüssig.
+Gesteine und Erde|1|Dinosaurierknochen hat man auch in Deutschland gefunden.|W|Bekannt sind zum Beispiel Funde des Plateosaurus in Trossingen.
+Gesteine und Erde|1|Was sind wertvolle Schmucksteine?|+Diamant;;+Saphir;;-Kieselstein;;-Backstein|Ihren Glanz bekommen sie meist erst durch das Schleifen.
+Gesteine und Erde|1|Womit baut man Tunnel durch Berge?|Mit großen Bohrmaschinen;;Mit Löffeln;;Mit Rasenmähern;;Mit Staubsaugern|Der Gotthard-Basistunnel in der Schweiz ist 57 Kilometer lang.
+Gesteine und Erde|1|Was schleudert ein Vulkan außer Lava oft noch in die Luft?|Asche;;Schnee;;Holz;;Salzwasser|Feine Teilchen davon können sogar den Flugverkehr lahmlegen.
+Gesteine und Erde|1|Womit konnten Steinzeitmenschen Funken schlagen?|Mit Feuerstein und Pyrit;;Mit Kreide und Holz;;Mit Bernstein und Ton;;Mit Lehm und Sand|Aus Feuerstein machten sie auch scharfe Klingen.
+Gesteine und Erde|2|Was ist Bernstein?|Versteinertes Baumharz;;Erkaltete Lava;;Gepresster Sand;;Ein Metall|Manchmal sind darin Insekten aus der Urzeit eingeschlossen.
+Gesteine und Erde|2|Welches ist das härteste natürliche Mineral?|Diamant;;Quarz;;Talk;;Topas|Man kann ihn nur mit seinesgleichen gut schleifen.
+Gesteine und Erde|2|Welches Gerät zeichnet Erdbeben auf?|Seismograf;;Barometer;;Oszilloskop;;Anemometer|Es bemerkt selbst Erschütterungen auf der anderen Seite der Welt.
+Gesteine und Erde|2|Aus welchem Gestein entsteht unter Hitze und Druck Marmor?|Kalkstein;;Granit;;Sandstein;;Basalt|Berühmte Steinbrüche liegen im italienischen Carrara.
+Gesteine und Erde|2|Wie nennt man Tropfsteine, die von der Decke hängen?|Stalaktiten;;Stalagmiten;;Kristalliten;;Meteoriten|Treffen sie auf ihr Gegenstück am Boden, entsteht eine Säule.
+Gesteine und Erde|2|Wie heißen die großen Stücke, aus denen die Erdkruste besteht?|Platten;;Fliesen;;Schalen;;Inseln|Sie bewegen sich nur wenige Zentimeter im Jahr.
+Gesteine und Erde|2|Wie hieß der Urkontinent, zu dem einst fast alles Land gehörte?|Pangäa;;Atlantis;;Eurasien;;Ozeanien|Sein Name bedeutet „ganze Erde“.
+Gesteine und Erde|2|Wer schlug 1912 vor, dass die Kontinente wandern?|Alfred Wegener;;Alexander von Humboldt;;Roald Amundsen;;Charles Darwin|Seine Idee wurde erst Jahrzehnte später allgemein anerkannt.
+Gesteine und Erde|2|Woraus besteht der Erdkern vor allem?|Eisen und Nickel;;Gold und Silber;;Granit und Sand;;Kohle und Öl|Sein innerer Teil ist trotz großer Hitze fest.
+Gesteine und Erde|2|Ordne die Schichten der Erde von außen nach innen.|>Erdkruste;;Erdmantel;;Äußerer Erdkern;;Innerer Erdkern|Die Kruste ist im Vergleich so dünn wie eine Apfelschale.
+Gesteine und Erde|2|Welche dieser Gesteine entstanden aus geschmolzenem Material?|+Basalt;;+Granit;;-Sandstein;;-Kalkstein|Granit kühlte langsam tief in der Erde ab.
+Gesteine und Erde|2|Ein großes Seebeben kann einen Tsunami auslösen.|W|Auf offenem Meer ist so eine Welle oft kaum einen Meter hoch.
+Gesteine und Erde|2|Der höchste Berg der Erde ist seit ihrer Entstehung unverändert.|F|Der Himalaya faltet sich erst seit rund 50 Millionen Jahren auf.
+Gesteine und Erde|2|Wie nennt man den Boden, der in sehr kalten Gebieten dauernd gefroren ist?|Permafrost;;Packeis;;Gletscher;;Firn|In Sibirien fand man darin gut erhaltene Mammuts.
+Gesteine und Erde|2|Wie dick ist die Erdkruste unter den Kontinenten im Durchschnitt?|~35;;1;;500;;10;;Kilometer|Unter hohen Gebirgen ist sie dicker, unter den Ozeanen viel dünner.
+Gesteine und Erde|2|Welches Gestein bricht an Küsten oft in sechseckigen Säulen?|Basalt;;Marmor;;Kreide;;Sandstein|Berühmt ist der Giant’s Causeway in Nordirland.
+Gesteine und Erde|2|In welchem Erdzeitalter lebte der Tyrannosaurus rex?|Kreidezeit;;Jurazeit;;Steinzeit;;Eiszeit|Er steht uns zeitlich näher als dem Stegosaurus.
+Gesteine und Erde|3|Welche Skala gibt die Härte von Mineralen von 1 bis 10 an?|Mohs-Skala;;Richterskala;;Beaufort-Skala;;Kelvin-Skala|Am unteren Ende steht der weiche Talk.
+Gesteine und Erde|3|Ordne diese Abschnitte der Erdgeschichte, den ältesten zuerst.|>Trias;;Jura;;Kreide;;Paläogen|Am Ende der Kreidezeit starben die großen Dinosaurier aus.
+Gesteine und Erde|3|Welches Mineral ist als „Katzengold“ bekannt?|Pyrit;;Quarz;;Malachit;;Topas|Es enthält Eisen und Schwefel und ist viel härter als echtes Gold.
+Gesteine und Erde|3|Wie heißt das schwarze, glasartige Gestein aus schnell erkalteter Lava?|Obsidian;;Schiefer;;Anthrazit;;Gneis|Die Azteken fertigten daraus sehr scharfe Klingen.
+Experimente im Alltag|1|Was passiert mit einem Eiswürfel in einem warmen Zimmer?|Er schmilzt;;Er wird größer;;Er brennt;;Er wird härter|In ein Handtuch gewickelt hält er länger durch.
+Experimente im Alltag|1|Was geschieht mit einem Magneten und einer Büroklammer aus Stahl unter Wasser?|Sie ziehen sich trotzdem an;;Sie stoßen sich ab;;Nichts passiert;;Die Klammer löst sich auf|So kann man die Klammer angeln, ohne nass zu werden.
+Experimente im Alltag|1|Was passiert, wenn man Backpulver mit Essig mischt?|Es schäumt stark;;Es gefriert;;Es leuchtet;;Es wird magnetisch|Damit lässt man gern kleine Bastelvulkane ausbrechen.
+Experimente im Alltag|1|Was bekommst du, wenn du Kresse auf feuchter Watte aussäst?|Kleine grüne Pflanzen;;Bunte Kristalle;;Eine neue Watte;;Schwarze Steine|Nach etwa einer Woche kann man sie ernten und essen.
+Experimente im Alltag|1|Was macht ein Papierflieger, wenn man ihn vorn mit einer Büroklammer beschwert?|Seine Nase sinkt eher nach unten;;Er steigt immer höher;;Er bleibt stehen;;Er fliegt rückwärts|Der Schwerpunkt wandert dabei nach vorn.
+Experimente im Alltag|1|Was sieht man, wenn man gegen eine kalte Fensterscheibe haucht?|Sie beschlägt;;Sie wird bunt;;Sie schmilzt;;Sie wird warm und rot|Der Wasserdampf im Atem wird zu winzigen Tröpfchen.
+Experimente im Alltag|1|Was passiert mit einem Luftballon im Gefrierfach?|Er schrumpft;;Er platzt sofort;;Er wird viel größer;;Er beginnt zu schweben|In der Wärme bekommt er seine alte Größe zurück.
+Experimente im Alltag|1|Womit kann man testen, ob ein rohes Ei frisch ist?|Man legt es in Wasser;;Man reibt es an Wolle;;Man hält es an einen Magneten;;Man misst seine Länge|Alte Eier steigen auf, weil ihre Luftkammer größer geworden ist.
+Experimente im Alltag|1|Was passiert mit Maiskörnern im heißen Topf?|Sie platzen zu Popcorn auf;;Sie werden zu Eis;;Sie schmelzen;;Sie beginnen zu keimen|Wasser im Korn wird zu Dampf und sprengt die harte Schale.
+Experimente im Alltag|1|Womit erzeugt man auf einem Glas mit Wasser einen Ton?|Mit einem nassen Finger am Rand;;Mit einem Wattebausch;;Mit einem Blatt Papier;;Mit warmem Licht|Je nach Füllhöhe klingt das Glas höher oder tiefer.
+Experimente im Alltag|1|Welche dieser Dinge schwimmen im Wasser?|+Korken;;+Leere verschlossene Flasche;;-Münze;;-Stein|Entscheidend ist nicht das Gewicht allein, sondern die Dichte.
+Experimente im Alltag|1|In einem dunklen Schrank wachsen Bohnenpflanzen gesund und kräftig grün.|F|Ohne Licht werden sie lang, dünn und blass.
+Experimente im Alltag|1|Nasse Wäsche trocknet bei Wind schneller als bei Windstille.|W|Der Wind trägt die feuchte Luft an der Wäsche fort.
+Experimente im Alltag|1|Ein gefaltetes Stück Papier trägt mehr Gewicht als ein glattes.|W|Nach diesem Prinzip ist auch Wellpappe aufgebaut.
+Experimente im Alltag|1|Was passiert mit weißen Blumen, die in Wasser mit blauer Tinte stehen?|Die Blüten färben sich blau;;Die Blüten fallen ab;;Die Blüten leuchten im Dunkeln;;Das Wasser wird weiß|Feine Röhren im Stängel ziehen die Farbe nach oben.
+Experimente im Alltag|1|Was sieht man, wenn sich ein Kreisel mit allen Regenbogenfarben sehr schnell dreht?|Eine fast weiße Fläche;;Ein schwarzes Loch;;Ein Spiegelbild;;Ein roter Punkt|Das Auge kann die schnellen Farbwechsel nicht mehr trennen.
+Experimente im Alltag|1|Woraus kann man leicht einen Kompass basteln?|Aus Magnetnadel, Korken und Wasser;;Aus Löffel und Zucker;;Aus Papier und Kleber;;Aus Watte und Essig|Vorher streicht man die Nadel mehrmals an einem Magneten entlang.
+Experimente im Alltag|1|Womit macht man Seifenblasen haltbarer?|Mit etwas Zucker;;Mit etwas Pfeffer;;Mit etwas Sand;;Mit etwas Eis|Der Zusatz bremst das Verdunsten des Wassers.
+Experimente im Alltag|1|Welche Form haben frei schwebende Seifenblasen?|=Kugel;;Kugelform;;rund;;eine Kugel;;kugelförmig;;kugelrund|Diese Form hat bei gleichem Inhalt die kleinste Oberfläche.
+Experimente im Alltag|2|Was passiert mit Pfeffer auf Wasser, wenn man einen Tropfen Spülmittel dazugibt?|Er flitzt zum Rand;;Er löst sich auf;;Er färbt sich grün;;Er springt heraus|Das Spülmittel stört die Oberflächenspannung in der Mitte.
+Experimente im Alltag|2|Warum wird eine angeschnittene Apfelhälfte braun?|Sie reagiert mit Sauerstoff;;Sie verliert Zucker;;Sie wird zu warm;;Sie nimmt Staub auf|Zitronensaft verzögert die Verfärbung deutlich.
+Experimente im Alltag|2|Woran erkennt man beim Drehen, dass ein Ei hart gekocht ist?|Es dreht sich schnell und ruhig;;Es bleibt sofort liegen;;Es springt hoch;;Es wird warm|Beim rohen Ei bremst das flüssige Innere die Bewegung.
+Experimente im Alltag|2|Was löst die Schale eines rohen Eis über Nacht auf?|Essig;;Salzwasser;;Milch;;Öl|Zurück bleibt ein gummiartiges Ei in seiner dünnen Haut.
+Experimente im Alltag|2|Womit macht man Geheimschrift aus Zitronensaft sichtbar?|Mit Wärme;;Mit Kälte;;Mit Wasser;;Mit einem Magneten|Die beschriebenen Stellen werden früher braun als das Papier.
+Experimente im Alltag|2|Warum läuft aus einer umgedrehten Flasche das Wasser gluckernd heraus?|Luft muss hineinströmen;;Das Wasser wird warm;;Das Glas zieht sich zusammen;;Das Wasser wird leichter|Mit einem Wirbel im Inneren leert sie sich schneller.
+Experimente im Alltag|2|Was entsteht, wenn man eine Zitrone mit Kupfer- und Zinkstück versieht?|Eine schwache Batterie;;Ein Magnet;;Ein Thermometer;;Eine Lupe|Für eine kleine Leuchtdiode braucht man mehrere Früchte.
+Experimente im Alltag|2|Warum schwimmt ein Ei in stark gesalzenem Wasser?|Salzwasser hat eine höhere Dichte;;Salz macht das Ei leichter;;Salz füllt das Ei mit Luft;;Salzwasser ist wärmer|Aus demselben Grund treibt man im Toten Meer so leicht.
+Experimente im Alltag|2|Was passiert beim Brotbacken mit den Hefepilzen im heißen Ofen?|Sie sterben ab;;Sie vermehren sich weiter;;Sie schlafen nur ein;;Sie werden zu Schimmel|Die Löcher, die sie gebildet haben, bleiben im Brot.
+Experimente im Alltag|2|Was geschieht, wenn man Mentos-Kaubonbons in Cola-Light-Flaschen wirft?|Eine Fontäne schießt heraus;;Die Cola gefriert;;Die Flasche schrumpft;;Die Cola wird klar|An der rauen Oberfläche bilden sich schlagartig Gasblasen.
+Experimente im Alltag|2|Wie nennt man eine Mischung aus Maisstärke und Wasser, die beim Draufschlagen fest wird?|Nichtnewtonsche Flüssigkeit;;Edelgas;;Legierung;;Superkleber|Lässt man sie in Ruhe, fließt sie wie Sirup.
+Experimente im Alltag|2|Welche Dinge braucht man für ein einfaches Dosentelefon?|+Zwei leere Dosen;;+Eine lange Schnur;;-Eine Batterie;;-Eine Steckdose|Die Schwingungen der Stimme wandern durch die gespannte Schnur.
+Experimente im Alltag|2|Ordne diese Flüssigkeiten im Glas nach der Lage, die unterste zuerst.|>Honig;;Wasser;;Speiseöl|Vorsichtig eingegossen bleiben sie als Schichten übereinander.
+Experimente im Alltag|2|Ordne die Schritte eines wissenschaftlichen Versuchs.|>Frage stellen;;Vermutung aufschreiben;;Versuch durchführen;;Ergebnis auswerten|Gute Versuche lassen sich von anderen wiederholen.
+Experimente im Alltag|2|Heißes Wasser im Topf kocht mit Deckel langsamer als ohne.|F|Der Deckel hält Wärme und Dampf zurück und spart Energie.
+Experimente im Alltag|2|Ein Metalllöffel fühlt sich kälter an als ein Holzlöffel, obwohl beide gleich warm sind.|W|Metall leitet die Wärme der Hand viel schneller ab.
+Experimente im Alltag|2|Ein Blatt Papier kann man problemlos zwanzigmal in der Mitte falten.|F|Bei normalem Papier ist meist nach etwa sieben Faltungen Schluss.
+Experimente im Alltag|2|Um wie viel Prozent nimmt das Volumen von Wasser beim Gefrieren etwa zu?|~9;;0;;50;;2;;Prozent|Volle Glasflaschen können deshalb im Gefrierfach platzen.
+Experimente im Alltag|3|Mit welchem Verfahren trennt man Filzstiftfarben auf nassem Filterpapier?|Chromatografie;;Destillation;;Elektrolyse;;Zentrifugieren|Aus Schwarz werden dabei oft überraschend viele bunte Farben.
+Experimente im Alltag|3|Was weist man mit Jodlösung in Kartoffeln nach?|Stärke;;Eiweiß;;Fett;;Vitamin C|Die Schnittfläche färbt sich dabei blauschwarz.
+Experimente im Alltag|3|Wie nennt man das Aufsteigen von Wasser in engen Röhren?|Kapillarwirkung;;Fliehkraft;;Kernfusion;;Kondensation|Auch Küchenpapier und Kerzendochte nutzen diesen Effekt.

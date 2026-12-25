@@ -1,4 +1,5 @@
 // iso|Name|Hauptstadt|Erdteil|Schwierigkeit|„von …“ (nur wenn nicht „von Name“)|Name im Kartensatz (nur wenn anders als das ISO-Verzeichnis)
+// Hauptstadt „-“: keine Hauptstadtfrage (umstritten, gleichnamig oder ohne Hauptstadt).
 // „*“ hinter der Schwierigkeit: auf der Weltkarte zu klein zum Antippen.
 export const laender = `
 al|Albanien|Tirana|Europa|2
@@ -126,6 +127,75 @@ au|Australien|Canberra|Ozeanien|1
 nz|Neuseeland|Wellington|Ozeanien|1
 pg|Papua-Neuguinea|Port Moresby|Ozeanien|3
 fj|Fidschi|Suva|Ozeanien|3*
+af|Afghanistan|Kabul|Asien|3*
+ag|Antigua und Barbuda|Saint John’s|Nordamerika|3*
+bb|Barbados|Bridgetown|Nordamerika|3*
+bf|Burkina Faso|Ouagadougou|Afrika|3*
+bh|Bahrain|Manama|Asien|3*
+bi|Burundi|Gitega|Afrika|3*
+bj|Benin|Porto-Novo|Afrika|3*
+bn|Brunei|Bandar Seri Begawan|Asien|3*
+bs|Bahamas|Nassau|Nordamerika|2*|der Bahamas
+bz|Belize|Belmopan|Nordamerika|3*
+cf|Zentralafrikanische Republik|Bangui|Afrika|3*|der Zentralafrikanischen Republik
+cg|Republik Kongo|Brazzaville|Afrika|3*|der Republik Kongo
+ci|Elfenbeinküste|Yamoussoukro|Afrika|3*|der Elfenbeinküste
+cv|Kap Verde|Praia|Afrika|3*
+dj|Dschibuti|Dschibuti-Stadt|Afrika|3*
+dm|Dominica|Roseau|Nordamerika|3*
+er|Eritrea|Asmara|Afrika|3*
+fm|Mikronesien|Palikir|Ozeanien|3*
+ga|Gabun|Libreville|Afrika|3*
+gd|Grenada|St. George’s|Nordamerika|3*
+gm|Gambia|Banjul|Afrika|3*
+gn|Guinea|Conakry|Afrika|3*
+gw|Guinea-Bissau|Bissau|Afrika|3*
+gy|Guyana|Georgetown|Südamerika|3*
+id|Indonesien|Jakarta|Asien|2*
+il|Israel|-|Asien|2*
+ki|Kiribati|South Tarawa|Ozeanien|3*
+km|Komoren|Moroni|Afrika|3*|der Komoren
+kn|St. Kitts und Nevis|Basseterre|Nordamerika|3*
+kw|Kuwait|Kuwait-Stadt|Asien|3*
+lc|St. Lucia|Castries|Nordamerika|3*
+li|Liechtenstein|Vaduz|Europa|2*
+lk|Sri Lanka|-|Asien|3*
+lr|Liberia|Monrovia|Afrika|3*
+ls|Lesotho|Maseru|Afrika|3*
+mc|Monaco|Monaco-Stadt|Europa|2*
+mh|Marshallinseln|Majuro|Ozeanien|3*|der Marshallinseln
+mm|Myanmar|Naypyidaw|Asien|3*
+mr|Mauretanien|Nouakchott|Afrika|3*
+mt|Malta|Valletta|Europa|2*
+mu|Mauritius|Port Louis|Afrika|3*
+mv|Malediven|Malé|Asien|2*|der Malediven
+mw|Malawi|Lilongwe|Afrika|3*
+ne|Niger|Niamey|Afrika|3*|des Niger
+nr|Nauru|-|Ozeanien|3*
+pw|Palau|Ngerulmud|Ozeanien|3*
+sb|Salomonen|Honiara|Ozeanien|3*|der Salomonen
+sc|Seychellen|Victoria|Afrika|3*|der Seychellen
+sg|Singapur|-|Asien|2*
+sl|Sierra Leone|Freetown|Afrika|3*
+sm|San Marino|San Marino|Europa|3*
+sr|Suriname|Paramaribo|Südamerika|3*
+ss|Südsudan|Juba|Afrika|3*|des Südsudan
+st|São Tomé und Príncipe|São Tomé|Afrika|3*
+sv|El Salvador|San Salvador|Nordamerika|3*
+sy|Syrien|Damaskus|Asien|2*
+sz|Eswatini|Mbabane|Afrika|3*
+td|Tschad|N’Djamena|Afrika|3*|des Tschad
+tg|Togo|Lomé|Afrika|3*
+tj|Tadschikistan|Duschanbe|Asien|3*
+tl|Timor-Leste|Dili|Asien|3*
+to|Tonga|Nukuʻalofa|Ozeanien|3*
+tt|Trinidad und Tobago|Port of Spain|Nordamerika|3*
+tv|Tuvalu|Funafuti|Ozeanien|3*
+va|Vatikanstadt|-|Europa|2*|der Vatikanstadt
+vc|St. Vincent und die Grenadinen|Kingstown|Nordamerika|3*|von St. Vincent und den Grenadinen
+vu|Vanuatu|Port Vila|Ozeanien|3*
+ws|Samoa|Apia|Ozeanien|3*
 `.trim().split('\n').map(z => { const [iso, name, hauptstadt, teil, d, von, map] = z.split('|'); return { iso, name, hauptstadt, teil, d: parseInt(d), klein: d.endsWith('*'), von: von || 'von ' + name, map }; });
 // Flaggen, die man leicht verwechselt, stehen nie zusammen zur Auswahl.
-export const zwillinge = [['nl', 'lu'], ['ro', 'md'], ['ie', 'it'], ['sk', 'si'], ['no', 'is'], ['au', 'nz'], ['co', 'ec'], ['co', 've'], ['ec', 've'], ['ru', 'rs'], ['ru', 'sk'], ['ru', 'si'], ['sn', 'ml'], ['hn', 'ni'], ['jo', 'sd'], ['iq', 'ye'], ['iq', 'eg'], ['eg', 'ye'], ['sn', 'cm'], ['ml', 'cm']];
+export const zwillinge = [['nl', 'lu'], ['ro', 'md'], ['ie', 'it'], ['sk', 'si'], ['no', 'is'], ['au', 'nz'], ['co', 'ec'], ['co', 've'], ['ec', 've'], ['ru', 'rs'], ['ru', 'sk'], ['ru', 'si'], ['sn', 'ml'], ['hn', 'ni'], ['jo', 'sd'], ['iq', 'ye'], ['iq', 'eg'], ['eg', 'ye'], ['sn', 'cm'], ['ml', 'cm'],
+  ['id', 'mc'], ['id', 'pl'], ['mc', 'pl'], ['bh', 'qa'], ['td', 'ro'], ['td', 'md'], ['ci', 'ie'], ['ci', 'ne'], ['sy', 'iq'], ['sy', 'eg'], ['sy', 'ye'], ['sv', 'ni'], ['sv', 'hn'], ['gn', 'ml'], ['gn', 'sn'], ['gn', 'cm'], ['li', 'ht'], ['kw', 'jo'], ['kw', 'ae'], ['tv', 'au'], ['tv', 'nz'], ['tv', 'fj'], ['bj', 'gw'], ['gw', 'gh'], ['st', 'gh'], ['cg', 'cm'], ['lr', 'us'], ['sy', 'jo'], ['kn', 'tt']];

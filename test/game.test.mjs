@@ -67,7 +67,7 @@ test('Lern-, Blitz-, Experten-, Umfrage-, Zufalls-, Familien-, Königs- und Weih
   let x = await run('learn', {}, tf(1), 1); await go(x.h, x.ps); assert.equal(x.h.s.left, null); assert.equal(x.h.s.q.time, 0);
   x = await run('blitz', {}, tf(1), 1); await go(x.h, x.ps); assert.equal(x.h.s.q.time, 7);
   x = await run('expert', {}, null, 1, null, { random: { categories: [], count: 5 } }); assert.equal(x.h.s.total, 5);
-  x = await run('random', {}, null, 1, null, { random: { categories: ['sport', 'musik'], count: 7 } }); assert.equal(x.h.s.total, 7);
+  x = await run('random', {}, null, 1, null, { random: { categories: ['filme', 'musik'], count: 7 } }); assert.equal(x.h.s.total, 7);
   x = await run('survey', {}, [Q.poll, Q.choice, Q.scale], 2); assert.equal(x.h.s.total, 2); await rounds(x.h, x.ps, [[0, 1], [5, 7]]); assert.equal(x.h.s.compete, false); assert.equal(x.h.s.summary[1].avg, 6);
   const f = await room(B, { quizId: 'start-familie', settings: { mode: 'family', public: true } }); assert.ok(!(await B.get('/api/rooms/public')).items.some(i => i.code === f.code));
   x = await run('king', {}, tf(1), 2); await rounds(x.h, x.ps, [[0, 1]]); await x.ps[0].phase('podium'); assert.ok(x.ps[0].me.awards.includes('king')); assert.equal(x.h.s.settings.theme, 'koenigreich'); x = await run('christmas', {}, tf(1), 1); assert.equal(x.h.s.settings.theme, 'weihnachten');

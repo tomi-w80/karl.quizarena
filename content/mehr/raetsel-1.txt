@@ -1,0 +1,768 @@
+Scherzfragen|1|Welche Birne kann man nicht essen?|Die Glühbirne;;Die Williams-Birne;;Die Kochbirne;;Die Tafelbirne|Sie heißt so, weil ihr Glaskolben die Form einer Birne hat.
+Scherzfragen|1|Welche Mutter hat ganz sicher keine Kinder?|Die Schraubenmutter;;Die Großmutter;;Die Schwiegermutter;;Die Bärenmutter|Sie hat ein Gewinde im Loch und wird auf eine Schraube gedreht.
+Scherzfragen|2|Welchen Apfel hat fast jeder Mensch zweimal?|Den Augapfel;;Den Bratapfel;;Den Holzapfel;;Den Granatapfel|Der Augapfel ist fast kugelrund und liegt gut geschützt in der Augenhöhle.
+Scherzfragen|1|Welcher Hut passt auf keinen Kopf?|Der Fingerhut;;Der Strohhut;;Der Filzhut;;Der Cowboyhut|Beim Nähen schützt er die Fingerspitze vor der Nadel. Eine giftige Pflanze heißt auch so.
+Scherzfragen|1|Welches Pferd frisst niemals Heu?|Das Schaukelpferd;;Das Rennpferd;;Das Ackerpferd;;Das Zirkuspferd|Es ist meist aus Holz und braucht weder Futter noch Stall.
+Scherzfragen|1|Welcher Schlüssel passt in kein Schloss?|Der Notenschlüssel;;Der Autoschlüssel;;Der Kellerschlüssel;;Der Haustürschlüssel|Er steht am Anfang der Notenzeile und zeigt, welche Linie welchen Ton bedeutet.
+Scherzfragen|1|Mit welcher Nadel kann niemand nähen?|Mit der Tannennadel;;Mit der Nähmaschinennadel;;Mit der Stopfnadel;;Mit der Nähnadel|Tannennadeln sind in Wirklichkeit sehr schmale Blätter.
+Scherzfragen|1|Welches Haus wird von seinem Bewohner herumgetragen?|Das Schneckenhaus;;Das Hochhaus;;Das Baumhaus;;Das Vogelhaus|Das Haus wächst mit der Schnecke mit und ist fest mit ihrem Körper verbunden.
+Scherzfragen|1|Welcher Bus fährt nie von der Haltestelle ab?|Der Globus;;Der Schulbus;;Der Reisebus;;Der Linienbus|Er dreht sich nur um sich selbst, denn er ist ein Modell der Erde.
+Scherzfragen|2|Welcher Vogel legt keine Eier, hat aber ständig Unglück?|Der Pechvogel;;Der Singvogel;;Der Zugvogel;;Der Greifvogel|Früher fing man Vögel mit klebrigem Pech. Daher kommt wohl der Ausdruck.
+Scherzfragen|2|Welches Auge kann nicht sehen und drückt im Schuh?|Das Hühnerauge;;Das Adlerauge;;Das Froschauge;;Das Kuhauge|So nennt man eine harte, verdickte Hautstelle am Fuß.
+Scherzfragen|1|Welcher Stern steht nie am Himmel?|Der Seestern;;Der Abendstern;;Der Polarstern;;Der Morgenstern|Seesterne leben im Meer und können verlorene Arme nachwachsen lassen.
+Scherzfragen|1|Welcher Mann verträgt keine Sonne?|Der Schneemann;;Der Feuerwehrmann;;Der Kaufmann;;Der Seemann|Ab 0 Grad beginnt er zu schmelzen, im Schatten hält er länger durch.
+Scherzfragen|2|Welcher Abend beginnt schon am Morgen?|Der Sonnabend;;Der Sommerabend;;Der Spätabend;;Der Feierabend|Sonnabend ist vor allem in Nord- und Ostdeutschland ein anderes Wort für Samstag.
+Scherzfragen|2|Welche Frage kann niemand ehrlich mit „Ja“ beantworten?|Schläfst du gerade?;;Bist du müde?;;Hast du Hunger?;;Ist dir kalt?|Wer tief schläft, hört die Frage nicht. Wer antwortet, ist wach.
+Scherzfragen|1|Welches Wort wird in jedem Wörterbuch „falsch“ geschrieben?|Das Wort „falsch“;;Das Wort „Rhythmus“;;Das Wort „Fahrrad“;;Das Wort „richtig“|Es wird eben genau so geschrieben: f-a-l-s-c-h. Ein kleiner Trick mit der Sprache.
+Scherzfragen|2|Was steht am Ende von „Regenbogen“?|Der Buchstabe N;;Ein Topf voller Gold;;Eine dunkle Wolke;;Ein kleiner Kobold|Die Anführungszeichen verraten es: Es geht um das Wort und nicht um den Bogen am Himmel.
+Scherzfragen|3|Was kommt in jeder Minute einmal vor, in jedem Moment zweimal, aber nie in hundert Tagen?|Der Buchstabe M;;Ein Augenblick;;Ein Atemzug;;Der Sekundenzeiger|Zähle die Buchstaben: „Minute“ hat ein M, „Moment“ hat zwei und „hundert Tage“ hat keines.
+Scherzfragen|1|Welcher Zug fährt nie über Schienen?|Der Anzug;;Der Nachtzug;;Der Güterzug;;Der Schnellzug|Er besteht aus Jacke und Hose im gleichen Stoff.
+Scherzfragen|1|Welche Bahn hat keine Schienen?|Die Autobahn;;Die Straßenbahn;;Die Eisenbahn;;Die U-Bahn|Hier bedeutet „Bahn“ einfach Weg, so wie bei der Laufbahn im Stadion.
+Scherzfragen|1|In welchem Topf wird niemals gekocht?|Im Blumentopf;;Im Suppentopf;;Im Schnellkochtopf;;Im Nudeltopf|Er hat unten meist ein Loch, damit überschüssiges Gießwasser ablaufen kann.
+Scherzfragen|2|Welche Schule hat keine Lehrer, aber viele Wurzeln?|Die Baumschule;;Die Musikschule;;Die Fahrschule;;Die Grundschule|In einer Baumschule zieht man junge Bäume und Sträucher groß.
+Scherzfragen|2|Welcher Flügel kann nicht fliegen, klingt aber wunderschön?|Der Konzertflügel;;Der Adlerflügel;;Der Taubenflügel;;Der Falterflügel|Seine Form erinnert von oben an den Flügel eines Vogels.
+Scherzfragen|1|Welche Maus hat noch nie Angst vor einer Katze gehabt?|Die Computermaus;;Die Feldmaus;;Die Waldmaus;;Die Hausmaus|Sie heißt wohl so, weil das Kabel früher aussah wie ein Mauseschwanz.
+Scherzfragen|2|Welchen Pelz trägt man auch im heißesten Sommer?|Den Faulpelz;;Den Schafspelz;;Den Fuchspelz;;Den Nerzpelz|So nennt man jemanden, der sich vor der Arbeit drückt.
+Scherzfragen|1|Welcher Schirm hilft nicht gegen Regen?|Der Bildschirm;;Der Regenschirm;;Der Taschenschirm;;Der Stockschirm|„Schirm“ bedeutete ursprünglich Schutz. Daher kommt auch das Wort „beschirmen“.
+Scherzfragen|1|Welches Blatt wächst auf keinem Baum?|Das Notenblatt;;Das Ahornblatt;;Das Eichenblatt;;Das Lindenblatt|Darauf stehen die Töne eines Musikstücks auf fünf Linien.
+Scherzfragen|1|In welchem Bett kann niemand bequem schlafen?|Im Flussbett;;Im Kinderbett;;Im Etagenbett;;Im Doppelbett|So heißt die Rinne, in der ein Fluss fließt.
+Scherzfragen|1|Welches Tier kann höher springen als ein Haus?|Jedes, denn Häuser springen nicht;;Nur das Känguru;;Nur der Floh;;Keines, Häuser sind zu hoch|Die Frage klingt nach „über ein Haus springen“, das steht aber gar nicht da.
+Scherzfragen|2|Wie weit kann ein Hase in den Wald hineinlaufen?|Bis zur Mitte;;Bis zum Bach;;Bis zum anderen Ende;;Unendlich weit|Hinter der Mitte läuft er schon wieder aus dem Wald hinaus.
+Scherzfragen|1|Auf welcher Seite hat eine Tasse ihren Henkel?|Auf der Außenseite;;Immer auf der linken Seite;;Immer auf der rechten Seite;;Auf der Innenseite|Dreht man die Tasse, wechselt der Henkel von links nach rechts, bleibt aber immer außen.
+Scherzfragen|2|Wann ist es im Garten angeblich am gefährlichsten?|Wenn die Bäume ausschlagen;;Wenn der Rasen gemäht wird;;Wenn die Sonne untergeht;;Wenn die Blumen welken|„Ausschlagen“ heißt hier: Im Frühling treiben Bäume neue Knospen. Salat kann sogar „schießen“.
+Scherzfragen|1|Was ist orange und läuft über die Berge?|Eine Wanderine;;Eine Apfelsine;;Eine Möhre;;Ein Kürbis|In dem Scherzwort stecken „wandern“ und „Mandarine“.
+Scherzfragen|2|Was ist braun, klebrig und läuft durch die Wüste?|Ein Karamel;;Ein Lebkuchen;;Ein Honigbär;;Ein Skorpion|Karamell und Kamel wurden hier einfach zusammengeschoben.
+Scherzfragen|1|Was ist grün und klopft an die Tür?|Ein Klopfsalat;;Ein Laubfrosch;;Ein Kaktus;;Eine Gurke|Aus dem Kopfsalat wird mit nur einem Buchstaben mehr ein Klopfsalat.
+Scherzfragen|1|Was ist rot und sitzt auf der Toilette?|Eine Klomate;;Eine Kirsche;;Eine Paprika;;Ein Marienkäfer|„Klo“ und „Tomate“ ergeben zusammen dieses Quatschwort.
+Scherzfragen|2|Was macht ein Clown im Büro?|Faxen;;Kaffee;;Feierabend;;Kopien|„Faxen machen“ heißt Unsinn treiben. Mit einem Faxgerät verschickt man aber auch Briefe.
+Scherzfragen|1|Wie nennt man einen Bumerang, der nicht zurückkommt?|Stock;;Frisbee;;Propeller;;Pfeil|Viele Jagd-Bumerangs aus Australien kamen tatsächlich nicht zurück und sollten es auch nicht.
+Scherzfragen|2|Was sitzt auf dem Baum und ruft „Aha“?|Ein Uhu mit Sprachfehler;;Ein kluger Specht;;Ein Papagei im Urlaub;;Eine müde Amsel|Der echte Uhu heißt nach seinem Ruf, der wie „Uhu“ klingt.
+Scherzfragen|2|Was sagt der große Stift zum kleinen Stift?|Wachsmalstift!;;Malen macht Spaß!;;Spitz dich an!;;Bleib stehen!|Sprich es langsam aus: „Wachs mal, Stift!“
+Scherzfragen|2|Treffen sich zwei Magnete. Was fragt der eine den anderen?|Was soll ich heute anziehen?;;Wie spät ist es gerade?;;Wohin fährst du in Urlaub?;;Was gibt es heute zu essen?|Magnete ziehen Eisen an, Menschen ziehen Kleidung an. Aus dem Doppelsinn wird der Witz.
+Scherzfragen|1|Was sagt im Witz die Null zur Acht?|Schicker Gürtel!;;Hast du Hunger?;;Du bist zu groß!;;Guten Morgen!|Die 8 sieht aus wie eine 0, die in der Mitte eng zusammengeschnürt ist.
+Scherzfragen|2|Was trinkt eine Chefin im Witz am liebsten?|Leitungswasser;;Apfelschorle;;Früchtetee;;Kirschsaft|Sie hat ja die Leitung. „Leitung“ kann Führung oder Rohr bedeuten.
+Scherzfragen|1|Was essen Autos am liebsten?|Parkplätzchen;;Reifenpudding;;Lenkradsuppe;;Tankstellen|„Plätzchen“ ist ein Gebäck und zugleich ein kleiner Platz.
+Scherzfragen|2|Wie heißt das Reh im bekannten Witz mit Vornamen?|Kartoffelpü;;Bambine;;Waldemar;;Geweihnacht|Vorname und „Reh“ zusammen klingen wie Kartoffelpüree.
+Scherzfragen|1|Was macht eine Wolke, wenn es sie juckt?|Sie fliegt zum Wolkenkratzer;;Sie geht zum Regenarzt;;Sie nimmt ein Schaumbad;;Sie pustet kräftig|Wolkenkratzer heißen so, weil sie scheinbar bis an die Wolken reichen.
+Scherzfragen|1|Was ist ein Keks, der unter einem Baum liegt?|Ein schattiges Plätzchen;;Ein Baumkuchen;;Ein Waldbrot;;Ein Rindenkeks|Ein „schattiges Plätzchen“ wünscht man sich im Sommer auch zum Ausruhen.
+Scherzfragen|1|Was liegt am Strand und redet undeutlich?|Eine Nuschel;;Eine Qualle;;Ein Krebs;;Eine Möwe|Wer nuschelt, spricht mit fast geschlossenem Mund, fast wie eine geschlossene Muschel.
+Scherzfragen|2|Wie nennt man ein Mammut mit sehr hellem Fell?|Hellmut;;Weißmut;;Übermut;;Schneemut|Der Name klingt nach „hell“ und dem Ende von „Mammut“. Helmut ist ein alter deutscher Vorname.
+Scherzfragen|2|Was ist ein Cowboy ohne Pferd?|Ein Sattelschlepper;;Ein Kuhflüsterer;;Ein Fußballer;;Ein Hutmacher|Er muss seinen Sattel selbst schleppen. Echte Sattelschlepper sind große Lastwagen.
+Scherzfragen|1|In welchem Haus wohnen besonders viele Katzen?|Im Miezhaus;;Im Rathaus;;Im Parkhaus;;Im Treppenhaus|In einem Mietshaus zahlen die Bewohner Miete, im Miezhaus vermutlich in Mäusen.
+Scherzfragen|1|Warum können Geister so schlecht lügen?|Weil man sie durchschaut;;Weil sie zu müde sind;;Weil sie keinen Mund haben;;Weil sie zu laut sind|„Jemanden durchschauen“ heißt merken, was er wirklich vorhat.
+Scherzfragen|2|Welche Taste mag ein Pirat am Computer am liebsten?|Enter;;Escape;;Leertaste;;Shift|Piraten entern Schiffe, das heißt: Sie klettern an Bord und erobern sie.
+Scherzfragen|2|Welche Sprache spricht man im Witz in der Sauna?|Schwitzerdütsch;;Heißländisch;;Dampfisch;;Saunesisch|Echtes Schwyzerdütsch sind die Dialekte, die man in der Deutschschweiz spricht.
+Scherzfragen|2|Was essen Piraten angeblich am liebsten?|Kapern;;Oliven;;Gurken;;Bohnen|„Kapern“ heißt auch: ein Schiff erobern. Die essbaren Kapern sind eingelegte Blütenknospen.
+Scherzfragen|1|Was lässt sich mit Worten nicht ausdrücken?|Ein nasser Schwamm;;Ein trauriges Gefühl;;Eine gute Idee;;Ein großer Wunsch|„Ausdrücken“ heißt etwas sagen, aber auch etwas zusammenpressen.
+Scherzfragen|2|Was reist um die ganze Welt und bleibt dabei immer in seiner Ecke?|Die Briefmarke;;Der Koffer;;Der Pilot;;Die Wolke|Die erste Briefmarke der Welt war 1840 die britische „Penny Black“.
+Scherzfragen|1|Was geht immer nur hinauf und nie wieder herunter?|Dein Alter;;Ein Aufzug;;Ein Ballon;;Das Thermometer|Jedes Jahr kommt eine Zahl dazu, zurückdrehen lässt es sich nicht.
+Scherzfragen|2|Was kannst du mit der linken Hand anfassen, aber nie mit der rechten?|Den rechten Ellenbogen;;Die linke Schulter;;Das rechte Knie;;Die eigene Nase|Probiere es aus: So weit lässt sich kein Arm zurückbiegen.
+Scherzfragen|2|Wie viele Erbsen kannst du nacheinander in ein leeres Glas legen?|Nur eine;;Etwa hundert;;So viele, wie passen;;Gar keine|Nach der ersten Erbse ist das Glas ja nicht mehr leer.
+Scherzfragen|2|Wie oft kann man 5 von der Zahl 25 abziehen?|Nur einmal;;Fünfmal;;Viermal;;Beliebig oft|Danach zieht man 5 schon von 20 ab und nicht mehr von 25.
+Scherzfragen|2|Was ist leichter als eine Feder, und doch kann es niemand eine Stunde lang anhalten?|Den Atem;;Einen Luftballon;;Ein Blatt Papier;;Einen Faden|Die meisten Menschen schaffen ohne Übung nur ungefähr eine halbe bis eine Minute.
+Scherzfragen|2|Was ist sofort kaputt, sobald jemand seinen Namen laut sagt?|Die Stille;;Die Seifenblase;;Das Echo;;Der Traum|Sagt man „Stille!“, ist es schon nicht mehr still.
+Scherzfragen|3|Je mehr du davon machst, desto mehr lässt du hinter dir. Was ist gemeint?|Schritte;;Hausaufgaben;;Fotos;;Pausen|Im Sand oder Schnee kann man die Schritte sogar als Spuren zählen.
+Scherzfragen|2|Welche Krankheit bekommt man an Land nicht?|Die Seekrankheit;;Den Schnupfen;;Die Windpocken;;Den Husten|Schuld ist das Schaukeln: Auge und Gleichgewichtssinn melden Verschiedenes.
+Scherzfragen|1|Welchen Pilz sucht man im Wald vergeblich?|Den Glückspilz;;Den Steinpilz;;Den Fliegenpilz;;Den Birkenpilz|So nennt man einen Menschen, der oft Glück hat.
+Scherzfragen|1|Welcher Kopf hat weder Augen noch Nase?|Der Salatkopf;;Der Pferdekopf;;Der Puppenkopf;;Der Katzenkopf|Er besteht nur aus Blättern. Auch Kohl wächst als „Kopf“.
+Scherzfragen|1|Welches Ohr findet man in einem alten Buch?|Das Eselsohr;;Das Hasenohr;;Das Elefantenohr;;Das Fuchsohr|So heißt eine umgeknickte Ecke. Ein Lesezeichen ist die freundlichere Lösung.
+Scherzfragen|2|Welcher Arm hat keine Hand?|Der Flussarm;;Der linke Arm;;Der rechte Arm;;Der Puppenarm|So nennt man es, wenn sich ein Fluss in mehrere Läufe teilt.
+Scherzfragen|1|Welcher Rücken bekommt nie Rückenschmerzen?|Der Buchrücken;;Der Pferderücken;;Der Kamelrücken;;Der Menschenrücken|Auf ihm stehen meist Titel und Autor, damit man das Buch im Regal findet.
+Scherzfragen|1|Welche Decke wärmt nicht, obwohl sie immer über dir ist?|Die Zimmerdecke;;Die Wolldecke;;Die Bettdecke;;Die Kuscheldecke|Warme Luft steigt nach oben. Direkt unter ihr ist es sogar am wärmsten.
+Scherzfragen|2|Welcher Bart ist aus Metall?|Der Schlüsselbart;;Der Vollbart;;Der Ziegenbart;;Der Schnurrbart|So heißt der gezackte Teil, der im Schloss den Riegel bewegt.
+Scherzfragen|2|Welche Zunge kann nichts schmecken?|Die Schuhzunge;;Die Hundezunge;;Die Kuhzunge;;Die Pferdezunge|Sie liegt unter den Schnürsenkeln und schützt den Fuß vor Druck.
+Scherzfragen|1|Welcher Kater kommt nach zu viel Sport?|Der Muskelkater;;Der Straßenkater;;Der Hauskater;;Der Siamkater|Dabei haben die Muskelfasern winzige Risse, die bald wieder heilen.
+Scherzfragen|1|Welcher Wurm singt?|Der Ohrwurm;;Der Regenwurm;;Der Holzwurm;;Der Bandwurm|So nennt man ein Lied, das einem nicht mehr aus dem Kopf geht.
+Scherzfragen|2|Welcher Frosch quakt nicht, ist aber sehr laut?|Der Knallfrosch;;Der Laubfrosch;;Der Grasfrosch;;Der Teichfrosch|Dieser kleine Feuerwerkskörper hüpft beim Knallen hin und her.
+Scherzfragen|2|Auf welchem Esel kann man bequem durch die Stadt radeln?|Auf dem Drahtesel;;Auf dem Packesel;;Auf dem Wildesel;;Auf dem Hausesel|So nennt man scherzhaft das Fahrrad.
+Scherzfragen|2|Welche Ente schwimmt auf keinem Teich?|Die Zeitungsente;;Die Stockente;;Die Reiherente;;Die Krickente|So heißt eine falsche Meldung, die trotzdem in der Zeitung gelandet ist.
+Scherzfragen|1|Welche Ratte liebt die Bibliothek?|Die Leseratte;;Die Wanderratte;;Die Hausratte;;Die Wasserratte|Man sagt auch „Bücherwurm“. Beide „fressen“ sich durch Bücher.
+Scherzfragen|1|Welche dieser Schlösser kann man mit einem Schlüssel aufschließen, aber nicht bewohnen?|+Fahrradschloss;;+Vorhängeschloss;;-Königsschloss;;-Märchenschloss;;-Wasserschloss|Beides hat denselben Ursprung, nämlich das Verb „schließen“.
+Was bin ich?|1|Ich habe zwei Zeiger, aber keine Hände. Ich gehe den ganzen Tag und bleibe doch am selben Ort. Was bin ich?|Eine Uhr;;Eine Sanduhr;;Ein Kompass;;Ein Fahrrad|Sagt man „die Uhr geht“, meint man: Sie funktioniert.
+Was bin ich?|1|Ich bin weiß, komme vom Himmel und zergehe auf deiner Hand. Was bin ich?|Eine Schneeflocke;;Eine Feder;;Ein Wattebausch;;Eine Möwe|Fast alle Schneekristalle haben sechs Arme oder Ecken.
+Was bin ich?|2|Ich habe Städte, aber keine Häuser, Flüsse, aber kein Wasser, und Wälder ohne Bäume. Was bin ich?|Eine Landkarte;;Ein Traum;;Eine Wüste;;Ein Roman|Der Maßstab verrät, wie viel kleiner alles gezeichnet ist.
+Was bin ich?|1|Bei Sonne folge ich dir überallhin, im Dunkeln bin ich weg. Was bin ich?|Dein Schatten;;Dein Echo;;Dein Hund;;Dein Spiegelbild|Mittags ist er kurz, morgens und abends ist er lang.
+Was bin ich?|2|Ich antworte dir in den Bergen, obwohl ich keinen Mund habe. Was bin ich?|Das Echo;;Der Wind;;Der Gipfel;;Die Lawine|Schall wird von Felswänden zurückgeworfen und kommt etwas später wieder an.
+Was bin ich?|1|Ich habe ein rotes Kleid mit schwarzen Punkten und fresse gern Blattläuse. Was bin ich?|Ein Marienkäfer;;Eine Hummel;;Ein Maikäfer;;Ein Schmetterling|Die Punkte zeigen die Art und nicht das Alter, wie viele glauben.
+Was bin ich?|1|Ich trage viele Stacheln, rolle mich zur Kugel und schlafe den Winter durch. Was bin ich?|Ein Igel;;Ein Hamster;;Ein Kaktus;;Ein Maulwurf|Ein erwachsener Igel hat mehrere tausend Stacheln.
+Was bin ich?|1|Ich habe einen Rüssel und große Ohren, aber ich bin kein Staubsauger. Was bin ich?|Ein Elefant;;Ein Esel;;Ein Hase;;Ein Nashorn|Im Rüssel sitzen zehntausende kleine Muskelbündel und kein einziger Knochen.
+Was bin ich?|2|Je öfter man mich spitzt, desto kürzer werde ich. Was bin ich?|Ein Bleistift;;Ein Messer;;Ein Kugelschreiber;;Ein Radiergummi|In der Mine steckt kein Blei, sondern Graphit mit Ton.
+Was bin ich?|1|Ich bin rund, habe viele Löcher und bin doch lecker auf dem Brot. Was bin ich?|Schweizer Käse;;Marmelade;;Butter;;Ein Salatblatt|Die Löcher entstehen durch Gasblasen, während der Käse reift.
+Was bin ich?|2|Ich habe ein Auge, aber sehe nichts. Ohne mich hält kein Knopf am Hemd. Was bin ich?|Eine Nähnadel;;Eine Schere;;Ein Reißverschluss;;Ein Maßband|Das kleine Loch für den Faden heißt Nadelöhr. Das Wort kommt von „Ohr“.
+Was bin ich?|1|Ich habe viele Tasten, schwarze und weiße, und ohne deine Finger bin ich stumm. Was bin ich?|Ein Klavier;;Eine Geige;;Eine Trommel;;Eine Flöte|Ein übliches Klavier hat 88 Tasten: 52 weiße und 36 schwarze.
+Was bin ich?|1|Morgens gehe ich auf, abends gehe ich unter, aber ich brauche keine Tür. Was bin ich?|Die Sonne;;Der Regen;;Die Haustür;;Das Schiff|In Wahrheit dreht sich die Erde und nicht die Sonne um uns.
+Was bin ich?|2|Mal bin ich ganz rund, mal nur eine schmale Sichel. Ich leuchte, habe aber kein eigenes Licht. Was bin ich?|Der Mond;;Die Sonne;;Ein Leuchtturm;;Eine Taschenlampe|Er wirft Sonnenlicht zurück. Von einem Vollmond zum nächsten dauert es etwa 29,5 Tage.
+Was bin ich?|1|Ich habe sieben Farben und erscheine, wenn Sonne und Regen sich treffen. Was bin ich?|Der Regenbogen;;Der Malkasten;;Der Papagei;;Das Gewitter|Man sieht ihn nur, wenn man die Sonne im Rücken hat.
+Was bin ich?|2|Ich komme mit Lärm und Licht aus der Wolke, doch mein Licht ist schneller als mein Lärm. Was bin ich?|Ein Gewitterblitz;;Ein Hagelkorn;;Ein Flugzeug;;Eine Sternschnuppe|Zähle die Sekunden bis zum Donner und teile durch drei: So viele Kilometer ist er weg.
+Was bin ich?|1|Ich habe einen Kamm, aber keine Haare, und wecke den ganzen Bauernhof. Was bin ich?|Der Hahn;;Der Hofhund;;Die Kuh;;Der Bauer|Über den roten Kamm können Hühner auch Wärme abgeben.
+Was bin ich?|2|Ich bin im Sommer dick angezogen und im Winter nackt. Was bin ich?|Ein Laubbaum;;Ein Schneemann;;Ein Schaf;;Eine Tanne|Im Herbst werfen viele Bäume ihre Blätter ab, um Wasser zu sparen.
+Was bin ich?|2|Ich habe Schalen, aber keine Küche, und wer mich schält, der weint. Was bin ich?|Die Zwiebel;;Die Banane;;Das Ei;;Die Kartoffel|Beim Schneiden wird ein Gas frei, das die Augen reizt.
+Was bin ich?|1|Ich bin gelb, krumm und trage mein Kleid zum Ausziehen. Was bin ich?|Eine Banane;;Eine Zitrone;;Ein Maiskolben;;Eine Ananas|Sie wächst zuerst nach unten und biegt sich dann zum Licht. Deshalb ist sie krumm.
+Was bin ich?|2|Ich habe eine Krone, aber kein Königreich, und meine Wurzeln stecken tief in der Erde. Was bin ich?|Ein Baum;;Ein König;;Ein Zahn;;Eine Prinzessin|Auch Zähne haben Krone und Wurzel, sie stecken aber im Kiefer.
+Was bin ich?|1|Ich sitze auf der Nase und helfe den Augen. Was bin ich?|Die Brille;;Der Hut;;Die Lupe;;Die Clownsnase|Brillen gibt es schon seit dem 13. Jahrhundert, die ersten entstanden in Italien.
+Was bin ich?|1|Ich hänge an der Wand und zeige dir jeden Morgen dein eigenes Gesicht. Was bin ich?|Der Spiegel;;Das Fenster;;Der Kalender;;Das Poster|Er vertauscht nicht links und rechts, sondern vorne und hinten.
+Was bin ich?|2|Ich werde jeden Tag dünner und bin am 31. Dezember fertig. Was bin ich?|Ein Abreißkalender;;Ein Bleistift;;Ein Adventskranz;;Ein Schneemann|In einem Schaltjahr hat er 366 Blätter.
+Was bin ich?|1|Ich habe einen langen Hals, gefleckte Haut und fresse Blätter ganz oben am Baum. Was bin ich?|Eine Giraffe;;Ein Schwan;;Ein Leopard;;Ein Dalmatiner|Trotz des langen Halses hat sie nur sieben Halswirbel, genau wie ein Mensch.
+Was bin ich?|2|Ich habe acht Arme, drei Herzen und kann mich fast unsichtbar machen. Was bin ich?|Ein Krake;;Eine Spinne;;Ein Seestern;;Eine Krabbe|Er wechselt blitzschnell die Farbe und hat bläuliches Blut.
+Was bin ich?|1|Ich baue mein Netz ganz ohne Computer. Was bin ich?|Eine Spinne;;Eine Ameise;;Eine Biene;;Ein Biber|Spinnenfäden sind im Verhältnis zu ihrem Gewicht fester als Stahl.
+Was bin ich?|2|Zuerst bin ich eine Raupe, dann eine Puppe, zum Spielen tauge ich aber nicht. Was werde ich am Ende?|Ein Schmetterling;;Eine Biene;;Ein Regenwurm;;Ein Frosch|Diese Verwandlung heißt Metamorphose.
+Was bin ich?|2|Ich beginne als Kaulquappe und werde später ein großer Hüpfer. Was bin ich?|Ein Frosch;;Eine Heuschrecke;;Ein Känguru;;Eine Eidechse|Beim Verwandeln verschwindet der Schwanz und vier Beine wachsen.
+Was bin ich?|1|Ich trage schwarz und weiß, watschle auf dem Eis und schwimme besser, als ich laufe. Was bin ich?|Ein Pinguin;;Ein Zebra;;Ein Eisbär;;Ein Panda|Seine Flügel benutzt er unter Wasser wie Flossen.
+Was bin ich?|1|Ich bin schwarz-weiß gestreift, aber kein Fußgängerüberweg. Was bin ich?|Ein Zebra;;Ein Panda;;Ein Tiger;;Ein Dachs|Kein Zebra hat genau das gleiche Muster wie ein anderes.
+Was bin ich?|2|Ich habe Seiten, aber keine Ecken, Saiten, aber keinen Bogen, und mein Bauch ist hohl. Was bin ich?|Eine Gitarre;;Eine Trommel;;Eine Trompete;;Ein Klavierhocker|Der hohle Bauch macht den Ton laut. Er heißt Resonanzkörper.
+Was bin ich?|3|Morgens gehe ich auf vier Beinen, mittags auf zwei und abends auf drei. Was bin ich?|Der Mensch;;Der Affe;;Der Bär;;Das Känguru|Baby, Erwachsener, Greis mit Stock: Dieses Rätsel stellte die Sphinx der griechischen Sage.
+Was bin ich?|2|Ich habe keine Lunge, und doch brauche ich Luft. Ich wachse, wenn man mir Holz gibt. Was bin ich?|Das Feuer;;Der Pilz;;Der Holzwurm;;Der Luftballon|Ohne den Sauerstoff der Luft geht jedes normale Feuer aus.
+Was bin ich?|1|Ich habe vier Räder, einen Motor und bringe dich von Ort zu Ort. Was bin ich?|Ein Auto;;Ein Fahrrad;;Ein Schlitten;;Ein Segelboot|1886 meldete Carl Benz seinen Motorwagen zum Patent an. Der hatte nur drei Räder.
+Was bin ich?|2|Ich fahre von Stockwerk zu Stockwerk, komme aber nie auf die Straße. Was bin ich?|Ein Aufzug;;Ein Taxi;;Ein Treppengeländer;;Ein Einkaufswagen|Hängt die Kabine an Seilen, hilft ein Gegengewicht beim Heben.
+Was bin ich?|1|Ich bin aus Wachs, stehe auf dem Geburtstagskuchen und werde ausgepustet. Was bin ich?|Eine Kerze;;Eine Wunderkugel;;Ein Streichholz;;Eine Sahnehaube|Beim Auspusten soll man sich heimlich etwas wünschen.
+Was bin ich?|2|Ich bin voller Hefte und Bücher. Morgens trägst du mich auf dem Rücken zur Schule. Was bin ich?|Der Schulranzen;;Der Papierkorb;;Die Brotdose;;Das Federmäppchen|Früher waren Ranzen aus Leder. Bis heute heißen sie auch Tornister.
+Was bin ich?|2|Ich habe Flügel, die sich drehen, kann aber nicht fliegen. Früher mahlte ich Korn. Was bin ich?|Eine Windmühle;;Ein Hubschrauber;;Ein Huhn;;Ein Ventilator|Don Quijote hielt im Roman solche Mühlen für Riesen.
+Was bin ich?|1|Ich bin innen weiß und gelb und außen hart, und eine Henne legt mich. Was bin ich?|Das Ei;;Die Nuss;;Das Korn;;Der Käse|Auch durch die Schale kommt Luft: Sie hat tausende winzige Poren.
+Was bin ich?|2|Ich bin ein Fass ohne Reifen, darin sind zweierlei Säfte. Was bin ich?|Ein Hühnerei;;Ein Regenfass;;Eine Zitrone;;Eine Gießkanne|Ein altes Kinderrätsel: Eiweiß und Eigelb sind die beiden „Säfte“.
+Was bin ich?|2|Ich sitze auf oder in deinen Ohren, und nur du hörst meine Musik. Was bin ich?|Ein Kopfhörer;;Eine Glocke;;Ein Lautsprecher;;Ein Radio|Er besteht aus zwei winzigen Lautsprechern, für jede Seite einen.
+Was bin ich?|1|Ich habe Borsten, aber bin kein Schwein, und besuche zweimal am Tag deinen Mund. Was bin ich?|Die Zahnbürste;;Der Löffel;;Der Besen;;Die Haarbürste|Man sollte sie etwa alle drei Monate austauschen.
+Was bin ich?|2|Ich werde nass, wenn ich arbeite, und mein Bauch schäumt. Danach sind deine Socken sauber. Was bin ich?|Die Waschmaschine;;Die Badewanne;;Der Geschirrspüler;;Der Regenschirm|Das Schleudern drückt am Ende das meiste Wasser aus dem Stoff.
+Was bin ich?|3|Du siehst mich im Wasser, doch ich werde niemals nass. Was bin ich?|Das Spiegelbild;;Der Fisch;;Der Taucher;;Die Seerose|In der griechischen Sage verliebte sich Narziss in sein eigenes Bild im Wasser.
+Was bin ich?|3|Ich bin immer vor dir, aber du kannst mich nie sehen. Was bin ich?|Die Zukunft;;Die Vergangenheit;;Der Nebel;;Die Nase|Niemand weiß genau, was morgen geschieht. Darum bleibt sie unsichtbar.
+Was bin ich?|2|Ich habe einen Fuß, aber kein Bein. Ich habe einen Gipfel und trage manchmal Schnee. Was bin ich?|Ein Berg;;Ein Schneemann;;Eine Lampe;;Ein Pilz|„Am Fuß des Berges“ beginnt der Aufstieg.
+Was bin ich?|3|Ich fülle ein ganzes Zimmer, brauche aber keinen Platz und wiege nichts. Was bin ich?|Das Licht;;Der Rauch;;Die Möbel;;Das Wasser|Es ist mit rund 300.000 Kilometern pro Sekunde unterwegs.
+Was bin ich?|2|Ich habe einen Mund und schlafe im Bett, doch ich spreche und träume nie. Was bin ich?|Ein Fluss;;Ein Baby;;Ein Hai;;Ein Krug|Das Bett ist die Rinne des Flusses. Wo er ins Meer fließt, liegt die Mündung.
+Was bin ich?|1|Ich habe Räder und Pedale, einen Lenker und eine Klingel. Was bin ich?|=Fahrrad;;Ein Fahrrad;;Rad;;Das Fahrrad|1817 fuhr Karl Drais auf einem Laufrad, dem Vorläufer ganz ohne Pedale.
+Was bin ich?|1|Ich mache „Muh“, stehe auf der Weide und gebe Milch. Was bin ich?|=Kuh;;Eine Kuh;;Die Kuh|Zum Verdauen von Gras hat sie einen Magen mit vier Kammern.
+Was bin ich?|2|Ich komme aus der Erde, bin orange, und Hasen sollen mich lieben. Was bin ich?|=Karotte;;Möhre;;Mohrrübe;;Gelbe Rübe;;Eine Karotte;;Eine Möhre;;Rübli|Früher waren viele Möhren violett oder gelb.
+Was bin ich?|2|Ich schlafe am Tag mit dem Kopf nach unten und finde nachts meinen Weg mit den Ohren. Was bin ich?|=Fledermaus;;Eine Fledermaus;;Die Fledermaus|Sie ruft sehr hoch und hört, wie der Schall zurückkommt.
+Was bin ich?|3|Ich habe Nadeln, werfe sie aber im Herbst ab wie ein Laubbaum. Welcher Baum bin ich?|=Lärche;;Eine Lärche;;Die Lärche;;Europäische Lärche|Mit E geschrieben ist die Lerche dagegen ein Vogel.
+Was bin ich?|2|Ich wohne in einem Bau, habe rotes Fell und gelte im Märchen als schlau. Was bin ich?|Ein Fuchs;;Ein Wolf;;Ein Eichhörnchen;;Ein Dachs|In Fabeln heißt er oft Reineke.
+Was bin ich?|1|Ich halte im Haus alles kalt und mache nachts manchmal Licht, wenn du naschst. Was bin ich?|Der Kühlschrank;;Der Backofen;;Der Kleiderschrank;;Der Mixer|Das Licht geht beim Schließen aus. Dafür sorgt ein kleiner Schalter an der Tür.
+Was bin ich?|2|Ich bin hart wie Stein und schwimme doch auf dem Wasser, denn ich bin selbst Wasser. Was bin ich?|Das Eis;;Der Kieselstein;;Das Holz;;Der Dampf|Beim Gefrieren dehnt sich Wasser aus, deshalb ist Eis leichter als Wasser.
+Was bin ich?|3|Nimm mir ein, zwei oder viele Buchstaben weg, ich bleibe doch derselbe. Was bin ich?|Der Briefträger;;Der Drucker;;Der Dichter;;Der Lehrer|Er verteilt eben „Buchstaben“ in Briefen und bleibt trotzdem Briefträger.
+Was bin ich?|2|Ich habe 64 Felder, aber kein Bauer sät hier Korn. Was bin ich?|Ein Schachbrett;;Ein Acker;;Ein Fußballplatz;;Ein Kalender|Es sind 8 mal 8 Felder. Bauern gibt es trotzdem, sogar 16.
+Was bin ich?|2|Ich zeige immer nach Norden und verlaufe mich nie. Was bin ich?|Die Kompassnadel;;Der Uhrzeiger;;Der Wetterhahn;;Der Pfeil im Köcher|Sie ist ein kleiner Magnet und richtet sich nach dem Magnetfeld der Erde.
+Was bin ich?|1|Ich stehe an der Kreuzung und trage Rot, Gelb und Grün. Was bin ich?|Die Ampel;;Das Stoppschild;;Die Laterne;;Der Polizist|Die Ampel war früher eine Hängelampe. Daher kommt der Name.
+Was bin ich?|2|Ich stehe am Meer, bin meist hoch und rund und zwinkere nachts den Schiffen zu. Was bin ich?|Ein Leuchtturm;;Ein Strandkorb;;Ein Kirchturm;;Eine Düne|Jeder hat seinen eigenen Blinktakt. So wissen Seeleute, wo sie sind.
+Teekesselchen|1|Ein Teil ist ein Musikinstrument mit Tasten, das andere trägt ein Vogel am Körper. Welches Wort passt?|Flügel;;Feder;;Klavier;;Schnabel|Beim Instrument liegen die Saiten waagerecht, beim Klavier stehen sie aufrecht.
+Teekesselchen|1|Auf dem einen geht die Prinzessin zum Ball, das andere hängt am Gartentor. Welches Wort ist gesucht?|Schloss;;Riegel;;Burg;;Tor|Das Wort kommt von „schließen“, denn auch eine Burg konnte man gut verschließen.
+Teekesselchen|1|Eines rollt ins Tor, auf dem anderen wird im schönen Kleid getanzt. Welches Wort ist gemeint?|Ball;;Kugel;;Fest;;Netz|Das Tanzfest hat seinen Namen vom französischen „bal“, der Spielball ist ein altes deutsches Wort.
+Teekesselchen|1|Man schreibt oder malt damit, und Gänse tragen sie auf der Haut. Was ist es?|Feder;;Pinsel;;Daune;;Kreide|Früher schnitt man aus Gänsefedern tatsächlich Schreibgeräte.
+Teekesselchen|1|Ein süßes Obst und ein Leuchtmittel für die Lampe teilen sich einen Namen. Welchen?|Birne;;Kirsche;;Apfel;;Pflaume|LEDs brauchen nur einen kleinen Teil des Stroms alter Glühlampen.
+Teekesselchen|2|Ein Vogel, der nicht fliegen kann, und ein Geschenk aus dem Blumenladen: Wie heißt beides?|Strauß;;Kranz;;Pinguin;;Kiwi|Der Vogel Strauß legt die größten Eier aller heute lebenden Vögel.
+Teekesselchen|2|Einer hängt im Badezimmer über der Wanne, der andere kräht auf dem Mist. Wie heißen beide?|Hahn;;Brause;;Huhn;;Stöpsel|Alte Zapfhähne an Fässern hatten manchmal wirklich die Form eines Vogels.
+Teekesselchen|2|Eine sitzt im Mund, eine führt über den Fluss, eine macht der Turner. Welches Wort passt dreimal?|Brücke;;Krone;;Kante;;Rolle|Die Zahnbrücke überspannt eine Lücke zwischen den Zähnen.
+Teekesselchen|2|Eine trägt die Königin, eine sitzt oben am Baum. Wie heißt beides?|Krone;;Haube;;Spitze;;Kappe|Auch bei Zähnen spricht man von einer Krone. Gemeint ist der sichtbare Teil.
+Teekesselchen|2|Das eine steht im Zeugnis, das andere auf fünf Linien. Welches Wort passt?|Note;;Zeile;;Punkt;;Ton|Die fünf Linien selbst heißen Notensystem.
+Teekesselchen|1|Dieses Wort meint eine Sitzgelegenheit im Park und einen Ort zum Geldabheben. Wie lautet seine Mehrzahl beim Geld?|Banken;;Bänke;;Bänker;;Banks|Zum Sitzen gibt es Bänke, für Geld gibt es Banken. An der Mehrzahl hört man den Unterschied.
+Teekesselchen|1|Ein Tier mit Mähne und ein Sternbild am Himmel haben denselben Namen. Welcher ist es?|Löwe;;Pferd;;Krebs;;Fisch|Sein hellster Stern heißt Regulus, auf Deutsch „kleiner König“.
+Teekesselchen|2|Mit dem einen hebt man schwere Lasten, das andere ist ein Zugvogel. Wie klingt beides fast gleich?|Kran und Kranich;;Bagger und Dachs;;Hebel und Habicht;;Lift und Lerche|Der Kran ist tatsächlich nach dem Kranich benannt, wegen des langen Halses.
+Teekesselchen|1|Welches Wort bedeutet kleine Steine am Weg und scherzhaft auch Geld?|Kies;;Sand;;Lehm;;Staub|Kieselsteine sind so glatt, weil fließendes Wasser sie rund geschliffen hat.
+Teekesselchen|2|Es wächst grün auf Steinen im Wald, und scherzhaft bezahlt man damit. Welches Wort ist gesucht?|Moos;;Farn;;Efeu;;Gras|Moose haben keine echten Wurzeln und nehmen Wasser mit den Blättchen auf.
+Teekesselchen|1|Mal isst man es als Kugel in der Waffel, mal läuft man darauf Schlittschuh. Was ist es?|Eis;;Schnee;;Sahne;;Frost|In der Antike mischten reiche Leute Schnee mit Honig und Früchten.
+Teekesselchen|2|Welches Wort steht für einen Teil des Gesichts, der Bilder sieht, und für die Punkte auf dem Würfel?|Auge;;Wimper;;Ohr;;Stirn|Auch Kartoffeln haben Augen: Dort wachsen die neuen Triebe.
+Teekesselchen|2|Ein warmer Wind in den Alpen und ein Gerät zum Haaretrocknen klingen gleich. Wie heißen sie?|Föhn;;Passat;;Brise;;Taifun|Der Wind war zuerst da. Nach ihm wurde das Gerät benannt.
+Teekesselchen|3|„Die Kiefer“ ist ein Nadelbaum. Was ist „der Kiefer“?|Ein Knochen im Kopf;;Ein Fisch im Bach;;Ein Käfer im Wald;;Ein Werkzeug des Tischlers|Im Kiefer stecken die Zähne. Nur der Artikel verrät den Unterschied.
+Teekesselchen|2|„Die Leiter“ steht am Baum. Wer ist „der Leiter“?|Ein Chef;;Ein Dachdecker;;Ein Gärtner;;Ein Bergsteiger|In der Physik heißt auch ein Stoff so, der Strom gut durchlässt.
+Teekesselchen|2|„Das Steuer“ hält der Kapitän in der Hand. Was ist „die Steuer“?|Geld für den Staat;;Ein kleines Boot;;Eine Landkarte;;Ein Schiffsseil|Mit Steuern werden zum Beispiel Schulen, Straßen und Krankenhäuser bezahlt.
+Teekesselchen|2|„Der See“ liegt oft mitten im Land. Was meint man mit „die See“?|Das Meer;;Den Teich;;Den Fluss;;Die Quelle|Deshalb heißen Nordsee und Ostsee „die“ und der Bodensee „der“.
+Teekesselchen|3|„Das Tau“ ist ein dickes Seil. Was ist „der Tau“?|Wassertropfen am Morgen;;Ein starker Wind;;Ein Schiff im Hafen;;Ein Vogel am Teich|Er entsteht, wenn sich die Luft nachts abkühlt und Wasser an Gräsern hängen bleibt.
+Teekesselchen|3|„Der Tor“ ist ein altes Wort. Wen bezeichnet es?|Einen Dummkopf;;Einen Wächter;;Einen Torwart;;Einen Riesen|Davon kommt „töricht“, also unvernünftig. „Das Tor“ dagegen kann man öffnen.
+Teekesselchen|1|Welches Wort meint einen Körperteil mit fünf Zehen und eine alte Längeneinheit?|Fuß;;Elle;;Hand;;Spanne|Ein englischer Fuß misst genau 30,48 Zentimeter.
+Teekesselchen|3|Dieser Teil des Fahrrads ist zugleich ein Knochen im Unterarm. Welcher?|Speiche;;Pedal;;Elle;;Sattel|Sie liegt auf der Daumenseite des Unterarms.
+Teekesselchen|2|Einen trägt man am Finger, in einem anderen wird geboxt. Was ist das?|Ring;;Handschuh;;Gürtel;;Gong|Lustig: Der Boxring ist in Wirklichkeit viereckig.
+Teekesselchen|2|Damit kämmt man sich, er sitzt auf dem Kopf vom Huhn, und Berge haben ihn auch. Was ist es?|Kamm;;Grat;;Bürste;;Schopf|Beim Berg ist es die lange obere Kante, auf der man wandern kann.
+Teekesselchen|2|Mit diesem Tier kann man Schach spielen, und es steht auch in der Turnhalle. Welches ist es?|Pferd;;Bock;;Turm;;Esel|Beim Schach sagt man zum Pferd auch „Springer“, weil es über Figuren hinwegsetzt.
+Teekesselchen|2|Ein Tier mit Hörnern und ein Turngerät zum Drüberspringen heißen gleich. Wie?|Bock;;Barren;;Reck;;Hirsch|„Bock auf etwas haben“ bedeutet: große Lust haben.
+Teekesselchen|3|Goldstück aus der Bank und Turngerät mit zwei Holmen: Wie heißt beides?|Barren;;Münze;;Reck;;Kasten|Ein großer Goldbarren der Notenbanken wiegt etwa 12,5 Kilogramm.
+Teekesselchen|2|Auf dem Schiff trägt es das Segel, und in der Tierhaltung steht es für das Dickfüttern. Welches Wort ist gesucht?|Mast;;Stall;;Ruder;;Futter|Das Schiffsteil heißt „der Mast“, das Dickfüttern „die Mast“.
+Teekesselchen|1|Dieses Wort kann ein Milchprodukt sein, und wer Unsinn redet, erzählt es auch. Was ist es?|Quark;;Joghurt;;Butter;;Sahne|In der Physik heißen so auch winzige Teilchen, aus denen Protonen bestehen.
+Teekesselchen|2|Eine ist aus Stoff und weht am Mast, eine hat, wer nach Alkohol riecht. Welches Wort passt?|Fahne;;Flagge;;Wimpel;;Tuch|Die Fahne aus dem Mund kommt von Alkohol. „Flagge“ sagt man nur zum Stoff.
+Teekesselchen|2|Ein Futterplatz im Weihnachtsstall und ein Ort, wo kleine Kinder tagsüber spielen: Wie heißt beides?|Krippe;;Wiege;;Scheune;;Hort|Aus der Futterkrippe fressen im Stall eigentlich die Tiere ihr Heu.
+Teekesselchen|1|Welches Wort passt zu einem gefährlichen Reptil und zu wartenden Leuten an der Kasse?|Schlange;;Eidechse;;Reihe;;Kobra|Auch ein ganz langer Autostau wird so genannt.
+Teekesselchen|1|„Teekesselchen“ nennt man ein Spiel mit Wörtern, die mehrere Bedeutungen haben.|W|Solche Wörter heißen in der Sprachwissenschaft Homonyme.
+Teekesselchen|2|Das Wort „Tulpe“ bezeichnet auch ein bestimmtes Glas.|W|Die „Biertulpe“ hat ihren Namen von der Form der Blüte.
+Teekesselchen|1|Das Wort „Decke“ kann etwas zum Zudecken und einen Teil des Zimmers bedeuten.|W|Beides deckt etwas zu: die eine den Schläfer, die andere den Raum.
+Teekesselchen|1|Das Wort „Regenwurm“ ist ein Teekesselchen, denn es bedeutet auch „Schirm“.|F|Es hat nur eine Bedeutung. Der Wurm kommt bei Regen oft an die Oberfläche.
+Teekesselchen|2|Ein weißes Tier auf der Koppel und ein Belag auf altem Brot: Welches Wort passt?|=Schimmel;;Der Schimmel|Schimmel auf Brot ist ein Pilz. Das Brot gehört in den Müll.
+Teekesselchen|1|Welches Wort meint ein kleines Nagetier und ein Gerät neben der Computertastatur?|Maus;;Ratte;;Hamster;;Biber|Eine der ersten Computermäuse aus den 1960er-Jahren war aus Holz.
+Teekesselchen|1|Welcher Tiername steckt in dem gestreiften Übergang für Fußgänger?|Zebra;;Tiger;;Giraffe;;Dachs|In England heißt der Überweg ebenfalls so: „zebra crossing“.
+Teekesselchen|1|Welches runde Ding gibt es am Auto, am Fahrrad und beim Hula-Hoop?|Reifen;;Lenker;;Hupe;;Pedal|Hula-Hoop war Ende der 1950er-Jahre auf der ganzen Welt der große Hit.
+Teekesselchen|1|Wie nennt man eine Buchhälfte links oder rechts und auch eine Hälfte des Körpers?|Seite;;Rand;;Rücken;;Deckel|Mit „ai“ geschrieben gehört das gleich klingende Wort zur Gitarre.
+Teekesselchen|3|„Der Bauer“ arbeitet auf dem Feld. Was ist „das Bauer“?|Ein Vogelkäfig;;Ein Traktor;;Ein Kuhstall;;Ein Pflug|Beide Wörter klingen gleich, der Käfig hat seinen Namen von einem alten Wort für Wohnung.
+Teekesselchen|1|Welches Wort meint eine britische Automarke und eine gefleckte Raubkatze?|Jaguar;;Puma;;Luchs;;Gepard|Die Raubkatze lebt in Mittel- und Südamerika und schwimmt sehr gut.
+Teekesselchen|1|Wie heißen ein flugunfähiger Vogel aus Neuseeland und eine Frucht mit grünem Fleisch?|Kiwi;;Mango;;Emu;;Feige|Die Frucht hieß früher Chinesische Stachelbeere und wurde nach dem Vogel umbenannt.
+Teekesselchen|1|Welches Wort meint ein Werkzeug aus der Bastelkiste und die „Hände“ eines Krebses?|Schere;;Pinsel;;Messer;;Locher|Verliert ein Krebs so einen Körperteil, kann er ihn nachwachsen lassen.
+Teekesselchen|2|Welches Zeichen steht im Satz und auch in der Zahl 3,5?|Komma;;Punkt;;Bindestrich;;Doppelpunkt|Im Englischen schreibt man in Zahlen stattdessen einen Punkt: 3.5.
+Teekesselchen|2|Wie nennt man den Griff eines Besens und auch den langen Teil unter einer Blüte?|Stiel;;Halm;;Stamm;;Stab|„Stil“ mit einfachem „i“ meint dagegen eine Art zu malen oder sich anzuziehen.
+Teekesselchen|1|Welches Wort meint ein Organ in der Brust und eine rote Farbe im Kartenspiel?|Herz;;Karo;;Lunge;;Pik|Das Organ schlägt am Tag etwa 100.000-mal.
+Teekesselchen|1|Ein Stift aus Metall in der Wand und etwas Hartes am Fingerende: Wie heißt beides?|Nagel;;Schraube;;Haken;;Kuppe|Fingernägel wachsen im Monat ungefähr drei Millimeter.
+Teekesselchen|2|Welche dieser Tiernamen haben noch eine zweite Bedeutung außerhalb der Tierwelt?|+Kater;;+Boxer;;-Dackel;;-Wellensittich;;-Hamster|Boxer steigen auch in den Ring, und einen Muskelkater kennt fast jeder.
+Teekesselchen|3|Welches Wort meint einen Knochen im Unterarm und ein altes Maß für Stoffe?|Elle;;Speiche;;Zoll;;Meile|Die Länge war je nach Stadt verschieden und lag oft zwischen 50 und 80 Zentimetern.
+Teekesselchen|2|Ein schillernder Vogel, ein berühmter Sänger und eine Augenkrankheit: Wie heißt alles drei?|Star;;Amsel;;Fink;;Dohle|Der Vogel kann andere Stimmen und sogar Klingeltöne nachahmen.
+Teekesselchen|1|Welcher Monat heißt wie ein Clown, nämlich der „dumme …“?|August;;April;;Juni;;Oktober|Der Monat selbst ist nach dem römischen Kaiser Augustus benannt.
+Teekesselchen|2|Welcher Fluss an der Grenze zu Polen heißt genauso wie ein kleines Bindewort?|Oder;;Neiße;;Warthe;;Weichsel|Gemeinsam mit der Neiße bildet sie die Grenze zwischen Deutschland und Polen.
+Teekesselchen|1|Welches Wort meint einen Körperteil unter dem Kopf und das obere Stück einer Flasche?|Hals;;Bauch;;Schulter;;Nacken|Auch bei der Geige spricht man so vom langen Teil mit dem Griffbrett.
+Teekesselchen|2|Welches Wort meint einen Zufluchtsort der Schiffe und in alten Texten einen Topf?|Hafen;;Kanne;;Werft;;Kessel|In Süddeutschland und der Schweiz sagen manche noch heute so zum Topf.
+Sprichwörter|1|Wie endet das Sprichwort: Morgenstund hat …|Gold im Mund;;Schlaf im Gesicht;;Brot im Schrank;;Tau im Gras|Es lobt das frühe Aufstehen: Wer früh anfängt, schafft viel.
+Sprichwörter|1|Was fehlt: „Lügen haben kurze …“?|Beine;;Ohren;;Nasen;;Arme|Wer lügt, kommt nicht weit, weil die Wahrheit meist ans Licht kommt.
+Sprichwörter|1|Wer im Glashaus sitzt, soll nicht mit … werfen. Womit?|Steinen;;Bällen;;Tomaten;;Gläsern|Gemeint ist: Kritisiere andere nicht für Fehler, die du selbst machst.
+Sprichwörter|1|Der Apfel fällt nicht weit vom … – wovon?|Stamm;;Zaun;;Korb;;Haus|Man sagt es, wenn Kinder ihren Eltern sehr ähnlich sind.
+Sprichwörter|1|Was ist laut Sprichwort Silber, wenn Schweigen Gold ist?|Reden;;Singen;;Lachen;;Schlafen|Manchmal ist es klüger, nichts zu sagen.
+Sprichwörter|1|Wenn die Katze aus dem Haus ist, was tun dann die Mäuse?|Sie tanzen auf dem Tisch;;Sie schlafen im Bett;;Sie suchen die Katze;;Sie putzen die Küche|Ohne Aufsicht macht jeder gern, was er will.
+Sprichwörter|1|Hunde, die bellen, … – was tun sie nicht?|Sie beißen nicht;;Sie fressen nicht;;Sie schlafen nicht;;Sie laufen nicht|Verlassen sollte man sich bei fremden Hunden lieber nicht darauf.
+Sprichwörter|2|Was hat ein geschenkter Gaul laut Sprichwort nicht nötig?|Dass man ihm ins Maul schaut;;Dass man ihn füttert;;Dass man ihn reitet;;Dass man ihm die Mähne kämmt|An den Zähnen erkennt man das Alter eines Pferdes. Bei Geschenken prüft man das nicht.
+Sprichwörter|1|Aller guten Dinge sind … – wie viele?|Drei;;Zwei;;Sieben;;Zehn|Viele sagen es vor dem dritten Versuch, wenn die ersten beiden misslungen sind.
+Sprichwörter|1|Aller Anfang ist … – wie?|Schwer;;Schön;;Leicht;;Lustig|Mit etwas Übung wird fast alles einfacher.
+Sprichwörter|1|Wie geht es weiter: Übung macht …|den Meister;;viel Arbeit;;schnell müde;;gute Laune|Das gilt beim Klavierspielen genauso wie beim Einmaleins.
+Sprichwörter|1|Ende gut, … – wie lautet der Rest?|alles gut;;Anfang schlecht;;Mitte besser;;nichts verloren|So heißt auch eine Komödie von William Shakespeare auf Deutsch.
+Sprichwörter|2|Was sollte man laut Sprichwort nicht auf morgen verschieben?|Was du heute kannst besorgen;;Was dir gestern Spaß gemacht hat;;Was niemand machen möchte;;Was andere besser können|Der Reim „besorgen“ und „morgen“ hilft beim Merken.
+Sprichwörter|2|Was höhlt laut Sprichwort den Stein?|Steter Tropfen;;Starker Wind;;Heißes Feuer;;Scharfer Meißel|Wer geduldig immer weitermacht, erreicht sein Ziel. Schon die Römer kannten den Satz.
+Sprichwörter|2|Wo gehobelt wird, da fallen … – was?|Späne;;Bretter;;Nägel;;Funken|Bei jeder größeren Arbeit geht auch etwas daneben, heißt das.
+Sprichwörter|1|Was ist, wenn einem „ein Stein vom Herzen fällt“?|Man ist erleichtert;;Man hat Bauchweh;;Man ist wütend;;Man ist verliebt|Sorgen fühlen sich manchmal so schwer an wie ein Stein auf der Brust.
+Sprichwörter|1|Was tut jemand, der „die Katze aus dem Sack lässt“?|Er verrät ein Geheimnis;;Er geht zum Tierarzt;;Er packt seinen Koffer aus;;Er macht großen Lärm|Betrüger sollen früher auf Märkten Katzen statt Ferkel im Sack verkauft haben.
+Sprichwörter|2|Was macht jemand, der „die Katze im Sack kauft“?|Er kauft etwas ungeprüft;;Er kauft ein Haustier;;Er zahlt nur mit Münzen;;Er handelt den Preis herunter|In Frankreich kauft man in derselben Redensart „eine Katze in der Tasche“.
+Sprichwörter|1|Was bedeutet: „Du hast Tomaten auf den Augen“?|Du übersiehst etwas;;Du isst zu viel Gemüse;;Du bist sehr müde;;Du hast einen Sonnenbrand|Gesagt wird das, wenn etwas direkt vor der Nase liegt.
+Sprichwörter|1|Jemand „versteht nur Bahnhof“. Was ist los?|Er versteht gar nichts;;Er fährt gern Zug;;Er hat sich verlaufen;;Er hört schlecht wegen des Lärms|Vermutlich dachten Soldaten 1918 nur noch an den Bahnhof und die Heimreise.
+Sprichwörter|1|Was bedeutet „Ich drücke dir die Daumen“?|Ich wünsche dir Glück;;Ich halte dich fest;;Ich bin sauer auf dich;;Ich helfe dir beim Tragen|In England kreuzt man stattdessen die Finger.
+Sprichwörter|2|Was macht jemand, der „den Teufel an die Wand malt“?|Er rechnet mit dem Schlimmsten;;Er streicht sein Zimmer;;Er erzählt Märchen;;Er ärgert seine Nachbarn|Früher glaubten viele, man locke das Böse durch ein Bild herbei.
+Sprichwörter|1|Was hat jemand mit einem „grünen Daumen“?|Glück mit Pflanzen;;Farbe an der Hand;;Angst vor Spinnen;;Ein altes Fahrrad|In England hat man dafür „grüne Finger“.
+Sprichwörter|2|Was bedeutet es, „jemandem einen Bären aufzubinden“?|Ihm etwas Falsches erzählen;;Ihm ein Kuscheltier schenken;;Ihm viel Arbeit geben;;Ihn fest umarmen|Wer darauf hereinfällt, hat sich etwas „aufbinden“ lassen.
+Sprichwörter|2|Jemand „hat Schwein gehabt“. Was heißt das?|Er hatte Glück;;Er war schmutzig;;Er war hungrig;;Er hat verloren|Bei alten Schützenfesten soll der Schlechteste ein Ferkel als Trostpreis bekommen haben.
+Sprichwörter|1|Was tust du laut Redensart „wie ein Murmeltier“?|Tief schlafen;;Schnell fressen;;Im Garten graben;;Ein Lied pfeifen|Echte Murmeltiere halten rund ein halbes Jahr Winterschlaf.
+Sprichwörter|2|Was macht jemand, der „in den sauren Apfel beißt“?|Er tut etwas Unangenehmes;;Er isst sehr gesund;;Er wird schnell krank;;Er verzieht aus Spaß das Gesicht|Danach ist man oft froh, dass es geschafft ist.
+Sprichwörter|2|Was bedeutet: „Das ist nicht das Gelbe vom Ei“?|Das ist nicht besonders gut;;Das ist zu teuer;;Das schmeckt nach nichts;;Das ist sehr selten|Das Eigelb galt früher als der beste Teil des Eis.
+Sprichwörter|2|Was macht man laut Redensart, wenn man eine Kleinigkeit stark übertreibt?|Aus einer Mücke einen Elefanten;;Aus einer Maus einen Bären;;Aus einer Katze einen Löwen;;Aus einem Floh ein Pferd|Einen ähnlichen Spruch gab es schon im alten Griechenland.
+Sprichwörter|2|Wohin trägt man Eulen, wenn man etwas völlig Überflüssiges tut?|Nach Athen;;Nach Rom;;Nach Berlin;;In den Wald|Eulen gab es dort genug, sie waren sogar auf den Münzen zu sehen.
+Sprichwörter|2|Wohin führen laut Sprichwort alle Wege?|Nach Rom;;Nach Hause;;Nach Paris;;Ans Meer|Die Römer bauten ein riesiges Netz gepflasterter Straßen.
+Sprichwörter|2|Was tut man laut Redensart mit dem Eisen, solange es heiß ist?|Man schmiedet es;;Man kühlt es;;Man wiegt es;;Man versteckt es|Nur glühendes Eisen ist weich genug, um es zu formen. Also: Chance gleich nutzen!
+Sprichwörter|2|Was gesellt sich laut Sprichwort gern zueinander?|Gleich und Gleich;;Alt und Jung;;Groß und Klein;;Arm und Reich|Das Gegenteil behauptet der Spruch „Gegensätze ziehen sich an“.
+Sprichwörter|2|Was sind stille Wasser laut Sprichwort?|Tief;;Kalt;;Klar;;Flach|Gemeint sind ruhige Menschen, die mehr denken oder können, als man ahnt.
+Sprichwörter|2|Wer zuletzt lacht, … – wie geht es weiter?|lacht am besten;;hat nichts verstanden;;ist besonders lustig;;muss aufräumen|Man soll sich nicht zu früh freuen, denn das Blatt kann sich wenden.
+Sprichwörter|3|Was macht laut Sprichwort noch keinen Sommer?|Eine Schwalbe;;Ein Sonnentag;;Eine Biene;;Ein Eis|Den Satz verwendete schon der griechische Philosoph Aristoteles.
+Sprichwörter|1|Ist man „pudelwohl“, dann fühlt man sich richtig gut.|W|Pudel wurden früher für die Jagd im Wasser gezüchtet und planschten gern.
+Sprichwörter|2|Wer „Hals- und Beinbruch“ wünscht, meint es böse.|F|Es ist ein Glückwunsch. Er stammt wohl vom hebräischen „hatslacha u-bracha“, Erfolg und Segen.
+Sprichwörter|1|„Ich habe einen Bärenhunger“ bedeutet: Ich habe sehr großen Hunger.|W|Bären fressen sich im Herbst viel Speck für die Winterruhe an.
+Sprichwörter|1|Wer „ins Fettnäpfchen tritt“, hat besonders viel Glück.|F|Er hat etwas Peinliches gesagt oder getan, meist ohne Absicht.
+Sprichwörter|2|„Da liegt der Hase im Pfeffer“ bedeutet: Das Essen ist zu scharf.|F|Es heißt: Genau da liegt das Problem. Hasenpfeffer war früher ein bekanntes Gericht.
+Sprichwörter|2|Wer „auf dem Holzweg“ ist, irrt sich.|W|Holzwege dienten zum Abtransport von Bäumen und endeten oft mitten im Wald.
+Sprichwörter|1|Was fehlt in der Redensart: „Mein Name ist …, ich weiß von nichts“?|Hase;;Fuchs;;Igel;;Dachs|Der Spruch geht auf den Studenten Victor von Hase zurück.
+Sprichwörter|1|Womit schießt man laut Redensart „auf Spatzen“, wenn man maßlos übertreibt?|Mit Kanonen;;Mit Pfeilen;;Mit Erbsen;;Mit Schneebällen|Gemeint ist: Das Mittel ist viel zu groß für das kleine Problem.
+Sprichwörter|2|Welche zwei Dinge soll man laut Redensart nicht miteinander vergleichen?|Äpfel und Birnen;;Tag und Nacht;;Hund und Katze;;Salz und Zucker|In England vergleicht man stattdessen Äpfel mit Orangen.
+Sprichwörter|2|Was wirft man laut Redensart besser nicht vor die Säue?|Perlen;;Rüben;;Nüsse;;Münzen|Man soll Wertvolles nicht Leuten geben, die es nicht schätzen. Der Satz steht in der Bibel.
+Sprichwörter|1|Welches Tier hat man „im Hals“, wenn man heiser ist?|Einen Frosch;;Einen Hahn;;Eine Kröte;;Eine Grille|Ein Schluck Wasser hilft oft, ihn zu vertreiben.
+Sprichwörter|1|Welche Tiere hat man „im Bauch“, wenn man verliebt ist?|Schmetterlinge;;Ameisen;;Bienen;;Frösche|Bei Aufregung wird der Bauch anders durchblutet, das kribbelt.
+Sprichwörter|1|Wovon redet man, wenn man „um den heißen Brei“ herumredet?|Nicht vom eigentlichen Thema;;Nur vom Mittagessen;;Von geheimen Rezepten;;Vom Wetter von gestern|Eine Katze schleicht auch erst um heißes Futter herum, statt gleich zu fressen.
+Sprichwörter|2|Was macht jemand, der „auf großem Fuß lebt“?|Er gibt viel Geld aus;;Er kauft sich Clownsschuhe;;Er wandert gern;;Er wohnt im Erdgeschoss|Im Mittelalter trugen reiche Leute Schuhe mit besonders langen Spitzen.
+Sprichwörter|2|Was ist passiert, wenn „das Kind in den Brunnen gefallen“ ist?|Das Unglück ist schon geschehen;;Es hat stark geregnet;;Jemand ist zu spät dran;;Ein Spiel wurde gewonnen|Man sagt es, wenn Vorsorge nichts mehr nützt.
+Sprichwörter|2|Wer „zwei Fliegen mit einer Klappe schlägt“, der …|erledigt zwei Dinge auf einmal;;ist besonders grausam;;verliert zweimal hintereinander;;räumt sein Zimmer auf|In England trifft man dafür zwei Vögel mit einem Stein.
+Sprichwörter|1|Wer „den Faden verliert“, …|weiß nicht mehr weiter;;kann nicht nähen;;kommt zu spät;;wird sehr wütend|Mit einem Faden fand der Sagenheld Theseus aus dem Labyrinth heraus.
+Sprichwörter|3|Was bedeutet: „Das kommt mir spanisch vor“?|Das finde ich merkwürdig;;Das finde ich köstlich;;Das finde ich laut;;Das finde ich zu warm|In England sagt man dazu: „Das ist Griechisch für mich.“
+Sprichwörter|3|Was macht jemand, der „Krokodilstränen“ weint?|Er täuscht Trauer nur vor;;Er weint vor Freude;;Er hat etwas im Auge;;Er weint sehr lange|Krokodile haben beim Fressen manchmal wirklich feuchte Augen, aber nicht aus Mitleid.
+Sprichwörter|3|Wer jemandem „einen Korb gibt“, der …|lehnt ihn ab;;beschenkt ihn;;lädt ihn zum Picknick ein;;lobt ihn|In alten Geschichten wurden Verehrer in einem Korb hochgezogen, dessen Boden nachgab.
+Sprichwörter|2|Wer steckt laut Redensart im Detail?|Der Teufel;;Der Fuchs;;Der Wurm;;Der Hund|Gemeint ist: Gerade die Kleinigkeiten machen die meisten Schwierigkeiten.
+Sprichwörter|2|Kleinvieh macht auch … – was?|Mist;;Lärm;;Freude;;Milch|Viele kleine Beträge ergeben zusammen eine große Summe.
+Sprichwörter|2|Was fällt laut Redensart vom Himmel, wenn es sehr stark regnet? „Es regnet …“|Bindfäden;;Bettlaken;;Kaffeebohnen;;Luftballons|Die Engländer lassen es dagegen „Katzen und Hunde“ regnen.
+Sprichwörter|2|Wer jemandem „nicht das Wasser reichen kann“, ist …|viel schlechter als er;;böse auf ihn;;durstiger als er;;weit weg von ihm|Früher reichten Diener vor dem Essen Wasser zum Händewaschen.
+Sprichwörter|1|Vier Augen sehen mehr als … – wie viele?|zwei;;drei;;fünf;;acht|Darum lässt man wichtige Texte gern noch jemand anderen lesen.
+Sprichwörter|2|Ohne Fleiß kein … – welches Wort reimt sich und fehlt?|=Preis;;kein Preis|Schon vor über 2000 Jahren schrieb der Dichter Hesiod etwas Ähnliches.
+Sprichwörter|1|Kleider machen … – wer fehlt?|=Leute|So heißt auch eine berühmte Erzählung von Gottfried Keller über einen armen Schneider.
+Sprichwörter|2|Was fehlt? „Mit Kind und …“ sagt man, wenn die ganze Familie kommt.|Kegel;;Koffer;;Katze;;Kuchen|„Kegel“ war im Mittelalter ein Wort für Kinder unverheirateter Eltern.
+Sprichwörter|2|Wer etwas ohne langes Überlegen erledigt, macht „kurzen …“. Was fehlt?|Prozess;;Schluss;;Abschied;;Atem|Der Ausdruck kommt vom Gericht: Dort meint er ein schnelles Urteil.
+Emoji-Rätsel|1|Welche Pflanze ergeben ☀️ + 🌼?|Sonnenblume;;Glockenblume;;Pusteblume;;Schneeglöckchen|Junge Sonnenblumen drehen ihre Köpfe am Tag mit der Sonne.
+Emoji-Rätsel|1|Welches Wort ergeben 🌧️ + 🧥?|Regenmantel;;Wintermantel;;Regenschirm;;Bademantel|An der Nordsee heißt der gelbe wasserdichte Mantel Friesennerz.
+Emoji-Rätsel|1|Welcher Winterspaß entsteht aus ❄️ + ⚽?|Schneeball;;Eisblume;;Hagelsturm;;Schneemann|Richtig pappig ist Schnee nur, wenn er schon ein wenig feucht ist.
+Emoji-Rätsel|1|Was entsteht aus 🍎 + 🌳?|Apfelbaum;;Birnbaum;;Baumhaus;;Apfelsaft|Damit Früchte wachsen, müssen Bienen im Frühling die Blüten bestäuben.
+Emoji-Rätsel|1|Welches Wort ergeben 🐦 + 🏠?|Vogelhaus;;Vogelscheuche;;Hühnerstall;;Gartenhaus|Man sollte es regelmäßig sauber machen, damit die Vögel gesund bleiben.
+Emoji-Rätsel|1|Welches Ding zum Tragen ergeben ✋ + 👜?|Handtasche;;Handtuch;;Handschuh;;Armband|Auch Männer trugen früher kleine Beutel, denn Hosentaschen gab es noch nicht.
+Emoji-Rätsel|1|Welches Fabelwesen ergeben 🔥 + 🐉?|Feuerdrache;;Einhorn;;Meerjungfrau;;Phönix|In China gelten Drachen als Glücksbringer und spucken eher Wasser als Feuer.
+Emoji-Rätsel|1|Welches Tier ergeben 🗡️ + 🐟?|Schwertfisch;;Sägefisch;;Hai;;Kugelfisch|Sein langer, flacher Oberkiefer hilft ihm beim Jagen.
+Emoji-Rätsel|1|Welches Tier ergeben 🤡 + 🐟?|Clownfisch;;Goldfisch;;Tintenfisch;;Schwertfisch|Er lebt geschützt zwischen den giftigen Armen der Seeanemone.
+Emoji-Rätsel|2|Welches Tier ergeben 👃 + 📯, wenn man das zweite Bild als „Horn“ liest?|Nashorn;;Einhorn;;Nasenbär;;Widder|„Nas“ kommt von Nase. Das Horn besteht aus demselben Stoff wie unsere Fingernägel.
+Emoji-Rätsel|1|Welches Fabeltier ergeben 1️⃣ + 📯?|Einhorn;;Nashorn;;Greif;;Pegasus|Es ist das Wappentier von Schottland.
+Emoji-Rätsel|1|Was wird aus 🌙 + 💡, wenn beides zusammen im Kinderzimmer leuchtet?|Nachtlicht;;Sonnenschein;;Kerzenlicht;;Tageslicht|Ein schwaches, warmes Licht stört den Schlaf weniger als ein helles.
+Emoji-Rätsel|1|Welche weiche, bunte Süßigkeit ergeben 🍬 + 🐻?|Gummibärchen;;Lakritzschnecken;;Zuckerwatte;;Schokolinsen|Hans Riegel aus Bonn erfand 1922 den „Tanzbären“ aus Fruchtgummi.
+Emoji-Rätsel|1|Welches Getränk ergeben 🍊 + 🥤?|Orangensaft;;Apfelsaft;;Kirschsaft;;Tomatensaft|Für ein Glas braucht man ungefähr drei Früchte.
+Emoji-Rätsel|1|Welches Essen ergeben 🔥 + 🐕, wenn man es auf Englisch liest?|Hotdog;;Hamburger;;Sandwich;;Popcorn|„Heißer Hund“ heißt es wörtlich, drin ist aber ein Würstchen.
+Emoji-Rätsel|1|Was bilden 🌍 + 🍓, wenn das erste Bild „Erde“ heißt?|Erdbeere;;Erdnuss;;Himbeere;;Erdkunde|Die gelben Körnchen außen sind die eigentlichen Früchte.
+Emoji-Rätsel|1|Welcher Knabberspaß entsteht aus 🌍 + 🥜?|Erdnuss;;Walnuss;;Erdbeere;;Haselnuss|Sie reift unter der Erde und ist mit Bohnen und Erbsen verwandt.
+Emoji-Rätsel|2|Welches Gemüse ergeben 🌸 + 🥬, wenn das zweite Bild „Kohl“ heißt?|Blumenkohl;;Rosenkohl;;Grünkohl;;Rotkohl|Wir essen die noch geschlossenen Blütenstände der Pflanze.
+Emoji-Rätsel|2|Welches Gemüse ergeben 🌹 + 🥬, wenn das zweite Bild „Kohl“ heißt?|Rosenkohl;;Blumenkohl;;Weißkohl;;Kohlrabi|Die kleinen Röschen wachsen dicht an dicht an einem langen Stängel.
+Emoji-Rätsel|1|Was entsteht aus 👑 + 🐝 im Bienenstock?|Bienenkönigin;;Bienenwachs;;Honigwabe;;Arbeiterin|Sie kann im Sommer mehr als 1.000 Eier am Tag legen.
+Emoji-Rätsel|1|Welches Märchen zeigen 👧 🔴 🧺 🐺 👵?|Rotkäppchen;;Rapunzel;;Aschenputtel;;Frau Holle|Schon 1697 schrieb der Franzose Charles Perrault eine Fassung davon auf.
+Emoji-Rätsel|1|Welches Märchen zeigen 👦 👧 🍞 🏠 🍬 🧙‍♀️?|Hänsel und Gretel;;Brüderchen und Schwesterchen;;Frau Holle;;Rumpelstilzchen|Engelbert Humperdinck machte daraus eine Oper.
+Emoji-Rätsel|1|Welches Märchen zeigen 👸 🍎 👑 ⛏️ und sieben kleine Freunde?|Schneewittchen;;Dornröschen;;Aschenputtel;;Rapunzel|Im Märchen fragt die Königin ihren Spiegel nach der Schönsten im Land.
+Emoji-Rätsel|1|Welches Märchen zeigen 👸 👠 🎃 🕛?|Aschenputtel;;Dornröschen;;Schneewittchen;;Froschkönig|Bei den Brüdern Grimm gibt es keinen Kürbis, dafür Tauben und einen Haselbaum.
+Emoji-Rätsel|1|Welches Märchen zeigen 👸 😴 🌹 💯?|Dornröschen;;Rapunzel;;Schneekönigin;;Froschkönig|Tschaikowski schrieb zu dieser Geschichte ein berühmtes Ballett.
+Emoji-Rätsel|1|Welches Märchen zeigen 👸 🐸 🟡 ⛲?|Der Froschkönig;;Der gestiefelte Kater;;Die Gänsemagd;;Das tapfere Schneiderlein|Es ist das allererste Märchen in der Sammlung der Brüder Grimm.
+Emoji-Rätsel|2|Welches Märchen zeigen 🐴 🐕 🐈 🐓 🎶, wenn das erste Tier ein Esel ist?|Die Bremer Stadtmusikanten;;Der gestiefelte Kater;;Der Hase und der Igel;;Die goldene Gans|In Bremen angekommen sind die vier im Märchen übrigens nie.
+Emoji-Rätsel|2|Welches Märchen zeigen 🐺 🐐 🐐 🐐 🕰️ ✂️?|Der Wolf und die sieben Geißlein;;Die drei kleinen Schweinchen;;Rotkäppchen;;Die Bremer Stadtmusikanten|Das jüngste Geißlein versteckt sich im Uhrenkasten und rettet alle.
+Emoji-Rätsel|2|Welches Märchen zeigen 👸 🛏️ 🛏️ 🛏️ 🟢?|Die Prinzessin auf der Erbse;;Dornröschen;;Die Schneekönigin;;Das hässliche Entlein|Hans Christian Andersen schrieb diese sehr kurze Geschichte.
+Emoji-Rätsel|2|Welches Märchen zeigen 🦆 😢 ➡️ 🦢 😊?|Das hässliche Entlein;;Die goldene Gans;;Die sieben Raben;;Die wilden Schwäne|Andersen sagte, darin stecke viel von seinem eigenen Leben.
+Emoji-Rätsel|2|Welches Märchen zeigen 👧 🏰 💇‍♀️ 🤴, wenn das Haar als Leiter dient?|Rapunzel;;Frau Holle;;Goldmarie;;Allerleirauh|Rapunzel ist auch ein Name für den Feldsalat.
+Emoji-Rätsel|2|Welcher Film steckt hinter 🧊 👭 ⛄ 🦌?|Die Eiskönigin;;Ice Age;;Pinocchio;;Der Grinch|Die Geschichte ist lose von Andersens „Schneekönigin“ angeregt.
+Emoji-Rätsel|1|Welcher Film steckt hinter 🐠 🔍 👨‍👦 🌊?|Findet Nemo;;Arielle, die Meerjungfrau;;Vaiana;;Der weiße Hai|Nemo hat eine kleinere Flosse, die sein Vater „Glücksflosse“ nennt.
+Emoji-Rätsel|1|Welcher Film steckt hinter 🦁 👑 🌅?|Der König der Löwen;;Das Dschungelbuch;;Madagascar;;Tarzan|Der Name Simba bedeutet auf Suaheli einfach „Löwe“.
+Emoji-Rätsel|1|Welcher Film steckt hinter 🐀 👨‍🍳 🍲 🗼?|Ratatouille;;Aristocats;;Cinderella;;Stuart Little|Ratatouille ist auch ein Gemüsegericht aus Südfrankreich.
+Emoji-Rätsel|2|Welcher Film steckt hinter 👴 🏠 🎈🎈🎈 👦?|Oben;;Coco;;Wall-E;;Bolt|Der alte Carl fliegt darin mit seinem Haus nach Südamerika.
+Emoji-Rätsel|2|Welcher Film steckt hinter 🚢 🧊 💔 🎻?|Titanic;;Fluch der Karibik;;Cast Away;;Das Boot|Er gewann 1998 elf Oscars.
+Emoji-Rätsel|2|Welcher Film steckt hinter 🦖 🏝️ 🚙 🧬?|Jurassic Park;;King Kong;;Godzilla;;Madagascar|Der echte Velociraptor war nur ungefähr so groß wie ein Truthahn.
+Emoji-Rätsel|2|Welcher Film steckt hinter 👦 🏠 🎄 😱 🦹🦹?|Kevin – Allein zu Haus;;Der kleine Lord;;Der Polarexpress;;Der Grinch|Die Einbrecher Harry und Marv nennen sich darin „feuchte Banditen“.
+Emoji-Rätsel|2|Welche Buchfigur zeigen ⚡ 👓 🧹 🦉?|Harry Potter;;Gandalf;;Pettersson;;Die kleine Hexe|Die Narbe auf der Stirn hat die Form eines Blitzes.
+Emoji-Rätsel|1|Welche Kinderbuchheldin zeigen 👧 💪 🐴 🐒 🍊, wenn ihre Zöpfe abstehen?|Pippi Langstrumpf;;Heidi;;Ronja Räubertochter;;Momo|Astrid Lindgrens Tochter Karin dachte sich den Namen aus.
+Emoji-Rätsel|1|Welche Kinderbuchheldin zeigen 👧 ⛰️ 👴 🐐?|Heidi;;Pippi Langstrumpf;;Bibi Blocksberg;;Alice|Johanna Spyri aus der Schweiz veröffentlichte die Geschichte um 1880.
+Emoji-Rätsel|2|Welche Kinderbuchfigur zeigen 🧒 🐇 🕳️ 🎩 ☕?|Alice im Wunderland;;Der kleine Prinz;;Peter Pan;;Das Sams|Lewis Carroll war eigentlich Mathematiker.
+Emoji-Rätsel|2|Welches Buch zeigen 🤴 🌹 🦊 🪐 ✈️?|Der kleine Prinz;;Peter Pan;;Die unendliche Geschichte;;Momo|Der Autor Antoine de Saint-Exupéry war selbst Pilot.
+Emoji-Rätsel|2|Welches Land zeigen 🍕 🍝 🛵 🥾, wenn der Stiefel seine Form ist?|Italien;;Spanien;;Griechenland;;Portugal|An der Stiefelspitze liegt fast eine ganze Insel: Sizilien.
+Emoji-Rätsel|1|Welches Land zeigen 🦘 🐨 🏄 🐊?|Australien;;Neuseeland;;Südafrika;;Brasilien|Koalas sind keine Bären, sondern Beuteltiere wie die Kängurus.
+Emoji-Rätsel|1|Welches Land zeigen 🗼 🥐 🧀 🥖?|Frankreich;;Belgien;;Schweiz;;Luxemburg|Eine Bäckerei heißt dort „boulangerie“.
+Emoji-Rätsel|2|Welches Land zeigen 🌷 🚲 🧀 und viele Windmühlen?|Niederlande;;Dänemark;;Belgien;;Schweden|Dort gibt es mehr Fahrräder als Einwohner.
+Emoji-Rätsel|1|Welches Land zeigen 🍣 🌸 🗻 🚄?|Japan;;China;;Thailand;;Vietnam|Der höchste Berg dort, der Fuji, ist ein Vulkan.
+Emoji-Rätsel|1|Welches Land zeigen 🐫 🏜️ 🔺 und den Nil?|Ägypten;;Marokko;;Tunesien;;Jordanien|Die Cheops-Pyramide ist rund 4.500 Jahre alt.
+Emoji-Rätsel|2|Welches Land zeigen 🍁 🏒 🐻 🥞?|Kanada;;Norwegen;;Russland;;Finnland|Das rote Ahornblatt ist erst seit 1965 auf der Flagge.
+Emoji-Rätsel|2|Welche Redensart zeigen 🐘 🏺🏺 🏬?|Elefant im Porzellanladen;;Eulen nach Athen tragen;;Die Kirche im Dorf lassen;;Alles in Butter|So nennt man jemanden, der sich sehr ungeschickt verhält.
+Emoji-Rätsel|2|Welches Spiel zeigen ♟️ 👑 🐴 🏰?|Schach;;Mühle;;Dame;;Monopoly|Das Wort kommt vom persischen „Schah“, das heißt König.
+Emoji-Rätsel|2|Welcher Tag im Jahr passt zu 🎃 👻 🍬 🚪?|Halloween;;Karneval;;Ostern;;Nikolaus|Der Name kommt von „All Hallows’ Eve“, dem Abend vor Allerheiligen.
+Emoji-Rätsel|1|Welches Fest zeigen 🐰 🥚 🌷 🔍?|Ostern;;Pfingsten;;Weihnachten;;Erntedank|Der Ostersonntag liegt immer zwischen dem 22. März und dem 25. April.
+Emoji-Rätsel|1|Welcher Anlass passt zu 🎂 🎁 🎈 🕯️?|Geburtstag;;Hochzeit;;Silvester;;Einschulung|In Deutschland gilt vorher gratulieren als Unglücksbringer.
+Emoji-Rätsel|2|Welches Wort ergeben 🥶 + 🐻, wenn das erste Bild für „Eis“ steht?|=Eisbär;;Eisbaer;;Der Eisbär|Sein Name auf Latein, Ursus maritimus, bedeutet Meeresbär.
+Zahlenreihen|1|Wie geht es weiter: 3, 6, 9, 12, …?|15;;14;;16;;18|Das ist die Dreierreihe. Bei jeder Zahl darin ist auch die Quersumme durch 3 teilbar.
+Zahlenreihen|1|Welche Zahl folgt: 10, 20, 30, 40, …?|50;;45;;60;;41|Hier wird immer 10 addiert, so wie man an den Fingern beider Hände zählt.
+Zahlenreihen|1|Setze fort: 1, 3, 5, 7, …|9;;8;;10;;11|Das sind die ungeraden Zahlen, der Abstand ist immer 2.
+Zahlenreihen|1|Rückwärts gezählt: 20, 18, 16, 14, …?|12;;13;;10;;11|Es wird immer 2 abgezogen, es sind die geraden Zahlen rückwärts.
+Zahlenreihen|1|Welche Zahl gehört in die Lücke: 4, 8, …, 16, 20?|12;;10;;14;;11|Es ist die Viererreihe: 3 mal 4 ist 12.
+Zahlenreihen|1|Setze fort: 100, 75, 50, …|25;;20;;0;;30|Jedes Mal wird 25 abgezogen, also ein Viertel von hundert.
+Zahlenreihen|1|Welche Schnapszahl kommt als Nächstes: 11, 22, 33, 44, …?|55;;45;;54;;66|Immer 11 mehr. Zahlen aus lauter gleichen Ziffern nennt man Schnapszahlen.
+Zahlenreihen|1|Eine Zahl fehlt: 6, 12, 18, …, 30. Welche?|24;;20;;22;;26|Es ist die Sechserreihe. 4 mal 6 ergibt 24, so viele Stunden hat ein Tag.
+Zahlenreihen|1|Wie geht der Countdown weiter: 50, 45, 40, 35, …?|30;;25;;34;;31|Es geht in Fünferschritten nach unten, so wie die Minutenstriche einer Uhr.
+Zahlenreihen|1|Nach wie vielen Tagen sind ganze Wochen um: 7, 14, 21, 28, …?|35;;30;;36;;34|Die Siebenerreihe zählt ganze Wochen: 5 Wochen haben 35 Tage.
+Zahlenreihen|2|Der Schritt wächst jedes Mal: 1, 2, 4, 7, …?|11;;9;;10;;14|Es kommen erst 1, dann 2, dann 3 und nun 4 dazu: 7 + 4 = 11.
+Zahlenreihen|2|Wie geht die Reihe weiter: 1, 3, 9, 27, …?|81;;54;;36;;72|Jede Zahl ist das Dreifache der vorigen: 27 mal 3 ist 81.
+Zahlenreihen|1|Welche Zahl folgt: 64, 32, 16, 8, …?|4;;6;;2;;0|Es wird immer halbiert. So schrumpft auch ein Turnier: Von 8 Teams bleiben 4.
+Zahlenreihen|2|Welche Zahl kommt nach 1, 3, 6, 10, 15, …?|21;;20;;18;;25|Man addiert 2, 3, 4, 5 und dann 6. So viele Kugeln lassen sich als Dreieck legen.
+Zahlenreihen|2|Welche Primzahl folgt: 2, 3, 5, 7, 11, …?|13;;12;;15;;17|Primzahlen sind nur durch 1 und sich selbst teilbar. Die 2 ist die einzige gerade.
+Zahlenreihen|3|Setze die Kubikzahlen fort: 1, 8, 27, 64, …|125;;100;;128;;81|Gerechnet wird 5 mal 5 mal 5. So viele kleine Würfel stecken in einem 5er-Würfel.
+Zahlenreihen|3|Zwei Regeln wechseln sich ab: 5, 10, 9, 18, 17, …?|34;;16;;33;;18|Immer erst verdoppeln, dann 1 abziehen: 17 mal 2 ist 34.
+Zahlenreihen|3|Welche Zahl folgt: 1, 2, 6, 24, …?|120;;48;;96;;72|Man nimmt mal 2, mal 3, mal 4 und dann mal 5. Das nennt man Fakultät.
+Zahlenreihen|2|Hoch und runter geht es hier: 10, 13, 11, 14, 12, …?|15;;10;;13;;16|Die Regel heißt: plus 3, minus 2 und wieder von vorn.
+Zahlenreihen|2|Wie geht es im Zickzack weiter: 1, 4, 3, 6, 5, …?|8;;4;;7;;9|Es kommt immer 3 dazu, danach geht 1 wieder weg: 5 + 3 = 8.
+Zahlenreihen|3|Je zwei Nachbarn ergeben die nächste Zahl: 2, 1, 3, 4, 7, 11, …?|18;;15;;17;;22|7 + 11 = 18. Diese Folge heißt nach dem Mathematiker Édouard Lucas.
+Zahlenreihen|3|Welche Zahl folgt: 2, 8, 18, 32, …?|50;;48;;46;;64|Es sind verdoppelte Quadratzahlen: 5 mal 5 mal 2 ergibt 50.
+Zahlenreihen|3|Setze fort: 0, 3, 8, 15, 24, …|35;;33;;36;;30|Jede Zahl ist um 1 kleiner als eine Quadratzahl: 36 minus 1 ist 35.
+Zahlenreihen|3|Was kommt nach 2, 6, 12, 20, 30, …?|42;;40;;36;;44|Es sind Produkte von Nachbarn: 1 mal 2, 2 mal 3 und so weiter bis 6 mal 7.
+Zahlenreihen|2|Immer verdoppeln und 1 dazu: 1, 3, 7, 15, 31, …?|63;;62;;47;;61|31 mal 2 ist 62, plus 1 ergibt 63. So viele Züge braucht der „Turm von Hanoi“ mit 6 Scheiben.
+Zahlenreihen|1|Wie geht es weiter: 1000, 100, 10, …?|1;;0;;5;;9|Es wird jedes Mal durch 10 geteilt, dabei fällt hinten eine Null weg.
+Zahlenreihen|2|Welche Zahl fehlt: 9, 18, 27, …, 45?|36;;35;;34;;38|In der Neunerreihe ergeben die Ziffern hier immer 9, zum Beispiel 3 + 6.
+Zahlenreihen|2|Der Abzug wächst: 100, 99, 97, 94, 90, …?|85;;86;;84;;80|Es gehen nacheinander 1, 2, 3, 4 und 5 weg: 90 minus 5 ist 85.
+Zahlenreihen|2|Welche Zahl folgt: 7, 15, 23, 31, …?|39;;38;;41;;37|Der Abstand ist immer 8. Auch bei krummen Zahlen lohnt der Blick auf die Abstände.
+Zahlenreihen|1|Verdopple weiter: 5, 10, 20, 40, …?|80;;60;;50;;100|Verdoppeln geht erstaunlich schnell: Nach zehn Schritten wären es schon 5.120.
+Zahlenreihen|2|Immer gedrittelt: 81, 27, 9, …?|3;;6;;1;;0|9 geteilt durch 3 ist 3. Der nächste Schritt wäre die 1.
+Zahlenreihen|2|Schau genau auf die Ziffern: 12, 21, 13, 31, 14, …?|41;;15;;42;;51|Nach jeder Zahl kommt ihre Spiegelzahl mit vertauschten Ziffern.
+Zahlenreihen|1|Welche Zahl kommt jetzt: 1, 1, 2, 2, 3, 3, 4, …?|4;;5;;3;;6|Jede Zahl steht doppelt da. Erst danach käme die 5.
+Zahlenreihen|3|Zwei Reihen sind gemischt: 1, 10, 2, 9, 3, 8, 4, …?|7;;5;;6;;9|Eine Reihe zählt 1, 2, 3, 4 vorwärts, die andere 10, 9, 8, 7 rückwärts.
+Zahlenreihen|2|Finde die Regel: 4, 5, 7, 10, 14, …?|19;;18;;20;;17|Die Abstände sind 1, 2, 3, 4 und dann 5.
+Zahlenreihen|3|Welche Zahl folgt: 2, 5, 11, 23, …?|47;;46;;35;;45|Jede Zahl wird verdoppelt und um 1 erhöht: 23 mal 2 plus 1 ist 47.
+Zahlenreihen|3|Rückwärts durch die Quadratzahlen: 144, 121, 100, 81, …?|64;;72;;61;;60|12 mal 12, 11 mal 11 und so weiter: Als Nächstes kommt 8 mal 8.
+Zahlenreihen|3|Zwei Regeln im Wechsel: 1, 2, 3, 6, 7, 14, 15, …?|30;;16;;22;;29|Verdoppeln und 1 dazu wechseln sich ab: 15 mal 2 ergibt 30.
+Zahlenreihen|2|Welcher Buchstabe folgt: A, C, E, G, …?|I;;H;;J;;K|Es wird immer ein Buchstabe im Alphabet übersprungen, hier das H.
+Zahlenreihen|2|Welcher Buchstabe folgt, wenn man rückwärts geht: Z, Y, X, W, …?|V;;U;;T;;S|Das ist einfach das Alphabet von hinten, das kann kaum jemand flüssig aufsagen.
+Zahlenreihen|3|E, Z, D, V, F, S: Diese Anfangsbuchstaben kennst du vom Zählen. Wie heißt der siebte?|S;;A;;N;;Z|Es sind die Anfänge von eins, zwei, drei, vier, fünf, sechs und sieben.
+Zahlenreihen|2|Ordne die Zahlen so, dass sich jede genau verdoppelt. Beginne mit der kleinsten.|>7;;14;;28;;56|Auf 56 würde 112 folgen, das ist der Notruf für Feuerwehr und Rettungsdienst.
+Zahlenreihen|2|Welche dieser Zahlen kommen in der Siebenerreihe vor?|+21;;+42;;+63;;-36;;-54|Es sind 3 mal 7, 6 mal 7 und 9 mal 7. Die anderen beiden gehören zur Neunerreihe.
+Zahlenreihen|2|In der Reihe 2, 4, 6, 8, … kommt irgendwann auch die 101 vor.|F|Dort stehen nur gerade Zahlen, 101 ist ungerade.
+Zahlenreihen|1|In der Fünferreihe endet jede Zahl auf 0 oder 5.|W|Deshalb erkennt man auch bei riesigen Zahlen sofort, ob sie durch 5 teilbar sind.
+Zahlenreihen|1|Welche Zahl schreibst du als Nächstes: 6, 11, 16, 21, …?|=26;;sechsundzwanzig|Es kommen immer 5 dazu, die Endziffern 6 und 1 wechseln sich ab.
+Rechenrätsel|1|Drei Katzen liegen auf dem Sofa. Wie viele Pfoten sind das?|12;;9;;8;;16|3 mal 4 Pfoten sind 12. Katzen haben vorne je fünf und hinten je vier Zehen.
+Rechenrätsel|1|Oma backt 20 Kekse. Tim isst 6, Lea isst 5. Wie viele bleiben übrig?|9;;11;;8;;10|6 + 5 sind 11 gegessene Kekse, und 20 minus 11 ist 9.
+Rechenrätsel|2|Auf der Wiese stehen 8 Hühner und 3 Kühe. Wie viele Beine sind das?|28;;22;;44;;26|8 mal 2 sind 16 und 3 mal 4 sind 12, zusammen 28.
+Rechenrätsel|1|Wie viele Minuten hat eine Viertelstunde?|15;;20;;25;;30|60 Minuten geteilt durch 4 ergibt 15. Der große Zeiger rückt dabei bis zur 3 vor.
+Rechenrätsel|2|Wie viele Sekunden stecken in einer Stunde?|3.600;;360;;6.000;;600|60 Minuten mal 60 Sekunden sind 3.600.
+Rechenrätsel|2|Ein Eis kostet 1,80 Euro. Du kaufst zwei und zahlst mit 10 Euro. Was bekommst du zurück?|6,40 Euro;;6,60 Euro;;8,20 Euro;;7,40 Euro|Zwei Eis kosten 3,60 Euro, bis 10 Euro fehlen 6,40 Euro.
+Rechenrätsel|2|Ein Brötchen kostet 75 Cent. Wie viel kosten drei?|2,25 Euro;;2,15 Euro;;2,50 Euro;;1,75 Euro|3 mal 75 sind 225 Cent. Drei Viertel Euro mal drei geht im Kopf genauso.
+Rechenrätsel|1|In der Klasse sind 18 Kinder. Jedes hat zwei Hände. Wie viele Kinder braucht man für 36 Hände?|18;;36;;9;;12|36 geteilt durch 2 ist 18, es müssen also alle mitmachen.
+Rechenrätsel|1|Eine Pizza hat 8 Stücke. Wie viele Stücke bekommt jeder, wenn sich 3 Kinder drei Pizzen teilen?|8;;6;;3;;12|Drei Pizzen haben 24 Stücke. Einfacher: Jedes Kind bekommt genau eine ganze Pizza.
+Rechenrätsel|2|Zusammen haben Jan und Mia 35 Murmeln. Jan hat 5 mehr als Mia. Wie viele hat Mia?|15;;20;;30;;17|Ohne die 5 zusätzlichen sind es 30, also hat jeder 15. Jan hat dann 20.
+Rechenrätsel|2|Ich denke mir eine Zahl, verdopple sie und addiere 6. Heraus kommt 20. Welche Zahl war es?|7;;8;;13;;10|Rückwärts rechnen hilft: 20 minus 6 ist 14, die Hälfte davon ist 7.
+Rechenrätsel|2|Ich nehme meine Zahl mal 3 und ziehe 4 ab. Es bleiben 23. Wie heißt meine Zahl?|9;;8;;7;;10|23 plus 4 ist 27, geteilt durch 3 ergibt 9.
+Rechenrätsel|2|Zu meiner Zahl zähle ich 5 dazu und verdopple alles. Das Ergebnis ist 30. Welche Zahl ist es?|10;;12;;20;;15|Die Hälfte von 30 ist 15, minus 5 ergibt 10.
+Rechenrätsel|2|Was ergibt 1 + 2 + 3 + … + 10?|55;;50;;45;;60|Trick: 1 + 10, 2 + 9 und so weiter sind fünf Paare mit je 11.
+Rechenrätsel|3|Was ergibt die Summe aller Zahlen von 1 bis 100?|5.050;;5.000;;1.000;;10.100|50 Paare zu je 101. Der kleine Carl Friedrich Gauß soll das schon in der Schule gemerkt haben.
+Rechenrätsel|2|Punkt vor Strich: Was ergibt 8 + 8 · 8?|72;;128;;64;;24|Erst 8 mal 8 ist 64, dann kommen 8 dazu.
+Rechenrätsel|2|Rechne richtig: 6 : 2 + 4 · 3 = ?|15;;21;;9;;18|Erst 6 : 2 = 3 und 4 · 3 = 12, danach 3 + 12 = 15.
+Rechenrätsel|1|Was ergibt 9 · 8 · 7 · 0?|0;;504;;24;;1|Sobald ein Faktor null ist, ist das ganze Ergebnis null. Hier musste man gar nicht rechnen.
+Rechenrätsel|2|Ein Fahrrad kostet 200 Euro. Es wird 25 Prozent billiger. Wie viel Euro sparst du?|50 Euro;;25 Euro;;75 Euro;;150 Euro|25 Prozent sind ein Viertel, und ein Viertel von 200 ist 50.
+Rechenrätsel|3|Etwas kostet 100 Euro, wird erst 10 % teurer und dann 10 % billiger. Was kostet es am Ende?|99 Euro;;100 Euro;;101 Euro;;90 Euro|Erst sind es 110 Euro. 10 Prozent davon sind 11 Euro, es bleiben 99 Euro.
+Rechenrätsel|2|Ein Film dauert dreieinhalb Stunden. Wie viele Minuten sind das?|210;;180;;350;;200|3 mal 60 sind 180, dazu kommt eine halbe Stunde mit 30 Minuten.
+Rechenrätsel|3|Auf wie viele Arten kann man 5 verschiedene Bücher nebeneinander ins Regal stellen?|120;;25;;60;;15|Für den ersten Platz gibt es 5 Bücher, dann 4, 3, 2, 1: 5 · 4 · 3 · 2 · 1 = 120.
+Rechenrätsel|2|Drei Kinder stellen sich für ein Foto in eine Reihe. Wie viele Reihenfolgen gibt es?|6;;3;;9;;4|Links können 3 Kinder stehen, in der Mitte noch 2, rechts bleibt 1: 3 · 2 · 1 = 6.
+Rechenrätsel|2|Du hast 3 Hosen und 4 T-Shirts. Wie viele verschiedene Outfits sind möglich?|12;;7;;9;;16|Zu jeder der 3 Hosen passen 4 T-Shirts, also 3 mal 4.
+Rechenrätsel|2|Papa ist 40. Er ist viermal so alt wie Emma. Wie alt ist Emma?|10;;8;;12;;20|40 geteilt durch 4 ist 10. In zehn Jahren ist er nur noch zweieinhalbmal so alt.
+Rechenrätsel|3|Mama ist 30, Ben ist 8. In wie vielen Jahren ist sie genau doppelt so alt wie er?|14;;22;;8;;11|Dann ist sie 44 und er 22. Der Abstand von 22 Jahren bleibt immer gleich.
+Rechenrätsel|3|Im Stall sind 10 Tiere, nur Hühner und Schafe. Zusammen haben sie 28 Beine. Wie viele Hühner sind es?|6;;4;;5;;8|6 Hühner haben 12 Beine, 4 Schafe haben 16 Beine, zusammen 28.
+Rechenrätsel|2|5 Hefte kosten 10 Euro. Wie viel kosten dann 3 Hefte?|6 Euro;;5 Euro;;8 Euro;;3 Euro|Ein Heft kostet 2 Euro, drei Hefte also 6 Euro.
+Rechenrätsel|1|Ein Auto fährt 60 Kilometer in einer Stunde. Wie lange braucht es für 300 Kilometer?|5 Stunden;;4 Stunden;;6 Stunden;;3 Stunden|300 geteilt durch 60 ist 5. Pausen sind dabei nicht eingerechnet.
+Rechenrätsel|1|Wie viele Gläser mit 250 Millilitern kannst du aus einer Literflasche füllen?|4;;5;;3;;2|Ein Liter hat 1.000 Milliliter, und 4 mal 250 ergibt genau 1.000.
+Rechenrätsel|1|Wie viele Eier sind zwei Dutzend?|24;;20;;12;;22|Ein Dutzend sind 12. Zwölf mal zwölf nennt man ein Gros.
+Rechenrätsel|2|Früher kaufte man Eier im „Schock“, das waren 60 Stück. Wie viele Dutzend sind das?|5;;6;;4;;10|60 geteilt durch 12 ist 5.
+Rechenrätsel|2|Im Bus sitzen 26 Leute. 8 steigen aus und 5 ein, dann steigen 3 aus und 2 ein. Wie viele sind es nun?|22;;20;;24;;18|26 minus 8 plus 5 sind 23, minus 3 plus 2 sind 22. Der Fahrer ist nicht mitgezählt.
+Rechenrätsel|2|Ein Beet ist 8 Meter lang und 5 Meter breit. Wie viele Meter Zaun braucht man rundherum?|26;;40;;13;;21|Zweimal die Länge und zweimal die Breite: 16 + 10 = 26. Die Fläche wäre 40 Quadratmeter.
+Rechenrätsel|1|Was ergibt 6 mal 7?|42;;48;;36;;49|Im Roman „Per Anhalter durch die Galaxis“ ist 42 die Antwort auf alles.
+Rechenrätsel|1|Was ergibt 7 mal 8?|56;;54;;63;;48|Merkhilfe: 5, 6, 7, 8 – denn 56 = 7 · 8.
+Rechenrätsel|1|Was ergibt 99 + 99?|198;;199;;188;;200|Rechne 100 + 100 und zieh dann 2 wieder ab.
+Rechenrätsel|2|Rechne geschickt: 25 · 7 · 4 = ?|700;;280;;175;;800|Erst 25 mal 4 ist 100, dann mal 7. Die Reihenfolge darf man beim Malnehmen tauschen.
+Rechenrätsel|1|Was ergibt 111 mal 3?|333;;336;;303;;323|Auch 37 mal 9 ergibt diese Zahl.
+Rechenrätsel|1|Welche Zahl ist um 2 kleiner als 1001?|999;;998;;1000;;989|Man springt dabei über die Tausend, darum hat das Ergebnis eine Ziffer weniger.
+Rechenrätsel|2|Eine Zahl und ihre Hälfte ergeben zusammen 75. Wie heißt die Zahl?|50;;25;;60;;45|50 plus 25 ergibt 75. Anders gedacht: 75 sind drei gleiche Teile zu 25.
+Rechenrätsel|2|Zwei Kinder teilen 24 Sticker. Eines bekommt doppelt so viele wie das andere. Wie viele hat das Kind mit den meisten?|16;;8;;12;;18|24 in drei Teile ergibt 8. Das eine Kind bekommt einen Teil, das andere zwei.
+Rechenrätsel|3|Drei aufeinanderfolgende Zahlen ergeben zusammen 36. Wie heißt die mittlere?|12;;11;;13;;18|11 + 12 + 13 = 36. Die mittlere ist immer genau ein Drittel der Summe.
+Rechenrätsel|3|10 Teams spielen genau einmal gegeneinander. Wie viele Spiele gibt es?|45;;90;;100;;50|Jedes der 10 Teams hat 9 Gegner, das sind 90. Jedes Spiel wurde aber doppelt gezählt.
+Rechenrätsel|3|16 Spieler spielen ein K.-o.-Turnier. Wie viele Spiele braucht man bis zum Sieger?|15;;16;;8;;32|In jedem Spiel fliegt genau einer raus, und 15 müssen ausscheiden.
+Rechenrätsel|3|Du faltest gedanklich ein Blatt zehnmal in der Mitte. Wie viele Lagen liegen übereinander?|1.024;;20;;100;;512|Bei jedem Falten verdoppelt sich die Zahl: 2, 4, 8 und so weiter bis 1.024.
+Rechenrätsel|2|Wie viele Spinnen haben zusammen genauso viele Beine wie 6 Hunde?|3;;4;;6;;2|6 mal 4 sind 24 Beine, jede Spinne hat 8: 24 geteilt durch 8 ist 3.
+Rechenrätsel|3|Ein normales Jahr hat 52 ganze Wochen. Wie viele Tage bleiben übrig?|1;;2;;3;;0|52 mal 7 sind 364. Darum verschiebt sich dein Geburtstag meist um einen Wochentag.
+Rechenrätsel|1|Ein Schmetterling hat 4 Flügel und 6 Beine. Wie viel ergibt beides zusammen?|10;;8;;12;;14|Alle Insekten haben 6 Beine, daran erkennt man sie gut.
+Rechenrätsel|3|3 Ameisen und 2 Spinnen tragen an jedem Fuß einen Schuh. Wie viele Schuhe sind das?|34;;30;;40;;28|3 mal 6 sind 18, 2 mal 8 sind 16, zusammen 34.
+Rechenrätsel|1|Welche Zahl liegt genau in der Mitte zwischen 100 und 200?|150;;120;;125;;175|Man addiert beide Zahlen und halbiert das Ergebnis: 300 : 2.
+Rechenrätsel|2|Es ist 21 Uhr. Wie viele Stunden schläfst du, wenn du sofort einschläfst und um 6 Uhr aufwachst?|9;;8;;10;;7|Bis Mitternacht sind es 3 Stunden, danach noch 6. Schulkindern tun 9 bis 12 Stunden gut.
+Rechenrätsel|2|Ein Film beginnt um 17:45 Uhr und dauert 90 Minuten. Wann ist er zu Ende?|19:15 Uhr;;18:45 Uhr;;19:45 Uhr;;18:35 Uhr|Eine Stunde später ist es 18:45 Uhr, noch 30 Minuten dazu ergibt 19:15 Uhr.
+Rechenrätsel|1|Du isst erst eine halbe Pizza und dann noch ein Viertel. Wie viel hast du gegessen?|Drei Viertel;;Zwei Viertel;;Ein Drittel;;Eine ganze|Eine Hälfte ist so viel wie zwei Viertel, plus ein Viertel macht drei.
+Rechenrätsel|2|Was ist die Hälfte von einem Viertel?|Ein Achtel;;Ein Halbes;;Zwei Viertel;;Ein Sechstel|Schneide eine Pizza in Viertel und jedes Viertel noch einmal durch: Es sind 8 Stücke.
+Rechenrätsel|2|Die Zahl 0 ist eine gerade Zahl.|W|Sie lässt sich ohne Rest durch 2 teilen, und ihre Nachbarn -1 und 1 sind ungerade.
+Rechenrätsel|2|Drei ungerade Zahlen ergeben zusammen immer eine gerade Zahl.|F|Zwei ungerade ergeben eine gerade, mit der dritten wird es wieder ungerade, etwa 1 + 3 + 5 = 9.
+Rechenrätsel|1|7 + 5 ist genauso viel wie 5 + 7.|W|Beim Addieren darf man die Zahlen vertauschen, beim Abziehen dagegen nicht.
+Rechenrätsel|2|Eine halbe Million sind 500.000.|W|Eine Million hat sechs Nullen, das ist tausendmal tausend.
+Rechenrätsel|1|Zwei halbe Liter Milch sind weniger als ein Liter.|F|Zwei Hälften ergeben immer ein Ganzes, also genau einen Liter.
+Rechenrätsel|3|9 mal 9 mal 9 ist größer als 1.000.|F|9 mal 9 ist 81, mal 9 ergibt 729. Erst 10 mal 10 mal 10 erreicht die 1.000.
+Rechenrätsel|2|Welche Rechnungen ergeben genau 24?|+3 · 8;;+48 : 2;;+30 - 6;;-5 · 5;;-12 + 14|Die beiden falschen ergeben 25 und 26, liegen also knapp daneben.
+Rechenrätsel|2|Welche Zahlen sind durch 3 teilbar?|+111;;+42;;+300;;-100;;-35|Trick: Ist die Summe der Ziffern durch 3 teilbar, dann auch die Zahl selbst.
+Rechenrätsel|2|Ordne nach dem Ergebnis und beginne mit dem kleinsten.|>3 · 5;;4 · 4;;20 - 2;;9 + 10|Die Ergebnisse sind 15, 16, 18 und 19.
+Rechenrätsel|2|Ordne die Brüche. Beginne mit dem kleinsten.|>Ein Achtel;;Ein Viertel;;Ein Drittel;;Ein Halbes|Je größer die Zahl unter dem Bruchstrich, desto kleiner ist jedes Stück.
+Rechenrätsel|1|Ordne die Geldbeträge und beginne mit dem kleinsten.|>50 Cent;;1 Euro;;120 Cent;;2 Euro|120 Cent sind 1,20 Euro. Bei Vergleichen hilft es, alles in Cent umzurechnen.
+Rechenrätsel|2|Schätze oder rechne: Wie viel ist 12 mal 12?|~144;;100;;200;;4|Zwölf Dutzend nannten Händler früher ein Gros.
+Rechenrätsel|3|Wie viele Stunden hat ein normales Jahr mit 365 Tagen?|~8760;;5000;;12000;;400;;Stunden|365 mal 24 ergibt 8.760. Ein Schaltjahr hat 24 Stunden mehr.
+Rechenrätsel|3|Schätze im Kopf: Was ergibt 17 mal 19?|~323;;200;;500;;15|Trick: 18 mal 18 ist 324, davon 1 abziehen.
+Rechenrätsel|1|Welche Zahl erhältst du, wenn du dreimal die 7 zusammenzählst?|=21;;einundzwanzig|Auch die Augen auf einem Spielwürfel ergeben zusammen diese Zahl.
+Rechenrätsel|2|Schreibe das Ergebnis: Wie viel ist 8 mal 9?|=72;;zweiundsiebzig|Rechne 8 mal 10 und zieh eine 8 ab.
+Buchstabensalat|1|Welches Tier steckt in „FEFGAIR“?|Giraffe;;Gorilla;;Gazelle;;Flamingo|Sie schläft oft nur wenige Stunden am Tag, meist in kurzen Nickerchen.
+Buchstabensalat|1|Buchstabensalat: Welches Tier ergibt „EFNDIL“?|Delfin;;Seehund;;Pinguin;;Forelle|Er atmet Luft wie wir und muss deshalb regelmäßig auftauchen.
+Buchstabensalat|1|Welches Tier ist hier durcheinandergeraten: „APEGAIP“?|Papagei;;Pelikan;;Pinguin;;Pfau|Fast alle Arten haben zwei Zehen vorn und zwei hinten, gut zum Greifen.
+Buchstabensalat|2|Sortiere „IDHERLTSKÖC“ richtig. Welches Tier ist das?|Schildkröte;;Schlange;;Schmetterling;;Eidechse|Ihr Panzer ist mit Rippen und Wirbelsäule verwachsen, sie kann ihn nicht ausziehen.
+Buchstabensalat|1|Welches Tier entsteht, wenn du „OOKDLRKI“ ordnest?|Krokodil;;Kakadu;;Kolibri;;Leopard|Es ist mit den Vögeln näher verwandt als mit den Eidechsen.
+Buchstabensalat|1|Wer räumt auf? Welches Tier verbirgt sich in „RESMHTA“?|Hamster;;Hummer;;Marder;;Hermelin|In seine Backentaschen passt erstaunlich viel Futter.
+Buchstabensalat|1|Welches Tier steckt in „NNGIIUP“?|=Pinguin|Der größte ist der Kaiserpinguin mit gut einem Meter Höhe.
+Buchstabensalat|2|Buchstabensalat: Welches Tier ergibt „EPODLRA“?|Leopard;;Gepard;;Panther;;Löwin|Er schleppt seine Beute oft auf einen Baum.
+Buchstabensalat|1|Welches Tier ist hier durcheinandergeraten: „ÄRKUNGU“?|=Känguru;;Kaenguru;;Känguruh|Ein Neugeborenes ist nur ungefähr so groß wie eine Bohne.
+Buchstabensalat|2|Sortiere „HECREÖCNHIHN“ richtig. Welches Tier ist das?|Eichhörnchen;;Murmeltier;;Meerschweinchen;;Maulwurf|Vergessene Nüsse keimen im Frühling, so pflanzt es neue Bäume.
+Buchstabensalat|1|Welche rote Frucht entsteht, wenn du „MOEATT“ ordnest?|Tomate;;Kirsche;;Erdbeere;;Paprika|In Österreich sagt man auch Paradeiser dazu.
+Buchstabensalat|1|Wer räumt auf? Welche Frucht verbirgt sich in „SAAANN“?|Ananas;;Banane;;Mango;;Papaya|Eine Pflanze trägt meist nur eine einzige große Frucht.
+Buchstabensalat|1|Welches Gemüse steckt in „FEFOKTRLA“?|Kartoffel;;Karotte;;Kohlrabi;;Artischocke|Sie stammt aus den Anden in Südamerika.
+Buchstabensalat|1|Buchstabensalat: Welches Gemüse ergibt „NAPSIT“?|Spinat;;Salat;;Spargel;;Paprika|Der Comic-Seemann Popeye wird durch ihn superstark.
+Buchstabensalat|2|Welches Gemüse ist hier durcheinandergeraten: „IRLOKBKO“?|Brokkoli;;Kohlrabi;;Rosenkohl;;Zucchini|Er ist mit dem Blumenkohl eng verwandt und kommt aus Italien.
+Buchstabensalat|1|Sortiere „ELNOEM“ richtig. Welche Frucht ist das?|=Melone|Sie gehört zu den Kürbisgewächsen und besteht zu rund 90 Prozent aus Wasser.
+Buchstabensalat|2|Welche Nudelsorte entsteht, wenn du „ITTHEPSAG“ ordnest?|Spaghetti;;Makkaroni;;Tortellini;;Lasagne|Auf Italienisch bedeutet das Wort „Schnürchen“.
+Buchstabensalat|1|Wer räumt auf? Welches Instrument verbirgt sich in „RTTEEPMO“?|Trompete;;Posaune;;Trommel;;Klarinette|Mit nur drei Ventilen und den Lippen erzeugt man alle Töne.
+Buchstabensalat|1|Welches Instrument steckt in „ITRREGA“?|Gitarre;;Geige;;Harfe;;Triangel|Die übliche Form hat sechs Saiten.
+Buchstabensalat|2|Buchstabensalat: Welches Instrument ergibt „XFNOOAS“?|Saxofon;;Fagott;;Tuba;;Xylofon|Adolphe Sax aus Belgien erfand es um 1840.
+Buchstabensalat|1|Welches Instrument ist hier durcheinandergeraten: „LVAREKI“?|=Klavier|Früher hieß es Pianoforte, also „leise-laut“.
+Buchstabensalat|1|Sortiere „ENAHIFKRRC“ richtig. Welches Land ist das?|Frankreich;;Finnland;;Österreich;;Griechenland|Wegen seiner Form nennen es die Franzosen „das Sechseck“.
+Buchstabensalat|2|Welches Land entsteht, wenn du „WSCEENDH“ ordnest?|Schweden;;Schweiz;;Slowenien;;Dänemark|Es hat Tausende Seen und noch viel mehr Inseln.
+Buchstabensalat|2|Wer räumt auf? Welches Land verbirgt sich in „TGAURPLO“?|Portugal;;Polen;;Paraguay;;Brasilien|Von hier stachen berühmte Seefahrer wie Vasco da Gama in See.
+Buchstabensalat|1|Welche deutsche Stadt steckt in „NLREBI“?|Berlin;;Bremen;;Bonn;;Leipzig|Die Stadt hat mehr Brücken als Venedig.
+Buchstabensalat|1|Buchstabensalat: Welche deutsche Stadt ergibt „BGMHURA“?|=Hamburg|Der Hafen liegt an der Elbe, rund 100 Kilometer vor der Nordsee.
+Buchstabensalat|1|Welche deutsche Stadt ist hier durcheinandergeraten: „CÜNHNME“?|München;;Mannheim;;Münster;;Nürnberg|Der Name erinnert an die Mönche, die dort lebten.
+Buchstabensalat|1|Sortiere „ESUHLC“ richtig. Welcher Ort ist das?|Schule;;Schloss;;Schwimmbad;;Küche|Das Wort kommt vom griechischen „schole“, das bedeutete freie Zeit.
+Buchstabensalat|1|Welches Ding aus dem Mäppchen entsteht, wenn du „SLITIEFBT“ ordnest?|Bleistift;;Buntstift;;Filzstift;;Spitzer|Mit einem einzigen kann man rechnerisch viele Kilometer Linie ziehen.
+Buchstabensalat|1|Wer räumt auf? Welcher Teil eines Hauses verbirgt sich in „ERFTNES“?|Fenster;;Treppe;;Fassade;;Terrasse|Es kommt vom lateinischen Wort „fenestra“.
+Buchstabensalat|1|Welches Ding im Zimmer steckt in „MEPAL“?|Lampe;;Sessel;;Tisch;;Stuhl|Auch „Ampel“ und „Palme“ haben genau dieselben Buchstaben.
+Buchstabensalat|1|Buchstabensalat: Welche Süßigkeit ergibt „ECHDSLKAOO“?|Schokolade;;Marzipan;;Lakritz;;Karamell|Die Maya und Azteken tranken Kakao, oft gewürzt und ohne Zucker.
+Buchstabensalat|1|Welche Jahreszeit ist hier durcheinandergeraten: „NTIEWR“?|Winter;;Sommer;;Herbst;;Frühling|Auf der Südhalbkugel beginnt er im Juni.
+Buchstabensalat|1|Sortiere „TASMGAS“ richtig. Welcher Wochentag ist das?|Samstag;;Dienstag;;Montag;;Sonntag|Der Name geht auf den jüdischen Ruhetag Sabbat zurück.
+Buchstabensalat|1|Welcher Monat entsteht, wenn du „ETBKORO“ ordnest?|Oktober;;September;;November;;Februar|„Octo“ heißt acht. Im alten römischen Kalender war er der achte Monat.
+Buchstabensalat|2|Wer räumt auf? Welches Wetter verbirgt sich in „RTWEITEG“?|Gewitter;;Regen;;Nebel;;Hagel|Ein Blitz ist heißer als die Oberfläche der Sonne.
+Buchstabensalat|2|Welche Naturerscheinung steckt in „KVAULN“?|Vulkan;;Geysir;;Gletscher;;Wüste|Er ist nach Vulcanus benannt, dem römischen Gott des Feuers.
+Buchstabensalat|1|Buchstabensalat: Welche Figur ergibt „IARTP“?|Pirat;;Ritter;;Zauberer;;Prinz|Das Wort stammt aus dem Griechischen und bedeutet etwa Angreifer.
+Buchstabensalat|2|Welcher Beruf ist hier durcheinandergeraten: „UAOANSRTT“?|Astronaut;;Architekt;;Pilot;;Astronom|Wörtlich heißt das „Sternfahrer“.
+Buchstabensalat|2|Welche Helfer verbergen sich in „EHERERWFU“?|Feuerwehr;;Polizei;;Notarzt;;Bergwacht|In Deutschland sind die meisten Mitglieder Freiwillige.
+Buchstabensalat|1|Welches Gerät entsteht, wenn du „LEOTNEF“ ordnest?|Telefon;;Fernseher;;Computer;;Radio|Der Name bedeutet „Fernklang“.
+Buchstabensalat|1|Wer räumt auf? Welche Gartenfigur verbirgt sich in „EEANNMCHSN“?|Schneemann;;Gartenzwerg;;Osterhase;;Nikolaus|Kugeln rollen klappt nur, wenn es nicht zu kalt und trocken ist.
+Buchstabensalat|2|Welcher Planet steckt in „URJITEP“?|=Jupiter|Er ist so groß, dass alle anderen Planeten zusammen hineinpassen würden.
+Buchstabensalat|2|Buchstabensalat: Welcher Planet ergibt „UTNPNE“?|Neptun;;Saturn;;Uranus;;Venus|Er wurde 1846 durch Berechnungen gefunden, bevor man ihn im Fernrohr sah.
+Wortsuche|1|Welches Haustier versteckt sich in „HUNDERT“?|Hund;;Katze;;Hase;;Pony|Die ersten vier Buchstaben genügen. Das Zahlwort hat mit dem Tier aber nichts zu tun.
+Wortsuche|1|Welches Waldtier steckt in „DREHEN“?|Reh;;Hirsch;;Dachs;;Fuchs|D-REH-EN: Lass den ersten und die letzten zwei Buchstaben weg.
+Wortsuche|2|Welches riesige Tier hat sich in „SCHWALBE“ versteckt?|Wal;;Hai;;Elefant;;Bär|SCH-WAL-BE: In dem kleinen Vogel steckt ausgerechnet ein Meeresriese.
+Wortsuche|1|Welcher Fisch schwimmt mitten in „THAILAND“?|Hai;;Aal;;Hecht;;Karpfen|T-HAI-LAND: Im Meer vor diesem Land gibt es auch echte.
+Wortsuche|2|Welches Jungtier steckt in „SCHLAMMSCHLACHT“?|Lamm;;Kalb;;Ferkel;;Fohlen|SCH-LAMM-SCHLACHT: Danach müsste das Fell wohl gewaschen werden.
+Wortsuche|1|Welches Tier turnt durch „KAFFEE“?|Affe;;Esel;;Hund;;Löwe|K-AFFE-E. Eine „Fee“ findest du am Ende des Wortes auch noch.
+Wortsuche|2|Welches Wassertier gewinnt in der „LOTTERIE“?|Otter;;Biber;;Frosch;;Robbe|L-OTTER-IE: Fischotter sind flinke Taucher und fressen vor allem Fisch.
+Wortsuche|2|Welches große Tier mit Schaufelgeweih steckt in „WELCHER“?|Elch;;Hirsch;;Rentier;;Bison|W-ELCH-ER: Er ist die größte Hirschart der Welt.
+Wortsuche|1|Welcher Singvogel steckt in „AMEISE“?|Meise;;Amsel;;Fink;;Star|Nur das A muss weg. Kohlmeisen fressen tatsächlich gern Insekten.
+Wortsuche|1|Welcher Greifvogel fährt im „RADLER“ mit?|Adler;;Falke;;Bussard;;Geier|Streiche einfach das R am Anfang.
+Wortsuche|3|Welches kleine Froschtier sitzt in der „DUNKELHEIT“?|Unke;;Kröte;;Molch;;Echse|D-UNKE-LHEIT: Die Gelbbauchunke zeigt bei Gefahr ihren bunten Bauch.
+Wortsuche|1|Welcher Stadtvogel steckt in „STAUBEN“?|Taube;;Spatz;;Krähe;;Möwe|S-TAUBE-N: Brieftauben finden über Hunderte Kilometer nach Hause.
+Wortsuche|2|Welches männliche Tier steckt in „FIEBER“?|Eber;;Hengst;;Kater;;Bulle|FI-EBER: So heißt das männliche Schwein.
+Wortsuche|1|Welches Bauernhoftier schwitzt in der „SAUNA“?|Sau;;Kuh;;Ziege;;Gans|Echte Schweine können kaum schwitzen, darum suhlen sie sich im Schlamm.
+Wortsuche|1|Welches Tier lebt in der Stadt „WESEL“ am Niederrhein?|Esel;;Hase;;Pferd;;Ziege|Kinder rufen dort gern: „Wie heißt der Bürgermeister von Wesel?“ – und das Echo antwortet.
+Wortsuche|2|Welches Tier watschelt durch „STUDENTENFUTTER“?|=Ente|STUD-ENTE-NFUTTER: Die Knabbermischung besteht aus Nüssen und Rosinen.
+Wortsuche|2|Welcher schwarze Vogel steckt in „TRABEN“?|=Rabe|T-RABE-N: Traben ist die mittlere Gangart eines Pferdes.
+Wortsuche|2|Welche Raubkatze lauert in „FERTIGER“?|=Tiger|FER-TIGER: Auch in „lustiger“ und „mutiger“ steckt die gestreifte Katze.
+Wortsuche|1|Welches Langohr sitzt in der „PHASE“?|Hase;;Esel;;Fuchs;;Igel|Nur das P muss verschwinden.
+Wortsuche|3|Welcher Laufvogel steckt in „DEMUT“?|Emu;;Strauß;;Kiwi;;Nandu|D-EMU-T: Er steht gemeinsam mit dem Känguru im Wappen Australiens.
+Wortsuche|3|Welcher Fisch steckt in „FLACHSBLOND“?|Lachs;;Hering;;Barsch;;Hecht|F-LACHS-BLOND: Lachse wandern zum Laichen in den Bach ihrer Geburt zurück.
+Wortsuche|1|Welches Tier mit Hörnern steckt im „ZIEGELSTEIN“?|Ziege;;Kuh;;Schaf;;Gämse|Die ersten fünf Buchstaben genügen.
+Wortsuche|1|Welche Zahl klimpert im „KLAVIER“ mit?|Vier;;Drei;;Acht;;Sieben|KLA-VIER: Vierhändig spielen kann man darauf ebenfalls.
+Wortsuche|2|Welche Zahl singt in der „NACHTIGALL“?|Acht;;Neun;;Elf;;Vier|N-ACHT-IGALL: Der Vogel singt auch in der Dunkelheit.
+Wortsuche|1|Welche Zahl steckt im „HELFER“?|Elf;;Zehn;;Zwölf;;Acht|H-ELF-ER: Nimm vorne einen und hinten zwei Buchstaben weg.
+Wortsuche|1|Welche Zahl beginnt die „ZWEIGSTELLE“?|Zwei;;Drei;;Sechs;;Null|Auch in „Zweifel“ ist sie versteckt.
+Wortsuche|2|Welche Zahl steckt im „STEINSCHLAG“?|Eins;;Zwei;;Fünf;;Neun|ST-EINS-CHLAG: Auch im „Weinstock“ findet man sie.
+Wortsuche|1|Welche Verwandte rührt in der „TOMATENSOSSE“?|Oma;;Tante;;Mama;;Nichte|T-OMA-TENSOSSE: Sie kocht also wirklich mit.
+Wortsuche|1|Welcher Verwandte steckt in „EUROPA“?|Opa;;Onkel;;Papa;;Bruder|EUR-OPA. In der Sage war Europa allerdings eine junge Königstochter.
+Wortsuche|3|Welche Verwandte steckt in „KONSTANTE“?|Tante;;Oma;;Nichte;;Mama|KONS-TANTE: Eine Konstante ist ein Wert, der immer gleich bleibt.
+Wortsuche|2|Welcher Körperteil schaut aus dem „STAUBSAUGER“?|Auge;;Ohr;;Nase;;Zeh|STAUBS-AUGE-R: Schau genau hin!
+Wortsuche|1|Welcher Körperteil versteckt sich im „BOHRER“?|Ohr;;Arm;;Knie;;Hals|B-OHR-ER: Bei seinem Lärm sollte man es besser schützen.
+Wortsuche|2|Welcher Körperteil steckt in der „ALARMANLAGE“?|Arm;;Bein;;Fuß;;Kinn|AL-ARM-ANLAGE. „Alarm“ kommt vom italienischen Ruf „zu den Waffen“.
+Wortsuche|1|Welche Schweizer Stadt steckt im „BERNSTEIN“?|Bern;;Basel;;Genf;;Zürich|Bernstein ist kein Stein, sondern uraltes, hart gewordenes Baumharz.
+Wortsuche|3|Welche Stadt am Rhein steckt im „ABONNEMENT“?|Bonn;;Köln;;Mainz;;Worms|A-BONN-EMENT: Sie war bis 1990 Hauptstadt der Bundesrepublik.
+Wortsuche|3|Welche Hauptstadt in Südamerika steckt im „KLIMAWANDEL“?|Lima;;Quito;;Bogotá;;Caracas|K-LIMA-WANDEL: Es ist die Hauptstadt von Peru.
+Wortsuche|3|Welches arabische Land versteckt sich im „ROMANHELD“?|Oman;;Jemen;;Katar;;Kuwait|R-OMAN-HELD: Das Sultanat liegt im Südosten der Arabischen Halbinsel.
+Wortsuche|2|Welches Lebensmittel fährt im „KREISVERKEHR“ mit?|Reis;;Brot;;Mais;;Käse|K-REIS-VERKEHR: Für über die Hälfte der Menschheit ist er ein Grundnahrungsmittel.
+Wortsuche|2|Welches Gemüse steckt im „GARTENSCHLAUCH“?|Lauch;;Kohl;;Gurke;;Rettich|GARTENSCH-LAUCH: Er heißt auch Porree.
+Wortsuche|1|Welche Blume trägt der „MATROSE“ am Ende?|Rose;;Nelke;;Tulpe;;Lilie|MAT-ROSE: Seine Mütze hat oft ein Band.
+Wortsuche|2|Welches Gespenst spukt in der „BEGEISTERUNG“?|Geist;;Vampir;;Hexe;;Kobold|BE-GEIST-ERUNG: Wer begeistert ist, sprüht vor Geist.
+Wortsuche|1|Welches Wetter ist „AUFREGEND“?|Regen;;Schnee;;Nebel;;Hagel|AUF-REGEN-D: Den feinen Sprühregen nennt man Niesel.
+Wortsuche|2|Welches Wetter weht durch den „SCHWINDEL“?|Wind;;Frost;;Hagel;;Sturm|SCH-WIND-EL: Seine Stärke misst man nach der Beaufort-Skala von 0 bis 12.
+Wortsuche|1|Welches Schmuckstück steckt in „BRINGEN“?|=Ring|B-RING-EN: Bei der Hochzeit steckt man ihn an den Finger.
+Wortsuche|2|Welche kalte Leckerei steckt in der „PREISELBEERE“?|Eis;;Sorbet;;Milchshake;;Slush|PR-EIS-ELBEERE. Den „Preis“ findest du ebenfalls darin.
+Wortsuche|2|Welche Farbe steckt in „PROSA“?|Rosa;;Lila;;Blau;;Gelb|Prosa nennt man Texte, die nicht in Versen geschrieben sind.
+Wortsuche|2|Im Wort „WEIHNACHTSMANN“ steckt die Zahl Acht.|W|WEIHN-ACHT-SMANN: Auch in „Nacht“ und „Wacht“ ist sie versteckt.
+Wortsuche|1|In „PFERDESTALL“ steckt der Name eines Himmelskörpers: ERDE.|W|PF-ERDE-STALL: Der dritte Planet von der Sonne aus steht also im Stroh.
+Wortsuche|2|Im Wort „SPIEGEL“ steht ohne Lücke das Wort „IGEL“.|F|Zwischen I und G steht noch ein E. Im „Spiegel“ versteckt sich also nur fast ein Igel.
+Wortsuche|2|In „TRAUBENZUCKER“ findet man ohne Lücke das Wort „TAUBE“.|F|Ein R stört: Dort steht T-R-A-U-B-E. Den „Raub“ kann man aber finden.
+Wortsuche|2|In welchen Wörtern steckt ein „EI“?|+Schwein;;+Kreide;;+Leiter;;-Käfer;;-Biene|In „Biene“ stehen die beiden Buchstaben andersherum: I-E.
+Wortsuche|3|In welchen Wörtern steckt eine Farbe?|+Brot;;+Braunbär;;+Prosa;;-Schrank;;-Löffel|Rot, Braun und Rosa sind darin versteckt.
+Wortspiele|1|Welches Tier entsteht, wenn du bei „TISCH“ das T durch ein F ersetzt?|Fisch;;Frosch;;Fuchs;;Fink|Auch „frisch“ reimt sich darauf, wie in Fischers Fritze.
+Wortspiele|1|Was wird aus dem „HAMMER“, wenn du das H durch ein K ersetzt?|Kammer;;Kummer;;Klammer;;Kater|Tauschst du noch das A gegen ein U, wird daraus „Kummer“.
+Wortspiele|1|Welches Wort reimt sich auf „Tasche“?|Flasche;;Tasse;;Fische;;Koffer|Auch „Asche“, „Lasche“ und „nasche“ passen.
+Wortspiele|1|Was reimt sich auf „Katze“?|Tatze;;Kerze;;Mütze;;Pfote|Praktisch für ein Gedicht, denn eine Katze hat gleich vier davon.
+Wortspiele|2|Welches Wort passt in die Mitte: Schnee… und …spiel?|Ball;;Mann;;Flocke;;Sturm|Es entstehen Schneeball und Ballspiel.
+Wortspiele|2|Welches Wort verbindet: Regen… und …brücke?|Bogen;;Schirm;;Jacke;;Tropfen|Regenbogen und Bogenbrücke. Schon die Römer bauten Brücken mit Bögen.
+Wortspiele|2|Welches Wort verbindet: Apfel… und …haus?|Baum;;Mus;;Saft;;Schale|Es entstehen Apfelbaum und Baumhaus.
+Wortspiele|2|Welches Wort steht hinter Sand-, Ritter- und Hüpf-?|Burg;;Kasten;;Sport;;Mauer|Hamburg, Augsburg und Freiburg enden ebenfalls darauf.
+Wortspiele|2|Welches Wort passt hinter Hand-, Bade- und Taschen-?|Tuch;;Schuh;;Wanne;;Lampe|Zusammen sind das Handtuch, Badetuch und Taschentuch.
+Wortspiele|2|Welches Wort passt vor -schuh, -ball und -tuch?|Hand;;Fuß;;Schnee;;Hals|Auch Handstand und Handschrift beginnen so.
+Wortspiele|1|Wie viele Silben hat das Wort „Schokoladenkuchen“?|Sechs;;Vier;;Fünf;;Sieben|Klatsche mit: Scho-ko-la-den-ku-chen.
+Wortspiele|2|Wie viele Buchstaben hat das deutsche Alphabet ohne Ä, Ö, Ü und ß?|26;;24;;28;;30|Mit den drei Umlauten und dem ß kommt man auf 30 Zeichen.
+Wortspiele|2|Welches Wort entsteht, wenn du „NEBEL“ von hinten liest?|Leben;;Lebne;;Beeln;;Blenen|Dichter spielen gern damit, denn beide Wörter passen gut in Gedichte.
+Wortspiele|2|Rückwärts gelesen wird aus „TOR“ eine Farbe. Welche?|Rot;;Blau;;Gelb;;Grün|Ein rotes Tor trägt seine Farbe also rückwärts im Namen.
+Wortspiele|2|Welcher Vorname ist von vorn und hinten gleich?|Hannah;;Johanna;;Marie;;Nora|Auch Bob, Otto und Anna sind solche Spiegelnamen.
+Wortspiele|1|Welches dieser Wörter ist ein Palindrom, also vorwärts wie rückwärts gleich?|Radar;;Radio;;Ruder;;Regen|Es ist ein englisches Kunstwort und steht für Funkortung.
+Wortspiele|2|Wer „Lagerregal“ von hinten nach vorn liest, bekommt wieder dasselbe Wort.|W|Es besteht aus „Lager“ und dem umgedrehten „Lager“, also „Regal“.
+Wortspiele|2|Das Wort „Kajak“ ist ein Palindrom.|W|Das schmale Boot haben Völker in der Arktis erfunden.
+Wortspiele|1|Das Wort „Banane“ ist rückwärts gelesen auch „Banane“.|F|Rückwärts steht dort „Enanab“. Nur „anana“ im englischen „banana“ wäre ein Palindrom.
+Wortspiele|2|„Blaukraut bleibt Blaukraut und …“ – wie geht der Zungenbrecher weiter?|Brautkleid bleibt Brautkleid;;Rotkohl bleibt Rotkohl;;Kraut bleibt Kraut;;Blumenkohl bleibt Kohl|Blaukraut sagt man vor allem in Süddeutschland, im Norden heißt es Rotkohl.
+Wortspiele|1|Wer fischt im bekannten Zungenbrecher frische Fische?|Fischers Fritze;;Fischers Franz;;Fischers Felix;;Fischers Frieda|Zungenbrecher helfen Schauspielern, deutlich zu sprechen.
+Wortspiele|2|Wo zwitschern im Zungenbrecher zwei Schwalben? Zwischen zwei …|Zwetschgenzweigen;;Tannenzapfen;;Kirschkernen;;Zypressen|Zwetschgen und Pflaumen sind enge Verwandte, Zwetschgen sind länglicher.
+Wortspiele|3|Welches dieser Wörter hat drei gleiche Buchstaben direkt hintereinander?|Schifffahrt;;Schwimmbad;;Fußballtor;;Kaffeetasse|Seit der Rechtschreibreform von 1996 bleiben bei Zusammensetzungen alle drei stehen.
+Wortspiele|2|Welche Wörter enthalten jeden Selbstlaut höchstens einmal?|+Wolke;;+Maus;;+Birne;;-Banane;;-Schokolade|In Banane kommt das A zweimal vor, in Schokolade das O.
+Wortspiele|3|Welcher Selbstlaut kommt außer dem A noch im Satz „Papa kann Bananen backen“ vor?|Das E;;Das I;;Das O;;Das U|Er steht in „Bananen“ und „backen“. Das E ist der häufigste Buchstabe im Deutschen.
+Wortspiele|2|Ordne die Wörter, wie sie im Wörterbuch stehen. Beginne mit dem ersten.|>Apfel;;Banane;;Birne;;Kirsche|Bei Banane und Birne ist der erste Buchstabe gleich, darum entscheidet der zweite.
+Wortspiele|3|Ordne diese kniffligen Wörter nach dem Alphabet. Beginne mit dem ersten.|>Sand;;Sandale;;Sandburg;;Sandkasten|Alle beginnen mit „Sand“. Entscheidend ist erst der fünfte Buchstabe.
+Wortspiele|2|Wie heißt das Gegenteil von „Ebbe“?|=Flut;;die Flut|Der Wechsel kommt vor allem durch die Anziehungskraft des Mondes.
+Wortspiele|1|Was wird aus „EIS“, wenn du ein R davorsetzt?|=Reis|Mit einem K davor wird daraus sogar ein „Kreis“.
+Logikrätsel|1|Alle Pinguine sind Vögel. Pingo ist ein Pinguin. Was ist sicher?|Pingo ist ein Vogel;;Pingo kann fliegen;;Pingo lebt im Zoo;;Alle Vögel sind Pinguine|So ein Schluss aus zwei Sätzen heißt in der Logik Syllogismus.
+Logikrätsel|1|Tom ist älter als Lea. Lea ist älter als Max. Wer ist am jüngsten?|Max;;Lea;;Tom;;Alle gleich alt|Die Reihe lautet Tom, Lea, Max.
+Logikrätsel|2|Gestern war Montag. Welcher Tag ist übermorgen?|Donnerstag;;Mittwoch;;Freitag;;Dienstag|Dann ist heute Dienstag, morgen Mittwoch und übermorgen Donnerstag.
+Logikrätsel|3|Wenn vorgestern Freitag war, welcher Tag ist dann morgen?|Montag;;Sonntag;;Dienstag;;Samstag|Vorgestern Freitag, gestern Samstag, heute Sonntag, morgen Montag.
+Logikrätsel|2|Heute ist Dienstag. Welcher Wochentag ist in genau 100 Tagen?|Donnerstag;;Mittwoch;;Dienstag;;Samstag|98 Tage sind 14 ganze Wochen, dann ist wieder Dienstag. Zwei Tage bleiben übrig.
+Logikrätsel|2|Ein roter, ein blauer und ein grüner Becher stehen nebeneinander. Rot steht nicht am Rand, Blau steht links. Wo steht Grün?|Rechts;;Links;;In der Mitte;;Das weiß man nicht|Rot muss in die Mitte, Blau steht links, also bleibt nur rechts.
+Logikrätsel|2|Anna, Ben und Cem haben je ein Tier: Hund, Katze, Fisch. Anna hat keine Katze, Ben hat den Hund. Was hat Cem?|Die Katze;;Den Fisch;;Den Hund;;Ein Pferd|Hund ist vergeben, Anna will keine Katze, also hat Anna den Fisch. Übrig bleibt die Katze.
+Logikrätsel|3|Einer von dreien hat genascht. Ali: „Bea war’s.“ Bea: „Ich nicht.“ Cleo: „Ich nicht.“ Nur einer sagt die Wahrheit. Wer war’s?|Cleo hat genascht;;Ali hat genascht;;Bea hat genascht;;Keiner der drei|Bei Cleo stimmt nur Beas Satz. Bei Ali wären zwei Sätze wahr, bei Bea ebenfalls zwei.
+Logikrätsel|3|Ein Ritter sagt immer die Wahrheit, ein Schurke lügt immer. Wer kann sagen: „Ich bin ein Schurke“?|Keiner von beiden;;Nur der Ritter;;Nur der Schurke;;Beide|Beim Ritter wäre es gelogen, beim Schurken wäre es wahr. Beides ist verboten.
+Logikrätsel|2|Zwei Väter und zwei Söhne angeln je einen Fisch, zusammen sind es aber nur drei Fische. Wie geht das?|Es sind Opa, Vater und Sohn;;Ein Fisch schwamm wieder weg;;Zwei teilten sich eine Angel;;Einer hat geschlafen|Der mittlere Mann ist zugleich Vater und Sohn, es sind also nur drei Personen.
+Logikrätsel|2|Marias Vater hat drei Töchter: Lala, Lele und … Wie heißt die dritte?|Maria;;Lili;;Lolo;;Lulu|Der Name steht schon ganz vorn im Rätsel, aber viele rufen sofort „Lili“.
+Logikrätsel|1|Wenn es regnet, wird der Hof nass. Der Hof ist nass. Dann muss es ganz sicher geregnet haben.|F|Vielleicht hat jemand den Hof mit dem Gartenschlauch abgespritzt.
+Logikrätsel|2|Kein Fisch hat Federn. Flocke hat Federn. Also ist Flocke kein Fisch.|W|Wäre Flocke ein Fisch, dürfte sie keine Federn haben. Der Schluss ist also richtig.
+Logikrätsel|3|Einige Blumen sind rot. Einige rote Dinge sind Autos. Also sind einige Blumen Autos.|F|Beide Gruppen dürfen rot sein, ohne dass sie sich überschneiden.
+Logikrätsel|1|Mia steht in der Schlange. Vor ihr sind 3 Kinder, hinter ihr 4. Wie viele Kinder stehen dort?|8;;7;;9;;6|3 + 4 + Mia selbst: Wer vergisst, sie mitzuzählen, kommt auf 7.
+Logikrätsel|2|Von links ist Ole der Fünfte in der Reihe, von rechts auch der Fünfte. Wie viele Kinder stehen dort?|9;;10;;11;;8|Links von ihm stehen 4 und rechts 4, dazu er selbst.
+Logikrätsel|3|In einer Schublade sind 5 rote, 5 blaue und 5 grüne Socken. Wie viele musst du blind ziehen, um sicher ein gleichfarbiges Paar zu haben?|4;;3;;6;;11|Drei Socken können drei Farben haben. Die vierte passt sicher zu einer davon.
+Logikrätsel|3|Von 8 gleich aussehenden Kugeln ist eine schwerer. Wie oft musst du mit einer Balkenwaage mindestens wiegen?|2-mal;;3-mal;;4-mal;;1-mal|Erst 3 gegen 3 legen. Danach wiegt man aus der richtigen Gruppe 1 gegen 1.
+Logikrätsel|2|Ein Bauer muss Wolf, Ziege und Kohl einzeln über den Fluss bringen. Wen nimmt er zuerst mit?|Die Ziege;;Den Wolf;;Den Kohl;;Das ist egal|Der Wolf frisst keinen Kohl. Bliebe die Ziege da, ginge immer etwas schief.
+Logikrätsel|2|Ich bin die Tochter deiner Mutter, aber nicht deine Schwester. Wer bin ich?|Du selbst;;Deine Tante;;Deine Cousine;;Deine Oma|Das klappt natürlich nur, wenn du ein Mädchen oder eine Frau bist.
+Logikrätsel|2|Wer ist der Bruder der Mutter deiner Cousine, wenn diese Mutter die Schwester deines Vaters ist und nur ein Geschwister hat?|Dein Vater;;Dein Opa;;Dein Cousin;;Dein Neffe|Eine kleine Zeichnung mit Namen und Pfeilen macht solche Familienrätsel leicht.
+Logikrätsel|1|Der Sohn meines Opas väterlicherseits, der keine Geschwister hat, ist mein …|Vater;;Onkel;;Bruder;;Cousin|Wäre er nicht das einzige Kind, könnte es auch ein Onkel sein.
+Logikrätsel|2|Fünf Kinder laufen um die Wette. Eva ist schneller als Jan, Jan schneller als Udo. Wer kann sicher nicht Erster sein?|Jan und Udo;;Nur Eva;;Eva und Jan;;Nur Jan|Vor beiden liegt immer Eva. Ob sie selbst gewinnt, bleibt offen.
+Logikrätsel|2|Ordne nach Gewicht, leichtestes zuerst: Der Ball ist schwerer als die Feder, der Stein schwerer als der Ball, das Auto schwerer als der Stein.|>Feder;;Ball;;Stein;;Auto|Die Hinweise bilden eine Kette, die man nur aneinanderhängen muss.
+Logikrätsel|3|Auf dem Tisch liegen drei Karten. Die Dame liegt rechts vom König, der Bube links vom König. Ordne von links nach rechts.|>Bube;;König;;Dame|Der König muss in der Mitte liegen, denn beide anderen beziehen sich auf ihn.
+Logikrätsel|1|Eine Uhr schlägt zu jeder vollen Stunde so oft, wie es Uhr ist. Wie oft schlägt sie um 1, 2 und 3 Uhr zusammen?|6-mal;;3-mal;;5-mal;;9-mal|1 + 2 + 3 = 6. Von 1 bis 12 Uhr wären es insgesamt 78 Schläge.
+Logikrätsel|3|Alle Bloops sind Razzies, alle Razzies sind Lazzies. Dann sind alle Bloops auch Lazzies.|W|Die Wörter sind erfunden, aber die Logik stimmt trotzdem. Es kommt nur auf die Form an.
+Logikrätsel|3|Drei Schalter außen, eine Glühbirne im Raum. Du darfst nur einmal hineingehen. Was verrät dir außer dem Licht noch den richtigen Schalter?|Die Wärme der Birne;;Das Geräusch der Birne;;Der Geruch im Raum;;Die Farbe der Wand|Schalter 1 lange an, dann aus, Schalter 2 an: Eine dunkle warme Birne gehört zu Schalter 1.
+Logikrätsel|2|Ein Mann schaut ein Porträt an: „Der Vater dieses Mannes ist der Sohn meines Vaters.“ Er hat keine Geschwister. Wen zeigt das Bild?|Seinen Sohn;;Seinen Vater;;Sich selbst;;Seinen Onkel|Der einzige Sohn seines Vaters ist er selbst. Er ist also der Vater des Abgebildeten.
+Denkaufgaben|1|Du hast ein Streichholz und kommst in ein dunkles Zimmer mit Kerze, Öllampe und Kamin. Was zündest du zuerst an?|Das Streichholz;;Die Kerze;;Die Öllampe;;Den Kamin|Ohne das brennende Streichholz geht ja keines der anderen Dinge an.
+Denkaufgaben|1|Was wiegt mehr: eine leere Badewanne oder dieselbe Wanne mit Wasser?|Die Wanne mit Wasser;;Die leere Wanne;;Beide gleich viel;;Das hängt vom Schaum ab|Jeder Liter Wasser wiegt etwa ein Kilogramm, da kommen schnell 150 Kilo zusammen.
+Denkaufgaben|2|Ein elektrischer Zug fährt nach Süden, der Wind weht nach Norden. Wohin zieht der Rauch?|Es gibt keinen Rauch;;Nach Norden;;Nach Süden;;Nach oben|Elektrische Loks verbrennen nichts. Rauch kommt aus der Dampflok.
+Denkaufgaben|2|Ein Arzt gibt dir 3 Tabletten, alle halbe Stunde sollst du eine nehmen. Nach welcher Zeit hast du die letzte genommen?|Nach 1 Stunde;;Nach 1,5 Stunden;;Nach 2 Stunden;;Nach 30 Minuten|Die erste nimmst du sofort, die zweite nach 30 und die dritte nach 60 Minuten.
+Denkaufgaben|2|Wie trägt man Wasser in einem Sieb?|Als Eis;;Ganz schnell;;Mit zwei Händen;;Als Dampf|Unter 0 Grad ist Wasser fest und kann nicht durch die Löcher laufen.
+Denkaufgaben|2|Wie oft überholt der große Zeiger den kleinen zwischen 1 Uhr und 2 Uhr?|Einmal;;Zweimal;;Gar nicht;;Zwölfmal|Das passiert kurz nach 1:05 Uhr, denn auch der kleine Zeiger rückt weiter.
+Denkaufgaben|2|Eine Leiter am Schiff hat Sprossen im Abstand von 30 cm. Die Flut steigt um 60 cm. Wie viele Sprossen verschwinden unter Wasser?|Keine;;Zwei;;Eine;;Drei|Das Schiff schwimmt und steigt mit dem Wasser nach oben, samt Leiter.
+Denkaufgaben|2|Was geschieht mit dem Wasserstand im Glas, wenn der schwimmende Eiswürfel schmilzt?|Er bleibt gleich;;Er steigt deutlich;;Er sinkt deutlich;;Das Glas läuft über|Das Eis verdrängt genau so viel Wasser, wie es nach dem Schmelzen selbst ergibt.
+Denkaufgaben|1|Du hast 4 Äpfel und nimmst dir 3 davon weg. Wie viele Äpfel hast du dann genommen?|3;;1;;4;;7|Gefragt ist nicht, was übrig bleibt, sondern was du genommen hast.
+Denkaufgaben|2|Eine Mauer wird von 2 Maurern in 6 Stunden gebaut. Wie lange brauchen 4 gleich schnelle Maurer?|3 Stunden;;12 Stunden;;4 Stunden;;6 Stunden|Doppelt so viele Leute brauchen nur die halbe Zeit, wenn sie sich nicht im Weg stehen.
+Denkaufgaben|2|Ein Orchester mit 60 Leuten spielt ein Stück in 40 Minuten. Wie lange brauchen 120 Leute?|Genauso lange;;Halb so lange;;Doppelt so lange;;Dreimal so lange|Mehr Musiker spielen lauter, aber nicht schneller.
+Denkaufgaben|3|Ein Handtuch trocknet in der Sonne in 2 Stunden. Wie lange brauchen 5 Handtücher nebeneinander auf der Leine?|Genauso lange wie eines;;Fünfmal so lange;;Doppelt so lange;;Halb so lange|Alle trocknen gleichzeitig, solange jedes genug Sonne abbekommt.
+Denkaufgaben|3|Mit einem 3-Liter- und einem 5-Liter-Eimer kann man durch Umschütten genau 4 Liter abmessen.|W|5er füllen, 3er abgießen und leeren, 2 Liter umfüllen, 5er füllen, 1 Liter dazu: 4 bleiben.
+Denkaufgaben|3|Zwei Seile brennen je genau 60 Minuten, aber ungleichmäßig. Wie misst du damit 30 Minuten?|Ein Seil an beiden Enden anzünden;;Ein Seil in der Mitte durchschneiden;;Beide Seile zusammenknoten;;Beide nacheinander anzünden|Von beiden Seiten brennt es doppelt so schnell weg, egal wie ungleichmäßig es ist.
+Denkaufgaben|3|Ein Würfel wird außen rot bemalt und in 27 kleine Würfel zerschnitten. Wie viele haben gar keine rote Seite?|1;;3;;6;;8|Nur der Würfel genau in der Mitte berührte nirgends die Außenseite.
+Denkaufgaben|3|Derselbe rot bemalte Würfel aus 27 kleinen: Wie viele kleine Würfel haben genau drei rote Seiten?|8;;12;;6;;4|Das sind die Eckwürfel, und jeder Würfel hat acht Ecken.
+Denkaufgaben|2|Wie viele Stücke entstehen höchstens, wenn du eine runde Pizza mit 3 geraden Schnitten teilst?|7;;6;;8;;5|Wenn sich die Schnitte nicht alle in einem Punkt treffen, bleibt in der Mitte ein Extrastück.
+Denkaufgaben|2|Auf einer Strecke von 100 Metern steht alle 10 Meter ein Baum, auch am Anfang und am Ende. Wie viele Bäume sind es?|11;;10;;9;;12|Es gibt 10 Abstände, aber einen Baum mehr als Abstände.
+Denkaufgaben|1|Ein Seil wird dreimal durchgeschnitten. Wie viele Stücke hast du?|4;;3;;6;;2|Jeder Schnitt macht aus einem Stück zwei, es kommt also immer eines dazu.
+Denkaufgaben|3|Um 3 Uhr schlägt die Turmuhr in 6 Sekunden dreimal. Wie lange braucht sie um 6 Uhr für sechs Schläge?|15 Sekunden;;12 Sekunden;;18 Sekunden;;10 Sekunden|Bei drei Schlägen gibt es zwei Pausen zu je 3 Sekunden, bei sechs Schlägen fünf.
+Denkaufgaben|2|Wie viele Kanten hat eine Pyramide mit quadratischer Grundfläche?|8;;5;;6;;12|4 Kanten liegen unten, 4 laufen zur Spitze. Dazu hat sie 5 Ecken und 5 Flächen.
+Denkaufgaben|2|Welche Körper können rollen?|+Kugel;;+Zylinder;;+Kegel;;-Würfel;;-Quader|Ein Kegel rollt allerdings nicht geradeaus, sondern im Kreis um seine Spitze.
+Denkaufgaben|2|Gullydeckel sind auch deshalb oft rund, weil ein runder Deckel nicht in sein Loch fallen kann.|W|Ein quadratischer passt schräg durch die Diagonale, ein Kreis ist überall gleich breit.
+Denkaufgaben|3|Ein Spiegel zeigt eine Uhr ohne Zahlen, scheinbar steht sie auf 3 Uhr. Wie spät ist es wirklich?|9 Uhr;;3 Uhr;;6 Uhr;;12 Uhr|Im Spiegel sind links und rechts vertauscht, oben und unten bleiben gleich.
+Wortspiele|1|Was wird aus „ROSE“, wenn du das R durch ein H ersetzt?|=Hose|Mit einem D am Anfang würde daraus eine Dose.
+Wortspiele|1|„Hase“ und „Nase“ reimen sich.|W|Auch „Vase“, „Blase“ und „Oase“ passen dazu.
+Wortspiele|2|Es gibt im Deutschen kein Wort, das mit „Y“ beginnt.|F|Zum Beispiel Yak, Yacht und Yoga. Sie stammen aber aus anderen Sprachen.
+Denkaufgaben|1|Du isst 2 von 6 Birnen. Welcher Teil bleibt übrig?|Zwei Drittel;;Ein Drittel;;Die Hälfte;;Ein Viertel|Es bleiben 4 von 6, und das ist gekürzt 2 von 3.
+Wortspiele|2|Welche Wörter ergeben ohne ihren ersten Buchstaben ein neues Hauptwort?|+Traum;;+Kleid;;+Brand;;-Birne;;-Wolke|Es entstehen „Raum“, „Leid“ und „Rand“.
+Verrückte Fakten|1|Honig kann bei guter Lagerung viele Jahre haltbar bleiben.|W|In altägyptischen Gräbern soll man sogar Jahrtausende alten Honig gefunden haben.
+Verrückte Fakten|2|Die Venus dreht sich so langsam, dass dort eine Drehung länger dauert als ein Umlauf um die Sonne.|W|Eine Drehung dauert 243 Erdentage, ein Umlauf nur 225.
+Verrückte Fakten|1|Goldfische vergessen alles nach drei Sekunden.|F|Versuche zeigen: Sie merken sich Dinge über Wochen und Monate.
+Verrückte Fakten|1|Die Chinesische Mauer kann man vom Mond aus mit bloßem Auge sehen.|F|Sie ist zwar sehr lang, aber viel zu schmal dafür.
+Verrückte Fakten|2|Ein Blitz schlägt niemals zweimal an derselben Stelle ein.|F|Hohe Gebäude wie das Empire State Building werden jedes Jahr viele Male getroffen.
+Verrückte Fakten|1|Strauße stecken bei Gefahr den Kopf in den Sand.|F|Sie legen den Kopf nur flach auf den Boden, von weitem wirkt er dann wie weg.
+Verrückte Fakten|1|Kaugummi verklebt sieben Jahre lang den Magen, wenn man ihn verschluckt.|F|Er kommt meist nach wenigen Tagen unverdaut wieder heraus.
+Verrückte Fakten|2|Die Erdbeere zählt für Pflanzenforscher zu den Sammelnussfrüchten.|W|Die kleinen gelben Körnchen auf der Außenseite sind winzige Nüsse.
+Verrückte Fakten|2|Niemand kann sich selbst richtig kitzeln, weil das Gehirn die Berührung schon erwartet.|W|Das Kleinhirn sagt eigene Bewegungen voraus und dämpft das Gefühl.
+Verrückte Fakten|1|Babys haben mehr Knochen als Erwachsene.|W|Es sind um die 300. Viele wachsen später zusammen, dann bleiben etwa 206.
+Verrückte Fakten|2|Man benutzt nur zehn Prozent seines Gehirns.|F|Aufnahmen zeigen, dass über den Tag alle Bereiche arbeiten, auch im Schlaf.
+Verrückte Fakten|2|Regentropfen haben beim Fallen die Form einer Träne mit Spitze.|F|Kleine Tropfen sind kugelrund, größere sehen eher aus wie ein Hamburgerbrötchen.
+Verrückte Fakten|2|Der Eiffelturm wird im Sommer ein Stück höher.|W|Eisen dehnt sich bei Wärme aus, das macht mehrere Zentimeter aus.
+Verrückte Fakten|2|Glühwürmchen sind in Wirklichkeit Käfer.|W|Ihr Licht ist kalt, denn fast die ganze Energie wird zu Licht statt zu Wärme.
+Verrückte Fakten|1|Heißes Chili schmeckt scharf, weil die Zunge Schmerz und nicht Geschmack meldet.|W|Der Stoff Capsaicin reizt die Nerven, die sonst Hitze melden. Milch hilft besser als Wasser.
+Verrückte Fakten|2|Napoleon war für seine Zeit ein besonders kleiner Mann.|F|Er war ungefähr 1,69 Meter groß, für einen Franzosen damals eher durchschnittlich.
+Verrückte Fakten|1|Stiere werden wütend, weil das Tuch rot ist.|F|Rot können Rinder schlecht erkennen. Die Bewegung des Tuchs reizt sie.
+Verrückte Fakten|2|Im Weltall könnte man eine Explosion nicht hören.|W|Schall braucht Luft oder einen anderen Stoff. Im Film kracht es trotzdem.
+Verrückte Fakten|2|Schildkröten können durch den Po Sauerstoff aufnehmen, jedenfalls manche Arten.|W|Das hilft ihnen, lange unter Wasser zu bleiben, zum Beispiel im Winter.
+Verrückte Fakten|3|Die Oxford-Universität ist älter als das Reich der Azteken.|W|In Oxford lehrte man schon um 1100, die Hauptstadt Tenochtitlan entstand um 1325.
+Verrückte Fakten|3|Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide.|W|Bis zur Pyramide waren es rund 2.500 Jahre, bis zur Mondlandung nur rund 2.000.
+Verrückte Fakten|2|Haare und Fingernägel wachsen nach dem Tod noch lange weiter.|F|Die Haut trocknet und zieht sich zurück, darum sieht es nur so aus.
+Verrückte Fakten|1|Eine Schnecke kann über eine Messerklinge kriechen, ohne sich zu verletzen.|W|Ihr Schleim wirkt wie ein weiches Polster zwischen Fuß und Klinge.
+Verrückte Fakten|2|Ketchup wurde früher einmal als Medizin verkauft.|W|Um 1834 pries ein Arzt in den USA Tomaten gegen Bauchbeschwerden an.
+Verrückte Fakten|1|Wer im Schwimmbad ins Wasser pinkelt, färbt es durch ein Geheimmittel sofort blau.|F|Dieses Mittel ist nur eine Legende, um Badegäste abzuschrecken.
+Verrückte Fakten|2|Karotten verleihen Menschen die Fähigkeit, im Dunkeln klar zu sehen.|F|Vitamin A ist gut fürs Auge. Die Übertreibung stammt aus dem Zweiten Weltkrieg.
+Verrückte Fakten|2|Ein Tag auf dem Mars ist fast so lang wie ein Tag auf der Erde.|W|Er dauert nur rund 40 Minuten länger und heißt „Sol“.
+Verrückte Fakten|1|Welches Tier schläft im Stehen, legt sich für den Tiefschlaf aber hin?|Das Pferd;;Der Hund;;Die Katze;;Der Igel|Ein Trick mit Sehnen und Gelenken hält seine Beine ohne Kraft gerade.
+Verrückte Fakten|2|Welche Tiere halten sich im Schlaf manchmal an den Pfoten, damit sie nicht wegtreiben?|Seeotter;;Pinguine;;Biber;;Robben|Oft wickeln sie sich auch in Seetang ein wie in einen Gurt.
+Verrückte Fakten|2|Welche Farbe hat das Blut eines Kraken?|Blau;;Grün;;Gelb;;Schwarz|Es enthält Kupfer statt Eisen, um den Sauerstoff zu tragen.
+Verrückte Fakten|2|Wie viele Gehirnhälften schlafen bei Delfinen gleichzeitig?|Nur eine;;Beide;;Gar keine;;Drei|Die andere bleibt wach, damit das Tier zum Atmen auftaucht.
+Verrückte Fakten|3|Welches Säugetier legt Eier?|Das Schnabeltier;;Der Maulwurf;;Das Gürteltier;;Das Faultier|Als Forscher um 1800 das erste sahen, hielten sie es für einen Scherz.
+Verrückte Fakten|2|Welches Obst kann in einer Schüssel Wasser schwimmen, weil es zu etwa einem Viertel aus Luft besteht?|Der Apfel;;Die Traube;;Die Kirsche;;Die Mango|Darum klappt auch das Halloween-Spiel, bei dem man ihn mit dem Mund schnappt.
+Verrückte Fakten|3|Welches Tier hat Zähne auf der Zunge, mit denen es Algen abraspelt?|Die Schnecke;;Das Schaf;;Der Frosch;;Der Biber|Die Raspelzunge heißt Radula und trägt oft Tausende winzige Zähnchen.
+Verrückte Fakten|2|Welche Nuss ist gar keine Nuss, sondern eine Hülsenfrucht?|Die Erdnuss;;Die Haselnuss;;Die Walnuss;;Die Esskastanie|Sie ist mit Erbsen und Linsen verwandt.
+Verrückte Fakten|2|Wo fiel laut Messung schon einmal Schnee, obwohl es kaum jemand glaubt?|In der Sahara;;Auf der Sonne;;Im Inneren eines Vulkans;;Am Grund des Ozeans|Im algerischen Aïn Sefra lagen die Dünen zum Beispiel 2018 unter einer weißen Schicht.
+Verrückte Fakten|3|Was regnet es auf dem Planeten Venus in den hohen Wolken?|Schwefelsäure;;Orangensaft;;Flüssiges Gold;;Salzwasser|Der Regen verdunstet wegen der Hitze, bevor er den Boden erreicht.
+Verrückte Fakten|3|Welcher Planet würde in einer riesigen Badewanne schwimmen, weil er leichter ist als Wasser?|Saturn;;Mars;;Erde;;Merkur|Er besteht vor allem aus Wasserstoff und Helium.
+Verrückte Fakten|2|Was ist Popcorn eigentlich?|Aufgeplatzte Maiskörner;;Gebackener Reis;;Geschäumte Kartoffel;;Getrocknetes Brot|Im Korn wird Wasser zu Dampf und sprengt die harte Schale.
+Verrückte Fakten|1|Womit riechen Schlangen besonders gut?|Mit der Zunge;;Mit der Schwanzspitze;;Mit den Ohren;;Mit den Zähnen|Die gespaltene Zunge holt Duftstoffe herein, darum züngeln sie ständig.
+Verrückte Fakten|1|Welches Tier kann seinen Kopf fast ganz nach hinten drehen?|Die Eule;;Der Hund;;Das Pferd;;Der Frosch|Sie schafft etwa 270 Grad und hat dafür 14 Halswirbel.
+Verrückte Fakten|3|Wie heißt die Angst vor der Zahl 13 mit dem Fachwort?|Triskaidekaphobie;;Arachnophobie;;Klaustrophobie;;Akrophobie|Manche Hotels haben deshalb kein Zimmer und kein Stockwerk mit dieser Nummer.
+Verrückte Fakten|2|Nach wem ist der Teddybär benannt?|Nach Präsident Theodore Roosevelt;;Nach dem Erfinder Thomas Edison;;Nach König Edward von England;;Nach dem Dichter Edgar Allan Poe|Er weigerte sich 1902 auf der Jagd, einen angebundenen Bären zu schießen.
+Verrückte Fakten|2|Welche dieser Pflanzenteile essen wir als „Gemüse“, obwohl sie botanisch Früchte sind?|+Gurke;;+Paprika;;+Zucchini;;-Karotte;;-Spinat|Früchte entstehen aus Blüten und enthalten Samen, Karotten sind Wurzeln.
+Verrückte Fakten|2|Welche dieser Tiere können fliegen oder gleiten, obwohl sie keine Vögel sind?|+Fledermaus;;+Flughörnchen;;+Marienkäfer;;-Maulwurf;;-Biber|Aktiv fliegen kann unter den Säugetieren nur die Fledermaus.
+Verrückte Fakten|3|Welche dieser Dinge wurden eher zufällig entdeckt oder erfunden?|+Penicillin;;+Mikrowellenherd;;+Klebezettel;;-Eiffelturm;;-Mondrakete|Beim Mikrowellenherd soll ein geschmolzener Schokoriegel den Anstoß gegeben haben.
+Verrückte Fakten|2|Ordne nach der Zeit, die das Licht von dort bis zur Erde braucht. Beginne mit der kürzesten.|>Mond;;Sonne;;Neptun;;Polarstern|Vom Mond ist es gut eine Sekunde, vom Polarstern sind es mehrere Hundert Jahre.
+Verrückte Fakten|2|Ordne die Tiere nach ihrer Höchstgeschwindigkeit. Beginne mit dem langsamsten.|>Faultier;;Mensch;;Rennpferd;;Gepard|Usain Bolt lief 2009 kurzzeitig fast 45 km/h, ein Gepard schafft rund 100.
+Verrückte Fakten|1|Ordne die Tiere nach ihrer Größe. Beginne mit dem kleinsten.|>Floh;;Maus;;Pferd;;Blauwal|Ein Blauwal kann über 30 Meter lang werden, länger als zwei Linienbusse hintereinander.
+Verrückte Fakten|2|Wie viele Knochen hat ein erwachsener Mensch ungefähr?|~206;;50;;500;;20;;Knochen|Mehr als die Hälfte davon sitzt in Händen und Füßen.
+Verrückte Fakten|3|Wie viele Grad Celsius ist ein Blitz in seinem Inneren ungefähr heiß?|~30000;;1000;;60000;;5000;;Grad Celsius|Die Sonnenoberfläche kommt nur auf etwa 5.500 Grad.
+Verrückte Fakten|2|Wie viele Muskeln hat der Mensch ungefähr?|~650;;100;;1500;;100;;Muskeln|Der größte ist der Gesäßmuskel, der kleinste sitzt im Ohr.
+Verrückte Fakten|2|Wie viele Minuten braucht das Sonnenlicht ungefähr bis zur Erde?|~8;;1;;60;;2;;Minuten|Ginge die Sonne aus, würden wir es also erst einige Minuten später merken.
+Überraschungsfragen|2|Wie viele Karten hat ein Skatspiel?|~32;;10;;60;;2;;Karten|Jede der vier Farben hat acht Karten, von der Sieben bis zum Ass.
+Überraschungsfragen|2|Wie viele kleine Quadrate zeigt eine Seite des klassischen Zauberwürfels?|~9;;3;;25;;1;;Quadrate|Der Ungar Ernő Rubik erfand ihn 1974.
+Überraschungsfragen|3|Wie viele Zentimeter ist eine DIN-A4-Seite lang (auf ganze Zentimeter gerundet)?|~30;;15;;60;;2;;Zentimeter|Genau sind es 29,7. Zwei A4-Blätter ergeben nebeneinander ein A3-Blatt.
+Überraschungsfragen|3|Wie viele Teilstücke hat ein klassischer Fußball mit weißen Sechsecken und schwarzen Fünfecken?|~32;;10;;80;;3;;Teile|Es sind 20 Sechsecke und 12 Fünfecke.
+Überraschungsfragen|3|Wie viele Steine hat ein normales Dominospiel mit null bis sechs Augen?|~28;;10;;60;;3;;Steine|Jede Paarung kommt genau einmal vor, auch die doppelte Null.
+Überraschungsfragen|1|Welche Farbe hat ein Flugschreiber, obwohl man ihn „Blackbox“ nennt?|Orange;;Schwarz;;Weiß;;Grün|So finden ihn Suchtrupps nach einem Unfall leichter.
+Überraschungsfragen|2|In welchem Land liegt die Stadt, nach der der Hamburger benannt ist?|In Deutschland;;In den USA;;In Italien;;In England|Groß wurde das Fleischbrötchen aber in den USA.
+Überraschungsfragen|1|Was gewinnt beim Spiel „Schere, Stein, Papier“ gegen den Stein?|Das Papier;;Die Schere;;Der andere Stein;;Nichts|Papier wickelt den Stein ein. Das Spiel stammt ursprünglich aus China.
+Überraschungsfragen|2|Ein Kamel speichert in seinen Höckern Wasser.|F|Darin ist Fett als Vorrat. Wasser trinkt es dafür in riesigen Mengen auf einmal.
+Überraschungsfragen|1|Spinnen sind Insekten.|F|Sie haben acht statt sechs Beine und gehören zu den Spinnentieren.
+Überraschungsfragen|2|Ein Dezimeter ist länger als eine normale Banane.|F|Er misst nur 10 Zentimeter, eine Banane ist meist 15 bis 20 Zentimeter lang.
+Überraschungsfragen|1|Die Farbe Orange gab der Apfelsine ihren Namen.|F|Es war umgekehrt: Erst hieß die Frucht so, dann benannte man die Farbe nach ihr.
+Überraschungsfragen|2|Eine Tomate kann mehr Gene haben als ein Mensch.|W|Die Tomate hat rund 35.000, der Mensch nur etwa 20.000.
+Quatschfragen|1|Wie viele Zähne braucht ein Huhn zum Kauen?|Keine;;Vier;;Zehn;;Zweiunddreißig|Hühner zerkleinern Körner im Muskelmagen mit verschluckten Steinchen.
+Quatschfragen|1|Warum zieht der Storch im Witz beim Schlafen nur ein Bein hoch?|Weil er sonst umfallen würde;;Weil er tanzen übt;;Weil er Schuhe sucht;;Weil er sich meldet|Zöge er beide hoch, läge er da. In echt spart er so Wärme.
+Quatschfragen|1|Kann ein Regenwurm beim Zahnarzt eine Spange bekommen?|Nein, er hat keine Zähne;;Ja, aber nur eine kleine;;Ja, ab sechs Jahren;;Nein, er hat Angst|Er saugt Erde und Pflanzenreste mit seinem Mund einfach ein.
+Quatschfragen|1|Welche Schuhgröße braucht eine Schlange?|Gar keine, sie hat keine Füße;;Größe 12;;Größe 38;;Eine Extragröße|Pythons haben noch winzige Reste von Hinterbeinen.
+Quatschfragen|1|Wie viele Schuhe müsste ein Hundertfüßer mit 15 Beinpaaren anziehen?|30;;15;;100;;50|Genau hundert Beine hat fast nie einer, denn die Zahl der Beinpaare ist immer ungerade.
+Quatschfragen|2|Ein Dachs wohnt auf dem Dach. Was ist daran falsch?|Er wohnt in einem Bau in der Erde;;Er wohnt nur im Schilf;;Er wohnt auf hohen Felsen;;Er wohnt in Vogelnestern|Dachsbaue werden oft über viele Generationen benutzt und immer weiter ausgebaut.
+Quatschfragen|1|Welches Tier ist im Kuchen „Bienenstich“?|Gar keins;;Eine Biene;;Eine Wespe;;Eine Hummel|Er hat eine Füllung aus Creme und eine knusprige Schicht aus Mandeln.
+Quatschfragen|1|Welches Fleisch steckt im „Maulwurfkuchen“?|Gar keines;;Maulwurf;;Schwein;;Huhn|Er sieht mit seinen dunklen Krümeln nur wie ein Maulwurfshügel aus. Drin ist meist Banane.
+Quatschfragen|2|Was ist ein „Armer Ritter“, wenn man ihn essen kann?|Gebratenes Brot mit Ei und Milch;;Eine Suppe mit Knochen;;Ein Eis am Stiel;;Ein kalter Kartoffelsalat|So kann man altes Weißbrot retten. In Frankreich heißt es „pain perdu“, verlorenes Brot.
+Quatschfragen|2|Was bekommst du, wenn du in Köln einen „Halven Hahn“ bestellst?|Ein Roggenbrötchen mit Käse;;Ein halbes Brathähnchen;;Einen halben Wasserhahn;;Ein Glas Apfelsaft|Viele Touristen wundern sich darüber, denn mit Geflügel hat es nichts zu tun.
+Quatschfragen|2|Was ist „Kalter Hund“?|Ein Kuchen aus Keksen und Schokolade;;Ein Hund im Schnee;;Ein Würstchen ohne Brot;;Eine Limonade mit Eis|Er wird nicht gebacken, sondern kommt in den Kühlschrank.
+Quatschfragen|2|Was isst man in Hamburg, wenn „Rundstück warm“ auf der Karte steht?|Ein Brötchen mit Braten und Soße;;Eine warme Kugel Eis;;Einen runden Pfannkuchen;;Einen gekochten Knödel|Es gilt als ein möglicher Vorfahre des Hamburgers.
+Quatschfragen|1|Ein Zitronenfalter faltet Zitronen.|F|Er ist ein gelber Schmetterling, der sogar im Freien überwintern kann.
+Quatschfragen|1|Im „Schweineohr“ vom Bäcker ist echtes Schweinefleisch.|F|Es ist ein Gebäck aus Blätterteig, das nur die Form eines Ohrs hat.
+Quatschfragen|1|Ein Zebrafohlen bekommt seine Streifen erst zur Einschulung.|F|Es hat sie schon bei der Geburt, nur eher bräunlich als schwarz.
+Quatschfragen|1|Tintenfische heißen so, weil sie Briefe schreiben.|F|Bei Gefahr stoßen sie eine dunkle Wolke aus und verschwinden darin.
+Quatschfragen|2|Ein Meerschweinchen ist weder ein Schwein, noch lebt es im Meer.|W|Es kam mit Schiffen über das Meer aus Südamerika und quiekt wie ein Ferkel.
+Quatschfragen|2|Ein Seepferdchen-Männchen kann Babys bekommen.|W|Das Weibchen legt die Eier in seine Bauchtasche, dort wachsen sie heran.
+Was passt nicht?|1|Drei sind Obst, eines ist ein Gemüse. Welches passt nicht?|Karotte;;Apfel;;Birne;;Pflaume|Sie ist eine Wurzel und wächst unter der Erde, das Obst hängt an Bäumen.
+Was passt nicht?|1|Drei davon fahren auf Rädern. Welches Fahrzeug passt nicht dazu?|Schlitten;;Fahrrad;;Bus;;Motorroller|Er gleitet auf Kufen über den Schnee.
+Was passt nicht?|1|Drei dieser Tiere können fliegen. Welches nicht?|Pinguin;;Schwalbe;;Taube;;Adler|Er ist ein Vogel, benutzt seine Flügel aber zum Tauchen.
+Was passt nicht?|1|Drei dieser Tiere sind Säugetiere. Welches passt nicht?|Forelle;;Kuh;;Delfin;;Maus|Sie ist ein Fisch und atmet mit Kiemen. Der Delfin sieht nur aus wie einer.
+Was passt nicht?|1|Drei gehören zu den Jahreszeiten. Was passt nicht dazu?|April;;Sommer;;Herbst;;Winter|Er ist ein Monat und liegt mitten im Frühling.
+Was passt nicht?|1|Drei dieser Dinge braucht man zum Malen. Welches eher nicht?|Gabel;;Pinsel;;Farbkasten;;Buntstift|Im Notfall kann man damit natürlich Muster in Farbe kratzen.
+Was passt nicht?|1|Drei dieser Wörter sind Farben. Welches passt nicht?|Dreieck;;Violett;;Türkis;;Beige|Es ist eine Form. Türkis heißt übrigens nach einem Schmuckstein.
+Was passt nicht?|1|Drei sind Zahlen aus der Zweierreihe. Welche Zahl passt nicht?|15;;14;;18;;12|Sie ist ungerade, denn beim Teilen durch 2 bleibt ein Rest.
+Was passt nicht?|1|Drei davon trägt man an den Füßen. Was passt nicht?|Mütze;;Socken;;Stiefel;;Sandalen|Sie gehört auf den Kopf und hält dort die Ohren warm.
+Was passt nicht?|1|Drei dieser Märchenfiguren stammen aus „Schneewittchen“. Wer nicht?|Der Wolf;;Der Zwerg;;Der Jäger;;Die böse Königin|Er hat seinen großen Auftritt bei Rotkäppchen und den sieben Geißlein.
+Was passt nicht?|1|Drei dieser Instrumente haben Saiten. Welches nicht?|Flöte;;Geige;;Gitarre;;Harfe|Bei ihr schwingt die Luft im Rohr, bei den anderen schwingen Saiten.
+Was passt nicht?|2|Drei sind Blasinstrumente. Welches passt nicht dazu?|Cello;;Oboe;;Posaune;;Klarinette|Es wird mit einem Bogen gestrichen und steht beim Spielen auf dem Boden.
+Was passt nicht?|2|Drei dieser Länder liegen in Europa. Welches nicht?|Peru;;Norwegen;;Kroatien;;Belgien|Es liegt in Südamerika und ist die Heimat der Inkastadt Machu Picchu.
+Was passt nicht?|2|Drei dieser Städte sind Hauptstädte. Welche nicht?|Mailand;;Rom;;Madrid;;Wien|Sie ist berühmt für Mode und die Scala, regiert wird Italien aber in Rom.
+Was passt nicht?|2|Drei sind Flüsse. Welcher Name passt nicht?|Bodensee;;Rhein;;Donau;;Weser|Durch ihn fließt allerdings ein Fluss, nämlich der Rhein.
+Was passt nicht?|2|Drei davon sind Planeten. Welcher Himmelskörper passt nicht?|Sonne;;Mars;;Venus;;Uranus|Sie ist ein Stern und leuchtet selbst, Planeten werden nur angestrahlt.
+Was passt nicht?|2|Drei dieser Pflanzen sind Bäume. Welche nicht?|Tulpe;;Buche;;Ahorn;;Birke|Sie wächst jedes Frühjahr neu aus einer Zwiebel.
+Was passt nicht?|2|Drei dieser Bäume sind Laubbäume. Welcher nicht?|Fichte;;Eiche;;Linde;;Kastanie|Sie behält ihre Nadeln auch im Winter.
+Was passt nicht?|2|Drei dieser Tiere legen Eier. Welches nicht?|Hamster;;Huhn;;Schildkröte;;Frosch|Er bringt nackte und blinde Junge zur Welt.
+Was passt nicht?|2|Drei sind Insekten. Welches Tier passt nicht?|Spinne;;Biene;;Ameise;;Libelle|Sie hat acht Beine und keine Fühler.
+Was passt nicht?|2|Drei dieser Tiere halten Winterschlaf. Welches nicht?|Reh;;Igel;;Siebenschläfer;;Murmeltier|Es bekommt im Herbst ein dickeres, graues Fell und bleibt wach.
+Was passt nicht?|2|Drei dieser Wörter sind Tunwörter. Welches passt nicht?|Fröhlich;;Laufen;;Singen;;Backen|Es ist ein Wiewort, also ein Adjektiv, und beschreibt, wie jemand ist.
+Was passt nicht?|2|Vor drei dieser Wörter steht „der“. Vor welchem nicht?|Lampe;;Tisch;;Stuhl;;Schrank|Es heißt „die Lampe“. Beim Lernen merkt man sich das Wort am besten mit Artikel.
+Was passt nicht?|3|Drei dieser Wörter haben eine besondere Mehrzahl mit Umlaut. Welches nicht?|Hund;;Maus;;Baum;;Apfel|Es heißt Mäuse, Bäume und Äpfel, aber einfach Hunde.
+Was passt nicht?|2|Drei dieser Zahlen sind Quadratzahlen. Welche nicht?|20;;16;;25;;36|4 mal 4, 5 mal 5 und 6 mal 6 ergeben die anderen drei.
+Was passt nicht?|3|Drei dieser Zahlen sind Primzahlen. Welche nicht?|21;;17;;19;;23|21 ist 3 mal 7, lässt sich also teilen.
+Was passt nicht?|3|Drei davon sind Metalle. Welcher Stoff passt nicht?|Diamant;;Kupfer;;Silber;;Eisen|Er besteht aus reinem Kohlenstoff, genau wie Graphit im Bleistift.
+Was passt nicht?|3|Drei dieser Sprachen stammen vom Latein ab. Welche nicht?|Polnisch;;Spanisch;;Italienisch;;Rumänisch|Es ist eine slawische Sprache, so wie Tschechisch.
+Was passt nicht?|3|Drei dieser Namen gehören berühmten Komponisten. Welcher gehört einem Maler?|Vincent van Gogh;;Joseph Haydn;;Johannes Brahms;;Franz Schubert|Er malte in nur rund zehn Jahren über 800 Ölbilder.
+Was passt nicht?|2|Drei dieser Dinge misst man mit einem Gerät im Wetterhäuschen. Was nicht?|Lautstärke;;Temperatur;;Luftdruck;;Luftfeuchtigkeit|Sie wird in Dezibel angegeben und sagt nichts über das Wetter.
+Was passt nicht?|2|Drei dieser Einheiten messen eine Länge. Welche nicht?|Liter;;Meter;;Kilometer;;Millimeter|Damit misst man, wie viel in ein Gefäß passt.
+Was passt nicht?|1|Drei dieser Tiere leben auf dem Bauernhof. Welches eher nicht?|Eisbär;;Huhn;;Schwein;;Ziege|In freier Natur lebt er nur in der Arktis.
+Was passt nicht?|1|Drei davon sind Getränke. Was passt nicht?|Zwieback;;Kakao;;Limonade;;Tee|Der Name bedeutet „zweimal gebacken“.
+Was passt nicht?|1|Drei dieser Tage sind Schultage. Welcher nicht?|Sonntag;;Montag;;Mittwoch;;Freitag|Nach der internationalen Norm ist er der letzte Tag der Woche.
+Was passt nicht?|2|Welche zwei Tiere passen nicht zu den Katzen?|+Wolf;;+Fuchs;;-Löwe;;-Luchs;;-Gepard|Beide gehören zur Familie der Hunde.
+Was passt nicht?|2|Welche Begriffe gehören nicht zum Schachspiel?|+Joker;;+Würfel;;-Läufer;;-Turm;;-Springer|Beim Schach gibt es keinen Zufall, alles hängt von den Zügen ab.
+Was passt nicht?|1|Welche zwei Dinge gehören nicht in den Kühlschrank?|+Seife;;+Schuhe;;-Milch;;-Joghurt;;-Käse|Bei etwa 7 Grad und weniger halten sich Milchprodukte am besten.
+Was passt nicht?|1|In der Reihe Montag, Dienstag, März, Freitag ist „März“ das falsche Wort.|W|Er ist ein Monat und nach dem Kriegsgott Mars benannt.
+Was passt nicht?|2|In der Reihe Wal, Hai, Hering, Karpfen ist der Hai das einzige Tier, das kein Fisch ist.|F|Der Wal passt nicht, denn er ist ein Säugetier. Haie sind Fische.
+Was passt nicht?|2|In der Reihe Würfel, Kugel, Quadrat, Kegel passt das Quadrat nicht, weil es flach ist.|W|Die anderen drei sind Körper, sie haben Länge, Breite und Höhe.
+Was passt nicht?|1|In der Reihe Gabel, Messer, Löffel, Teller ist der Löffel kein Besteck.|F|Der Teller passt nicht. Er ist Geschirr, die anderen drei sind Besteck.
+Logikrätsel|2|Wenn heute nicht Sonntag ist, kann morgen trotzdem Montag sein.|F|Vor jedem Montag kommt ein Sonntag, das lässt sich nicht umgehen.
+Logikrätsel|1|Wenn Lisa größer als Tim ist, dann ist Tim kleiner als Lisa.|W|Beide Sätze beschreiben genau dasselbe, nur von der anderen Seite.
+Logikrätsel|3|Unter 13 Menschen haben mindestens zwei im selben Monat Geburtstag.|W|Es gibt nur 12 Monate, der Dreizehnte muss sich einen teilen. Das heißt Schubfachprinzip.
+Logikrätsel|2|Ordne die Kinder vom ältesten zum jüngsten: Kai ist älter als Ida, Ida ist älter als Leo, Ute ist die Älteste.|>Ute;;Kai;;Ida;;Leo|Ute kommt ganz nach vorn, die übrigen drei bilden schon eine Kette.
+Logikrätsel|2|Vier Tiere laufen um die Wette. Der Hund kommt direkt vor der Katze an, der Hase ist Erster, die Ente Letzte. Ordne vom Ersten zum Letzten.|>Hase;;Hund;;Katze;;Ente|Platz 1 und 4 stehen fest, dazwischen kommt der Hund vor der Katze.
+Denkaufgaben|1|Ordne die Zeitspannen und beginne mit der kürzesten.|>90 Sekunden;;2 Minuten;;Eine halbe Stunde;;1 Stunde|90 Sekunden sind anderthalb Minuten, also knapp weniger als zwei.
+Denkaufgaben|2|Ordne nach der Anzahl der Ecken. Beginne mit den wenigsten.|>Kreis;;Dreieck;;Quadrat;;Fünfeck;;Achteck|Ein Stoppschild hat acht Ecken, damit man es sogar von hinten erkennt.
+Denkaufgaben|1|Ordne die Gewichte und beginne mit dem leichtesten.|>10 Gramm;;1 Pfund;;1 Kilogramm;;1 Tonne|Ein Pfund sind 500 Gramm, eine Tonne sind 1.000 Kilogramm.
+Denkaufgaben|1|Ordne diese Schritte vom Samen bis zum Saft.|>Samen;;Baum;;Blüte;;Apfel;;Apfelsaft|Bis ein Apfelbaum aus einem Kern Früchte trägt, vergehen oft viele Jahre.
+Denkaufgaben|2|Ein Quadrat ist immer auch ein Rechteck.|W|Ein Rechteck braucht nur vier rechte Winkel, und die hat das Quadrat.
+Denkaufgaben|1|Ein Dreieck kann vier Ecken haben.|F|Der Name verrät es: drei Ecken, drei Seiten und drei Winkel.
+Denkaufgaben|2|Welche Uhrzeiten zeigen die Zeiger genau im rechten Winkel?|+3:00 Uhr;;+9:00 Uhr;;-6:00 Uhr;;-12:00 Uhr;;-1:00 Uhr|Ein rechter Winkel hat 90 Grad, das ist ein Viertel der Uhr.
+Denkaufgaben|2|Welche Buchstaben sehen im Spiegel genauso aus wie vorher?|+A;;+M;;+T;;-F;;-R|Sie sind links und rechts gleich gebaut, man nennt das achsensymmetrisch.
+Rechenrätsel|2|Zwischen 3 und 4 liegt keine andere Zahl.|F|Zum Beispiel liegt 3,5 dazwischen, und sogar unendlich viele Zahlen mehr.
+Rechenrätsel|1|Das Doppelte von 25 ist 50.|W|Zwei Viertel von hundert ergeben zusammen die Hälfte.
+Sprichwörter|2|Wer „die Flinte ins Korn wirft“, der gibt auf.|W|Gemeint war wohl ein Soldat, der fliehen wollte und die Waffe im Feld loswurde.
+Sprichwörter|1|Hat jemand „zwei linke Hände“, ist er ein besonders guter Handwerker.|F|Er gilt als ungeschickt. Mit echten Linkshändern hat das nichts zu tun.
+Sprichwörter|2|Wer „auf Wolke sieben“ schwebt, ist sehr glücklich.|W|In England sitzt man in diesem Fall auf Wolke neun.
+Überraschungsfragen|1|Der heimische Kuckuck baut sein Nest selbst und brütet seine Eier darin aus.|F|Das Weibchen legt die Eier in fremde Nester und lässt andere Vögel die Arbeit machen.

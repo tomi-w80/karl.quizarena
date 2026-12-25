@@ -1,0 +1,738 @@
+Vögel|1|Welcher heimische Singvogel hat eine leuchtend orangerote Brust und Kehle?|Rotkehlchen;;Amsel;;Haussperling;;Star|Rotkehlchen singen sogar im Winter und verteidigen dann ihr Revier.
+Vögel|1|Welche Farbe hat das Gefieder eines Amselmännchens?|Schwarz;;Braun;;Grau;;Blau|Das Weibchen ist dunkelbraun und beim Brüten im Nest gut getarnt.
+Vögel|1|Welcher Vogel kann seinen Kopf besonders weit nach hinten drehen?|Eule;;Ente;;Taube;;Huhn|Eulen schaffen etwa 270 Grad, weil sie ihre großen Augen selbst kaum bewegen können.
+Vögel|1|Womit ist der Körper aller Vögel bedeckt?|Mit Federn;;Mit Haaren;;Mit Borsten;;Mit Stacheln|Kein anderes heute lebendes Tier hat Federn.
+Vögel|2|Welcher heimische Vogel kann kopfüber einen Baumstamm hinunterlaufen?|Kleiber;;Buntspecht;;Zaunkönig;;Mehlschwalbe|Er verengt den Eingang seiner Bruthöhle mit Lehm, daher kommt sein Name.
+Vögel|2|Welcher Vogel baut Nester aus Lehmkügelchen oft in Ställen und Scheunen?|Rauchschwalbe;;Buchfink;;Elster;;Mauersegler|Für ein Nest trägt sie mehrere Hundert Kügelchen im Schnabel herbei.
+Vögel|2|Welcher Vogel kann monatelang ohne Landung in der Luft bleiben?|Mauersegler;;Rotkehlchen;;Haushuhn;;Graureiher|Mauersegler fressen, trinken und schlafen sogar im Flug.
+Vögel|2|Woher bekommen Flamingos ihre rosa Farbe?|Aus ihrer Nahrung;;Von der Sonne;;Aus dem Schlamm;;Von ihren Eltern|Farbstoffe aus Krebschen und Algen färben die Federn. Küken sind noch grau.
+Vögel|1|Flamingos stehen oft auf einem Bein.|W|Das kostet sie kaum Muskelkraft und spart in kaltem Wasser vermutlich Wärme.
+Vögel|2|Welcher ist der größte Pinguin der Welt?|Kaiserpinguin;;Königspinguin;;Zwergpinguin;;Brillenpinguin|Er wird über einen Meter groß und brütet mitten im eisigen Winter der Antarktis.
+Vögel|2|Wo wärmen Kaiserpinguine ihr Ei?|Auf ihren Füßen;;In einer Schneehöhle;;Unter einem Flügel;;In einem Nest aus Steinen|Eine Hautfalte am Bauch legt sich darüber. Das Männchen brütet rund zwei Monate lang.
+Vögel|1|Pinguine haben Flügel, können aber nicht durch die Luft fliegen.|W|Unter Wasser benutzen sie ihre Flügel wie Flossen und „fliegen“ dort sehr geschickt.
+Vögel|2|Welcher Vogel ahmt gern menschliche Wörter nach?|Graupapagei;;Weißstorch;;Buntspecht;;Kormoran|Graupapageien stammen aus Afrika und gehören zu den klügsten Vögeln.
+Vögel|3|Wie heißt das Stimmorgan der Vögel?|Syrinx;;Trachea;;Kloake;;Pansen|Es sitzt tief unten, wo sich die Luftröhre teilt. Manche Vögel singen damit zwei Töne zugleich.
+Vögel|2|Welcher blau und orange schillernde Vogel taucht an Bächen nach kleinen Fischen?|Eisvogel;;Blaumeise;;Pirol;;Dompfaff|Seine Jungen zieht er in einer Röhre auf, die er in steile Ufer gräbt.
+Vögel|3|Wie nennt man die unverdauten Reste aus Haaren und Knochen, die Eulen hervorwürgen?|Gewölle;;Losung;;Gelege;;Mauser|Forscher erkennen daran genau, welche Mäuse die Eule gefressen hat.
+Vögel|2|Wie heißt der Federwechsel der Vögel?|Mauser;;Häutung;;Balz;;Brut|Abgenutzte Federn fallen dabei nach und nach aus und werden ersetzt.
+Vögel|1|Welche Vögel fliegen auf ihrem Zug oft in einer großen V-Form?|Kraniche;;Spatzen;;Amseln;;Meisen|Jeder Vogel nutzt den Auftrieb seines Vordermanns und spart so Kraft.
+Vögel|2|Welcher Greifvogel erreicht im Sturzflug über 300 Kilometer pro Stunde?|Wanderfalke;;Mäusebussard;;Seeadler;;Turmfalke|Er jagt fast nur andere Vögel in der Luft und brütet auch auf hohen Gebäuden.
+Vögel|2|Welcher Greifvogel „rüttelt“ oft über Feldern und bleibt dabei in der Luft stehen?|Turmfalke;;Steinadler;;Habicht;;Uhu|Von oben sucht er so nach Mäusen. Er brütet gern in Kirchtürmen.
+Vögel|2|Welche ist die größte Eule Europas?|Uhu;;Waldkauz;;Schleiereule;;Steinkauz|Seine Flügel spannen sich etwa 1,60 bis 1,80 Meter weit.
+Vögel|2|Eulen können fast lautlos fliegen.|W|Gezackte Ränder und weiche Oberflächen an den Federn dämpfen das Geräusch.
+Vögel|1|Die Eier aller Vogelarten sind weiß.|F|Viele sind braun, blau, grün oder gesprenkelt. Amseleier sind blaugrün mit Flecken.
+Vögel|1|Welcher große weiße Wasservogel hat einen langen Hals und einen orangeroten Schnabel?|Höckerschwan;;Stockente;;Kormoran;;Blässhuhn|Seine Küken sind graubraun, wie im Märchen vom hässlichen Entlein.
+Vögel|2|Was trägt der Pfauenhahn beim Radschlagen zur Schau?|Verlängerte Rückenfedern;;Seine Flügelfedern;;Seinen Hautlappen;;Seine Brustfedern|Die prächtige Schleppe ist nicht der Schwanz. Die kurzen Schwanzfedern stützen sie nur.
+Vögel|3|Welches dieser Tiere kann rückwärts fliegen?|Kolibri;;Mauersegler;;Rotmilan;;Lachmöwe|Er kann seine Flügel im Schultergelenk drehen und schlägt bis zu 80-mal pro Sekunde.
+Vögel|2|Wie heißt der flugunfähige Vogel, der auch Spitzname der Neuseeländer ist?|=Kiwi;;Kiwis;;der Kiwi|Seine Nasenlöcher sitzen an der Schnabelspitze. So erschnuppert er Würmer.
+Vögel|2|Auf welcher Insel lebte der ausgestorbene Dodo?|Mauritius;;Madagaskar;;Island;;Sri Lanka|Er konnte nicht fliegen und verschwand im 17. Jahrhundert, bald nach Ankunft der Menschen.
+Vögel|2|Welche dieser Vögel können nicht fliegen?|+Emu;;+Pinguin;;+Kiwi;;-Pelikan;;-Schwan|Der Emu rennt dafür bis zu 50 Kilometer pro Stunde schnell.
+Vögel|2|Welche dieser Vögel verbringen den Winter in Afrika und nicht in Deutschland?|+Rauchschwalbe;;+Kuckuck;;+Mauersegler;;-Haussperling;;-Kohlmeise|Vögel, die das ganze Jahr hierbleiben, nennt man Standvögel.
+Vögel|2|Sortiere die Vögel nach ihrer Größe – vom kleinsten zum größten.|>Zaunkönig;;Amsel;;Mäusebussard;;Strauß|Der Zaunkönig ist nur knapp zehn Zentimeter lang, singt aber erstaunlich laut.
+Vögel|2|Wie viele Tage brütet eine Hühnerhenne ungefähr, bis die Küken schlüpfen?|~21;;5;;60;;2;;Tage|Die Henne wendet die Eier mehrmals täglich, damit sie gleichmäßig warm bleiben.
+Vögel|2|Was hat der Pelikan unter seinem langen Schnabel?|Einen dehnbaren Kehlsack;;Einen dritten Fuß;;Zwei spitze Zähne;;Einen Giftstachel|Damit schöpft er Fische wie mit einem Kescher. Das Wasser lässt er wieder ablaufen.
+Vögel|3|Welcher Zugvogel legt mit seinen Reisen zwischen Arktis und Antarktis die weiteste Strecke zurück?|Küstenseeschwalbe;;Weißstorch;;Graugans;;Star|Sie erlebt zwei Sommer im Jahr und sieht so mehr Tageslicht als fast jedes andere Tier.
+Vögel|3|Welcher Vogel hat unter allen lebenden Vögeln die größte Flügelspannweite?|Wanderalbatros;;Andenkondor;;Steinadler;;Rosapelikan|Sie kann über drei Meter betragen. Über dem Meer segelt er stundenlang ohne Flügelschlag.
+Vögel|1|Wie nennt man das Nest eines Adlers?|Horst;;Kobel;;Bau;;Wabe|Adler nutzen es viele Jahre und bauen immer weiter an. So wird es sehr schwer.
+Vögel|2|Wofür sind Elstern in Sprichwörtern bekannt?|Für das Stehlen;;Für das Lügen;;Für das Schlafen;;Für das Weinen|Versuche zeigen aber, dass Elstern glänzende Dinge gar nicht besonders mögen.
+Vögel|2|Welcher Vogel klemmt Nüsse und Zapfen in Baumspalten und benutzt diese als „Schmiede“?|Buntspecht;;Höckerschwan;;Ringeltaube;;Feldlerche|Unter solchen Bäumen liegen oft Hunderte leere Zapfen.
+Vögel|3|Was hat der Fichtenkreuzschnabel, wie sein Name schon sagt?|Überkreuzte Schnabelspitzen;;Ein Kreuz auf dem Rücken;;Gekreuzte Beine;;Einen kreuzförmigen Schwanz|So hebelt er Samen aus Zapfen und kann sogar im Winter Junge großziehen.
+Vögel|3|Was gibt die Haustaube ihren frisch geschlüpften Jungen zu fressen?|Kropfmilch;;Regenwürmer;;Fischbrei;;Blütennektar|Beide Eltern bilden diesen nahrhaften Brei im Kropf. Auch Flamingos können das.
+Vögel|2|Vögel haben teilweise hohle Knochen.|W|Das Skelett ist dadurch leicht, aber durch innere Streben trotzdem stabil.
+Vögel|1|Papageien klettern mit den Füßen und benutzen dabei auch ihren Schnabel.|W|Der starke, krumme Schnabel wirkt beim Klettern wie ein dritter Fuß.
+Vögel|1|Welche Tiere kommen im Winter gern an ein Vogelhäuschen mit Sonnenblumenkernen?|Kohlmeisen;;Mauersegler;;Störche;;Schwalben|Die Kohlmeise erkennt man am schwarzen Streifen auf dem gelben Bauch.
+Insekten und Spinnen|1|Wie viele Punkte hat der bekannteste Marienkäfer in Deutschland?|Sieben;;Zwei;;Zwölf;;Zwanzig|Die Punkte verraten nicht das Alter, sondern gehören zur jeweiligen Art.
+Insekten und Spinnen|1|Was fressen viele Marienkäfer am liebsten?|Blattläuse;;Honig;;Baumrinde;;Regenwürmer|Eine einzige Larve verputzt bis zur Verpuppung mehrere Hundert davon.
+Insekten und Spinnen|1|Womit fangen Kreuzspinnen ihre Beute?|Mit einem Netz;;Mit einer Grube;;Mit einer Angel;;Mit einem Stachel|Alte Netze frisst die Spinne auf und gewinnt daraus Material für neue Fäden.
+Insekten und Spinnen|1|Woraus bauen Waldameisen ihren großen Hügel vor allem?|Nadeln und Zweigen;;Steinen und Glas;;Wachs und Honig;;Federn und Haaren|Der sichtbare Hügel ist nur ein Teil. Das Nest reicht oft tief in den Boden.
+Insekten und Spinnen|2|Wie heißt das Tier in einem Bienenvolk, das fast alle Eier legt?|Königin;;Drohne;;Arbeiterin;;Amme|Im Sommer kann sie über tausend Eier am Tag legen.
+Insekten und Spinnen|2|Wie nennt man die männlichen Honigbienen?|=Drohnen;;Drohne;;Drohn|Sie haben keinen Stachel und besonders große Augen.
+Insekten und Spinnen|2|Welche Form haben die Zellen einer Bienenwabe?|Sechseckig;;Dreieckig;;Quadratisch;;Kreisrund|So bleibt keine Lücke, und die Bienen brauchen wenig Wachs für viel Platz.
+Insekten und Spinnen|2|Was teilen Honigbienen einander mit dem Schwänzeltanz mit?|Wo es Futter gibt;;Wie spät es ist;;Wer Königin ist;;Wann es regnet|Karl von Frisch entschlüsselte die Tanzsprache und bekam dafür 1973 den Nobelpreis.
+Insekten und Spinnen|1|Welches Insekt sticht nachts und summt vorher oft am Ohr?|Stechmücke;;Schmetterling;;Heuschrecke;;Marienkäfer|Nur die Weibchen stechen, denn sie brauchen das Blut für ihre Eier.
+Insekten und Spinnen|1|Schmetterlinge haben vier Flügel.|W|Die feinen Schuppen darauf sorgen für die Farben und lösen sich leicht ab.
+Insekten und Spinnen|2|Was benutzt ein Schmetterling zum Trinken von Nektar?|Einen Rüssel;;Zwei Zähne;;Seine Fühler;;Seine Zunge mit Borsten|In Ruhe ist er wie eine Uhrfeder zusammengerollt.
+Insekten und Spinnen|2|Welcher Schmetterling hat auf jedem Flügel einen auffälligen Augenfleck?|Tagpfauenauge;;Zitronenfalter;;Kohlweißling;;Admiral|Klappt er die Flügel plötzlich auf, erschrecken sich hungrige Vögel.
+Insekten und Spinnen|2|An welcher Pflanze leben die Raupen des Tagpfauenauges?|Brennnessel;;Rose;;Tulpe;;Apfelbaum|Auch die Raupen von Kleinem Fuchs und Admiral mögen sie. Eine wilde Ecke im Garten hilft also.
+Insekten und Spinnen|3|Zitronenfalter überwintern als erwachsene Falter frei in der Natur.|W|Ein Frostschutz im Körper bewahrt sie. Deshalb fliegen sie im Frühling als Erste.
+Insekten und Spinnen|2|Welcher ist der größte Käfer Deutschlands?|Hirschkäfer;;Maikäfer;;Marienkäfer;;Mistkäfer|Die Männchen ringen mit ihren geweihartigen Zangen um Weibchen.
+Insekten und Spinnen|2|Wie heißen die Larven des Maikäfers?|Engerlinge;;Maden;;Raupen;;Kaulquappen|Sie fressen mehrere Jahre lang unter der Erde Wurzeln, bevor der Käfer schlüpft.
+Insekten und Spinnen|2|Was sind Glühwürmchen eigentlich?|Käfer;;Würmer;;Fliegen;;Raupen|Mit dem Licht am Hinterleib finden Männchen und Weibchen zueinander.
+Insekten und Spinnen|2|Wo haben Grillen ihre Ohren?|An den Vorderbeinen;;Am Kopf;;Am Hinterleib;;An den Flügelspitzen|Heuschrecken wie das Grüne Heupferd hören ebenfalls mit den Beinen.
+Insekten und Spinnen|2|Womit erzeugen Grillenmännchen ihr Zirpen?|Mit den Flügeln;;Mit dem Mund;;Mit den Fühlern;;Mit den Augen|Sie reiben beide Vorderflügel aneinander und locken so Weibchen an.
+Insekten und Spinnen|2|Welche dieser Tiere gehören zu den Spinnentieren?|+Zecke;;+Skorpion;;+Weberknecht;;-Libelle;;-Ohrwurm|Alle haben acht Laufbeine und keine Fühler.
+Insekten und Spinnen|3|Womit atmen Insekten?|Mit Tracheen;;Mit Lungen;;Mit Kiemen;;Mit der Zunge|Feine Röhren leiten die Luft durch kleine Öffnungen am Körper direkt zu den Organen.
+Insekten und Spinnen|3|Woraus besteht das harte Außenskelett der Insekten vor allem?|Chitin;;Kalk;;Knochen;;Horn|Es wächst nicht mit. Deshalb müssen sich Insekten im Wachstum mehrmals häuten.
+Insekten und Spinnen|2|Wo leben die Larven der Libellen?|Im Wasser;;In Baumkronen;;In Ameisennestern;;In Blüten|Dort jagen sie oft mehrere Jahre lang, während die fertige Libelle nur Wochen lebt.
+Insekten und Spinnen|2|Welches Insekt lebt als erwachsenes Tier oft nur wenige Stunden bis Tage?|Eintagsfliege;;Hummel;;Feuerwanze;;Hirschkäfer|Ihre Larve lebt dagegen ein bis drei Jahre im Wasser.
+Insekten und Spinnen|2|Hummeln haben keinen Stachel.|F|Weibliche Hummeln können stechen, sind aber sehr friedlich und warnen vorher.
+Insekten und Spinnen|2|Was baut der Ameisenlöwe, um Ameisen zu fangen?|Einen Trichter im Sand;;Ein klebriges Netz;;Eine Falltür aus Holz;;Eine Grube mit Wasser|Er ist die Larve der Ameisenjungfer und bewirft rutschende Beute mit Sand.
+Insekten und Spinnen|2|Welches Insekt lauert mit Vorderbeinen, die wie zum Gebet gefaltet sind?|Gottesanbeterin;;Heupferd;;Libelle;;Stabschrecke|In Deutschland ist sie durch die warmen Sommer häufiger geworden.
+Insekten und Spinnen|1|Welches Insekt tarnt sich als dünner Zweig?|Stabschrecke;;Hummel;;Stubenfliege;;Wespe|Manche schaukeln beim Laufen sogar, als würden sie im Wind wehen.
+Insekten und Spinnen|2|Was züchten Blattschneiderameisen auf den zerkauten Blättern in ihrem Nest?|Einen Pilz;;Blumen;;Blattläuse;;Moos|Von diesem Pilz ernährt sich das Volk. Die Blätter selbst sind nur der Dünger.
+Insekten und Spinnen|3|Welches Tier halten Ameisen wie „Milchkühe“?|Blattläuse;;Marienkäfer;;Regenwürmer;;Milben|Sie trinken deren süßen Honigtau und verteidigen die Herde gegen Feinde.
+Insekten und Spinnen|2|Aus dem Kokon welches Tieres gewinnt man Seide?|Seidenspinner;;Kreuzspinne;;Kohlweißling;;Honigbiene|Ein Kokon besteht aus einem einzigen, viele Hundert Meter langen Faden.
+Insekten und Spinnen|2|Sortiere die Tiere nach ihrer Beinzahl – von wenigen zu vielen Beinen.|>Amsel;;Biene;;Kreuzspinne;;Hundertfüßer|Hundertfüßer haben je nach Art 15 bis über 190 Beinpaare, aber fast nie genau 100 Beine.
+Insekten und Spinnen|1|Welche Farben warnen bei Wespen vor ihrem Stich?|Gelb und Schwarz;;Blau und Grün;;Rot und Weiß;;Grau und Braun|Harmlose Schwebfliegen tragen dieselben Farben und werden deshalb in Ruhe gelassen.
+Insekten und Spinnen|2|Woraus bauen Wespen ihre Nester?|Aus zerkautem Holz;;Aus Wachs;;Aus Lehm und Gras;;Aus Spinnfäden|Mit Speichel vermischt entsteht eine Art Papier.
+Insekten und Spinnen|2|Wie heißt die Spinne, die mit einer Luftblase unter Wasser lebt?|Wasserspinne;;Vogelspinne;;Zitterspinne;;Springspinne|Sie trägt die Luft in ein glockenförmiges Netz und atmet dort.
+Insekten und Spinnen|3|In welchem Land überwintern Millionen Monarchfalter aus Nordamerika?|Mexiko;;Grönland;;Spanien;;Brasilien|Dicht an dicht hängen sie dort in Bergwäldern an den Bäumen.
+Insekten und Spinnen|2|Welches winzige Insekt springt etwa 100-mal so weit, wie es lang ist?|Floh;;Kopflaus;;Bettwanze;;Stechmücke|Ein elastisches Eiweiß in seinen Beinen wirkt dabei wie eine gespannte Feder.
+Insekten und Spinnen|2|Etwa wie viele Augen haben die meisten Spinnenarten?|Acht;;Zwei;;Vier;;Hundert|Trotzdem sehen Netzspinnen schlecht. Springspinnen haben dagegen sehr scharfe Augen.
+Insekten und Spinnen|2|Ohrwürmer kriechen Menschen zum Eierlegen ins Ohr.|F|Das ist ein Märchen. Ohrwürmer sind nützlich und fressen viele Blattläuse.
+Reptilien und Amphibien|1|Wie nennt man die Larven von Fröschen?|=Kaulquappen;;Kaulquappe;;Kaulquapen|Sie atmen zuerst mit Kiemen und bekommen als Erstes die Hinterbeine.
+Reptilien und Amphibien|2|Was kann eine Eidechse bei Gefahr abwerfen?|Ihren Schwanz;;Ihre Vorderbeine;;Ihre Zunge;;Ihren Kamm|Das Schwanzstück zappelt weiter und lenkt den Feind ab. Später wächst ein kürzeres nach.
+Reptilien und Amphibien|2|Was ist eine Blindschleiche?|Eine Echse;;Eine Schlange;;Ein Wurm;;Ein Aal|Sie hat bewegliche Augenlider, Schlangen dagegen nicht. Blind ist sie auch nicht.
+Reptilien und Amphibien|1|Welches Reptil trägt einen Panzer, in den es sich zurückziehen kann?|Landschildkröte;;Eidechse;;Krokodil;;Blindschleiche|Der Panzer ist mit Wirbelsäule und Rippen verwachsen. Sie kann ihn also nie verlassen.
+Reptilien und Amphibien|1|Welche Farben hat der heimische Feuersalamander?|Schwarz und Gelb;;Blau und Rot;;Grün und Braun;;Weiß und Grau|Das Muster warnt Feinde vor dem Gift in seiner Haut.
+Reptilien und Amphibien|2|Welche giftige Schlange lebt in Deutschland?|Kreuzotter;;Ringelnatter;;Kobra;;Klapperschlange|Sie ist scheu und beißt nur in Not. Typisch ist das Zickzackband auf dem Rücken.
+Reptilien und Amphibien|2|Woran erkennt man die Ringelnatter am leichtesten?|An gelben Flecken hinter dem Kopf;;An roten Augenringen;;An einer Rassel am Schwanz;;An zwei Hörnern|Sie ist harmlos, schwimmt gut und stellt sich bei Gefahr manchmal tot.
+Reptilien und Amphibien|2|Womit nehmen Schlangen Gerüche auf?|Mit der Zunge;;Mit den Schuppen;;Mit dem Schwanz;;Mit den Augen|Die gespaltene Zunge bringt Duftstoffe zu einem Sinnesorgan im Gaumen.
+Reptilien und Amphibien|1|Schlangen häuten sich, wenn sie wachsen.|W|Oft bleibt die alte Haut als Ganzes zurück. Man nennt sie Natternhemd.
+Reptilien und Amphibien|1|Welche Schlange warnt mit einer Rassel am Schwanzende?|Klapperschlange;;Kreuzotter;;Ringelnatter;;Python|Die Rassel besteht aus lockeren Hornringen, die beim Schütteln aneinanderschlagen.
+Reptilien und Amphibien|2|Wie töten Riesenschlangen wie die Anakonda ihre Beute?|Durch Umschlingen;;Durch Gift;;Durch Stromschläge;;Durch Tritte|Danach verschlingen sie das Tier in einem Stück und brauchen oft wochenlang nichts mehr.
+Reptilien und Amphibien|3|Welche ist die längste Giftschlange der Welt?|Königskobra;;Kreuzotter;;Puffotter;;Korallenschlange|Sie kann über fünf Meter lang werden und frisst vor allem andere Schlangen.
+Reptilien und Amphibien|2|Welche Echse ist die größte der Welt?|Komodowaran;;Leguan;;Zauneidechse;;Chamäleon|Er lebt auf wenigen Inseln Indonesiens und wird rund drei Meter lang.
+Reptilien und Amphibien|2|Warum können Geckos an glatten Wänden laufen?|Wegen feiner Härchen an den Füßen;;Wegen klebriger Spucke;;Wegen spitzer Zähne;;Wegen kleiner Magnete|Millionen winziger Härchen haften durch schwache Kräfte an der Oberfläche.
+Reptilien und Amphibien|2|Wovon hängt bei vielen Schildkröten ab, ob Männchen oder Weibchen schlüpfen?|Von der Nesttemperatur;;Von der Mondphase;;Von der Eierfarbe;;Von der Futtermenge|In warmen Nestern von Meeresschildkröten entstehen vor allem Weibchen.
+Reptilien und Amphibien|1|Frösche fangen Fliegen mit ihrer klebrigen Zunge.|W|Die Zunge ist vorn im Maul festgewachsen und klappt blitzschnell heraus.
+Reptilien und Amphibien|2|Womit locken viele Froschmännchen Weibchen an?|Mit lautem Quaken;;Mit bunten Federn;;Mit Geschenken;;Mit Leuchtsignalen|Schallblasen verstärken den Ton, sodass man ein Froschkonzert weit hört.
+Reptilien und Amphibien|3|Welche Kröte trägt ihren Laich um die Hinterbeine gewickelt mit sich herum?|Geburtshelferkröte;;Erdkröte;;Kreuzkröte;;Aga-Kröte|Es ist das Männchen, das die Eierschnüre mehrere Wochen lang trägt.
+Reptilien und Amphibien|2|Welches mexikanische Amphibium behält sein Leben lang seine Larvenkiemen?|Axolotl;;Laubfrosch;;Erdkröte;;Teichmolch|Verlorene Beine kann es vollständig nachwachsen lassen.
+Reptilien und Amphibien|2|Welche dieser Tiere sind Amphibien?|+Laubfrosch;;+Bergmolch;;+Erdkröte;;-Zauneidechse;;-Krokodil|Amphibien haben eine feuchte Haut, über die sie auch atmen können.
+Reptilien und Amphibien|2|Sortiere die Entwicklung eines Froschs – vom Anfang bis zum Ende.|>Laich;;Kaulquappe ohne Beine;;Kaulquappe mit Hinterbeinen;;Jungfrosch|Der Schwanz wird am Schluss vom Körper abgebaut und liefert dabei Energie.
+Reptilien und Amphibien|3|Aus welchem Erdteil stammen die Pfeilgiftfrösche?|Südamerika;;Europa;;Australien;;Afrika|Ihr Gift stammt aus der Nahrung. Im Terrarium verlieren sie es deshalb meist.
+Reptilien und Amphibien|2|Krokodile kümmern sich nicht um ihre Jungen.|F|Krokodilmütter tragen die Kleinen nach dem Schlüpfen vorsichtig im Maul zum Wasser.
+Reptilien und Amphibien|3|Welches Tier Neuseelands sieht wie eine Echse aus, gehört aber zu einer eigenen uralten Gruppe?|Tuatara;;Leguan;;Gecko;;Dornteufel|Man nennt sie auch Brückenechse. Sie kann über 100 Jahre alt werden.
+Reptilien und Amphibien|2|Was ist an den Augen eines Chamäleons besonders?|Sie bewegen sich unabhängig voneinander;;Sie leuchten nachts blau;;Sie sitzen auf langen Stielen;;Sie sehen nur Schwarz und Weiß|Hat es ein Insekt entdeckt, schnellt die Zunge weiter heraus, als sein Körper lang ist.
+Reptilien und Amphibien|2|Was brauchen wechselwarme Tiere wie Eidechsen morgens, um beweglich zu werden?|Sonnenwärme;;Viel Wasser;;Dunkelheit;;Kalte Luft|Ihre Körpertemperatur richtet sich nach der Umgebung. Im Winter fallen sie in Kältestarre.
+Reptilien und Amphibien|1|Wohin wandern Erdkröten im Frühling, um zu laichen?|Zu Teichen und Seen;;Auf Berge;;In Höhlen;;Auf Bäume|Freiwillige tragen sie an Straßen in Eimern sicher auf die andere Seite.
+Reptilien und Amphibien|2|Woran erkennt man eine Meeresschildkröte im Vergleich zur Landschildkröte?|An Flossen statt Füßen;;An einem Kamm;;An Kiemen;;An einer Rückenflosse|Zum Eierlegen kehren viele Weibchen an den Strand zurück, an dem sie geschlüpft sind.
+Dinosaurier|1|Welcher Dinosaurier war ein riesiger Fleischfresser mit winzigen Armen?|Tyrannosaurus rex;;Triceratops;;Stegosaurus;;Brachiosaurus|Seine Zähne waren mit Wurzel bis zu 30 Zentimeter lang.
+Dinosaurier|1|Welcher Dinosaurier trug drei Hörner am Kopf?|Triceratops;;Diplodocus;;Velociraptor;;Iguanodon|Sein Name bedeutet „Dreihorngesicht“. Dazu hatte er einen großen Nackenschild.
+Dinosaurier|1|Welcher Dinosaurier hatte große Knochenplatten auf dem Rücken?|Stegosaurus;;Tyrannosaurus;;Brachiosaurus;;Velociraptor|Am Schwanzende saßen außerdem lange Stacheln zur Verteidigung.
+Dinosaurier|1|Dinosaurier legten Eier.|W|Forscher haben versteinerte Nester mit Eiern und sogar mit ungeschlüpften Jungen gefunden.
+Dinosaurier|1|Menschen und Tyrannosaurus lebten zur selben Zeit.|F|Dazwischen liegen viele Millionen Jahre. Nur im Film begegnen sie einander.
+Dinosaurier|1|Woher wissen wir, dass es Dinosaurier gab?|Aus versteinerten Knochen;;Aus alten Fotos;;Aus Tagebüchern;;Aus Höhlenmalereien|Auch Fußspuren, Eier und Kot sind versteinert erhalten geblieben.
+Dinosaurier|2|Was hat nach Ansicht der Forscher das Ende der Dinosaurier vor allem verursacht?|Ein Asteroideneinschlag;;Eine Sintflut;;Die Jagd durch Menschen;;Ein Mangel an Salz|Der Krater liegt bei der Halbinsel Yucatán in Mexiko und ist etwa 180 Kilometer breit.
+Dinosaurier|2|Welche heutigen Tiere stammen direkt von Dinosauriern ab?|Vögel;;Krokodile;;Fledermäuse;;Eidechsen|Ihre Vorfahren waren kleine, gefiederte Raubsaurier auf zwei Beinen.
+Dinosaurier|2|Sortiere die Zeitalter der Dinosaurier – vom ältesten zum jüngsten.|>Trias;;Jura;;Kreide|Alle drei zusammen heißen Erdmittelalter und dauerten rund 186 Millionen Jahre.
+Dinosaurier|2|Vor wie vielen Millionen Jahren starben die großen Dinosaurier aus?|~66;;1;;250;;10;;Millionen Jahre|Damals verschwanden etwa drei Viertel aller Tier- und Pflanzenarten.
+Dinosaurier|2|Was bedeutet das Wort „Dinosaurier“ aus dem Griechischen übersetzt?|Schreckliche Echse;;Großer Drache;;Alter Knochen;;Schnelles Tier|Der britische Forscher Richard Owen führte den Namen 1842 ein.
+Dinosaurier|2|Zu welcher Tiergruppe gehörte das Pteranodon mit seinen Hautflügeln?|Flugsaurier;;Fischsaurier;;Raubdinosaurier;;Urvögel|Diese Gruppe gehörte nicht zu den Dinosauriern, sondern war nah mit ihnen verwandt.
+Dinosaurier|3|Wo in Bayern wurden die berühmten Versteinerungen des Archaeopteryx gefunden?|Bei Solnhofen;;Bei Passau;;Bei Garmisch;;Bei Hof|Der Urvogel hatte Federn, aber auch Zähne und einen langen Knochenschwanz.
+Dinosaurier|1|Was fraß der Brachiosaurus mit seinem langen Hals?|Pflanzen;;Fische;;Andere Dinosaurier;;Insekten|Er schluckte das Grünzeug unzerkaut hinunter, denn Backenzähne zum Kauen hatte er nicht.
+Dinosaurier|3|In welchem Berliner Museum steht das riesige Skelett eines Brachiosaurus-Verwandten?|Museum für Naturkunde;;Pergamonmuseum;;Bode-Museum;;Deutsches Historisches Museum|Mit gut 13 Metern ist es eines der höchsten aufgebauten Saurierskelette der Welt.
+Dinosaurier|2|Welcher Dinosaurier wehrte sich mit einer Knochenkeule am Schwanz?|Ankylosaurus;;Triceratops;;Diplodocus;;Allosaurus|Sein ganzer Rücken war mit Knochenplatten gepanzert wie bei einem Panzerfahrzeug.
+Dinosaurier|3|Wie groß war der echte Velociraptor ungefähr?|So groß wie ein Truthahn;;So groß wie ein Pferd;;So groß wie ein Elefant;;So groß wie eine Maus|In Filmen wird er viel größer gezeigt. Außerdem trug er Federn.
+Dinosaurier|2|Welche dieser Dinosaurier waren Pflanzenfresser?|+Triceratops;;+Stegosaurus;;+Diplodocus;;-Allosaurus;;-Tyrannosaurus|Viele Pflanzenfresser unter den Dinosauriern liefen auf vier Beinen.
+Dinosaurier|3|Welcher Raubsaurier hatte ein hohes Segel auf dem Rücken und jagte wohl Fische?|Spinosaurus;;Velociraptor;;Allosaurus;;Tyrannosaurus|Er lebte in Nordafrika und verbrachte viel Zeit im oder am Wasser.
+Dinosaurier|2|Alle Dinosaurier waren riesig.|F|Manche wurden nur so groß wie ein Huhn, zum Beispiel der Compsognathus.
+Dinosaurier|1|Wie nennt man Reste von Lebewesen, die über Millionen Jahre versteinert sind?|Fossilien;;Mineralien;;Kristalle;;Antiquitäten|Auch ein in Bernstein eingeschlossenes Insekt zählt dazu.
+Dinosaurier|2|Wie heißt ein Forscher, der Dinosaurier und andere Urzeittiere untersucht?|Paläontologe;;Astronom;;Archäologe;;Meteorologe|Archäologen erforschen dagegen die Überreste früherer Menschen.
+Dinosaurier|2|Was waren Ammoniten?|Meerestiere mit Spiralgehäuse;;Fliegende Reptilien;;Riesige Libellen;;Frühe Säugetiere|Sie waren mit den Tintenfischen verwandt und starben zusammen mit den Dinosauriern aus.
+Dinosaurier|2|Welches zottelige Tier der Eiszeit war ein Verwandter der Elefanten?|=Mammut;;Wollhaarmammut;;das Mammut;;Mamut|Seine Stoßzähne waren stark gebogen und bis zu vier Meter lang.
+Dinosaurier|2|Mammuts lebten zur gleichen Zeit wie die Menschen der Steinzeit.|W|Höhlenbilder zeigen Mammuts. Auf einer Insel im Norden überlebten sie bis vor rund 4.000 Jahren.
+Dinosaurier|3|Welche Raubkatze der Eiszeit hatte riesige Eckzähne?|Säbelzahnkatze;;Schneeleopard;;Höhlenluchs;;Riesenozelot|Trotz des Spitznamens „Säbelzahntiger“ war sie mit dem Tiger nicht näher verwandt.
+Dinosaurier|2|Welche Tiere breiteten sich nach dem Ende der Dinosaurier stark aus?|Säugetiere;;Flugsaurier;;Ammoniten;;Fischsaurier|Zur Zeit der Saurier waren die meisten von ihnen kaum größer als ein Dachs.
+Dinosaurier|3|Wie hieß der eine Urkontinent, als die ersten Dinosaurier lebten?|Pangäa;;Atlantis;;Eurasien;;Laurasien|Er zerbrach später langsam in die heutigen Kontinente.
+Dinosaurier|2|Welche Forscherin fand als junges Mädchen in England Fischsaurier-Fossilien?|Mary Anning;;Marie Curie;;Jane Goodall;;Ada Lovelace|Sie verkaufte ihre Funde an der Küste von Lyme Regis an Sammler und Museen.
+Bauernhof|1|Welches Tier gibt die meiste Milch, die wir im Supermarkt kaufen?|Kuh;;Ziege;;Schaf;;Pferd|Eine Milchkuh gibt an einem Tag oft mehr als 20 Liter.
+Bauernhof|1|Wie heißt das männliche Rind?|Bulle;;Eber;;Hengst;;Widder|In Süddeutschland sagt man auch Stier. Ein kastrierter Bulle heißt Ochse.
+Bauernhof|1|Wie heißt das weibliche Schwein?|Sau;;Kuh;;Ricke;;Stute|Mutter und Junge erkennen sich am Geruch und an der Stimme.
+Bauernhof|1|Was machen Schweine gern, um sich abzukühlen?|Sich im Schlamm suhlen;;Auf Bäume klettern;;Kopfstand machen;;Hecheln wie ein Hund|Sie können kaum schwitzen. Der Schlamm schützt auch vor Sonnenbrand und Insekten.
+Bauernhof|1|Wer hält auf der Weide die Schafherde zusammen?|Hütehund;;Hauskatze;;Hahn;;Esel|Border Collies reagieren dabei auf Pfiffe und Rufe des Schäfers.
+Bauernhof|1|Wie heißt das Junge vom Schaf?|=Lamm;;Lämmchen;;Schaflamm|Schon kurz nach der Geburt erkennt die Mutter es am Geruch.
+Bauernhof|1|Wie nennt man ein junges Rind?|Kalb;;Fohlen;;Lamm;;Welpe|Eine Kuh gibt erst Milch, wenn sie zum ersten Mal eines bekommen hat.
+Bauernhof|2|Wie nennt man eine Kuh, die noch kein Kalb bekommen hat?|Färse;;Stute;;Zibbe;;Henne|In manchen Gegenden sagt man auch Kalbin oder Starke.
+Bauernhof|2|Wie heißt das männliche Schaf?|Widder;;Eber;;Ganter;;Hengst|Oft sagt man auch Schafbock. Er steht auch am Himmel als Sternbild.
+Bauernhof|1|Was tragen viele Kühe auf Bergweiden um den Hals?|Eine Glocke;;Einen Schal;;Eine Lampe;;Einen Korb|So findet der Hirte sie auch bei Nebel wieder.
+Bauernhof|2|Wie heißt die Rückkehr der geschmückten Kühe von der Alm ins Tal?|Almabtrieb;;Erntedank;;Viehmarkt;;Hammelsprung|Im Herbst tragen die Tiere dabei oft prächtige Kränze aus Blumen und Zweigen.
+Bauernhof|2|Warum kauen Kühe ihr Futter zweimal?|Weil sie Wiederkäuer sind;;Weil sie keine Zunge haben;;Weil Gras giftig ist;;Weil ihnen langweilig ist|Eine Kuh verbringt damit etwa sieben bis zehn Stunden am Tag.
+Bauernhof|2|Welche dieser Bauernhoftiere sind Wiederkäuer?|+Rind;;+Schaf;;+Ziege;;-Schwein;;-Pferd|Auch Rehe, Hirsche und Giraffen kauen ihr Futter wieder.
+Bauernhof|3|Kühe haben oben vorne keine Schneidezähne.|W|Dort sitzt eine harte Kauplatte. Das Gras umfassen sie mit der langen, rauen Zunge.
+Bauernhof|1|Braune Eier kommen immer von braunen Hühnern.|F|Die Farbe hängt von der Rasse ab. Oft verrät sie der Hautlappen am Ohr des Huhns.
+Bauernhof|2|Hühner brauchen einen Hahn, um Eier legen zu können.|F|Ohne Hahn legen sie auch, aber aus diesen Eiern schlüpfen keine Küken.
+Bauernhof|2|Welche Haltungsform bedeutet die Ziffer 0 auf dem Hühnerei?|Ökologische Haltung;;Käfighaltung;;Bodenhaltung;;Freilandhaltung|Die Buchstaben dahinter zeigen das Land, zum Beispiel DE für Deutschland.
+Bauernhof|2|Von welchem Tier stammt die Milch für echten Feta?|Schaf;;Kuh;;Pferd;;Kamel|Etwas Ziegenmilch ist auch erlaubt. Der Name ist nur für Käse aus Griechenland geschützt.
+Bauernhof|2|Von welchem Wildtier stammt das Hausschwein ab?|Wildschwein;;Tapir;;Flusspferd;;Dachs|Beide können sich bis heute miteinander paaren.
+Bauernhof|3|Wie heißt der ausgestorbene Vorfahr unserer Hausrinder?|Auerochse;;Wisent;;Yak;;Wasserbüffel|Das letzte bekannte Tier starb 1627 in Polen.
+Bauernhof|2|Wie heißt die männliche Ente?|Erpel;;Hahn;;Ganter;;Bock|Bei der Stockente trägt er im Prachtkleid einen glänzend grünen Kopf.
+Bauernhof|1|Wie heißt das weibliche Huhn, das Eier legt?|Henne;;Ente;;Gans;;Küken|Eine gute Legerasse schafft rund 300 Eier im Jahr.
+Bauernhof|2|Welcher Körperteil des Truthahns wird bei Aufregung lang und rot?|Der Hautzapfen am Schnabel;;Die linke Kralle;;Die Schwanzspitze;;Der Rücken|Die wilden Vorfahren der Puten leben in Nordamerika.
+Bauernhof|2|Welche Tiere warnten der Sage nach das alte Rom mit ihrem Geschnatter?|Gänse;;Enten;;Hühner;;Pfauen|Sie sollen 387 vor Christus auf dem Kapitol einen nächtlichen Angriff verraten haben.
+Bauernhof|2|Wie heißt das Fohlen von einem Eselhengst und einer Pferdestute?|Maultier;;Maulesel;;Zebra;;Pony|Ist die Mutter dagegen eine Eselin und der Vater ein Pferd, heißt es Maulesel.
+Bauernhof|2|Welche Getreidesorte erkennt man an besonders langen Grannen?|Gerste;;Mais;;Hafer;;Hirse|Grannen sind die borstigen „Haare“ an den Ähren. Aus dem Korn macht man oft Malz.
+Bauernhof|1|Welche Maschine schneidet und drischt das Getreide auf dem Feld?|Mähdrescher;;Traktoranhänger;;Melkmaschine;;Güllefass|Früher schlugen die Bauern die Körner mit Dreschflegeln aus den Ähren.
+Bauernhof|1|Woraus wird Mehl für Brötchen meistens gemahlen?|Weizen;;Kartoffeln;;Rüben;;Reis|Er ist neben Reis und Mais eine der wichtigsten Pflanzen für die Ernährung der Welt.
+Bauernhof|3|Wie nennt man die zusammenhängende Wolle eines frisch geschorenen Schafs?|Vlies;;Filz;;Garn;;Loden|Ein geübter Scherer braucht für ein Schaf nur wenige Minuten.
+Bauernhof|2|Aus frischem Gras oder Mais wird durch Gären haltbares Futter. Wie heißt es?|Silage;;Stroh;;Kompost;;Malz|Die bunten Folienballen auf den Feldern sind luftdicht damit gefüllt.
+Bauernhof|1|Was ist Stroh?|Trockene Getreidehalme;;Getrocknetes Gras;;Geschnittene Zweige;;Alte Blätter|Es dient als weiche Einstreu im Stall. Heu dagegen ist Futter.
+Bauernhof|1|Womit pflügt ein Bauer heute meistens sein Feld?|Mit dem Traktor;;Mit dem Ochsen;;Mit dem Spaten;;Mit dem Bagger|Früher zogen Pferde oder Ochsen den Pflug.
+Bauernhof|2|Welche Form haben die Pupillen von Ziegen?|Waagerechte Schlitze;;Runde Punkte;;Senkrechte Schlitze;;Kleine Sterne|So überblicken sie fast die ganze Umgebung und bemerken Feinde früh.
+Pferde|1|Wie nennt man die schnellste Gangart des Pferdes?|Galopp;;Trab;;Schritt;;Tölt|Dabei sind für einen Moment alle vier Hufe in der Luft.
+Pferde|2|Sortiere die Gangarten des Pferdes – von der langsamsten zur schnellsten.|>Schritt;;Trab;;Galopp|Der Schritt ist ein Viertakt, der Trab ein Zweitakt, der Galopp ein Dreitakt.
+Pferde|1|Wer beschlägt Pferde mit Hufeisen?|Hufschmied;;Sattler;;Schuster;;Schreiner|Das tut dem Pferd nicht weh, denn der Hufrand ist wie ein Fingernagel.
+Pferde|1|Was legt man dem Pferd zum Reiten auf den Rücken?|Sattel;;Zaumzeug;;Halfter;;Hufeisen|Darunter kommt meist eine Decke, damit nichts scheuert.
+Pferde|1|Wie heißen die langen Haare am Hals des Pferdes?|Mähne;;Schweif;;Fell;;Schopf|Sie hält Fliegen fern und leitet Regen ab.
+Pferde|1|Pferde können im Stehen dösen.|W|Bänder in den Beinen rasten dabei ein. Für den Tiefschlaf legen sie sich aber hin.
+Pferde|1|Was fressen Pferde hauptsächlich?|Gras und Heu;;Fleisch;;Fisch;;Nüsse|Weil ihr Magen klein ist, fressen sie viele Stunden am Tag kleine Mengen.
+Pferde|2|Wie nennt man ein weißes Pferd?|Schimmel;;Rappe;;Fuchs;;Brauner|Die meisten werden dunkel geboren und erst mit den Jahren weiß.
+Pferde|2|Wie nennt man ein schwarzes Pferd?|=Rappe;;Rappen;;ein Rappe|Der berühmteste aus einer Buchreihe heißt „Black Beauty“.
+Pferde|2|Welche Fellfarbe hat ein „Fuchs“ unter den Pferden?|Rotbraun;;Schwarz;;Grau;;Weiß|Auch Mähne und Schweif sind bei ihm rötlich oder heller, aber nie schwarz.
+Pferde|2|Wodurch erkennt man einen Apfelschimmel?|An runden, hellen Flecken im grauen Fell;;An einer grünen Mähne;;An einem schwarzen Kopf;;An roten Streifen|Dieses Muster verschwindet, wenn das Pferd älter und weißer wird.
+Pferde|3|Wie nennt man einen kastrierten Hengst?|Wallach;;Ochse;;Hammel;;Kapaun|Er ist meist ruhiger und lässt sich leicht mit anderen Pferden halten.
+Pferde|2|Welches kleine, zottelige Pony stammt von schottischen Inseln?|Shetlandpony;;Haflinger;;Araber;;Hannoveraner|Früher zogen die starken Tiere Kohlewagen in Bergwerken.
+Pferde|2|Welche Pferderasse ist für die fünf Gangarten und den „Tölt“ bekannt?|Islandpferd;;Araber;;Lipizzaner;;Friese|Ein Pferd, das die Insel einmal verlassen hat, darf nie mehr dorthin zurück.
+Pferde|2|Welche weißen Pferde tanzen in der Spanischen Hofreitschule in Wien?|Lipizzaner;;Haflinger;;Trakehner;;Noriker|Ihr Name kommt vom Gestüt Lipica im heutigen Slowenien.
+Pferde|3|Welches Wildpferd aus der Mongolei konnte durch Zucht in Zoos gerettet werden?|Przewalski-Pferd;;Mustang;;Camargue-Pferd;;Dülmener|In freier Wildbahn war es in den 1960er-Jahren verschwunden. Heute lebt es wieder dort.
+Pferde|2|Wie heißen die verwilderten Pferde im Westen der USA?|Mustangs;;Ponys;;Zebras;;Kaltblüter|Ihre Vorfahren kamen mit den Spaniern über den Atlantik.
+Pferde|2|Was sind Kaltblüter?|Schwere, ruhige Zugpferde;;Pferde mit kaltem Blut;;Schnelle Rennpferde;;Pferde aus der Arktis|Der Name beschreibt ihr Gemüt. Ihre Körpertemperatur ist normal.
+Pferde|2|Was bedeutet es meistens, wenn ein Pferd die Ohren flach nach hinten anlegt?|Es ist verärgert;;Es ist hungrig;;Es ist neugierig;;Es will spielen|Nach vorn gespitzte Ohren zeigen dagegen Aufmerksamkeit.
+Pferde|2|Wie misst man die Größe eines Pferdes üblicherweise?|Bis zum Widerrist;;Bis zu den Ohren;;Bis zum Maul;;Bis zum Schweif|Der Widerrist ist der höchste Punkt zwischen Hals und Rücken.
+Pferde|2|Bis zu welcher Widerristhöhe gilt ein Pferd im Turniersport als Pony?|~148;;80;;200;;5;;Zentimeter|Größe allein sagt aber nichts über Kraft: Manche Ponys tragen auch Erwachsene.
+Pferde|3|Auf wie vielen Zehen steht ein Pferd an jedem Bein?|Auf einer;;Auf zwei;;Auf drei;;Auf fünf|Urpferdchen hatten vorn noch vier. Der Huf ist der umgewandelte Nagel der Mittelzehe.
+Pferde|3|In welcher hessischen Grube fand man berühmte Fossilien kleiner Urpferdchen?|Grube Messel;;Grube Samson;;Grube Fell;;Grube Rammelsberg|Sie waren vor 47 Millionen Jahren nur etwa so groß wie ein Fuchs.
+Pferde|1|Wozu benutzt man einen Striegel?|Zum Putzen des Fells;;Zum Füttern;;Zum Festbinden;;Zum Messen der Größe|Beim Putzen kontrolliert man auch, ob das Pferd Verletzungen hat.
+Pferde|3|Wie nennt man es, ein Pferd an einer langen Leine im Kreis laufen zu lassen?|Longieren;;Voltigieren;;Kutschieren;;Striegeln|Beim Voltigieren turnen Kinder auf einem Pferd, das so geführt wird.
+Pferde|2|Pferde können nicht durch das Maul atmen.|W|Sie atmen nur durch die Nüstern. Diese weiten sich beim Galopp deutlich.
+Pferde|1|Ponys sind junge Pferde, die später noch groß werden.|F|Ponys sind eigene kleine Rassen. Auch ihre Jungen heißen Fohlen.
+Pferde|2|Welcher ist der nächste Verwandte des Pferdes unter diesen Tieren?|Esel;;Kuh;;Hirsch;;Kamel|Pferde, Esel und Zebras bilden zusammen die Familie der Einhufer.
+Affen|1|Welches ist der größte Menschenaffe?|Gorilla;;Schimpanse;;Orang-Utan;;Bonobo|Trotz ihrer Kraft sind Gorillas friedliche Pflanzenfresser.
+Affen|1|Welche Frucht verbinden viele Leute sofort mit Affen?|Banane;;Birne;;Kirsche;;Pflaume|Wilde Affen fressen aber vor allem Blätter, andere Früchte, Samen und Insekten.
+Affen|2|Was bedeutet der Name „Orang-Utan“?|Waldmensch;;Roter Riese;;Baumkönig;;Stiller Affe|Er kommt aus dem Malaiischen. Die Tiere leben auf Borneo und Sumatra.
+Affen|1|Welche Farbe hat das Fell des Orang-Utans?|Rotbraun;;Schwarz;;Weiß;;Grau|Jeden Abend baut er sich hoch im Baum ein neues Schlafnest.
+Affen|2|Welche Tiere sind mit dem Menschen am nächsten verwandt?|Schimpansen und Bonobos;;Gorillas und Paviane;;Kapuziner und Lemuren;;Gibbons und Makaken|Unser Erbgut stimmt zu fast 99 Prozent überein, wenn man vergleichbare Abschnitte betrachtet.
+Affen|2|Welche Forscherin wurde durch ihr Leben bei Schimpansen in Tansania berühmt?|Jane Goodall;;Dian Fossey;;Marie Curie;;Maria Sibylla Merian|Sie beobachtete 1960 als Erste, dass Schimpansen Werkzeuge herstellen.
+Affen|3|Welche Tiere erforschte Dian Fossey in Ruanda?|Berggorillas;;Schimpansen;;Orang-Utans;;Paviane|Der Film „Gorillas im Nebel“ erzählt ihre Geschichte.
+Affen|2|Wie nennt man den ausgewachsenen Anführer einer Gorillagruppe?|Silberrücken;;Leithammel;;Goldkopf;;Graubart|Das graue Fell auf dem Rücken wächst Männchen mit etwa zwölf Jahren.
+Affen|2|Worauf trommeln Gorillas, um andere zu beeindrucken?|Auf ihre Brust;;Auf hohle Bäume;;Auf Steine;;Auf den Boden|Das Trommeln verrät anderen, wie groß und stark der Gorilla ist.
+Affen|2|Menschenaffen wie Gorilla und Schimpanse haben einen langen Schwanz.|F|Menschenaffen haben gar keinen Schwanz. Daran unterscheidet man sie von vielen anderen Affen.
+Affen|2|Was benutzen Klammeraffen beim Klettern wie eine fünfte Hand?|Ihren Schwanz;;Ihre Zunge;;Ihre Ohren;;Ihren Bart|An der Unterseite hat er eine nackte Stelle mit Rillen, die gut greift.
+Affen|2|Welche Affen gelten als die lautesten und brüllen kilometerweit?|Brüllaffen;;Totenkopfäffchen;;Koboldmakis;;Kapuzineraffen|Ein vergrößerter Knochen im Hals wirkt dabei wie ein Verstärker.
+Affen|2|Wo leben Lemuren in freier Natur?|Auf Madagaskar;;Auf Kuba;;In Indien;;In Brasilien|Der bekannteste ist der Katta mit seinem schwarz-weiß geringelten Schwanz.
+Affen|3|Wo in Europa leben Affen frei auf einem Felsen am Meer?|Gibraltar;;Malta;;Korsika;;Kreta|Die Berberaffen dort haben keinen sichtbaren Schwanz und stibitzen gern Essen.
+Affen|2|Was tun Japanmakaken im kalten Winter gern?|In heißen Quellen baden;;Winterschlaf halten;;Nach Süden ziehen;;Auf Eis rutschen|Sie leben so weit nördlich wie keine andere Affenart.
+Affen|1|Warum suchen Affen einander oft das Fell ab?|Zur Pflege und Freundschaft;;Um Haare zu sammeln;;Um zu kämpfen;;Um sich zu tarnen|Dieses „Lausen“ beruhigt und festigt den Zusammenhalt der Gruppe.
+Affen|2|Welche dieser Tiere sind Menschenaffen?|+Orang-Utan;;+Bonobo;;+Gorilla;;-Pavian;;-Katta|Biologisch gehört auch der Mensch in diese Familie.
+Affen|3|Welcher Affe hat im Gesicht leuchtende Farben in Rot und Blau?|Mandrill;;Gorilla;;Brüllaffe;;Berberaffe|Er lebt in Zentralafrika. Je kräftiger die Farben, desto höher ist sein Rang.
+Affen|2|Womit holen Schimpansen gern Termiten aus ihrem Bau?|Mit dünnen Zweigen;;Mit spitzen Zähnen;;Mit Wasser;;Mit einem Blatt als Löffel|Junge Tiere lernen den Trick, indem sie ihrer Mutter lange zusehen.
+Affen|3|Welcher Affe bewegt sich mit sehr langen Armen schwingend von Ast zu Ast und singt morgens?|Gibbon;;Pavian;;Gorilla;;Nasenaffe|Paare singen oft im Duett und markieren damit ihr Revier.
+Affen|1|Affenbabys klammern sich am Fell ihrer Mutter fest.|W|So kann die Mutter klettern und hat die Hände frei.
+Affen|2|Welches kleine Äffchen besitzt Pippi Langstrumpf in den Kinderbüchern?|Herr Nilsson;;Kleiner Onkel;;Herr Taschenbier;;Fips|In den Filmen spielte ihn ein Totenkopfäffchen.
+Raubtiere|1|Welche Großkatze hat orangefarbenes Fell mit schwarzen Streifen?|Tiger;;Löwe;;Gepard;;Jaguar|Sogar seine Haut unter dem Fell ist gestreift.
+Raubtiere|1|Wie leben Wölfe meistens zusammen?|In einem Rudel;;In einem Schwarm;;In einem Volk;;In einer Herde|Es besteht meist aus den Eltern und ihren Kindern der letzten Jahre.
+Raubtiere|1|Welches Raubtier schleicht im Märchen um das Haus der sieben Geißlein?|Wolf;;Bär;;Löwe;;Luchs|Echte Wölfe sind scheu und gehen Menschen fast immer aus dem Weg.
+Raubtiere|1|Welche Farbe hat das Fell des Eisbären für unser Auge?|Weiß;;Braun;;Schwarz;;Rot|Die Haare sind in Wahrheit durchsichtig, und die Haut darunter ist schwarz.
+Raubtiere|1|Tiger sind wasserscheu und gehen nie schwimmen.|F|Tiger baden gern und können sogar breite Flüsse durchschwimmen.
+Raubtiere|1|Was fressen Eisbären am liebsten?|Robben;;Pinguine;;Moos;;Krebse|Sie lauern ihnen auf dem Meereis an Atemlöchern auf.
+Raubtiere|1|Welche Tiere leben als einzige Katzen in großen Rudeln?|Löwen;;Tiger;;Leoparden;;Luchse|Die Weibchen eines Rudels sind meist miteinander verwandt und jagen oft gemeinsam.
+Raubtiere|1|Welches schlaue Raubtier hat rotes Fell und einen buschigen Schwanz?|Rotfuchs;;Dachs;;Wolf;;Fischotter|Er lebt sogar mitten in Großstädten wie Berlin.
+Raubtiere|1|Was machen Braunbären im Winter?|Winterruhe;;Eine Reise nach Süden;;Einen Fellwechsel zu Weiß;;Eine Schwimmsaison|Sie schlafen monatelang in einer Höhle, und die Bärin bekommt dort ihre Jungen.
+Raubtiere|2|Woran erkennt man einen Luchs besonders gut?|An den Pinselohren;;An der Mähne;;Am langen Schwanz;;An den Streifen|Im Harz und im Bayerischen Wald leben wieder Luchse in freier Natur.
+Raubtiere|2|Was unterscheidet das Fell des Jaguars von dem des Leoparden?|Punkte in den Rosetten;;Streifen am Bauch;;Eine lange Mähne;;Ein weißer Rücken|Jaguare leben in Amerika, Leoparden in Afrika und Asien.
+Raubtiere|2|Was ist ein Schwarzer Panther?|Ein Leopard oder Jaguar mit dunklem Fell;;Eine eigene Katzenart;;Ein schwarzer Puma;;Ein alter Tiger|Bei gutem Licht erkennt man im dunklen Fell sogar die Flecken.
+Raubtiere|2|Welches Raubtier fängt in Alaska springende Lachse im Fluss?|Grizzlybär;;Eisfuchs;;Kojote;;Puma|Vor dem Winter frisst er sich damit eine dicke Fettschicht an.
+Raubtiere|2|Geparden können ihre Krallen nicht ganz einziehen.|W|Beim Rennen geben die Krallen Halt wie die Spikes an Laufschuhen.
+Raubtiere|2|Welche Großkatze lebt in den hohen Gebirgen Zentralasiens?|Schneeleopard;;Löwe;;Jaguar;;Gepard|Sein dicker, langer Schwanz hilft beim Balancieren und wärmt ihn beim Schlafen.
+Raubtiere|2|Welches heimische Raubtier kann Autokabel zerbeißen?|Steinmarder;;Dachs;;Fischotter;;Wolf|Oft ärgert ihn der Geruch eines anderen Marders im Motorraum.
+Raubtiere|2|Welches Tier kam aus Nordamerika nach Deutschland und trägt eine schwarze Gesichtsmaske?|Waschbär;;Marderhund;;Dachs;;Iltis|1934 wurden am Edersee in Hessen einige Tiere ausgesetzt. Heute sind es sehr viele.
+Raubtiere|2|Welche dieser Tiere gehören zu den Mardern?|+Dachs;;+Fischotter;;+Hermelin;;-Fuchs;;-Waschbär|Auch der Vielfraß im hohen Norden gehört zu dieser Familie.
+Raubtiere|2|Welches Raubtier hat im Winter weißes Fell mit schwarzer Schwanzspitze?|Hermelin;;Dachs;;Waschbär;;Fischotter|Früher schmückte sein Winterfell die Mäntel von Königen.
+Raubtiere|3|Welches Raubtier hat das dichteste Fell aller Tiere?|Seeotter;;Eisbär;;Polarfuchs;;Schneeleopard|Auf manchen Hautstellen wachsen über 100.000 Haare pro Quadratzentimeter.
+Raubtiere|2|Was benutzt der Seeotter oft, um Muscheln zu knacken?|Einen Stein;;Einen Ast;;Seinen Schwanz;;Eine Koralle|Er legt ihn sich beim Schwimmen in Rückenlage auf den Bauch.
+Raubtiere|2|Sortiere die Tiere nach ihrem Gewicht – vom leichtesten zum schwersten.|>Mauswiesel;;Rotfuchs;;Wolf;;Eisbär|Das Mauswiesel ist das kleinste Raubtier der Welt und passt in Mauselöcher.
+Raubtiere|3|Welcher ist der kleinste Bär der Welt?|Malaienbär;;Eisbär;;Braunbär;;Schwarzbär|Mit seiner sehr langen Zunge holt er Honig aus Bienennestern.
+Raubtiere|3|Welcher ist der einzige Bär, der in Südamerika lebt?|Brillenbär;;Kragenbär;;Braunbär;;Malaienbär|Auch Paddington, der Kinderbuchbär, kommt aus Peru.
+Raubtiere|2|Tiger leben und jagen meistens allein.|W|Nur etwa jeder zehnte Angriff gelingt. Danach frisst ein Tiger oft mehrere Tage an der Beute.
+Raubtiere|2|Welches Raubtier wird zur Jagd auf Kaninchen in den Bau geschickt?|Frettchen;;Waschbär;;Luchs;;Fischotter|Es ist die Haustierform des Iltisses.
+Raubtiere|3|Wie heißt das größte Raubtier Madagaskars?|Fossa;;Puma;;Hyäne;;Serval|Sie klettert kopfüber Bäume hinunter und jagt gern Lemuren.
+Raubtiere|3|Eisbär und Braunbär sind nah verwandt und können gemeinsame Junge haben.|W|Solche Mischlinge wurden im Norden Kanadas auch schon in freier Natur gefunden.
+Tiere Afrikas|1|Welches Tier frisst mit seiner langen Zunge Blätter von hohen Akazien?|Giraffe;;Zebra;;Warzenschwein;;Gnu|Ihre blauviolette Zunge ist fast einen halben Meter lang.
+Tiere Afrikas|1|Welches Tier trägt ein oder zwei Hörner auf der Nase?|Nashorn;;Büffel;;Flusspferd;;Gnu|Sie bestehen aus Keratin, dem gleichen Stoff wie unsere Fingernägel.
+Tiere Afrikas|1|Wo verbringen Flusspferde den heißen Tag?|Im Wasser;;Auf Bäumen;;In Erdhöhlen;;Auf Felsen|Erst nachts kommen sie heraus und grasen an Land.
+Tiere Afrikas|1|Afrikanische Elefanten haben größere Ohren als Asiatische Elefanten.|W|Mit den Ohren fächeln sie sich Kühlung zu, denn sie sind stark durchblutet.
+Tiere Afrikas|1|Was für ein Tier ist Pumbaa in „Der König der Löwen“?|Warzenschwein;;Nashorn;;Flusspferd;;Erdferkel|Echte Warzenschweine rennen mit steil aufgestelltem Schwanz davon.
+Tiere Afrikas|1|Welche kleinen Raubtiere stellen sich aufrecht hin, um nach Feinden zu schauen?|Erdmännchen;;Wüstenfüchse;;Honigdachse;;Zwergotter|Ein Wächter passt auf, während die anderen graben und fressen.
+Tiere Afrikas|2|Welche Tiere ziehen in riesigen Herden jedes Jahr durch die Serengeti?|Gnus;;Nashörner;;Flusspferde;;Leoparden|Über eine Million Tiere folgen dem Regen und dem frischen Gras.
+Tiere Afrikas|2|Welches Tier Afrikas klingt manchmal so, als würde es lachen?|Tüpfelhyäne;;Schakal;;Gepard;;Pavian|In ihren Gruppen haben die Weibchen das Sagen.
+Tiere Afrikas|2|Wie nennt man die Tiere Löwe, Leopard, Elefant, Nashorn und Büffel zusammen?|=Big Five;;Die Big Five;;The Big Five;;Die großen Fünf;;Große Fünf|Der Ausdruck kommt aus der Zeit der Großwildjagd. Heute sucht man sie mit der Kamera.
+Tiere Afrikas|2|Welches nachtaktive Tier mit Schweineschnauze frisst Ameisen und Termiten?|Erdferkel;;Stachelschwein;;Warzenschwein;;Pinselohrschwein|Seine Zunge ist lang und klebrig. In seine verlassenen Baue ziehen viele andere Tiere ein.
+Tiere Afrikas|2|Welcher kleine Fuchs der Sahara hat riesige Ohren?|Fennek;;Polarfuchs;;Rotfuchs;;Kojote|Über die Ohren gibt er Wärme ab und hört sogar Käfer unter dem Sand.
+Tiere Afrikas|2|Womit saugt ein Elefant beim Trinken Wasser auf?|Mit dem Rüssel;;Mit den Stoßzähnen;;Mit der Zunge;;Mit den Lippen|In den Rüssel passen mehrere Liter. Dann spritzt er sich das Wasser ins Maul.
+Tiere Afrikas|2|Wer führt eine Elefantenherde an?|Ein erfahrenes Weibchen;;Der stärkste Bulle;;Das jüngste Tier;;Zwei Brüder|Sie kennt die Wasserstellen der Gegend auch aus langen Dürrezeiten.
+Tiere Afrikas|2|Welche Vögel sitzen oft auf Büffeln und Nashörnern und picken Zecken ab?|Madenhacker;;Webervögel;;Marabus;;Flamingos|Manchmal picken sie allerdings auch an kleinen Wunden.
+Tiere Afrikas|2|Welcher Vogel Afrikas jagt zu Fuß Schlangen und tritt sie mit langen Beinen?|Sekretär;;Marabu;;Kronenkranich;;Schuhschnabel|Seine schwarzen Schopffedern erinnern an Schreibfedern hinter dem Ohr.
+Tiere Afrikas|2|Welche Antilope ist die größte?|Elenantilope;;Impala;;Springbock;;Dikdik|Bullen wiegen bis zu 900 Kilogramm. Das Dikdik ist dagegen kaum größer als ein Hase.
+Tiere Afrikas|2|Nashörner sehen sehr gut und erkennen Feinde schon aus mehreren Kilometern Entfernung.|F|Sie sehen schlecht, hören und riechen dafür ausgezeichnet.
+Tiere Afrikas|3|Was unterscheidet das Breitmaul- vom Spitzmaulnashorn vor allem?|Es frisst Gras statt Zweige;;Es hat nur ein Horn;;Es lebt in Asien;;Es trägt ein dichtes Fell|Mit dem breiten Maul rupft es wie ein Rasenmäher. In der Farbe unterscheiden sich beide kaum.
+Tiere Afrikas|3|Welches Tier ist der nächste lebende Verwandte der Giraffe?|Okapi;;Zebra;;Kamel;;Elenantilope|Es lebt versteckt im Regenwald des Kongo und hat gestreifte Beine.
+Tiere Afrikas|2|Wie lang ist eine Elefantenschwangerschaft ungefähr?|~22;;2;;40;;2;;Monate|Das Neugeborene wiegt schon etwa 100 Kilogramm.
+Tiere Afrikas|2|Warum sind Zebras fast nie Reittiere?|Sie lassen sich kaum zähmen;;Sie haben keine Hufe;;Sie sind viel zu groß;;Sie können nicht laufen|Sie fliehen schnell, beißen und treten kräftig, weil viele Raubtiere sie jagen.
+Tiere Afrikas|3|Welches Säugetier ist fast nackt, lebt unterirdisch und hat eine Königin wie die Bienen?|Nacktmull;;Maulwurf;;Erdferkel;;Springmaus|Es wird über 30 Jahre alt, erstaunlich viel für ein so kleines Nagetier.
+Tiere Afrikas|2|Welche Tiere leben als größte Reptilien Afrikas im Nil?|Krokodile;;Alligatoren;;Komodowarane;;Anakondas|Das Nilkrokodil kann über fünf Meter lang werden.
+Tiere Afrikas|1|In Afrika leben Tiger in freier Wildbahn.|F|Tiger leben nur in Asien, von Indien bis nach Sibirien.
+Tiere Afrikas|2|Welche Tiere Afrikas bauen meterhohe harte Hügel aus Erde?|Termiten;;Mistkäfer;;Heuschrecken;;Bienen|Im Inneren sorgen Schächte für frische Luft und gleichmäßige Temperatur.
+Tiere Afrikas|2|Was rollt der Mistkäfer zu einer Kugel?|Dung;;Sand;;Blätter;;Honig|Die alten Ägypter verehrten eine verwandte Art, den Skarabäus, als heilig.
+Tiere Afrikas|2|Welches bunt gefleckte Tier mit runden Ohren jagt in Afrika im Rudel?|Wildhund;;Schakal;;Serval;;Löffelhund|Er gehört zu den erfolgreichsten Jägern: Oft gelingt mehr als jede zweite Jagd.
+Tiere Afrikas|3|Wie heißt der hohe Sprung, mit dem Springböcke auffallen?|Prellsprung;;Salto;;Galoppwechsel;;Hechtsprung|Sie zeigen Raubtieren damit wohl, wie fit sie sind.
+Tiere Australiens|1|Worin trägt die Kängurumutter ihr Junges?|In einem Beutel;;In einem Nest;;Auf dem Kopf;;In der Backe|Bei der Geburt ist es kaum größer als eine Bohne und klettert allein hinein.
+Tiere Australiens|1|Welche Blätter frisst der Koala?|Eukalyptus;;Bambus;;Ahorn;;Farn|Sie sind für viele andere Tiere giftig und geben wenig Kraft.
+Tiere Australiens|1|Wie bewegen sich Kängurus schnell vorwärts?|Sie hüpfen;;Sie kriechen;;Sie traben;;Sie klettern|Der kräftige Schwanz hält dabei das Gleichgewicht.
+Tiere Australiens|1|Koalas sind echte Bären.|F|Sie sind Beuteltiere und mit den Wombats am nächsten verwandt.
+Tiere Australiens|1|Was machen Koalas rund 18 bis 20 Stunden am Tag?|Schlafen und dösen;;Schwimmen;;Jagen;;Höhlen graben|Ihre Nahrung liefert wenig Energie, deshalb sparen sie Kraft.
+Tiere Australiens|1|Welches Tier Australiens hat einen Schnabel wie eine Ente und einen Schwanz wie ein Biber?|Schnabeltier;;Wombat;;Quokka;;Dingo|Als Forscher um 1800 das erste Fell sahen, hielten sie es für einen Scherz.
+Tiere Australiens|2|Womit kann das männliche Schnabeltier stechen?|Mit einem Giftsporn am Hinterfuß;;Mit seinem Schwanz;;Mit seinem Schnabel;;Mit einem Stachel am Kopf|Giftige Säugetiere sind sehr selten.
+Tiere Australiens|2|Wie heißt der Wildhund Australiens?|=Dingo;;Dingos;;der Dingo|Er stammt von Hunden ab, die vor Tausenden Jahren mit Seefahrern kamen.
+Tiere Australiens|2|Welcher große Laufvogel steht mit dem Känguru auf Australiens Wappen?|Emu;;Kiwi;;Kakadu;;Kasuar|Die Eier brütet allein der Vater aus.
+Tiere Australiens|2|Der Ruf welches australischen Vogels klingt wie lautes Gelächter?|Kookaburra;;Emu;;Kasuar;;Pelikan|Auf Deutsch heißt er Lachender Hans. Er ist ein großer Verwandter des Eisvogels.
+Tiere Australiens|2|Welches Raubtier lebt in freier Natur vor allem auf der Insel Tasmanien?|Beutelteufel;;Dingo;;Puma;;Fuchs|Sein Kreischen in der Nacht brachte ihm den englischen Namen „Tasmanian Devil“ ein.
+Tiere Australiens|2|Welches dieser Tiere ist ein Beuteltier?|Wombat;;Meerschweinchen;;Biber;;Igel|Sein Beutel öffnet sich nach hinten. So kommt beim Graben keine Erde hinein.
+Tiere Australiens|2|Welche dieser Tiere sind Beuteltiere?|+Känguru;;+Koala;;+Beutelteufel;;-Dingo;;-Schnabeltier|Die Jungen kommen winzig zur Welt und wachsen im Beutel weiter.
+Tiere Australiens|3|Welches Beuteltier lebt nicht in Australien, sondern in Amerika?|Opossum;;Wallaby;;Quokka;;Numbat|Bei Gefahr stellt es sich tot und lässt die Zunge heraushängen.
+Tiere Australiens|2|Welches Tier wurde in Australien ausgesetzt und dort zur großen Plage?|Kaninchen;;Koala;;Schaf;;Wombat|1859 ließ ein Siedler einige Tiere frei. Später baute man lange Zäune gegen sie.
+Tiere Australiens|2|Welche giftige Kröte breitete sich in Australien aus, obwohl sie Käfer bekämpfen sollte?|Aga-Kröte;;Erdkröte;;Wechselkröte;;Kreuzkröte|Man holte sie 1935 auf die Zuckerrohrfelder, doch die Käfer ließ sie in Ruhe.
+Tiere Australiens|3|Wie heißt die stachelige australische Echse, die Wasser über ihre Haut zum Maul leitet?|Dornteufel;;Blauzungenskink;;Kragenechse;;Komodowaran|Feine Rillen zwischen den Schuppen saugen Tau auf wie Löschpapier.
+Tiere Australiens|2|Welche Farbe haben die Schwäne, die ursprünglich aus Australien stammen?|Schwarz;;Rosa;;Braun;;Gelb|In Münster wurde ein solcher Schwan berühmt, der sich in ein Tretboot verliebte.
+Tiere Australiens|3|Welches Tier wurde als „Tasmanischer Tiger“ bekannt und starb im 20. Jahrhundert aus?|Beutelwolf;;Beutelteufel;;Dingo;;Riesenkänguru|Das letzte bekannte Tier starb 1936 im Zoo von Hobart.
+Tiere Australiens|2|Welche ist die größte Känguruart?|Rotes Riesenkänguru;;Quokka;;Baumkänguru;;Wallaby|Ein Männchen kann im Stehen etwa 1,80 Meter groß sein.
+Tiere Australiens|2|Welches Tier gilt als größtes Reptil der Welt und lebt auch in Nordaustralien?|Leistenkrokodil;;Kragenechse;;Dornteufel;;Netzpython|Es schwimmt sogar im Meer und kann über sechs Meter lang werden.
+Tiere Australiens|1|Was trägt der Gelbhaubenkakadu auf dem Kopf?|Aufstellbare Federn;;Ein Horn;;Einen roten Hautkamm;;Zwei Ohrpinsel|Ist er aufgeregt, klappt er sie wie einen Fächer auf.
+Tiere Australiens|2|Ameisenigel sind mit unserem Igel eng verwandt.|F|Sie legen Eier und gehören zu einer viel älteren Tiergruppe.
+Tiere Australiens|3|Welcher Vogel ahmt Kameras, Motorsägen und andere Vögel täuschend echt nach?|Leierschwanz;;Emu;;Kasuar;;Tölpel|Sein Schwanz sieht aufgestellt aus wie das Musikinstrument Leier.
+Tierkinder und Tiernamen|1|Wie nennt man eine junge Katze?|Kätzchen;;Zicklein;;Ferkel;;Küken|Sie wird blind geboren und öffnet die Augen nach etwa ein bis zwei Wochen.
+Tierkinder und Tiernamen|1|Wie nennt man das Junge der Ziege?|Zicklein;;Fohlen;;Welpe;;Kalb|Schon mit wenigen Tagen springt es übermütig auf allem herum.
+Tierkinder und Tiernamen|1|Wie nennt man eine männliche Katze?|Kater;;Rüde;;Bock;;Eber|Er ist meist etwas größer als das Weibchen und hat einen breiteren Kopf.
+Tierkinder und Tiernamen|1|Ein Elefantenbaby nennt man Kalb.|W|Auch Junge von Walen, Giraffen und Flusspferden heißen so.
+Tierkinder und Tiernamen|2|Wie heißt die Hirschkuh in der Jägersprache?|Hinde;;Ricke;;Bache;;Fähe|Man nennt sie auch Alttier. Geweihe wachsen beim Rothirsch nur den Männchen.
+Tierkinder und Tiernamen|2|Wie heißt das weibliche Reh?|=Ricke;;Rehgeiß;;Geiß;;die Ricke|Das Reh ist nicht die Frau vom Hirsch, sondern eine eigene Tierart.
+Tierkinder und Tiernamen|2|Wie nennt man das weibliche Wildschwein?|Bache;;Ricke;;Stute;;Zibbe|Wenn sie Junge hat, sollte man besonders viel Abstand halten.
+Tierkinder und Tiernamen|2|Wie heißt das ausgewachsene männliche Wildschwein?|Keiler;;Rammler;;Erpel;;Rüde|Seine langen Eckzähne heißen in der Jägersprache Gewaff.
+Tierkinder und Tiernamen|2|Wie heißt das Männchen beim Hausschwein?|Eber;;Widder;;Hengst;;Kater|Am Sternenhimmel gibt es ihn nicht, aber im chinesischen Tierkreis kommt das Schwein vor.
+Tierkinder und Tiernamen|1|Wie nennt man einen männlichen Hund?|Rüde;;Kater;;Hahn;;Bulle|Das Weibchen heißt Hündin. Beim Wolf benutzt man die gleichen Namen.
+Tierkinder und Tiernamen|2|Wie nennt man ein weibliches Raubtier wie Fuchs oder Wolf in der Jägersprache?|Fähe;;Ricke;;Bache;;Färse|Der männliche Fuchs heißt Rüde, genau wie beim Hund.
+Tierkinder und Tiernamen|2|Welches Tier heißt in Fabeln „Meister Lampe“?|Hase;;Fuchs;;Dachs;;Esel|Der Name kommt wohl von Lamprecht. Beim Weglaufen leuchtet der weiße Schwanz.
+Tierkinder und Tiernamen|2|Welches Tier heißt in Fabeln „Reineke“?|Fuchs;;Wolf;;Bär;;Storch|Johann Wolfgang von Goethe schrieb ein langes Gedicht über seine Streiche.
+Tierkinder und Tiernamen|2|Welches Tier heißt in Fabeln „Isegrim“?|Wolf;;Bär;;Igel;;Löwe|Meist ist er dort stark und gierig und wird vom Fuchs hereingelegt.
+Tierkinder und Tiernamen|2|Wie heißt der Dachs in alten Fabeln?|Grimbart;;Adebar;;Petz;;Lampe|In den Geschichten ist er der treue Verwandte des Fuchses.
+Tierkinder und Tiernamen|2|Welchen Vogel nennt man auch „Adebar“?|Weißstorch;;Kranich;;Uhu;;Schwan|Der Name ist vor allem in Norddeutschland bekannt.
+Tierkinder und Tiernamen|1|Welches Tier nennt man oft „Meister Petz“?|Bär;;Wolf;;Biber;;Dachs|„Petz“ ist eine alte Koseform des Namens Bernhard.
+Tierkinder und Tiernamen|1|Wie nennt man eine große Gruppe von Fischen, die zusammen schwimmt?|Schwarm;;Rudel;;Herde;;Meute|Für Raubfische ist es darin schwer, sich einen einzelnen Fisch auszusuchen.
+Tierkinder und Tiernamen|1|Wie nennt man eine Gruppe von Kühen auf der Weide?|Herde;;Schwarm;;Rudel;;Volk|Kühe haben darin eine Rangordnung und oft auch Freundinnen.
+Tierkinder und Tiernamen|2|Wie nennt man eine Gruppe von Wildschweinen?|Rotte;;Rudel;;Schwarm;;Kolonie|Meist führt ein älteres Weibchen die Gruppe an.
+Tierkinder und Tiernamen|3|Wie nennt der Jäger die Augen von Reh und Hirsch?|Lichter;;Löffel;;Lauscher;;Lampen|„Lauscher“ sind die Ohren beim Reh, „Löffel“ die Ohren beim Hasen.
+Tierkinder und Tiernamen|2|Welche Körperteile des Hasen heißen „Löffel“?|Die Ohren;;Die Pfoten;;Die Zähne;;Die Augen|Daher kommt der Spruch „Schreib dir das hinter die Löffel!“
+Tierkinder und Tiernamen|2|Wie heißt die Rute mit weißer Spitze beim Fuchs in der Jägersprache?|Lunte;;Blume;;Wedel;;Bürzel|„Blume“ nennt man dagegen den kurzen Schwanz des Hasen.
+Tierkinder und Tiernamen|2|Welche dieser Paare aus Tiermutter und Tierkind stimmen?|+Stute und Fohlen;;+Sau und Ferkel;;-Henne und Lamm;;-Ricke und Welpe|Bei Rehen bleiben die Kleinen in den ersten Wochen allein im hohen Gras liegen.
+Tierkinder und Tiernamen|1|Ein Junges der Gans heißt Gössel.|W|Es folgt dem ersten großen Lebewesen, das es nach dem Schlüpfen sieht.
+Tierkinder und Tiernamen|3|Welcher Forscher zeigte mit Graugänsen, wie Küken auf ihre Mutter geprägt werden?|Konrad Lorenz;;Alfred Brehm;;Charles Darwin;;Heinz Sielmann|Die Gänse liefen ihm hinterher, als wäre er ihre Mutter. 1973 bekam er den Nobelpreis.
+Tierrekorde|1|Welches Tier bekam den Spitznamen „Schiff der Wüste“?|Kamel;;Esel;;Pferd;;Elefant|Es kann in wenigen Minuten über 100 Liter Wasser trinken.
+Tierrekorde|1|Eine Schnecke ist schneller als ein Igel.|F|Eine Weinbergschnecke schafft nur etwa drei bis sieben Zentimeter in der Minute.
+Tierrekorde|2|Welches Tier hat die größten Augen der Welt?|Riesenkalmar;;Elefant;;Strauß;;Uhu|Sie sind mit über 25 Zentimetern größer als ein Fußball und helfen in der dunklen Tiefsee.
+Tierrekorde|2|Welcher Fisch ist der größte der Welt?|Walhai;;Weißer Hai;;Riesenmanta;;Thunfisch|Er wird weit über zehn Meter lang, frisst aber nur Plankton und kleine Fische.
+Tierrekorde|2|Welches Tier hat das größte Gehirn?|Pottwal;;Elefant;;Mensch;;Delfin|Es wiegt etwa acht Kilogramm, das eines Menschen rund 1,4 Kilogramm.
+Tierrekorde|3|Welches Säugetier hält beim Tauchen den Rekord von über drei Stunden?|Cuvier-Schnabelwal;;Großer Tümmler;;Seehund;;Seekuh|Er jagt in mehreren Tausend Metern Tiefe nach Tintenfischen.|2020
+Tierrekorde|2|Wie schwer kann ein Blauwal ungefähr werden?|~150;;5;;400;;50;;Tonnen|Allein seine Zunge kann so viel wiegen wie ein kleiner Elefant.
+Tierrekorde|1|Welche Reihenfolge stimmt beim Gewicht? Sortiere vom leichtesten zum schwersten Tier.|>Hausmaus;;Hauskatze;;Löwe;;Nashorn|Die Hausmaus wiegt etwa 20 Gramm, ein Breitmaulnashorn über zwei Tonnen.
+Tierrekorde|3|Welches Landtier kann über 190 Jahre alt werden?|Riesenschildkröte;;Elefant;;Papagei;;Krokodil|Jonathan auf der Insel St. Helena schlüpfte vermutlich um 1832.
+Tierrekorde|3|Welches Wirbeltier wird wahrscheinlich am ältesten?|Grönlandhai;;Riesenschildkröte;;Blauwal;;Stör|Forscher schätzen sein Alter auf mindestens 270 Jahre. Er wächst extrem langsam.
+Tierrekorde|2|Welches Vogelei ist das größte?|Straußenei;;Schwanenei;;Adlerei;;Pinguinei|Es wiegt etwa so viel wie 24 Hühnereier.
+Tierrekorde|3|Welcher Vogel legt, verglichen mit seinem Körper, eines der größten Eier?|Kiwi;;Strauß;;Haushuhn;;Höckerschwan|Das Ei wiegt bis zu ein Fünftel so viel wie das Weibchen.
+Tierrekorde|3|Welches kleine Tierchen übersteht Eis, Trockenheit und sogar den Weltraum?|Bärtierchen;;Regenwurm;;Kopflaus;;Wasserfloh|Es wird kaum einen Millimeter groß und hat acht Beine.
+Tierrekorde|2|Welches Nagetier ist das größte der Welt?|Wasserschwein;;Biber;;Murmeltier;;Stachelschwein|Es heißt auch Capybara, lebt in Südamerika und wiegt oft über 50 Kilogramm.
+Tierrekorde|2|Welches ist das größte Nagetier Europas?|Europäischer Biber;;Eichhörnchen;;Feldhamster;;Bisamratte|Ein erwachsenes Tier kann rund 30 Kilogramm wiegen.
+Tierrekorde|2|Welcher Hirsch trägt das größte Geweih?|Elch;;Rothirsch;;Damhirsch;;Reh|Die Schaufeln können fast zwei Meter breit sein und wachsen jedes Jahr neu.
+Tierrekorde|1|Welches dieser Tiere ist am schwersten?|Elefant;;Pferd;;Kuh;;Eisbär|Beim Gehen tritt er trotzdem fast lautlos auf, weil seine Sohlen weich gepolstert sind.
+Tierrekorde|1|Welches dieser Tiere ist am kleinsten?|Ameise;;Maus;;Spatz;;Igel|Sie kann ein Vielfaches ihres eigenen Gewichts tragen.
+Tierrekorde|1|Ein Blauwal ist länger als ein Linienbus.|W|Er bringt es auf die Länge von ungefähr zwei bis zweieinhalb Bussen.
+Tierrekorde|3|Welches ist nach Gewicht das kleinste Säugetier Europas?|Etruskerspitzmaus;;Hausmaus;;Zwergmaus;;Maulwurf|Sie wiegt nur etwa zwei Gramm, so viel wie zwei Büroklammern.
+Tierrekorde|3|Welches Tier schlägt so schnell zu, dass das Wasser an seinen Keulen zu kochen scheint?|Fangschreckenkrebs;;Hummer;;Seestern;;Oktopus|Mit dem Schlag zertrümmert er Muscheln und manchmal sogar Aquarienglas.
+Tierrekorde|2|Welche dieser Tiere können über 100 Jahre alt werden?|+Riesenschildkröte;;+Grönlandwal;;-Hund;;-Kaninchen;;-Hausmaus|In einem Grönlandwal steckte eine über 100 Jahre alte Harpunenspitze.
+Tierrekorde|2|Das Herz eines Kolibris schlägt schneller als das eines Elefanten.|W|Beim Kolibri schlägt es im Flug bis über 1.000-mal pro Minute, beim Elefanten etwa 30-mal.
+Tierspuren und Tierlaute|1|Welches Tier ruft „Muh“?|Kuh;;Schaf;;Huhn;;Pferd|Kälber und Mütter erkennen einander an der Stimme.
+Tierspuren und Tierlaute|1|Welches Tier macht „Iah“?|Esel;;Pferd;;Ziege;;Kamel|So heißt auch der traurige Freund von Pu dem Bären.
+Tierspuren und Tierlaute|1|Welches Tier kräht am frühen Morgen?|Hahn;;Ente;;Gans;;Taube|Eine innere Uhr sagt ihm schon vor der Dämmerung, dass bald Morgen ist.
+Tierspuren und Tierlaute|1|Welcher Vogel ruft im Frühling seinen eigenen Namen?|Kuckuck;;Amsel;;Star;;Buchfink|Nur das Männchen ruft so. Das Weibchen klingt eher wie ein blubberndes Trillern.
+Tierspuren und Tierlaute|1|Welches Tier grunzt?|Schwein;;Schaf;;Esel;;Gans|Mit kurzen und langen Tönen verrät es, ob es sich wohlfühlt.
+Tierspuren und Tierlaute|1|Welches Tier heult in der Nacht, um sein Rudel zu rufen?|Wolf;;Fuchs;;Dachs;;Luchs|Mit dem Mond hat das Heulen nichts zu tun.
+Tierspuren und Tierlaute|1|Ein Schaf blökt.|W|Muttertiere finden ihr Junges in einer großen Herde an genau diesem Ruf.
+Tierspuren und Tierlaute|1|Mäuse bellen, wenn sie Angst haben.|F|Mäuse fiepen. Viele ihrer Laute sind so hoch, dass wir sie gar nicht hören.
+Tierspuren und Tierlaute|1|Welches Geräusch macht eine wütende Katze?|Fauchen;;Schnurren;;Zirpen;;Gackern|Dazu macht sie einen Buckel und sträubt das Fell, um größer zu wirken.
+Tierspuren und Tierlaute|1|Was macht eine Henne oft, nachdem sie ein Ei gelegt hat?|Sie gackert;;Sie kräht;;Sie schnattert;;Sie gurrt|Ihre Küken lockt sie dagegen mit einem leisen Glucken.
+Tierspuren und Tierlaute|1|Welche Tiere gurren?|Tauben;;Krähen;;Möwen;;Gänse|Das Männchen verbeugt sich dabei oft vor dem Weibchen und dreht sich im Kreis.
+Tierspuren und Tierlaute|2|Wie nennt man den lauten Ruf des Rothirschs im Herbst?|Röhren;;Balzen;;Blöken;;Knurren|Damit fordert er seine Rivalen heraus. Diese Zeit nennt man Brunft.
+Tierspuren und Tierlaute|2|Wie warnt ein Murmeltier seine Familie vor dem Adler?|Mit einem schrillen Pfiff;;Mit lautem Bellen;;Mit Trommeln;;Mit einem Farbwechsel|Genau genommen ist es ein Schrei aus dem Kehlkopf. Dann verschwinden alle im Bau.
+Tierspuren und Tierlaute|2|Welches heimische Waldtier bellt heiser wie ein Hund, wenn es sich erschreckt?|Reh;;Igel;;Feldhase;;Eichhörnchen|Der Jäger nennt diesen Schrecklaut „Schrecken“.
+Tierspuren und Tierlaute|2|Welche Tiere sind für ihre langen Gesänge im Meer berühmt?|Buckelwale;;Seehunde;;Haie;;Pinguine|Die Männchen einer Gruppe singen alle das gleiche Lied, das sich langsam verändert.
+Tierspuren und Tierlaute|1|Welches Tier hinterlässt oft Abdrücke in U-Form?|Das Pferd;;Der Hund;;Die Ente;;Der Bär|Bei beschlagenen Tieren drückt sich das Hufeisen in den Boden.
+Tierspuren und Tierlaute|2|Wie unterscheidet man Hunde- und Katzenspuren am leichtesten?|Bei Katzen fehlen die Krallen;;Katzen haben sechs Zehen;;Hunde haben Schwimmhäute;;Katzenspuren sind dreieckig|Hunde können ihre Krallen nicht einziehen, deshalb sind sie im Abdruck zu sehen.
+Tierspuren und Tierlaute|2|Welches Tier hinterlässt Bäume, die wie ein angespitzter Bleistift aussehen?|Biber;;Specht;;Reh;;Marder|Seine Schneidezähne sind orange, weil Eisen im Zahnschmelz sie besonders hart macht.
+Tierspuren und Tierlaute|2|Wer hat den Zapfen wohl abgenagt, wenn nur die Spindel mit ein paar Schuppen übrig ist?|Ein Eichhörnchen;;Ein Buntspecht;;Ein Fuchs;;Ein Regenwurm|Mäuse nagen sauberer. Beim Specht sehen die Schuppen zerhackt aus.
+Tierspuren und Tierlaute|1|Welches Tier wirft kleine Erdhügel auf der Wiese auf?|Maulwurf;;Hase;;Igel;;Frosch|Er frisst keine Wurzeln, sondern vor allem Regenwürmer und Insektenlarven.
+Tierspuren und Tierlaute|2|Welche Spur hinterlassen Wildschweine auf Wiesen?|Aufgewühlten Boden;;Runde Steinkreise;;Kleine Sandburgen;;Gerade Furchen|Mit dem Rüssel suchen sie nach Wurzeln, Würmern und Larven.
+Tierspuren und Tierlaute|1|Welche Tiere hinterlassen beim Kriechen eine glänzende Schleimspur?|Schnecken;;Käfer;;Raupen;;Asseln|Der Schleim ist so gut, dass sie sogar über scharfe Kanten kriechen können.
+Tierspuren und Tierlaute|3|Welches Tier setzt beim Hoppeln die Hinterpfoten vor die Vorderpfoten?|Feldhase;;Fuchs;;Dachs;;Reh|Dadurch entsteht im Schnee eine Spur, die wie ein Y aussieht.
+Tierspuren und Tierlaute|1|Welche dieser Tiere und Laute passen zusammen?|+Pferd – wiehern;;+Ente – schnattern;;-Biene – zwitschern;;-Schwein – miauen|Bienen summen, weil ihre Flügel über 200-mal in der Sekunde schlagen.
+Tierspuren und Tierlaute|1|Welches Geräusch macht ein Frosch im Teich?|Er quakt;;Er piept;;Er zirpt;;Er heult|Der heimische Laubfrosch ist nur so groß wie ein Daumen und trotzdem sehr laut.
+Tierspuren und Tierlaute|2|Wie verständigen sich Elefanten über mehrere Kilometer?|Mit sehr tiefen Tönen;;Mit Rauchzeichen;;Mit Lichtsignalen;;Mit Klopfzeichen an Bäumen|Diese Laute nennt man Infraschall. Menschen können sie kaum hören.
+Tierspuren und Tierlaute|1|Fische können überhaupt keine Geräusche machen.|F|Manche knurren oder trommeln mit ihrer Schwimmblase, zum Beispiel der Knurrhahn.
+Haustiere|1|Welche Haustiere leben im Aquarium?|Goldfische;;Hamster;;Wellensittiche;;Kaninchen|In einem runden Glas fühlen sie sich nicht wohl, sie brauchen viel Platz.
+Haustiere|1|Wann ist ein Goldhamster besonders munter?|Abends und nachts;;Am Vormittag;;Nur am Mittag;;Nur im Winter|Darum sollte man ihn tagsüber in Ruhe schlafen lassen.
+Haustiere|1|Was brauchen alle Haustiere jeden Tag?|Frisches Wasser;;Ein Bad;;Süßigkeiten;;Ein neues Spielzeug|Wer in den Urlaub fährt, sollte deshalb rechtzeitig jemanden zum Versorgen suchen.
+Haustiere|1|Wie heißt der Arzt für Hunde, Katzen und andere Tiere?|=Tierarzt;;Tierärztin;;Veterinär;;Veterinärin|Für diesen Beruf muss man an einer Universität studieren.
+Haustiere|1|Schokolade ist für Hunde und Katzen gesund.|F|Sie enthält Theobromin, das für Hunde und Katzen giftig ist.
+Haustiere|2|Womit putzen Chinchillas gern ihr dichtes Fell?|Mit einem Sandbad;;Mit einem Wasserbad;;Mit Moos;;Mit Öl|Wasser würde im dichten Fell kaum trocknen. Die Tiere stammen aus den Anden.
+Haustiere|2|Welche dieser Haustiere brauchen unbedingt Artgenossen?|+Wellensittiche;;+Farbratten;;+Nymphensittiche;;-Goldhamster|Goldhamster sind Einzelgänger und streiten sich, wenn sie zusammen leben müssen.
+Haustiere|2|Aus welchem Land stammt der wilde Goldhamster?|Syrien;;Schweden;;Brasilien;;Australien|Viele Hamster in unseren Zimmern stammen von einer einzigen Familie ab, die 1930 gefangen wurde.
+Haustiere|2|Meerschweinchen können Vitamin C nicht selbst herstellen.|W|Darum brauchen sie jeden Tag frisches Gemüse wie Paprika. Auch Menschen fehlt diese Fähigkeit.
+Haustiere|2|Welcher oft gelbe Käfigvogel stammt von Inseln im Atlantik?|Kanarienvogel;;Zebrafink;;Nymphensittich;;Beo|Bergleute nahmen ihn früher mit, weil er giftiges Gas eher bemerkte als sie.
+Haustiere|2|Woran erkennt man bei den meisten Wellensittichen das Männchen?|Blaue Haut am Schnabel;;Rote Füße;;Längere Krallen;;Ein gelber Bauch|Bei erwachsenen Weibchen ist diese „Wachshaut“ meist bräunlich.
+Haustiere|3|Von welchem Fisch stammt der Goldfisch ab?|Von einer Karauschenart;;Vom Hecht;;Von einer Forellenart;;Vom Clownfisch|In China züchtete man ihn schon vor rund 1.000 Jahren.
+Haustiere|2|Wie viele Tage dauert die Schwangerschaft einer Katze ungefähr?|~63;;10;;300;;10;;Tage|Bei Hunden dauert sie fast genauso lang.
+Haustiere|1|Welches Haustier hat lange Ohren und mümmelt gern Löwenzahn?|Kaninchen;;Hamster;;Katze;;Goldfisch|Mit den Ohren kann es auch überschüssige Körperwärme abgeben.
+Haustiere|3|Welche Tiere hielten Menschen vor rund 10.000 Jahren als erste Nutztiere?|Schafe und Ziegen;;Hühner und Gänse;;Pferde und Esel;;Kamele und Lamas|Das geschah in Vorderasien. Nur der Hund lebte schon früher beim Menschen.
+Haustiere|2|Was setzt der Tierarzt einem Hund zur Kennzeichnung unter die Haut?|Einen Mikrochip;;Eine Batterie;;Einen Magneten;;Eine Goldmünze|Er ist so groß wie ein Reiskorn. Damit findet man bei Fundtieren die Besitzer.
+Katzen|1|Katzen landen bei einem Sturz meistens auf den Pfoten.|W|Sie drehen sich in der Luft blitzschnell um. Verletzen können sie sich trotzdem.
+Katzen|1|Was machen Katzen mit ihrer rauen Zunge oft?|Ihr Fell putzen;;Nüsse knacken;;Holz sägen;;Löcher graben|Winzige Häkchen darauf wirken wie eine Bürste.
+Katzen|2|Welche Farbkombination haben fast immer nur weibliche Katzen?|Schwarz, Rot und Weiß;;Nur Schwarz;;Schwarz und Weiß;;Nur Weiß|In vielen Ländern gelten solche dreifarbigen „Glückskatzen“ als Glücksbringer.
+Katzen|2|Welche Katzenrasse hat kaum Fell und wirkt nackt?|Sphynx;;Perser;;Maine Coon;;Britisch Kurzhaar|Ihre Haut muss man regelmäßig waschen, weil kein Fell den Talg aufnimmt.
+Katzen|2|Welche besonders große Katzenrasse kommt aus den USA?|Maine Coon;;Siamkatze;;Burma-Katze;;Abessinier|Ihr langes, dichtes Fell passt zu den kalten Wintern im Nordosten des Landes.
+Katzen|2|Welche alte Hochkultur verehrte Katzen als heilige Tiere?|Ägypter;;Wikinger;;Azteken;;Hunnen|Ihre Göttin Bastet wurde mit dem Kopf einer Katze dargestellt.
+Katzen|2|Warum leuchten Katzenaugen, wenn man sie nachts anstrahlt?|Eine Schicht im Auge wirkt wie ein Spiegel;;Sie erzeugen selbst Strahlen;;Sie sind mit Tränen gefüllt;;Sie laden sich tagsüber auf|So nutzt das Auge schwaches Licht zweimal. Nach diesem Vorbild entstanden Reflektoren.
+Katzen|3|Auf welche Pflanze reagieren viele Katzen wie verzaubert?|Katzenminze;;Petersilie;;Lavendel;;Klee|Sie wälzen sich darin. Wahrscheinlich hält der Duftstoff auch Mücken fern.
+Katzen|1|Milch ist für erwachsene Katzen das gesündeste Getränk.|F|Viele bekommen davon Durchfall, weil sie Milchzucker schlecht verdauen. Wasser ist besser.
+Hunde|1|Was tun Hunde bei Hitze, um sich abzukühlen?|Sie hecheln;;Sie bellen;;Sie wälzen sich;;Sie niesen|Schweißdrüsen haben sie fast nur an den Pfoten.
+Hunde|1|Wie heißt ein Hund, der blinde Menschen sicher durch die Stadt begleitet?|Blindenführhund;;Hütehund;;Jagdhund;;Wachhund|Er zeigt Treppen und Ampeln an und darf auch dem Befehl nicht folgen, wenn Gefahr droht.
+Hunde|1|Welche Hunde ziehen im hohen Norden Schlitten?|Huskys;;Dackel;;Möpse;;Pudel|Ihr dichtes Fell hält sie auch bei minus 40 Grad warm.
+Hunde|1|Wenn ein Hund mit dem Schwanz wedelt, freut er sich immer.|F|Wedeln zeigt nur Aufregung. Man muss auch auf Ohren, Haltung und Blick achten.
+Hunde|2|Welche Hunderasse ist die kleinste?|Chihuahua;;Zwergpudel;;Mops;;Jack Russell Terrier|Ihr Name kommt von einem Bundesstaat in Mexiko.
+Hunde|1|Welche dieser Hunderassen ist am größten?|Deutsche Dogge;;Beagle;;Cocker Spaniel;;Dackel|Einzelne Tiere wurden bis zur Schulter über einen Meter hoch.
+Hunde|2|Welcher Hund wartete in Tokio jahrelang am Bahnhof auf sein verstorbenes Herrchen?|Hachiko;;Lassie;;Barry;;Struppi|Am Bahnhof Shibuya steht ein Denkmal für ihn, an dem sich viele Leute verabreden.
+Hunde|2|Welcher Hund flog 1957 als erstes Tier in eine Umlaufbahn um die Erde?|Laika;;Belka;;Rex;;Snoopy|Die Hündin lebte vorher als Streunerin in Moskau.
+Hunde|2|Wie heißt der weiße Hund von Tim aus den Comics von Hergé?|Struppi;;Idefix;;Snoopy;;Pluto|Im französischen Original heißt er Milou.
+Hunde|2|Welche Hunderasse hat eine blaue Zunge?|Chow-Chow;;Pudel;;Boxer;;Beagle|Welpen kommen mit rosa Zunge zur Welt, die sich nach einigen Wochen verfärbt.
+Hunde|2|Was ist bei jedem Hund so einmalig wie unser Fingerabdruck?|Der Abdruck der Nase;;Die Form der Ohren;;Die Farbe des Fells;;Die Länge des Schwanzes|In manchen Ländern hilft er deshalb beim Wiederfinden entlaufener Hunde.
+Hunde|3|Welche Hunderasse ist nach einem Steuereintreiber aus Apolda benannt?|Dobermann;;Rottweiler;;Weimaraner;;Hovawart|Friedrich Louis Dobermann züchtete im 19. Jahrhundert wachsame Begleiter.
+Hunde|3|Welcher Windhund gilt als schnellste Hunderasse?|Greyhound;;Whippet;;Bernhardiner;;Afghane|Er erreicht auf kurzer Strecke rund 70 Kilometer pro Stunde.
+Kaninchen|1|Was machen Kaninchen oft, wenn sie sich freuen?|Luftsprünge;;Kopfstand;;Purzelbäume;;Gleitflüge|Dabei drehen sie sich oft in der Luft. Halter nennen das auch „Binky“.
+Kaninchen|1|Kaninchen wohnen in der Natur in unterirdischen Bauen.|W|Feldhasen dagegen ruhen nur in einer flachen Mulde, der Sasse.
+Kaninchen|2|Welche Kaninchenrasse hat Ohren, die nach unten hängen?|Widderkaninchen;;Hermelinkaninchen;;Löwenkopf;;Hasenkaninchen|Der Name kommt von der Ähnlichkeit mit den Hörnern eines Schafbocks.
+Kaninchen|2|Welche Kaninchen liefern besonders weiche Wolle?|Angorakaninchen;;Widderkaninchen;;Zwergkaninchen;;Wildkaninchen|Der Name erinnert an die türkische Stadt Ankara, die früher Angora hieß.
+Kaninchen|2|Kaninchen und Feldhasen können gemeinsame Junge bekommen.|F|Sie sind zwar verwandt, haben aber eine unterschiedliche Zahl von Chromosomen.
+Kaninchen|3|Von wo stammt das europäische Wildkaninchen ursprünglich?|Von der Iberischen Halbinsel;;Aus Skandinavien;;Aus Sibirien;;Von den Britischen Inseln|Erst Menschen brachten es in viele andere Gegenden, oft als Fleischlieferant.
+Obst und Gemüse|1|Welches Obst ist krumm und gelb?|Banane;;Pflaume;;Kirsche;;Erdbeere|Sie wächst nach oben zum Licht hin und biegt sich dabei.
+Obst und Gemüse|1|Welches Gemüse ist lang, orange und wächst in der Erde?|Karotte;;Gurke;;Zucchini;;Porree|Ihre Farbe kommt vom Carotin. Der Körper macht daraus Vitamin A für die Augen.
+Obst und Gemüse|1|Welches Gemüse bringt uns beim Schneiden zum Weinen?|Zwiebel;;Gurke;;Kürbis;;Karotte|Ein scharfer, schwefelhaltiger Stoff steigt auf und reizt die Augen.
+Obst und Gemüse|1|Aus welchem Gemüse wird Sauerkraut gemacht?|Weißkohl;;Spinat;;Rotkohl;;Kopfsalat|Milchsäurebakterien machen ihn haltbar. Seefahrer aßen ihn gegen Skorbut.
+Obst und Gemüse|1|Wie heißen getrocknete Weintrauben?|Rosinen;;Datteln;;Feigen;;Mandeln|Beim Trocknen verschwindet Wasser, der Zucker bleibt. Darum sind sie so süß.
+Obst und Gemüse|1|Aus welchem Gemüse schnitzt man zu Halloween Laternen?|Kürbis;;Kohlrabi;;Rettich;;Aubergine|In Irland nahm man früher dafür Rüben.
+Obst und Gemüse|1|Welche Frucht hat ihre kleinen Kerne außen?|Erdbeere;;Himbeere;;Kirsche;;Apfel|Die gelben Körnchen sind in Wahrheit winzige Nüsschen.
+Obst und Gemüse|1|Was wird aus Tomaten für Pommes gern gemacht?|Ketchup;;Senf;;Mayonnaise;;Honig|Der rote Farbstoff Lycopin bleibt auch beim Kochen erhalten.
+Obst und Gemüse|1|Welche saure gelbe Frucht träufelt man gern über Fisch?|Zitrone;;Banane;;Birne;;Mango|Ihr Saft verhindert auch, dass aufgeschnittene Äpfel braun werden.
+Obst und Gemüse|1|Aus welcher Pflanze macht man Popcorn?|Mais;;Weizen;;Reis;;Hafer|Das Wasser im Korn wird zu Dampf und sprengt beim Erhitzen die Schale.
+Obst und Gemüse|1|Kartoffeln wachsen unter der Erde.|W|Sie sind keine Wurzeln, sondern verdickte Sprosse, in denen die Pflanze Stärke speichert.
+Obst und Gemüse|1|Ananas wachsen auf hohen Bäumen.|F|Sie wachsen dicht über dem Boden, mitten in einem Büschel stacheliger Blätter.
+Obst und Gemüse|2|Tomaten sind botanisch gesehen Beeren.|W|Auch Gurken, Bananen und Kürbisse zählen für Botaniker dazu, Erdbeeren und Himbeeren nicht.
+Obst und Gemüse|2|Welches Gemüse sticht man im Frühling als weiße Stangen aus Erdwällen?|Spargel;;Lauch;;Rettich;;Schwarzwurzel|Unter der Erde bleibt er weiß. An der Sonne wird er grün.
+Obst und Gemüse|2|Bis zu welchem Tag im Juni wird in Deutschland traditionell Spargel gestochen?|24. Juni;;1. Juni;;6. Juni;;30. Juni|An diesem Johannistag endet die Ernte, damit die Pflanzen Kraft für das nächste Jahr sammeln.
+Obst und Gemüse|2|Aus welcher Pflanze wird in Deutschland der meiste Haushaltszucker gewonnen?|=Zuckerrübe;;Zuckerrüben;;Rübe;;Rüben|Eine Rübe enthält fast ein Fünftel ihres Gewichts an Zucker.
+Obst und Gemüse|2|Aus welcher Frucht macht man Guacamole?|Avocado;;Gurke;;Kiwi;;Limette|Ihr Name geht auf die Sprache der Azteken in Mexiko zurück.
+Obst und Gemüse|2|Woraus besteht Hummus vor allem?|Kichererbsen;;Kartoffeln;;Linsen;;Auberginen|Dazu kommt Sesampaste. Der Name ist einfach das arabische Wort für die Hauptzutat.
+Obst und Gemüse|2|Was isst man beim Blumenkohl?|Die unreife Blüte;;Die Wurzel;;Die Samen;;Die Früchte|Seine Blätter schützen ihn vor der Sonne, deshalb bleibt er weiß.
+Obst und Gemüse|3|Welchen Salat nennt man auch „Rapunzel“ wie im Märchen?|Feldsalat;;Rucola;;Eisbergsalat;;Endivie|In Österreich heißt er Vogerlsalat, in der Schweiz Nüsslisalat.
+Obst und Gemüse|2|Welche dieser Pflanzen gehören zu den Hülsenfrüchten?|+Erbse;;+Linse;;+Erdnuss;;-Walnuss;;-Mais|Sie enthalten viel Eiweiß und verbessern mit ihren Wurzeln sogar den Boden.
+Obst und Gemüse|2|Welche dieser Pflanzen kamen erst nach Kolumbus aus Amerika nach Europa?|+Tomate;;+Paprika;;+Kartoffel;;-Karotte;;-Weißkohl|Auch Mais, Kakao und Kürbis stammen aus Amerika.
+Obst und Gemüse|2|Sortiere das Obst nach seiner Größe – vom kleinsten zum größten.|>Heidelbeere;;Kirsche;;Apfel;;Wassermelone|Einzelne Wassermelonen wurden schon über 100 Kilogramm schwer.
+Obst und Gemüse|2|Wie viel Prozent einer Gurke sind ungefähr Wasser?|~96;;10;;100;;5;;Prozent|Darum erfrischt sie im Sommer und hat kaum Kalorien.
+Obst und Gemüse|3|Mit welchem Gas werden grüne Bananen in Reifekammern gelb gemacht?|Ethen;;Helium;;Sauerstoff;;Neon|Auch reife Äpfel geben es ab. Neben ihnen werden andere Früchte schneller reif.
+Obst und Gemüse|3|Welche Frucht riecht so streng, dass sie in Asien in vielen Hotels verboten ist?|Durian;;Litschi;;Papaya;;Mangostane|Trotz des Geruchs gilt sie vielen als „König der Früchte“.
+Obst und Gemüse|3|Welches Gemüse ist, botanisch gesehen, eine Blütenknospe einer Distel?|Artischocke;;Fenchel;;Rosenkohl;;Pastinake|Lässt man sie stehen, öffnet sich eine große violette Blüte.
+Obst und Gemüse|2|Welche Pflanze färbt im Mai Felder leuchtend gelb und liefert Speiseöl?|Raps;;Weizen;;Kartoffel;;Lein|Auch Biodiesel wird daraus gemacht. Für Bienen sind die Felder ein Festmahl.
+Obst und Gemüse|3|Wie heißt der Stoff, der Chilischoten scharf macht?|Capsaicin;;Koffein;;Carotin;;Menthol|Vögel spüren die Schärfe nicht. Sie fressen die Früchte und verbreiten die Samen.
+Obst und Gemüse|1|Welches grüne Gemüse sieht aus wie ein kleiner Baum?|Brokkoli;;Gurke;;Kopfsalat;;Erbse|Er ist eng mit dem Blumenkohl verwandt und voller Vitamin C.
+Obst und Gemüse|1|Grüne Paprika sind meistens unreif geerntete Paprika.|W|Reif werden sie je nach Sorte rot, gelb oder orange. Rote sind süßer und enthalten mehr Vitamin C.
+Obst und Gemüse|1|Welche Knolle reibt man für Reibekuchen und Puffer?|Kartoffel;;Rote Bete;;Sellerie;;Kohlrabi|In Bayern heißt das Gericht Reiberdatschi, in Köln Rievkooche.
+Blumen|1|Welche rote Blume verschenken Verliebte besonders gern?|Rose;;Tulpe;;Gänseblümchen;;Narzisse|Ihre „Dornen“ sind botanisch Stacheln, denn sie sitzen nur auf der Haut des Stängels.
+Blumen|1|Welche kleine weiße Blume blüht oft schon, wenn noch Schnee liegt?|Schneeglöckchen;;Sonnenblume;;Aster;;Rose|In der Zwiebel hat sie seit dem Vorjahr Kraft gespeichert.
+Blumen|1|Welche Blume ist rot, hat zarte Blätter und wächst oft im Kornfeld?|Klatschmohn;;Enzian;;Maiglöckchen;;Krokus|Jede Blüte hält nur zwei bis drei Tage.
+Blumen|1|Welche gelbe Frühlingsblume heißt auch Osterglocke?|Narzisse;;Tulpe;;Krokus;;Primel|Sie ist giftig, deshalb lassen Wühlmäuse ihre Zwiebeln liegen.
+Blumen|1|Für welche Blumen sind die Niederlande besonders berühmt?|Tulpen;;Orchideen;;Edelweiß;;Lavendel|Im 17. Jahrhundert kostete manche Zwiebel dort so viel wie ein Haus.
+Blumen|1|Welche Wiesenblume zupft man bei „Er liebt mich, er liebt mich nicht“?|Gänseblümchen;;Tulpe;;Lilie;;Klatschmohn|Nachts und bei Regen schließt es sein Köpfchen.
+Blumen|1|Was lockt Bienen mit Farbe und Duft an?|Blüten;;Wurzeln;;Baumrinde;;Zwiebeln|Bienen sehen sogar ultraviolette Muster, die für uns unsichtbar sind.
+Blumen|1|Die Kerne der Sonnenblume kann man essen.|W|Aus ihnen presst man auch Öl. In einem Kopf können über 1.000 stecken.
+Blumen|1|Maiglöckchen sind essbar und schmecken gut im Salat.|F|Sie sind sehr giftig und werden manchmal mit Bärlauch verwechselt.
+Blumen|2|Welche Blume der Alpen hat weiße, filzige Blätter und steht unter Naturschutz?|=Edelweiß;;Edelweiss;;Edelweis|Der Filz schützt vor starker Sonne und Austrocknung im Hochgebirge.
+Blumen|2|Welche violette Pflanze färbt im Sommer die Felder der Provence?|Lavendel;;Raps;;Flieder;;Veilchen|Ihr Duft soll beruhigen und Motten aus dem Kleiderschrank fernhalten.
+Blumen|2|Welche blaue Blume hat angeblich ihren Namen von einer Bitte an die Liebste?|Vergissmeinnicht;;Kornblume;;Enzian;;Glockenblume|Auch im Englischen heißt sie fast genauso: „Forget-me-not“.
+Blumen|2|Aus welcher Blume gewinnt man Safran, das teuerste Gewürz der Welt?|Krokus;;Tulpe;;Lilie;;Mohn|Für ein Kilogramm muss man weit über 100.000 Blüten von Hand pflücken.
+Blumen|2|Von welcher Pflanzenfamilie stammt die Vanille?|Orchideen;;Rosen;;Lilien;;Kakteen|Die Schoten entstehen aus Blüten, die Menschen meist von Hand bestäuben.
+Blumen|2|Welche Blume öffnet sich erst am Abend und lockt Nachtfalter an?|Nachtkerze;;Sonnenblume;;Gänseblümchen;;Krokus|Das Aufgehen dauert nur Minuten, man kann dabei zusehen.
+Blumen|2|Welche Farbe haben die Blüten der Hortensie oft in sehr saurem Boden?|Blau;;Schwarz;;Gelb;;Grün|In kalkreichem Boden werden dieselben Pflanzen eher rosa.
+Blumen|2|Welche dieser Blumen wachsen aus einer Zwiebel?|+Tulpe;;+Narzisse;;+Schneeglöckchen;;-Sonnenblume;;-Klatschmohn|Man steckt sie im Herbst in die Erde, damit sie im Frühling blühen.
+Blumen|2|Sortiere die Blumen nach ihrer Blütezeit im Jahr – von früh nach spät.|>Schneeglöckchen;;Tulpe;;Sonnenblume;;Herbstaster|So finden Bienen und Hummeln vom Winterende bis zum Herbst Nahrung.
+Blumen|3|Welche Blüte ist die größte einzelne Blüte der Welt?|Rafflesia;;Titanwurz;;Seerose;;Sonnenblume|Sie wird bis zu einem Meter breit und stinkt nach Aas, um Fliegen anzulocken.
+Blumen|3|Welche giftige Pflanze lieferte früher ein Mittel für das Herz?|Fingerhut;;Kamille;;Löwenzahn;;Ringelblume|Ihr lateinischer Name ist Digitalis. Schon wenige Blätter können tödlich sein.
+Blumen|3|Wie heißt die japanische Kunst, Blumen zu stecken?|Ikebana;;Origami;;Bonsai;;Haiku|Dabei sind die leeren Räume zwischen den Zweigen genauso wichtig wie die Blüten.
+Blumen|3|Die heilige Lotusblume bleibt sauber, weil Wasser und Schmutz von ihr abperlen.|W|Winzige Noppen auf den Blättern sind der Grund. Nach diesem Vorbild gibt es Fassadenfarben.
+Blumen|1|Wie heißt der Teil, der eine Blume in der Erde festhält?|Wurzel;;Blüte;;Knospe;;Stängel|Er nimmt außerdem Wasser und Mineralstoffe auf.
+Blumen|1|Was sollte man tun, damit Schnittblumen länger halten?|Die Stiele frisch anschneiden;;Die Blüten abzupfen;;Sie in die Sonne legen;;Salz ins Wasser geben|Durch die offene Schnittstelle können sie wieder gut Wasser ziehen.
+Blumen|2|Welche blaue Blume wuchs früher überall zwischen dem Getreide?|Kornblume;;Enzian;;Veilchen;;Leberblümchen|Unkrautmittel machten sie selten. In Blühstreifen sieht man sie wieder öfter.
+Blumen|3|Woran erkennt man die Echte Kamille?|Am hohlen Blütenboden;;An blauen Blüten;;An dicken Dornen;;An runden Beeren|Schneidet man das gelbe Köpfchen durch, sieht man die Höhle. Der Tee hilft bei Bauchweh.
+Bäume|1|Wie heißen die Blätter der Nadelbäume?|Nadeln;;Dornen;;Schuppen;;Borsten|Sie haben eine Wachsschicht und verdunsten im Winter kaum Wasser.
+Bäume|1|An welchem Baum wachsen die braunen Früchte, aus denen Kinder im Herbst Männchen basteln?|Rosskastanie;;Birke;;Weide;;Pappel|Ihre stacheligen Hüllen platzen beim Herunterfallen auf.
+Bäume|1|Was fällt im Herbst von den Laubbäumen?|Das Laub;;Die Rinde;;Die Wurzeln;;Der Stamm|So verdunsten sie im Winter kein Wasser, wenn der Boden gefroren ist.
+Bäume|1|Welcher Baum hat Zapfen?|Fichte;;Ahorn;;Linde;;Weide|Bei trockenem Wetter öffnen sich Zapfen, bei feuchtem schließen sie sich.
+Bäume|1|Von welchem Baum stammen die „Nasenzwicker“, die wie Hubschrauber fliegen?|Ahorn;;Eiche;;Tanne;;Buche|Der Flügel bremst den Fall, und der Wind trägt den Samen weiter.
+Bäume|1|Wie heißt die äußere Schicht, die den Baumstamm schützt?|Rinde;;Mark;;Harz;;Laub|Ist sie rundherum entfernt, stirbt der Baum, weil seine Leitungen zerstört sind.
+Bäume|1|Welche Frucht wächst hoch oben an Palmen am Strand?|Kokosnuss;;Ananas;;Walnuss;;Melone|Sie schwimmt und kann über das Meer zu fernen Inseln treiben.
+Bäume|1|Alle Bäume verlieren im Winter ihre Blätter oder Nadeln.|F|Tannen, Fichten und Kiefern bleiben grün. Sie erneuern ihre Nadeln nach und nach.
+Bäume|1|Wie nennt man den oberen Teil des Baums mit Ästen und Blättern?|Krone;;Haube;;Mütze;;Schirm|Bei einer alten Buche tragen die Äste mehrere Hunderttausend Blätter.
+Bäume|2|Welcher heimische Nadelbaum hat Zapfen, die aufrecht wie Kerzen auf den Ästen stehen?|Tanne;;Fichte;;Kiefer;;Lärche|Sie zerfallen am Baum. Die „Tannenzapfen“ am Waldboden stammen meist von der Fichte.
+Bäume|2|Welcher Laubbaum ist in Deutschlands Wäldern am häufigsten?|Buche;;Birke;;Linde;;Kastanie|Ohne den Menschen wäre sie hier wohl fast überall der wichtigste Baum.
+Bäume|2|Welcher Baum hat herzförmige Blätter und duftende Blüten für Tee?|Linde;;Eiche;;Esche;;Pappel|Früher stand er oft mitten im Dorf. Dort traf man sich zum Tanzen und Beraten.
+Bäume|2|Aus welchem Baum zapft man in Kanada süßen Sirup?|=Ahorn;;Zuckerahorn;;Zucker-Ahorn;;Ahornbaum|Für einen Liter Sirup braucht man etwa 40 Liter Saft.
+Bäume|2|Welcher Baum wächst gern am Wasser und lässt sich gut zum Korbflechten nutzen?|Weide;;Tanne;;Eiche;;Walnuss|Aus ihrer Rinde nutzte man früher ein Mittel gegen Schmerzen.
+Bäume|2|Welche Bäume in Kalifornien gehören zu den höchsten der Welt?|Küstenmammutbäume;;Affenbrotbäume;;Olivenbäume;;Rotbuchen|Der höchste bekannte Baum ist über 115 Meter hoch und heißt Hyperion.
+Bäume|2|Welcher dickstämmige Baum Afrikas speichert viel Wasser im Stamm?|Affenbrotbaum;;Kokospalme;;Zypresse;;Olivenbaum|Er heißt auch Baobab. Im Buch „Der kleine Prinz“ spielt er ebenfalls eine Rolle.
+Bäume|2|Woraus werden Flaschenkorken gemacht?|Aus der Rinde einer Eiche;;Aus den Wurzeln der Birke;;Aus dem Harz der Kiefer;;Aus dem Holz der Palme|Die Bäume werden etwa alle neun Jahre geschält, ohne dass sie dabei sterben.
+Bäume|2|Aus welchem Rohstoff vom Baum wird Naturkautschuk gewonnen?|Milchsaft;;Blätter;;Früchte;;Blüten|Für Autoreifen ist er bis heute wichtig. Man ritzt dazu vorsichtig die Rinde ein.
+Bäume|2|Welche dieser Bäume sind Nadelbäume?|+Kiefer;;+Lärche;;+Eibe;;-Esche;;-Erle|Fast alle Teile der Eibe sind sehr giftig.
+Bäume|2|Welche dieser Bäume sind Laubbäume?|+Pappel;;+Ulme;;+Erle;;-Fichte;;-Douglasie|Die schwarzen kleinen „Zapfen“ der Erle sind ihre verholzten Fruchtstände.
+Bäume|3|Woraus entsteht Bernstein?|Aus dem Harz urzeitlicher Bäume;;Aus versteinertem Honig;;Aus abgekühlter Lava;;Aus altem Glas|Nach Stürmen findet man ihn am Strand der Ostsee. Er schwimmt in Salzwasser.
+Bäume|3|Welcher Baum gilt als „lebendes Fossil“ und hat fächerförmige Blätter?|Ginkgo;;Platane;;Ulme;;Eberesche|Schon zur Zeit der Dinosaurier gab es seine Verwandten.
+Bäume|3|Welcher Baum liefert eines der leichtesten Hölzer, gut für Modellflugzeuge?|Balsabaum;;Eiche;;Ebenholzbaum;;Buche|Thor Heyerdahl baute aus solchen Stämmen 1947 sein Floß Kon-Tiki.
+Bäume|2|Eichen können über 500 Jahre alt werden.|W|In Mecklenburg stehen die Ivenacker Eichen. Die älteste ist wohl um die 1.000 Jahre alt.
+Bäume|3|Welcher Baum trägt rote „Vogelbeeren“?|Eberesche;;Linde;;Buche;;Hainbuche|Über 60 Vogelarten fressen die Früchte. Für uns schmecken sie roh sehr bitter.
+Bäume|2|Wie viele Liter Wasser kann eine große Buche an einem heißen Sommertag ungefähr verdunsten?|~400;;1;;1000;;200;;Liter|Dadurch kühlt sie die Umgebung wie eine Klimaanlage.
+Bäume|1|Dicke Bäume sind mit ihren Wurzeln fest im Boden verankert.|W|Meist reicht das Geflecht zur Seite viel weiter als die Krone.
+Bäume|1|Der Zweig welches Baumes ist mit einer Taube ein Zeichen für Frieden?|Olivenbaum;;Zitronenbaum;;Dattelpalme;;Mandelbaum|Manche dieser Bäume rund um das Mittelmeer sind weit über tausend Jahre alt.
+Pilze|1|Welche zwei Teile sieht man bei vielen Waldpilzen über der Erde?|Hut und Stiel;;Blatt und Blüte;;Ast und Rinde;;Kern und Schale|Der größte Teil des Pilzes wächst als feines Geflecht unsichtbar im Boden.
+Pilze|1|Welcher Pilz liegt oft auf der Pizza und wird meist gezüchtet?|Champignon;;Steinpilz;;Fliegenpilz;;Morchel|Sein Name ist einfach das französische Wort für Pilz.
+Pilze|1|Unbekannte Waldpilze darf man einfach probieren, wenn sie gut riechen.|F|Manche Giftpilze riechen angenehm. Pilzberater helfen beim Bestimmen.
+Pilze|1|Welcher gelbe Speisepilz heißt in Österreich „Eierschwammerl“?|=Pfifferling;;Pfifferlinge;;Pfiferling|Man kann ihn kaum züchten, denn er lebt mit Bäumen zusammen.
+Pilze|1|In welcher Jahreszeit findet man die meisten Waldpilze?|Im Herbst;;Im Winter;;Im Vorfrühling;;Im Frühsommer|Sie mögen es feucht und mild, zum Beispiel nach einigen Regentagen.
+Pilze|1|Pilze brauchen Sonnenlicht, um zu wachsen.|F|Sie ernähren sich von anderen Lebewesen oder deren Resten und gedeihen auch im Dunkeln.
+Pilze|1|Womit vermehren sich Pilze?|Mit Sporen;;Mit Eiern;;Mit Nüssen;;Mit Beeren|Ein einziger Champignon kann Milliarden davon in die Luft abgeben.
+Pilze|1|Was lässt den Hefeteig aufgehen?|Hefepilze;;Mehlwürmer;;Salz;;Butter|Sie fressen Zucker und erzeugen dabei Kohlendioxid. Die Gasbläschen lockern den Teig.
+Pilze|1|Was sollte man mit Marmelade tun, auf der Schimmel wächst?|Wegwerfen;;Umrühren;;Aufkochen und essen;;Schimmel ablecken|Die feinen Fäden des Pilzes reichen oft unsichtbar tief hinein.
+Pilze|2|Welcher ist der gefährlichste Giftpilz Mitteleuropas?|Grüner Knollenblätterpilz;;Marone;;Parasol;;Hallimasch|Er ist für die meisten tödlichen Pilzvergiftungen verantwortlich. Er schmeckt sogar mild.
+Pilze|2|Welche edlen Pilze sucht man in Südeuropa mit Hunden unter der Erde?|=Trüffel;;Trüffeln;;Trueffel;;die Trüffel|Früher nahm man Schweine, doch die fraßen die teuren Funde gern selbst.
+Pilze|2|Welcher Speisepilz mit dickem Stiel und braunem Hut heißt auch „Herrenpilz“?|Steinpilz;;Morchel;;Champignon;;Pfifferling|Unter dem Hut hat er Röhren wie ein feiner Schwamm und keine Lamellen.
+Pilze|2|Wie nennt man Pilze, die in einem Kreis auf der Wiese wachsen?|Hexenring;;Feenkranz;;Zauberkette;;Teufelsrad|Das Geflecht im Boden wächst nach allen Seiten gleich schnell nach außen.
+Pilze|2|Wie heißt das feine Fadengeflecht eines Pilzes im Boden?|Myzel;;Wurzelstock;;Lamelle;;Plankton|Es besteht aus Fäden, die viel dünner als ein Haar sind.
+Pilze|2|Aus welchem Pilz gewann man das erste Penicillin?|Schimmelpilz;;Fliegenpilz;;Bierhefe;;Steinpilz|Alexander Fleming entdeckte 1928, dass Bakterien in seiner Nähe nicht wuchsen.
+Pilze|2|Durch Kochen werden alle Giftpilze ungefährlich.|F|Das Gift des Knollenblätterpilzes übersteht Kochen, Trocknen und Einfrieren.
+Pilze|2|Welche dieser Pilze sind gute Speisepilze?|+Steinpilz;;+Pfifferling;;+Marone;;-Fliegenpilz;;-Knollenblätterpilz|Die Marone heißt so, weil ihr Hut kastanienbraun ist.
+Pilze|2|Welcher Käse verdankt seine blauen Adern einem Pilz?|Roquefort;;Gouda;;Mozzarella;;Emmentaler|Er reift in feuchten Höhlen in Südfrankreich.
+Pilze|3|Was ist eine Flechte, wie sie auf Steinen und Rinde wächst?|Eine Gemeinschaft aus Pilz und Alge;;Ein kleines Moos;;Eine Art Gras;;Eine junge Baumwurzel|Viele Flechten zeigen saubere Luft an, weil sie bei Abgasen absterben.
+Pilze|3|Was für ein Lebewesen im US-Staat Oregon gilt als eines der größten der Welt?|Ein Hallimasch;;Ein Mammutbaum;;Ein Efeu;;Ein Steinpilz|Sein Geflecht breitet sich im Waldboden über rund neun Quadratkilometer aus.
+Pilze|3|Wie heißt der ohrförmige Pilz, der gern an Holunder wächst?|Judasohr;;Hexenohr;;Elefantenohr;;Teufelsohr|Eng verwandte Arten kennt man aus der chinesischen Küche als Mu-Err.
+Pilze|3|Was passiert mit dem Schopftintling, wenn er alt wird?|Er zerfließt zu schwarzer Tinte;;Er leuchtet im Dunkeln;;Er wird steinhart;;Er färbt sich leuchtend blau|Früher schrieb man mit der dunklen Flüssigkeit sogar.
+Pilze|2|Was passiert mit einem reifen Bovist, wenn man ihn antippt?|Er stößt eine Staubwolke aus;;Er schließt sich;;Er beginnt zu tropfen;;Er rollt weg|Der Staub besteht aus unzähligen Sporen.
+Pilze|1|Fliegenpilze darf man essen, wenn man die weißen Punkte entfernt.|F|Der ganze Pilz ist giftig. Regen wäscht die Punkte manchmal ab, das ändert nichts.
+Pilze|2|Wie viele Steinpilze darf man in Deutschland im Wald sammeln?|Kleine Mengen für sich selbst;;So viele, wie man will;;Gar keine;;Nur einen im Jahr|Die Art ist geschützt. Wer Pilze verkaufen will, braucht eine Genehmigung.
+Wälder|1|Welches Tier nennt man auch „Polizei des Waldes“, weil es Schädlinge frisst?|Rote Waldameise;;Reh;;Wildschwein;;Kuckuck|Ein großes Volk erbeutet an einem Tag viele Tausend Insekten.
+Wälder|1|Wie heißt der Mensch, der sich beruflich um den Wald kümmert?|Förster;;Gärtner;;Winzer;;Imker|Er entscheidet, welche Bäume gefällt und welche neu gepflanzt werden.
+Wälder|1|Im Wald darf man überall ein Lagerfeuer machen.|F|Schon ein kleiner Funke kann in trockenen Sommern einen Waldbrand auslösen.
+Wälder|1|Woran erkennt man einen Mischwald?|An Laub- und Nadelbäumen;;An seinen Wegen;;An seinen Teichen;;An besonders alten Bäumen|Er übersteht Stürme und Schädlinge meist besser als ein Wald aus nur einer Art.
+Wälder|1|Was wächst als weiches, grünes Polster auf Steinen und am Waldboden?|Moos;;Efeu;;Schilf;;Klee|Es saugt Wasser auf wie ein Schwamm und gibt es langsam wieder ab.
+Wälder|2|Welcher kleine Käfer schadet vor allem geschwächten Fichten?|Borkenkäfer;;Marienkäfer;;Hirschkäfer;;Maikäfer|Er bohrt Gänge unter der Rinde. In trockenen Jahren vermehrt er sich stark.
+Wälder|2|Wie nennt man einen Wald, in dem die Natur ohne Eingriff des Menschen wächst?|Urwald;;Forst;;Schonung;;Plantage|In Bialowieza zwischen Polen und Belarus gibt es noch einen Rest in Europa.
+Wälder|2|Was ist eine Schonung?|Ein Stück Wald mit jungen Bäumen;;Ein Haus für Rehe;;Eine Bank am Waldweg;;Ein gefällter Baum|Oft hält ein Zaun Rehe fern, damit sie die frischen Triebe nicht abfressen.
+Wälder|2|Totes Holz sollte man im Wald immer sofort wegräumen.|F|Tausende Arten von Käfern, Pilzen und Vögeln brauchen es als Wohnung und Nahrung.
+Wälder|2|Welche Beeren wachsen an niedrigen Sträuchern im Wald und färben die Zunge blau?|Heidelbeeren;;Stachelbeeren;;Himbeeren;;Preiselbeeren|Wilde Beeren sind auch innen blau, die gekauften aus der Zucht innen hell.
+Wälder|2|Welches Waldkraut riecht im Frühling stark nach Knoblauch?|Bärlauch;;Waldmeister;;Farn;;Sauerklee|Seine Blätter kann man leicht mit denen giftiger Maiglöckchen verwechseln.
+Wälder|2|Welche Waldpflanze gibt der grünen Götterspeise traditionell ihren Geschmack?|Waldmeister;;Farn;;Bärlauch;;Brennnessel|Ihr Duft wird erst richtig stark, wenn die Blätter welken.
+Wälder|2|Sortiere die Stockwerke des Waldes – von unten nach oben.|>Moosschicht;;Krautschicht;;Strauchschicht;;Baumschicht|In jedem Stockwerk leben andere Tiere, ganz unten etwa Käfer und Asseln.
+Wälder|3|Wie heißt der große Nadelwald, der sich durch Sibirien und Kanada zieht?|Taiga;;Tundra;;Savanne;;Macchia|Bären, Elche und Wölfe leben dort. Im Winter wird es oft kälter als minus 40 Grad.
+Wälder|3|Welches Prinzip wurde 1713 von Hans Carl von Carlowitz für den Wald beschrieben?|Nachhaltigkeit;;Fruchtwechsel;;Fotosynthese;;Düngung|Es soll nur so viel Holz geschlagen werden, wie auch nachwächst.
+Wälder|1|Welches Tier versteckt im Herbst Nüsse und vergisst manche davon?|Eichhörnchen;;Reh;;Igel;;Uhu|Aus vergessenen Verstecken wachsen später oft junge Bäume.
+Meerestiere|1|Welches Tier schwimmt gern neben Schiffen her und springt aus dem Wasser?|Delfin;;Seestern;;Hummer;;Krake|Jeder Delfin hat einen eigenen Pfiff, der wie ein Name benutzt wird.
+Meerestiere|1|Womit atmen Fische?|Mit Kiemen;;Mit Lungen;;Mit Flossen;;Mit Schuppen|Das Wasser strömt durch das Maul hinein und an den Seiten wieder hinaus.
+Meerestiere|1|Welches Tier hat zwei große Scheren und einen harten Panzer?|Hummer;;Seehund;;Qualle;;Rochen|Eine Schere ist zum Knacken da, die andere zum Schneiden.
+Meerestiere|1|Was für ein Fisch ist Nemo aus dem bekannten Film?|Clownfisch;;Goldfisch;;Schwertfisch;;Thunfisch|Er wohnt zwischen den nesselnden Armen von Seeanemonen und ist dort geschützt.
+Meerestiere|1|Welches Tier sieht aus wie ein kleines Pferd und lebt im Meer?|Seepferdchen;;Seelöwe;;Seehund;;Seeigel|Es ist ein Fisch und hält sich mit dem Schwanz an Pflanzen fest.
+Meerestiere|1|Welche rundlichen Meerestiere sind mit spitzen Stacheln bedeckt?|Seeigel;;Miesmuscheln;;Seesterne;;Garnelen|Sie weiden Algen von Felsen ab und haben an der Unterseite fünf Zähne.
+Meerestiere|1|Haie sind Säugetiere wie die Wale.|F|Haie sind Fische. Ihre Schwanzflosse steht senkrecht, die der Wale waagerecht.
+Meerestiere|1|Was kann in manchen Austern entstehen?|Eine Perle;;Ein Diamant;;Eine Goldmünze;;Ein Bernstein|Die Muschel umhüllt Eindringlinge Schicht für Schicht mit Perlmutt.
+Meerestiere|1|Welche Tiere liegen oft auf Sandbänken in der Nordsee?|Seehunde;;Walrosse;;Pinguine;;Eisbären|Ihre Jungen heißen Heuler, wenn sie allein sind und nach der Mutter rufen.
+Meerestiere|1|Womit wehren sich Quallen?|Mit Nesselfäden;;Mit Zähnen;;Mit Scheren;;Mit Flossen|Auch am Strand angespülte Tiere können noch brennen.
+Meerestiere|1|Alle Haiarten sind für Menschen gefährlich.|F|Von über 500 Arten werden nur wenige gefährlich, und Unfälle sind sehr selten.
+Meerestiere|1|Welches Tier spritzt bei Gefahr dunkle Farbe ins Wasser?|Tintenfisch;;Seestern;;Krabbe;;Muschel|Hinter der Wolke verschwindet er blitzschnell. Früher schrieb man mit dieser Farbe.
+Meerestiere|1|Wie nennt man die Wasserfontäne eines Wals beim Ausatmen?|Blas;;Brunnen;;Strudel;;Gischt|Es ist vor allem warme Atemluft, die draußen zu Nebel wird.
+Meerestiere|1|Welches große Tier mit langen Stoßzähnen und Schnurrbart lebt in der Arktis?|Walross;;Seehund;;Eisbär;;Schwertwal|Mit den empfindlichen Barthaaren tastet es am Meeresboden nach Muscheln.
+Meerestiere|1|Einsiedlerkrebse wohnen in leeren Schneckenhäusern.|W|Wachsen sie, suchen sie ein größeres. Manchmal stehen sie dafür sogar Schlange.
+Meerestiere|2|Welcher Wal hat einen langen, gedrehten Stoßzahn wie ein Einhorn?|Narwal;;Orca;;Pottwal;;Blauwal|Früher verkauften Händler solche Zähne als echtes Horn des Fabelwesens.
+Meerestiere|2|Zu welcher Tierfamilie gehört der Orca, der Schwertwal?|Zu den Delfinen;;Zu den Haien;;Zu den Robben;;Zu den Bartenwalen|Er ist ihr größtes Mitglied. Jede Familie hat ihren eigenen Dialekt.
+Meerestiere|2|Was benutzen Blauwale, um Krill aus dem Wasser zu filtern?|Barten;;Kiemen;;Zähne;;Saugnäpfe|Sie bestehen aus Horn und hängen wie ein Vorhang vom Oberkiefer herab.
+Meerestiere|2|Welcher kleine Wal lebt in Nord- und Ostsee?|=Schweinswal;;Schweinswale;;Gewöhnlicher Schweinswal|Er wird nur etwa 1,80 Meter lang und taucht sehr unauffällig auf.
+Meerestiere|2|Welcher Fisch kann sich aufpumpen wie ein Ball?|Kugelfisch;;Hering;;Scholle;;Makrele|Sein Gift ist gefährlich. In Japan dürfen ihn nur geprüfte Köche zubereiten.
+Meerestiere|2|Welcher Fisch liegt platt auf dem Meeresgrund und hat beide Augen auf einer Seite?|Scholle;;Kabeljau;;Hering;;Lachs|Als Larve sieht sie normal aus. Erst später wandert ein Auge auf die andere Seite.
+Meerestiere|2|Welche Fische wandern zum Laichen aus dem Meer zurück in ihren Heimatfluss?|Lachse;;Heringe;;Thunfische;;Kabeljaue|Sie finden den richtigen Bach am Geruch wieder.
+Meerestiere|3|In welchem Meer laicht der Europäische Aal?|In der Sargassosee;;In der Ostsee;;Im Schwarzen Meer;;Im Roten Meer|Seine Larven treiben danach rund zwei Jahre mit der Strömung nach Europa.
+Meerestiere|2|Welcher Tiefseefisch lockt Beute mit einer leuchtenden Angel an?|Anglerfisch;;Schwertfisch;;Kabeljau;;Mondfisch|Das Licht erzeugen Bakterien. Nur die Weibchen tragen die Angel.
+Meerestiere|2|Wie viele Arme und Fangarme zusammen hat ein Kalmar?|Zehn;;Acht;;Sechs;;Zwanzig|Zwei davon sind besonders lang und schnellen zum Fangen nach vorn.
+Meerestiere|3|Welches Meerestier hat blaues Blut und gilt als „lebendes Fossil“?|Pfeilschwanzkrebs;;Hering;;Seehund;;Seepferdchen|Er ist näher mit Spinnen als mit Krebsen verwandt und älter als die Dinosaurier.
+Meerestiere|3|Welcher urtümliche Fisch galt als ausgestorben, bis man ihn 1938 vor Südafrika fing?|Quastenflosser;;Lungenfisch;;Stör;;Neunauge|Seine kräftigen Flossen bewegt er ähnlich wie ein Tier auf vier Beinen.
+Meerestiere|2|Welche dieser Meerestiere sind Säugetiere?|+Seekuh;;+Orca;;+Seelöwe;;-Walhai;;-Rochen|Seekühe grasen gemächlich Seegras und sollen Seefahrer an Meerjungfrauen erinnert haben.
+Meerestiere|2|Sortiere die Meerestiere nach ihrer Größe – vom kleinsten zum größten.|>Krill;;Hering;;Delfin;;Buckelwal|Der Größte in dieser Reihe frisst am liebsten den Kleinsten, und zwar tonnenweise.
+Meerestiere|2|Wie viele Meter lang kann ein Orca höchstens ungefähr werden?|~9;;1;;30;;2;;Meter|Die Rückenflosse eines Männchens kann so hoch sein wie ein erwachsener Mensch.
+Meerestiere|3|Wie lang wird Antarktischer Krill ungefähr?|~6;;1;;50;;3;;Zentimeter|Trotzdem wiegen alle Tiere dieser Art zusammen mehrere Hundert Millionen Tonnen.
+Meerestiere|1|Meeresschildkröten verwechseln Plastiktüten manchmal mit Quallen.|W|Deshalb ist Müll im Meer für sie besonders gefährlich.
+Meerestiere|2|Welche Tiere halten beim Schlafen manchmal Händchen, um nicht auseinanderzutreiben?|Seeotter;;Seehunde;;Delfine;;Walrosse|Oft wickeln sie sich zusätzlich in lange Algen ein wie in eine Decke.
+Meerestiere|2|Fliegende Fische schlagen in der Luft mit den Flossen wie Vögel.|F|Sie gleiten nur. Auf der Flucht schaffen sie so aber oft über 100 Meter.
+Wildtiere|1|Welches Tier hat sehr lange Ohren und wird mit Ostern in Verbindung gebracht?|Feldhase;;Dachs;;Biber;;Reh|Er schlägt auf der Flucht plötzliche Haken und wird bis zu 70 Kilometer pro Stunde schnell.
+Wildtiere|1|Wie hängen Fledermäuse beim Schlafen?|Kopfüber;;Auf einem Bein;;Auf dem Rücken;;Sitzend|Ihre Krallen halten von allein fest, ohne dass die Muskeln arbeiten müssen.
+Wildtiere|1|Welches Tier ist sehr langsam und hängt fast den ganzen Tag im Baum?|Faultier;;Gämse;;Fuchs;;Waschbär|In seinem Fell wachsen Algen, die es grünlich färben und tarnen.
+Wildtiere|1|Wo leben Gämsen und Steinböcke?|Im Gebirge;;In der Wüste;;Im Sumpf;;Im Meer|Ihre Hufe sind außen hart und innen gummiartig, das gibt Halt am Fels.
+Wildtiere|1|Welches Tier trägt schwarz-weiße Streifen im Gesicht und gräbt große Baue?|Dachs;;Reh;;Fuchs;;Hase|Manche Baue werden über Jahrzehnte von vielen Generationen bewohnt.
+Wildtiere|1|Was sollte man einem Igel niemals zu trinken geben?|Milch;;Wasser;;Regenwasser;;Leitungswasser|Igel vertragen keinen Milchzucker und werden davon krank.
+Wildtiere|1|Welche Farbe hat das Fell des Großen Pandas?|Schwarz und Weiß;;Braun und Gelb;;Ganz Weiß;;Rot und Grau|Neugeborene Pandas sind rosa und wiegen nur etwa 100 Gramm.
+Wildtiere|1|Welche Hirschart lebt in Lappland in großen Herden bei den Samen?|Rentier;;Reh;;Damhirsch;;Elch|Bei dieser Art tragen auch die Weibchen ein Geweih.
+Wildtiere|1|Welches Tier hat Stacheln, die es bei Gefahr rasselnd aufstellt?|Stachelschwein;;Wildschwein;;Biber;;Maulwurf|Verschießen kann es sie nicht, sie lösen sich aber leicht.
+Wildtiere|1|Maulwürfe leben fast immer unter der Erde.|W|Ihre Vorderpfoten sind wie Schaufeln, und das Fell lässt sich in jede Richtung streichen.
+Wildtiere|1|Ein Rehkitz, das allein im Gras liegt, soll man nicht anfassen.|W|Die Mutter ist meist in der Nähe. Sie könnte ihr Kitz wegen des fremden Geruchs verlassen.
+Wildtiere|1|Welche Tiere werfen jedes Jahr ihr Geweih ab?|Hirsche;;Ziegen;;Rinder;;Schafe|Hörner dagegen bleiben ein Leben lang und wachsen weiter.
+Wildtiere|2|Welches rotbraune Tier Asiens hat einen Ringelschwanz und frisst Bambus?|Roter Panda;;Waschbär;;Katta;;Marderhund|Er heißt auch Katzenbär, ist aber weder mit Katzen noch mit Bären eng verwandt.
+Wildtiere|2|Welches Nagetier sammelt für den Winter kiloweise Getreide in seinem Bau?|Feldhamster;;Eichhörnchen;;Biber;;Siebenschläfer|In Deutschland ist er inzwischen vom Aussterben bedroht.
+Wildtiere|2|Wie heißt die flache Mulde, in der sich ein Feldhase ausruht?|Sasse;;Kobel;;Horst;;Grotte|Er drückt sich tief hinein, legt die Ohren an und bleibt bis zuletzt sitzen.
+Wildtiere|2|Welches kleine Tier hält oft über ein halbes Jahr Winterschlaf und heißt auch so?|Siebenschläfer;;Zwergmaus;;Feldmaus;;Spitzmaus|Vorher frisst er sich mit Bucheckern und Nüssen dick und rund.
+Wildtiere|2|Welches Tier Südamerikas ist mit dem Kamel verwandt und spuckt, wenn es sich ärgert?|Lama;;Tapir;;Gürteltier;;Ameisenbär|Meist gilt das Spucken Artgenossen und nicht dem Menschen.
+Wildtiere|2|Welches Säugetier trägt einen Panzer aus Knochenplatten?|Gürteltier;;Igel;;Stachelschwein;;Tapir|Eine Art, die sich zur Kugel rollt, war 2014 Maskottchen der Fußball-WM in Brasilien.
+Wildtiere|2|Welches Säugetier ist mit Hornschuppen bedeckt und sieht aus wie ein Tannenzapfen?|Schuppentier;;Gürteltier;;Erdferkel;;Wasserschwein|Zähne hat es nicht. Mit der langen Zunge schleckt es Ameisen auf.
+Wildtiere|2|Woran erkennt man das Alter einer Gämse oder eines Steinbocks?|An den Ringen der Hörner;;An der Fellfarbe;;An der Stimme;;An der Schwanzlänge|Im Winter wächst das Horn langsamer. So entstehen Jahr für Jahr Rillen.
+Wildtiere|2|Wie heißt das größte Landtier Europas, das im Rothaargebirge wieder ausgewildert wurde?|=Wisent;;Wisente;;Europäischer Bison;;Europäisches Bison|Alle heutigen Tiere stammen von wenigen Tieren aus Zoos ab.
+Wildtiere|2|Welches amerikanische Tier versprüht zur Abwehr eine stinkende Flüssigkeit?|Skunk;;Kojote;;Puma;;Wapiti|Vorher warnt es: Es stampft auf und hebt den Schwanz.
+Wildtiere|2|Welche dieser Tiere halten in Deutschland Winterschlaf?|+Murmeltier;;+Haselmaus;;+Fledermaus;;-Feldhase;;-Rothirsch|Beim Murmeltier sinkt der Puls auf wenige Schläge in der Minute.
+Wildtiere|2|Sortiere die Tiere nach der Länge ihrer Schwangerschaft – von kurz nach lang.|>Hausmaus;;Hund;;Mensch;;Elefant|Bei Hausmäusen dauert sie nur etwa drei Wochen.
+Wildtiere|3|Der Maulwurf kann überhaupt nicht sehen.|F|Seine Augen sind stecknadelkopfgroß, unterscheiden aber immerhin Hell und Dunkel.
+Wildtiere|3|Welche Fledermäuse trinken tatsächlich Blut?|Vampirfledermäuse;;Flughunde;;Hufeisennasen;;Mausohren|Sie leben in Mittel- und Südamerika und teilen ihre Mahlzeit mit hungrigen Freunden.
+Wildtiere|3|Welches Tier der Anden liefert eine der feinsten und teuersten Wollen der Welt?|Vikunja;;Tapir;;Chinchilla;;Alpaka|Die Tiere leben wild und dürfen nur alle paar Jahre geschoren werden.
+Wildtiere|2|Wie viele Zentimeter dick kann die Fettschicht eines Eisbären ungefähr werden?|~11;;1;;50;;4;;Zentimeter|Sie hält warm und liefert Kraft, wenn er monatelang nichts fängt.
+Wildtiere|2|Wie viele Stacheln hat ein erwachsener Igel ungefähr?|~7000;;100;;20000;;2000;;Stacheln|Es sind umgewandelte Haare. Bei der Geburt liegen sie noch unter der Haut.
+Wildtiere|1|Sortiere die Tiere nach ihrer Größe – vom kleinsten zum größten.|>Marienkäfer;;Maus;;Fuchs;;Giraffe|Eine Giraffe ist schon bei der Geburt größer als die meisten Erwachsenen.
+Pflanzen|1|Welche Farbe haben die meisten Blätter im Sommer?|Grün;;Rot;;Blau;;Weiß|Pflanzen nutzen das grüne Licht am wenigsten und werfen es teilweise zurück.
+Pflanzen|1|Was braucht ein Samenkorn vor allem, um zu keimen?|Wasser;;Salz;;Musik;;Dünger|Zuerst quillt es auf, dann kommt als Erstes die Wurzel heraus.
+Pflanzen|1|Welche Pflanze brennt auf der Haut, wenn man sie berührt?|Brennnessel;;Klee;;Löwenzahn;;Farn|Feine Härchen brechen ab und spritzen wie winzige Nadeln Ameisensäure und andere Stoffe ein.
+Pflanzen|1|Wie viele Blätter hat ein Glücksklee?|Vier;;Zwei;;Drei;;Sieben|Normal sind drei. Auf Tausende Pflanzen kommt nur ein solcher Glücksfund.
+Pflanzen|1|Welche Kletterpflanze rankt an alten Mauern hoch und bleibt im Winter grün?|Efeu;;Tulpe;;Farn;;Klee|Er blüht erst im Herbst und ist dann für Bienen besonders wichtig.
+Pflanzen|1|Wie heißt die riesige Graspflanze, aus der man auch Möbel und Stäbchen macht?|Bambus;;Schilf;;Mais;;Hafer|Manche Arten wachsen fast einen Meter an einem einzigen Tag.
+Pflanzen|1|Pflanzen können ganz ohne Wasser leben.|F|Selbst Kakteen brauchen es. Sie speichern den seltenen Regen in ihrem dicken Stamm.
+Pflanzen|1|Welcher Stoff für T-Shirts wächst als weißer Bausch an einem Strauch?|Baumwolle;;Seide;;Leder;;Polyester|Die weißen Fasern umhüllen eigentlich die Samen.
+Pflanzen|1|Welche Klebfrüchte bleiben an Kleidung und Hundefell hängen?|Kletten;;Kastanien;;Eicheln;;Bucheckern|Sie waren das Vorbild für den Klettverschluss.
+Pflanzen|1|Welche Gewürzpflanze liegt oft auf Tomaten mit Mozzarella?|Basilikum;;Dill;;Zimt;;Kümmel|Der Name kommt vom griechischen Wort für „königlich“.
+Pflanzen|1|Welches Kraut gibt vielen Zahnpastas und Kaugummis den frischen Geschmack?|=Minze;;Pfefferminze;;Pfefferminz;;Minz|Ihr Menthol reizt die Kältefühler im Mund. Wirklich kälter wird es nicht.
+Pflanzen|1|Welches gelbe Pulver der Hasel fliegt schon im Februar durch die Luft?|Blütenstaub;;Schwefel;;Sand;;Mehl|Er hängt in den langen Kätzchen. Viele Leute mit Heuschnupfen merken das sofort.
+Pflanzen|2|Woraus wird Zimt gewonnen?|Aus Baumrinde;;Aus Samen;;Aus Wurzeln;;Aus Blüten|Beim Trocknen rollt sie sich zu den bekannten Stangen zusammen.
+Pflanzen|2|Aus welchem Teil der Pflanze besteht Ingwer, den wir in der Küche verwenden?|Aus dem Wurzelstock;;Aus der Blüte;;Aus dem Samen;;Aus der Rinde|Er ist ein verdickter unterirdischer Spross und hilft vielen gegen Übelkeit.
+Pflanzen|2|Welche dieser Pflanzen haben keine Blüten und vermehren sich mit Sporen?|+Farne;;+Moose;;-Rosen;;-Gräser|In den Steinkohlewäldern der Urzeit wurden manche Verwandte hoch wie Bäume.
+Pflanzen|2|Gräser sind Blütenpflanzen.|W|Ihre Blüten sind unscheinbar, weil der Wind und nicht das Insekt sie bestäubt.
+Pflanzen|2|Aus welcher Pflanze stellten die alten Ägypter Schreibmaterial her?|Papyrus;;Bambus;;Flachs;;Efeu|Unser Wort „Papier“ kommt von dieser Staude am Nil.
+Pflanzen|2|Aus welcher Pflanze macht man Leinen?|Flachs;;Hopfen;;Schilf;;Mohn|Sie blüht hellblau, und ihre Samen kennt man als Leinsamen.
+Pflanzen|2|Welche Pflanze verfeinert Bier und klettert an hohen Gerüsten?|Hopfen;;Efeu;;Wein;;Erbse|Das größte Anbaugebiet der Welt ist die Hallertau in Bayern.
+Pflanzen|3|Wie nennt man Pflanzen, die sich auf Ästen anderer Pflanzen ansiedeln, ohne sie auszusaugen?|Epiphyten;;Parasiten;;Sukkulenten;;Halme|Viele Orchideen im Regenwald leben so, nah am Licht.
+Pflanzen|3|Wie nennt man Pflanzen, die in dicken Blättern oder Stämmen Wasser speichern?|Sukkulenten;;Epiphyten;;Stauden;;Algen|Dazu zählen zum Beispiel Aloe vera und viele Wolfsmilchgewächse.
+Pflanzen|3|Wie heißen die winzigen Öffnungen, durch die Blätter Gase austauschen?|Spaltöffnungen;;Kapillaren;;Poren des Harzes;;Lamellen|Meist liegen sie an der Unterseite. Bei Trockenheit werden sie geschlossen.
+Pflanzen|3|Welche Zimmerpflanze klappt ihre Blätter bei Berührung sofort zusammen?|Mimose;;Gummibaum;;Orchidee;;Kaktus|Deshalb nennt man empfindliche Menschen manchmal genauso.
+Pflanzen|2|Eine Mistel wächst auf Bäumen und zapft ihnen Wasser ab.|W|Vögel verbreiten ihre klebrigen Samen. Ein Kuss unter dem Zweig soll Glück bringen.
+Pflanzen|2|Welche dieser Pflanzen fangen Insekten?|+Sonnentau;;+Kannenpflanze;;-Farn;;-Efeu|Sie wachsen meist auf sehr armen Böden und holen sich so fehlende Nährstoffe.
+Pflanzen|2|Sortiere, was beim Keimen einer Sonnenblume passiert – vom Anfang bis zum Ende.|>Samen quillt auf;;Wurzel wächst;;Keimblätter öffnen sich;;Blüte entsteht|Am Anfang lebt der Keimling allein von den Vorräten im Kern.
+Ökosysteme|1|Wo leben besonders viele Frösche, Libellen und Seerosen?|Am Teich;;In der Wüste;;Auf dem Gletscher;;Im Hochgebirge|Schon ein kleiner Tümpel im Garten wird schnell von selbst besiedelt.
+Ökosysteme|1|Welcher Lebensraum ist sehr trocken und bekommt kaum Regen?|Wüste;;Moor;;Regenwald;;Aue|Viele Tiere sind dort nur nachts unterwegs, wenn es kühler wird.
+Ökosysteme|1|Welches dieser Tiere ist ein reiner Pflanzenfresser?|Kaninchen;;Igel;;Fuchs;;Katze|Solche Tiere haben meist breite Backenzähne zum Zermahlen.
+Ökosysteme|1|Wie nennt man ein Tier, das Pflanzen und Fleisch frisst?|Allesfresser;;Pflanzenfresser;;Fleischfresser;;Aasfresser|Wildschweine, Bären und auch wir Menschen gehören dazu.
+Ökosysteme|1|In der Tiefsee ist es stockdunkel.|W|Ab etwa 1.000 Metern Tiefe kommt kein Sonnenlicht mehr an. Viele Tiere leuchten dort selbst.
+Ökosysteme|1|In der Wüste leben gar keine Tiere.|F|Skorpione, Echsen, Springmäuse und Fenneks kommen dort gut zurecht.
+Ökosysteme|1|Was ist ein Fressfeind?|Ein Tier, das ein anderes frisst;;Ein Tier, das nichts frisst;;Eine giftige Pflanze;;Ein Tier, das nur Gras mag|Gibt es viele Mäuse, wächst oft auch die Zahl der Eulen.
+Ökosysteme|1|Welche Bäume gibt es in der offenen Savanne Afrikas oft einzeln stehend?|Akazien;;Fichten;;Birken;;Lärchen|Manche schützen sich mit langen Dornen und bieten Ameisen darin Wohnungen.
+Ökosysteme|2|Wie heißt die Landschaft im hohen Norden ohne Bäume, wo der Boden tief gefroren ist?|Tundra;;Savanne;;Prärie;;Dschungel|Im kurzen Sommer taut nur die oberste Schicht auf. Dann blühen Moose und Kräuter.
+Ökosysteme|2|Wie heißen die Wälder, die an tropischen Küsten im Salzwasser stehen?|=Mangroven;;Mangrovenwälder;;Mangrovenwald;;Mangrove|Ihre Stelzwurzeln schützen die Küste und sind eine Kinderstube für Fische.
+Ökosysteme|2|Wer gewinnt, wenn zwei Lebewesen in Symbiose leben?|Beide;;Nur das größere;;Nur das kleinere;;Keines|Putzerfische etwa fressen Schmarotzer von größeren Fischen und werden dafür verschont.
+Ökosysteme|2|Wie nennt man winzige Lebewesen, die im Meer mit der Strömung treiben?|Plankton;;Koralle;;Seegras;;Schwämme|Pflanzliche Arten davon erzeugen etwa die Hälfte des Sauerstoffs der Erde.
+Ökosysteme|1|Welches kleine Tier beißt sich nach dem Spaziergang manchmal in der Haut fest?|Zecke;;Assel;;Ameise;;Regenwurm|Sie klettert auf Gräser und lässt sich abstreifen. Vom Baum fällt sie nicht.
+Ökosysteme|2|Was passiert bei einer Korallenbleiche?|Zu warmes Wasser vertreibt die Algen;;Die Koralle wird gewaschen;;Fische knabbern Farbe ab;;Der Sand reibt sie blank|Ohne diese Mitbewohner verliert die Koralle Farbe und Nahrung.
+Ökosysteme|3|Welches Tier kehrte 1995 in den Yellowstone-Nationalpark zurück und veränderte die Natur dort?|Wolf;;Braunbär;;Puma;;Bison|Seitdem gibt es weniger Hirsche, und an manchen Bächen wachsen wieder mehr junge Bäume.
+Ökosysteme|3|Wie nennt man Pflanzen und Tiere, die der Mensch in fremde Gebiete gebracht hat?|Neobiota;;Destruenten;;Plankton;;Fossilien|Als Grenze gilt das Jahr 1492, als Kolumbus Amerika erreichte.
+Ökosysteme|2|Welche dieser Tiere leben im Wattenmeer?|+Wattwurm;;+Herzmuschel;;+Strandkrabbe;;-Feuersalamander;;-Maulwurf|Kleine Sandhaufen im Watt sind der Kot des Wattwurms.
+Ökosysteme|3|Sortiere die Nahrungskette im Meer – vom Erzeuger bis zum letzten Verbraucher.|>Algen;;Kleinkrebse;;Hering;;Thunfisch|Von Stufe zu Stufe wird nur etwa ein Zehntel der Energie weitergegeben.
+Umwelt|1|Was sollte man beim Zähneputzen tun, um Wasser zu sparen?|Den Hahn zudrehen;;Den Hahn aufdrehen;;Warmes Wasser nehmen;;Das Fenster öffnen|Aus einem offenen Hahn laufen oft mehr als fünf Liter in der Minute.
+Umwelt|1|Wohin gehören leere Marmeladengläser?|In den Glascontainer;;In die Papiertonne;;In die Biotonne;;In den Abfluss|Glas lässt sich beliebig oft einschmelzen. Der Deckel darf im Container landen.
+Umwelt|1|Womit fährt man am umweltfreundlichsten zur Schule?|Mit dem Fahrrad;;Mit dem Auto;;Mit dem Motorrad;;Mit dem Taxi|Nebenbei hält Bewegung fit, und vor der Schule entsteht kein Verkehrschaos.
+Umwelt|1|Leere Batterien gehören in den Hausmüll.|F|Sie enthalten schädliche und wertvolle Stoffe. Sammelboxen stehen in vielen Geschäften.
+Umwelt|1|Was finden Insekten in einer bunten Blumenwiese?|Nahrung;;Benzin;;Plastik;;Schnee|Ein kurz gemähter Rasen bietet ihnen dagegen fast nichts.
+Umwelt|1|Wie heißt das, wenn aus altem Material etwas Neues hergestellt wird?|=Recycling;;Recyceln;;Resaikling;;Wiederverwertung|Aus alten Dosen neue zu machen spart rund 95 Prozent der Energie.
+Umwelt|1|Welche Energie nutzen Solarzellen auf dem Dach?|Sonnenlicht;;Wind;;Regen;;Erdwärme|Sie arbeiten auch bei Wolken, dann aber schwächer.
+Umwelt|1|Womit kann man beim Einkaufen Müll vermeiden?|Mit einer Stofftasche;;Mit drei Plastiktüten;;Mit Alufolie;;Mit Einwegbechern|Je öfter man sie benutzt, desto mehr lohnt sie sich für die Umwelt.
+Umwelt|1|Welche Farbe hat in vielen Orten Deutschlands die Tonne für Verpackungen?|Gelb;;Rosa;;Weiß;;Lila|Dort hinein kommen leere Joghurtbecher, Dosen und Folien, aber kein Spielzeug.
+Umwelt|1|Auch wer Müll in den Wald wirft, schadet damit Tieren.|W|Ein Igel kann mit dem Kopf in einem Becher stecken bleiben.
+Umwelt|2|Welche Tiere ziehen vor allem in ein „Insektenhotel“ mit hohlen Stängeln?|Wildbienen;;Regenwürmer;;Schmetterlinge;;Libellen|Ins Röhrchen legt das Weibchen mehrere Eier. In Deutschland gibt es über 500 Arten.
+Umwelt|1|Was hilft Gartentieren im Herbst beim Überwintern?|Ein Laubhaufen;;Ein leerer Pool;;Ein kurzer Rasen;;Eine helle Lampe|Darin finden Käfer, Kröten und Igel einen trockenen, geschützten Platz.
+Umwelt|2|Mähroboter sollten nachts nicht fahren. Welches Tier wird sonst oft verletzt?|=Igel;;Der Igel;;Ein Igel|Er läuft bei Gefahr nicht weg, sondern rollt sich zusammen.
+Umwelt|2|Wie heißt das Gebiet, in dem Natur und Tiere besonders streng geschützt sind?|Naturschutzgebiet;;Gewerbegebiet;;Neubaugebiet;;Freizeitpark|Auf den dreieckigen Schildern ist oft ein Adler oder eine Eule zu sehen.
+Umwelt|2|Welcher war der erste Nationalpark Deutschlands?|Bayerischer Wald;;Harz;;Wattenmeer;;Schwarzwald|Er wurde 1970 eröffnet. Hier darf sich der Wald ohne Forstwirtschaft entwickeln.
+Umwelt|2|Welches Tier ist das Wappentier der Naturschutzorganisation WWF?|Großer Panda;;Tiger;;Weißstorch;;Elefant|Vorbild war 1961 die Pandabärin Chi-Chi im Londoner Zoo.
+Umwelt|2|Welcher Vogel ist auf dem Logo des NABU, des Naturschutzbunds, zu sehen?|Weißstorch;;Eisvogel;;Rotkehlchen;;Uhu|Der Verein entstand 1899 als „Bund für Vogelschutz“, gegründet von Lina Hähnle.
+Umwelt|2|Papier aus Altpapier braucht mehr Wasser als Papier aus frischem Holz.|F|Es spart über die Hälfte des Wassers. Man erkennt es oft am Blauen Engel.
+Umwelt|2|Was zeigt das deutsche Umweltzeichen für besonders umweltfreundliche Produkte?|Einen Blauen Engel;;Einen Grünen Drachen;;Einen Roten Stern;;Einen Gelben Löwen|Es gibt ihn seit 1978. Damit war es das erste Umweltsiegel der Welt.
+Umwelt|2|Aus wie vielen Prozent Salzwasser besteht das Wasser der Erde ungefähr?|~97;;10;;100;;4;;Prozent|Vom kleinen Rest steckt das meiste in Gletschern und im Eis der Pole.
+Umwelt|3|Welches Insektengift war Thema des Buches „Der stumme Frühling“ von Rachel Carson?|DDT;;Glyphosat;;Nikotin;;Arsen|Das Buch von 1962 gilt als ein Anfang der Umweltbewegung.
+Umwelt|3|Wie nennt man winzige Plastikteilchen in Meer und Boden?|Mikroplastik;;Nanosand;;Plankton;;Feinstaub|Ein Teil entsteht aus Reifenabrieb, ein anderer beim Waschen von Kunstfaserkleidung.
+Umwelt|2|Welche dieser Dinge gehören in den Biomüll?|+Apfelschalen;;+Kaffeesatz;;+Welke Blumen;;-Plastiktüte;;-Glasscherben|Auch Tüten aus „kompostierbarem“ Plastik sind in vielen Orten nicht erlaubt.
+Katzen|1|Wie begrüßen Katzen vertraute Menschen oft?|Sie reiben den Kopf an ihnen;;Sie geben die Pfote;;Sie bellen;;Sie wedeln schnell|Dabei verteilen sie Duftstoffe, die wir selbst nicht riechen können.
+Katzen|1|Wozu brauchen Katzen einen Kratzbaum?|Zur Pflege der Krallen;;Zum Trinken;;Zum Zähneputzen;;Zum Baden|Beim Kratzen lösen sich alte Hüllen. Ohne Baum leidet manchmal das Sofa.
+Katzen|1|Welche Katze soll nach altem Aberglauben Pech bringen?|Eine schwarze;;Eine weiße;;Eine graue;;Eine rote|In Großbritannien und Japan gilt sie dagegen vielerorts als Glücksbringer.
+Katzen|1|Katzen können im Dunkeln viel besser sehen als Menschen.|W|Sie brauchen nur etwa ein Sechstel des Lichts. Bei völliger Dunkelheit sehen aber auch sie nichts.
+Katzen|2|Was bedeutet es, wenn eine Katze dich langsam anblinzelt?|Sie vertraut dir;;Sie ist wütend;;Sie hat Hunger;;Sie will kämpfen|Man darf ruhig zurückblinzeln. Starren empfinden Katzen als Drohung.
+Kaninchen|1|Wie nennt man ein Kaninchen, das als Heimtier besonders klein gezüchtet ist?|Zwergkaninchen;;Feldhase;;Riesenkaninchen;;Wildkaninchen|Es wiegt meist unter zwei Kilogramm und braucht trotzdem viel Auslauf.
+Kaninchen|1|Kaninchen soll man an den Ohren hochheben.|F|Das tut ihnen weh. Man stützt immer Brust und Hinterteil mit beiden Händen.
+Kaninchen|2|Kaninchen können fast rundum sehen, ohne den Kopf zu drehen.|W|Die Augen sitzen seitlich. Nur direkt vor der Nase haben sie einen blinden Fleck.
+Kaninchen|3|Wie heißt die riesige Kaninchenrasse, die über sechs Kilogramm schwer wird?|Deutscher Riese;;Hermelin;;Farbenzwerg;;Löwenkopf|Von der Nase bis zum Schwanz kann er rund 70 Zentimeter lang sein.
+Kaninchen|1|Welches weiße Tier mit Taschenuhr führt Alice ins Wunderland?|Kaninchen;;Katze;;Maus;;Schwan|Alice fällt ihm nach in ein tiefes Loch, und dort beginnt ihr Abenteuer.
+Haustiere|1|Bevor man ein Haustier kauft, sollte die ganze Familie einverstanden sein.|W|Eine Katze kann über 15 Jahre alt werden und braucht so lange Pflege.
+Haustiere|2|Sortiere die Haustiere nach ihrer üblichen Lebenszeit – von kurz nach lang.|>Goldhamster;;Meerschweinchen;;Hauskatze;;Landschildkröte|Hamster leben nur etwa zwei bis drei Jahre, manche Schildkröten länger als ihre Besitzer.
+Haustiere|1|Womit füttert man Wellensittiche hauptsächlich?|Mit Körnern;;Mit Fleisch;;Mit Käse;;Mit Schokolade|Hirse mögen sie besonders. Dazu gehört frisches Grün, zum Beispiel Vogelmiere.
+Haustiere|1|Wo gibt man Tiere ab, die kein Zuhause mehr haben?|Im Tierheim;;Im Rathaus;;Im Supermarkt;;Im Museum|Viele suchen Freiwillige, die mit den Hunden spazieren gehen.
+Hunde|1|Welcher Comic-Hund schläft auf dem Dach seiner Hundehütte?|Snoopy;;Pluto;;Idefix;;Scooby-Doo|Er gehört Charlie Brown und träumt davon, ein Flieger zu sein.
+Hunde|1|Wie bitten Hunde einander zum Spielen?|Vorne tief, hinten hoch;;Kopf auf dem Boden, Augen zu;;Schwanz eingeklemmt;;Zähne gefletscht|Fachleute nennen das Spielaufforderung oder Vorderkörpertiefstellung.
+Hunde|3|Wie heißt die alte Hunderasse aus Afrika, die kaum bellt?|Basenji;;Beagle;;Dobermann;;Collie|Stattdessen gibt sie Töne von sich, die an Jodeln erinnern.
+Raubtiere|3|Sortiere diese Katzen nach ihrem Gewicht – von der leichtesten zur schwersten.|>Hauskatze;;Luchs;;Leopard;;Tiger|Die kleinste Wildkatze, die Rostkatze aus Asien, wiegt nur etwas über ein Kilogramm.
+Raubtiere|1|Welche Zähne sind bei Löwe und Wolf besonders lang und spitz?|Eckzähne;;Schneidezähne;;Weisheitszähne;;Backenzähne|Damit halten sie die Beute fest. Weiter hinten zerschneiden Reißzähne das Fleisch.
+Vögel|1|Woraus schlüpfen alle Vögel?|Aus Eiern;;Aus Larven;;Aus Puppen;;Aus Samen|Das Küken hat einen kleinen Eizahn, mit dem es die Schale aufpickt.
+Vögel|1|Welcher Vogel ist auf vielen Kirchturmspitzen als Wetterfigur zu sehen?|=Hahn;;Der Hahn;;Wetterhahn|Er dreht sich mit dem Wind und zeigt an, woher dieser kommt.
+Vögel|1|Gänse und Enten haben Schwimmhäute zwischen den Zehen.|W|Beim Zurückziehen des Fußes klappen sie zusammen, dann bremst das Wasser kaum.
+Vögel|1|Welcher bunte Singvogel hat eine blaue Kappe und einen gelben Bauch?|Blaumeise;;Haussperling;;Star;;Amsel|Für andere Meisen leuchtet die Kappe sogar im ultravioletten Licht.
+Vögel|2|Wie viele Grad warm ist der Körper eines Vogels ungefähr?|~41;;20;;60;;3;;Grad Celsius|Für uns Menschen wäre das schon hohes Fieber.
+Insekten und Spinnen|1|Welches Insekt hüpft über die Wiese und zirpt laut?|Heuschrecke;;Hummel;;Libelle;;Ameise|Sie kann rund das Zwanzigfache ihrer Körperlänge weit springen.
+Insekten und Spinnen|1|Ameisen leben allein.|F|In einem Volk arbeiten Tausende zusammen und verständigen sich mit Duftstoffen.
+Insekten und Spinnen|1|Welche Tierart schützt der Imker und erntet dafür ihren Honig?|Honigbienen;;Hummeln;;Wespen;;Ameisen|Mit Rauch beruhigt er sie, bevor er den Stock öffnet.
+Dinosaurier|1|Dinosaurier gehören zu den Reptilien.|W|Trotzdem trugen viele von ihnen Federn.
+Dinosaurier|2|Wie viele Meter lang wurde ein Tyrannosaurus rex ungefähr?|~12;;2;;40;;3;;Meter|Laufen konnte er trotz seiner rund acht Tonnen recht schnell, rennen wohl nicht.
+Dinosaurier|2|Wie viele Zentimeter lang waren die größten Dinosaurier-Eier ungefähr?|~60;;5;;200;;20;;Zentimeter|Noch größer durften sie kaum sein: Die Schale wäre zu dick zum Schlüpfen geworden.
+Bäume|2|Wie viele Meter hoch werden die höchsten Bäume Deutschlands ungefähr?|~67;;10;;150;;10;;Meter|Es sind Douglasien im Schwarzwald, die ursprünglich aus Nordamerika stammen.
+Bauernhof|2|Wie viele Liter Wasser trinkt eine Milchkuh am Tag ungefähr?|~100;;5;;400;;40;;Liter|An heißen Tagen kann es sogar noch deutlich mehr sein.
+Blumen|1|Sortiere, wie eine Tulpe wächst – vom Anfang bis zum Ende.|>Zwiebel;;Trieb;;Knospe;;Blüte|Nach dem Verblühen bilden sich im Boden kleine neue Zwiebeln.
+Obst und Gemüse|1|Welche dieser Gemüse wachsen unter der Erde?|+Karotte;;+Radieschen;;+Kartoffel;;-Gurke;;-Tomate|Schon nach etwa vier Wochen kann man selbst gesäte Radieschen ernten.
+Pferde|1|Welche dieser Dinge braucht man zum Reiten oder Putzen eines Pferdes?|+Sattel;;+Striegel;;+Trense;;-Angel;;-Schlittschuhe|Vor jedem Ausritt kratzt man außerdem die Hufe aus.
+Tierkinder und Tiernamen|1|Welche dieser Paare gehören zusammen?|+Kuh und Kalb;;+Schwein und Ferkel;;-Pferd und Küken;;-Ente und Fohlen|Entenküken können schon am ersten Lebenstag schwimmen.
+Wälder|1|Welcher Vogel ruft nachts im Wald „Huhu“?|Waldkauz;;Buntspecht;;Kuckuck;;Eichelhäher|Sein Ruf wird in Filmen oft benutzt, wenn es gruselig werden soll.
+Wälder|1|Bäume machen die Luft im Sommer im Wald kühler.|W|Schatten und verdunstendes Wasser senken die Temperatur oft um mehrere Grad.
+Wälder|1|Welche roten Früchte wachsen wild am stacheligen Waldrand und bestehen aus vielen Kügelchen?|Himbeeren;;Hagebutten;;Vogelbeeren;;Kirschen|Beim Pflücken bleibt der weiße Zapfen in der Mitte am Strauch hängen.
+Affen|1|Wo schlafen Schimpansen meistens?|In Nestern auf Bäumen;;In Erdhöhlen;;Im Wasser;;Auf Sandbänken|Jeden Abend biegen sie Zweige zu einem frischen Bett zusammen.
+Affen|1|Affen benutzen ihre Daumen zum Greifen.|W|Viele können auch mit den Füßen zupacken, weil der große Zeh absteht.
+Tierrekorde|1|Welches dieser Tiere ist an Land am schnellsten?|Pferd;;Igel;;Schildkröte;;Huhn|Schon ein Fohlen kann am ersten Tag neben der Mutter galoppieren.
+Tierrekorde|1|Welcher dieser Vögel läuft am schnellsten?|Strauß;;Huhn;;Ente;;Pinguin|Er hat an jedem Fuß nur zwei Zehen, das ist einmalig unter den Vögeln.
+Tiere Australiens|1|Welches kleine Beuteltier ist berühmt, weil es auf Fotos zu lächeln scheint?|Quokka;;Koala;;Wombat;;Beutelteufel|Es lebt vor allem auf der Insel Rottnest vor Westaustralien.
+Tiere Afrikas|1|Elefanten haben Angst vor dem Wasser.|F|Sie baden sehr gern, schwimmen gut und benutzen den Rüssel dabei als Schnorchel.
+Tiere Afrikas|1|Welche Farbe hat das Fell des Löwen?|Sandgelb;;Schwarz;;Grau;;Weiß mit Punkten|So ist er im trockenen Gras der Savanne kaum zu sehen. Junge haben noch Flecken.
+Reptilien und Amphibien|1|Welches Reptil liegt oft wie ein Baumstamm im Wasser und hat ein riesiges Maul?|Krokodil;;Gecko;;Landschildkröte;;Blindschleiche|Ausgefallene Zähne wachsen ihm viele Male nach.
+Reptilien und Amphibien|1|Schlangen haben schleimige Haut.|F|Sie fühlt sich trocken und glatt an, denn sie besteht aus Hornschuppen.
+Reptilien und Amphibien|1|Welche Farbe hat der heimische Laubfrosch meistens?|Grün;;Rot;;Blau;;Weiß|Mit Haftscheiben an den Zehen klettert er sogar auf Sträucher.
+Insekten und Spinnen|1|Welche Insekten umschwirren im Sommer oft Kuchen und Limonade?|Wespen;;Grillen;;Hirschkäfer;;Libellen|Ruhig bleiben hilft: Wer pustet oder schlägt, macht sie aggressiv.
+Insekten und Spinnen|1|Womit tasten und riechen Käfer?|Mit den Fühlern;;Mit den Flügeln;;Mit dem Bauch;;Mit den Augen|Auch andere Insekten wie Bienen und Ameisen erkennen sich so gegenseitig.
+Bauernhof|1|Welches Tier liefert Milch und meckert?|Ziege;;Kuh;;Pferd;;Schwein|Sie klettert gern und kommt sogar auf schräge Bäume, um Blätter zu fressen.
+Bauernhof|1|Wo schlafen Hühner in der Nacht am liebsten?|Auf einer Stange;;Im Wasser;;Im Heuhaufen vergraben;;Auf der Wiese|Beim Hinhocken schließen sich ihre Zehen von selbst um das Holz.
+Obst und Gemüse|1|Welche Frucht ist braun, pelzig und innen meistens grün?|Kiwi;;Pfirsich;;Pflaume;;Birne|Sie stammt aus China. Den Namen eines Vogels bekam sie erst in Neuseeland.
+Pilze|1|Schnecken fressen gern Pilze.|W|Trotzdem ist ein angeknabberter Pilz für Menschen nicht automatisch ungiftig.
+Blumen|1|Welche Farbe hat eine Löwenzahnblüte?|Gelb;;Blau;;Rot;;Lila|Jeder „Blütenkopf“ besteht aus über hundert winzigen Einzelblüten.
+Meerestiere|1|Muscheln haben zwei Schalenhälften.|W|Ein starker Muskel hält sie zusammen. Schnecken haben dagegen nur ein Gehäuse.
+Meerestiere|1|Wie nennt man die kleinen, runden Klebestellen an den Armen eines Kraken?|Saugnäpfe;;Schuppen;;Kiemen;;Barten|Damit hält er sich fest und schmeckt sogar, was er berührt.

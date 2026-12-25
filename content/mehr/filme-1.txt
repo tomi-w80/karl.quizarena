@@ -1,0 +1,832 @@
+Disney|2|Welcher der sieben Zwerge spricht im Disney-Film kein einziges Wort?|Seppl;;Brummbär;;Hatschi;;Schlafmütz|Er ist auch der einzige Zwerg ohne Bart.
+Disney|1|Welcher der sieben Zwerge muss bei Disney ständig niesen?|Hatschi;;Pimpel;;Chef;;Happy|Im englischen Original heißt er Sneezy.
+Disney|1|Wie heißt das Kaninchen, das sich mit Bambi anfreundet?|Klopfer;;Blume;;Feline;;Hoppel|Sein Name kommt vom Trommeln mit der Hinterpfote.
+Disney|2|Bambis Freund „Blume“ ist ein Stinktier.|W|Bambi zeigt auf Blüten, übt das neue Wort und meint dabei zufällig das Tier dahinter.
+Disney|1|Was macht die gute Fee in Disneys „Cinderella“ aus einem Kürbis?|Eine Kutsche;;Ein Schloss;;Ein Kleid;;Einen Thron|Aus Mäusen werden dazu die Pferde.
+Disney|2|Wie heißt der gemeine Kater in Disneys „Cinderella“?|Luzifer;;Karlo;;Jago;;Azrael|Er jagt ständig die Mäuse, die mit Cinderella befreundet sind.
+Disney|1|Bis zu welcher Uhrzeit hält der Zauber in „Cinderella“ an?|Mitternacht;;Zehn Uhr abends;;Sonnenaufgang;;Mittag|Nur der gläserne Schuh verwandelt sich nicht zurück.
+Disney|2|In welches Wesen verwandelt sich Malefiz am Ende von Disneys „Dornröschen“?|In einen Drachen;;In eine Spinne;;In einen Wolf;;In einen Riesen|Prinz Phillip besiegt das Untier mit einem Zauberschwert.
+Disney|2|Welche Fee hilft in Disneys „Dornröschen“ zusammen mit Flora und Fauna?|Sonnenschein;;Rosetta;;Naseweis;;Silberhauch|Sie wandelt den tödlichen Fluch in einen tiefen Schlaf um.
+Disney|1|Was passiert mit Pinocchio, wenn er lügt?|Seine Nase wächst;;Seine Ohren leuchten;;Er wird ganz klein;;Er kann nicht sprechen|Die Geschichte schrieb der Italiener Carlo Collodi.
+Disney|2|Welches Tier ist in Disneys „Pinocchio“ das Gewissen der Holzpuppe?|Eine Grille;;Eine Maus;;Ein Käfer;;Ein Frosch|Der kleine Berater heißt Jiminy und trägt Zylinder und Regenschirm.
+Disney|1|Wie heißt der Holzschnitzer, der Pinocchio baut?|Geppetto;;Stromboli;;Figaro;;Luigi|Zu seinem Haushalt gehören auch ein kleiner Kater und ein Goldfisch.
+Disney|1|Was benutzt Dumbo zum Fliegen?|Seine großen Ohren;;Einen Zauberteppich;;Feenstaub;;Einen Propeller|Eine kleine Maus macht ihm mit einer Feder Mut.
+Disney|1|Was hat das Krokodil in „Peter Pan“ verschluckt, sodass man es immer kommen hört?|Einen Wecker;;Eine Glocke;;Eine Trommel;;Ein Radio|Außerdem hat es die Hand von Käpt'n Hook gefressen und möchte gern mehr davon.
+Disney|1|Wie heißt das Land, in dem Peter Pan lebt?|Nimmerland;;Wunderland;;Phantásien;;Schlaraffenland|Dort werden Kinder niemals erwachsen.
+Disney|1|Wie heißt das Mädchen, das mit Peter Pan und ihren Brüdern davonfliegt?|Wendy;;Alice;;Jane;;Penny|Ihre Brüder heißen John und Michael.
+Disney|2|Was braucht man in „Peter Pan“ außer schönen Gedanken noch zum Fliegen?|Feenstaub;;Eine Feder;;Einen Besen;;Einen Zaubertrank|Er rieselt von der kleinen Fee, die Peter begleitet.
+Disney|1|Welchem Tier folgt Alice in das Wunderland?|Einem weißen Kaninchen;;Einer grauen Katze;;Einem bunten Vogel;;Einem braunen Hund|Es schaut dauernd auf seine Taschenuhr und fürchtet, zu spät zu kommen.
+Disney|2|Womit schlägt die Herzkönigin in „Alice im Wunderland“ beim Krocket den Ball?|Mit einem Flamingo;;Mit einem Regenschirm;;Mit einer Gitarre;;Mit einem Kochlöffel|Der Ball ist dabei ein eingerollter Igel.
+Disney|1|Was essen Susi und Strolch gemeinsam in der berühmten Szene?|Spaghetti;;Würstchen;;Pizza;;Kuchen|Beide erwischen dabei die beiden Enden derselben Nudel.
+Disney|2|Was für ein Hund ist Susi in „Susi und Strolch“?|Ein Cockerspaniel;;Ein Pudel;;Ein Dackel;;Ein Dalmatiner|Strolch ist dagegen ein Straßenhund ohne feinen Stammbaum.
+Disney|1|Was will Cruella De Vil aus den 101 Dalmatinern machen lassen?|Einen Pelzmantel;;Einen Teppich;;Eine Zirkusnummer;;Ein Wachhunde-Team|Ihr Name klingt im Englischen nach „cruel devil“, also „grausamer Teufel“.
+Disney|2|Wie heißen die Hunde-Eltern in „101 Dalmatiner“?|Pongo und Perdita;;Bernard und Bianca;;Susi und Strolch;;Cap und Capper|Im Film hilft ihnen eine Nachrichtenkette aus bellenden Hunden.
+Disney|2|Wie viele Welpen bekommt das Dalmatinerpaar im Disney-Film selbst?|15;;8;;99;;101|Die übrigen Welpen hat Cruella gekauft; zusammen mit den Eltern sind es 101 Hunde.
+Disney|3|Wie heißt die Eule des Zauberers Merlin in Disneys „Die Hexe und der Zauberer“?|Archimedes;;Aristoteles;;Pythagoras;;Sokrates|Benannt ist sie nach einem griechischen Gelehrten der Antike.
+Disney|1|Was für ein Tier ist Baghira im „Dschungelbuch“?|Ein schwarzer Panther;;Ein grauer Wolf;;Ein gestreifter Tiger;;Ein brauner Bär|Er findet das Findelkind Mogli und bringt es zu den Wölfen.
+Disney|1|Wie heißt der Tiger im „Dschungelbuch“?|Schir Khan;;Kaa;;Hathi;;Akela|Er fürchtet nur zwei Dinge: Gewehre und Feuer.
+Disney|2|Was möchte King Louie im „Dschungelbuch“ unbedingt von Mogli lernen?|Feuer zu machen;;Zu schwimmen;;Zu lesen;;Auf Bäume zu klettern|Der Orang-Utan glaubt, dann wie ein Mensch zu sein.
+Disney|2|Wie versucht die Schlange Kaa, Mogli zu überlisten?|Sie hypnotisiert ihn;;Sie verkleidet sich;;Sie stellt ihm Rätsel;;Sie gräbt ein Loch|Dazu kreisen in ihren Augen bunte Ringe.
+Disney|2|In welcher Stadt spielt der Disney-Film „Aristocats“?|Paris;;London;;Wien;;Rom|Die Katzen gehören dort einer reichen alten Dame.
+Disney|2|Welcher Straßenkater hilft Duchesse und ihren Kätzchen in „Aristocats“?|Thomas O'Malley;;Kater Karlo;;Berlioz;;Toulouse|Berlioz und Toulouse sind Duchesses Söhne und nach Künstlern benannt.
+Disney|1|Welches Tier ist Robin Hood im Disney-Zeichentrickfilm?|Ein Fuchs;;Ein Wolf;;Ein Bär;;Ein Dachs|Der Sheriff von Nottingham wird dort als Wolf gezeigt.
+Disney|2|Bernard und Bianca aus dem gleichnamigen Disney-Film sind Mäuse.|W|Sie gehören zu einer Rettungsgesellschaft, die im UNO-Gebäude in New York tagt.
+Disney|2|Welche Tiere sind Cap und Capper im gleichnamigen Disney-Film?|Fuchs und Jagdhund;;Katze und Maus;;Bär und Wolf;;Dachs und Igel|Als Jungtiere sind sie Freunde, später sollen sie Feinde sein.
+Disney|1|Was gibt Arielle der Meerhexe Ursula im Tausch gegen Beine?|Ihre Stimme;;Ihr Haar;;Ihre Krone;;Ihren Namen|Ursula bewahrt sie in einer Muschel an ihrer Halskette auf.
+Disney|1|Was für ein Tier ist Sebastian in „Arielle, die Meerjungfrau“?|Eine Krabbe;;Ein Seepferdchen;;Ein Tintenfisch;;Eine Schildkröte|Er ist der Hofkomponist von König Triton.
+Disney|2|In welchen Gegenstand wurde Lumière in „Die Schöne und das Biest“ verzaubert?|In einen Kerzenleuchter;;In eine Uhr;;In eine Teekanne;;In einen Besen|Die Uhr ist der pingelige Haushofmeister Herr von Unruh.
+Disney|1|Welche Blume zeigt dem Biest, wie viel Zeit ihm noch bleibt?|Eine Rose;;Eine Tulpe;;Eine Lilie;;Eine Sonnenblume|Mit dem letzten Blütenblatt würde der Fluch für immer bleiben.
+Disney|2|Was tut Belle am liebsten?|Lesen;;Reiten;;Kochen;;Tanzen|Das Biest schenkt ihr deshalb eine riesige Bibliothek.
+Disney|1|Wie viele Wünsche hat Aladdin beim Dschinni frei?|Drei;;Einen;;Sieben;;Zehn|Mehr Wünsche zu wünschen, ist streng verboten.
+Disney|1|Was für ein Tier ist Aladdins Freund Abu?|Ein Affe;;Ein Papagei;;Ein Tiger;;Ein Kamel|Der Dschinni verwandelt ihn zeitweise in einen Elefanten.
+Disney|2|Der böse Großwesir im Disney-Film „Aladdin“ heißt Dschafar.|W|Sein sprechender Papagei Jago ist genauso hinterlistig.
+Disney|3|Wie heißt die Stadt, in der Disneys „Aladdin“ spielt?|Agrabah;;Bagdad;;Atlantica;;Arendelle|Den Ort gibt es nur in der Fantasie.
+Disney|2|Wie heißt die Löwin, die Simbas Kindheitsfreundin ist?|Nala;;Sarabi;;Kiara;;Shenzi|Sie findet ihn später im Dschungel wieder.
+Disney|1|Welche Tiere sind in „Der König der Löwen“ mit Scar verbündet?|Hyänen;;Geparden;;Geier;;Schakale|Sie heißen Shenzi, Banzai und Ed und leben beim Elefantenfriedhof.
+Disney|3|Was für ein Tier ist Meeko, der Begleiter von Pocahontas?|Ein Waschbär;;Ein Kolibri;;Ein Biber;;Ein Mops|Er ist ständig hungrig; der Kolibri im Film heißt Flit.
+Disney|2|In welcher Kirche läutet Quasimodo die Glocken?|Notre-Dame in Paris;;Petersdom in Rom;;Stephansdom in Wien;;Kölner Dom|Die Romanvorlage stammt von Victor Hugo.
+Disney|2|Welches Wesen ist Pegasus in Disneys „Hercules“?|Ein geflügeltes Pferd;;Ein dreiköpfiger Hund;;Ein Zentaur;;Ein Adler|Zeus formt ihn im Film aus Wolken.
+Disney|2|Welcher Gott ist in Disneys „Hercules“ der Bösewicht?|Hades;;Zeus;;Hermes;;Poseidon|Seine Haare sind blaue Flammen, die bei Wut rot werden.
+Disney|2|Mushu aus „Mulan“ ist ein kleiner Drache.|W|Die Ahnen der Familie schicken eigentlich jemand anderen zu Mulan.
+Disney|2|Welche Tiere ziehen Tarzan im Dschungel auf?|Gorillas;;Schimpansen;;Wölfe;;Löwen|Seine Ziehmutter heißt bei Disney Kala.
+Disney|2|In welches Tier wird Kaiser Kusko in einem Disney-Film verwandelt?|In ein Lama;;In einen Esel;;In ein Schaf;;In einen Papagei|Eigentlich sollte ihn die Hexe Isma vergiften, doch Kronk nimmt das falsche Fläschchen.
+Disney|1|Auf welcher Inselgruppe lebt Lilo aus „Lilo & Stitch“?|Hawaii;;Kanaren;;Malediven;;Fidschi|Stitch ist ein Außerirdischer mit der Versuchsnummer 626.
+Disney|3|Wo spielt der Disney-Film „Küss den Frosch“?|In New Orleans;;In New York;;In Paris;;In Rio de Janeiro|Die Heldin Tiana träumt dort von einem eigenen Restaurant.
+Disney|2|Mit welchem Küchengerät verteidigt sich Rapunzel im Disney-Film?|Mit einer Bratpfanne;;Mit einem Nudelholz;;Mit einer Suppenkelle;;Mit einem Topfdeckel|Auch Flynn bekommt sie gleich beim ersten Treffen zu spüren.
+Disney|2|Was für ein Tier ist Pascal, der Freund von Rapunzel?|Ein Chamäleon;;Ein Frosch;;Ein Eichhörnchen;;Eine Eule|An seiner Farbe kann man oft seine Laune erkennen.
+Disney|3|Wie heißt Flynn Rider aus „Rapunzel – Neu verföhnt“ in Wirklichkeit?|Eugene Fitzherbert;;Edward Ferdinand;;Philip Friedrich;;Oliver Flint|Seinen Räubernamen hat er aus einem Abenteuerbuch.
+Disney|1|Wie heißt das Rentier von Kristoff in „Die Eiskönigin“?|Sven;;Rudolf;;Olaf;;Hans|Kristoff spricht mit verstellter Stimme für sein Tier.
+Disney|1|Wie heißt das Königreich von Anna und Elsa?|Arendelle;;Corona;;Agrabah;;Rosas|Das Vorbild waren norwegische Städte und Fjorde.
+Disney|1|Aus welchem Gemüse ist die Nase von Olaf?|Aus einer Karotte;;Aus einer Gurke;;Aus einem Radieschen;;Aus einer Paprika|Auch das Rentier hat ein Auge auf diesen Leckerbissen geworfen.
+Disney|2|Was ist Baymax im Film „Baymax – Riesiges Robowabohu“?|Ein Pflegeroboter;;Ein Schneemann;;Ein Außerirdischer;;Ein Gespenst|Er wurde von Hiros Bruder Tadashi gebaut.
+Disney|1|Welches Tier ist die Polizistin Judy Hopps in „Zoomania“?|Ein Hase;;Ein Fuchs;;Ein Schaf;;Eine Maus|Sie ist die Erste ihrer Art bei der Polizei der Stadt.
+Disney|2|Welche Tiere arbeiten in „Zoomania“ in der Kfz-Zulassungsstelle und sind sehr langsam?|Faultiere;;Schildkröten;;Schnecken;;Koalas|Einer der Mitarbeiter heißt ausgerechnet Flash, also Blitz.
+Disney|1|Was für ein Tier ist Heihei, der blinde Passagier auf Vaianas Boot?|Ein Hahn;;Ein Schwein;;Ein Papagei;;Ein Krebs|Das Schwein Pua muss dagegen im ersten Film an Land bleiben.
+Disney|2|Womit kann der Halbgott Maui seine Gestalt verwandeln?|Mit einem Fischhaken;;Mit einem Ring;;Mit einem Mantel;;Mit einer Maske|Am liebsten wird er damit zu einem Falken.
+Disney|2|Welche Gabe hat Mirabel aus „Encanto“ bei ihrer Zeremonie erhalten?|Gar keine;;Riesenkräfte;;Heilendes Essen;;Blumen wachsen lassen|Trotzdem rettet ausgerechnet sie den Zauber der Familie.
+Disney|2|In welchem Land spielt der Film „Encanto“?|Kolumbien;;Mexiko;;Spanien;;Brasilien|Das spanische Wort „encanto“ bedeutet Zauber.
+Disney|3|Wie heißt der Drache in „Raya und der letzte Drache“?|Sisu;;Mushu;;Elliot;;Fuchur|Der Film ist von Kulturen Südostasiens angeregt.
+Disney|2|Welcher Erfinder aus Entenhausen hat einen kleinen Helfer mit Glühbirnenkopf?|Daniel Düsentrieb;;Dagobert Duck;;Gustav Gans;;Kater Karlo|Der stumme Gehilfe heißt einfach Helferlein.
+Disney|1|Wer hat in Entenhausen fast immer Glück?|Gustav Gans;;Donald Duck;;Goofy;;Kater Karlo|Sehr zum Ärger seines Vetters, der meistens Pech hat.
+Disney|2|Welche Bande will ständig Dagobert Ducks Geldspeicher ausrauben?|Die Panzerknacker;;Die Daltons;;Die Olsenbande;;Die Schreckensteiner|Auf ihren Pullovern stehen Sträflingsnummern.
+Disney|2|Welche Hexe möchte Dagobert Ducks ersten Zehner stehlen?|Gundel Gaukeley;;Mim;;Ursula;;Isma|Sie wohnt am Vesuv und hat einen Raben namens Nimmermehr.
+Disney|1|Was für ein Tier ist Pluto?|Ein Hund;;Ein Hase;;Ein Pferd;;Ein Bär|Auch Goofy ist ein Hund, aber nur Pluto läuft auf vier Beinen.
+Disney|3|Wie heißt der berühmte Tonfilm mit Micky Maus aus dem Jahr 1928?|Steamboat Willie;;Fantasia;;Der fliegende Holländer;;The Band Concert|Der 18. November 1928 gilt deshalb als Mickys Geburtstag.
+Disney|1|Was isst Winnie Puuh am allerliebsten?|Honig;;Marmelade;;Kekse;;Karotten|Beim Naschen bleibt er einmal in Rabbits Haustür stecken.
+Disney|1|Welcher Freund von Winnie Puuh ist fast immer traurig und verliert oft seinen Schwanz?|I-Aah;;Ferkel;;Rabbit;;Tigger|Sein Schwanz ist nur mit einem Nagel befestigt.
+Disney|2|Wie heißt der Junge, dem Winnie Puuh gehört?|Christopher Robin;;Peter Pan;;Tom Sawyer;;Michael Banks|So hieß wirklich der Sohn des Autors A. A. Milne.
+Disney|2|Ordne diese Disney-Filme nach ihrem Erscheinen. Beginne mit dem ältesten.|>Dumbo;;Aristocats;;Aladdin;;Vaiana|Sie kamen 1941, 1970, 1992 und 2016 in die US-Kinos.
+Disney|2|Welche dieser Tiere kommen in Disneys „Das Dschungelbuch“ als Figuren vor?|+Schlange;;+Elefant;;+Panther;;-Nashorn;;-Giraffe|Der Elefant Hathi führt eine Patrouille wie ein Oberst an.
+Disney|3|In welchem Jahr kam „Der König der Löwen“ als Zeichentrickfilm ins Kino?|~1994;;1960;;2020;;3;;|Die Neuverfilmung aus dem Computer folgte 25 Jahre später.
+Pixar|1|Wie heißt der Astronaut unter den Spielzeugen in „Toy Story“?|Buzz Lightyear;;Neil Armstrong;;Rex;;Slinky|Anfangs glaubt er, ein echter Weltraumheld zu sein.
+Pixar|1|Wie heißt der Junge, dem die Spielzeuge im ersten „Toy Story“ gehören?|Andy;;Sid;;Riley;;Russell|Sein Name steht auf der Schuhsohle des Cowboys.
+Pixar|2|Was für ein Dinosaurier ist der ängstliche Rex in „Toy Story“?|Ein Tyrannosaurus;;Ein Triceratops;;Ein Stegosaurus;;Ein Velociraptor|Trotz seiner Zähne macht er sich ständig Sorgen.
+Pixar|2|Nach welcher Frucht riecht der Teddybär Lotso in „Toy Story 3“?|Nach Erdbeere;;Nach Banane;;Nach Zitrone;;Nach Kirsche|Er herrscht im Kindergarten Sunnyside über die anderen Spielzeuge.
+Pixar|1|Aus welchem Besteck bastelt Bonnie in „Toy Story 4“ die Figur Forky?|Aus einer Plastikgabel;;Aus einem Messer;;Aus einem Teelöffel;;Aus einer Zuckerzange|Forky hält sich selbst für Müll und springt dauernd in den Abfalleimer.
+Pixar|1|Wie heißt das Cowgirl aus „Toy Story 2“?|Jessie;;Bonnie;;Sally;;Dolly|Zu ihr gehört das Pferd Bully.
+Pixar|2|Was für ein Tier ist Flik, der Held aus „Das große Krabbeln“?|Eine Ameise;;Ein Grashüpfer;;Ein Marienkäfer;;Eine Raupe|Statt Kriegern holt er aus Versehen einen Flohzirkus zu Hilfe.
+Pixar|1|Welche Farbe hat das Fell von Sulley aus „Die Monster AG“?|Blau mit lila Flecken;;Grün mit gelben Flecken;;Rot mit schwarzen Streifen;;Braun mit weißen Punkten|Am Computer wurden Millionen einzelner Haare berechnet.
+Pixar|1|Wie viele Augen hat Mike Glotzkowski?|Eins;;Zwei;;Drei;;Fünf|Er ist Sulleys bester Freund und Assistent.
+Pixar|2|Woraus gewinnen die Monster in „Die Monster AG“ anfangs ihren Strom?|Aus Kinderschreien;;Aus Schneebällen;;Aus Träumen;;Aus Süßigkeiten|Später entdecken sie, dass Lachen viel stärker wirkt.
+Pixar|2|Wie nennt Sulley das kleine Mädchen in „Die Monster AG“?|Buh;;Mia;;Boni;;Lilli|Das Kind selbst nennt ihn „Miezekatze“.
+Pixar|1|Wie heißt Nemos Vater?|Marlin;;Bruce;;Kahn;;Crush|Er schwimmt durch den Ozean, um seinen Sohn zu suchen.
+Pixar|2|In welche Stadt wird Nemo von einem Taucher gebracht?|Nach Sydney;;Nach Miami;;Nach Kapstadt;;Nach Honolulu|Dort landet er im Aquarium eines Zahnarztes.
+Pixar|2|Was sagen sich die Haie in „Findet Nemo“ immer wieder vor?|Fische sind Freunde, kein Futter;;Wer zuletzt lacht, frisst am besten;;Alle Fische schmecken gleich;;Haie schlafen nie|Der weiße Hai Bruce hat aber einen Rückfall.
+Pixar|1|Was für ein Tier ist Crush, der Marlin und Dorie mitnimmt?|Eine Meeresschildkröte;;Ein Delfin;;Ein Rochen;;Ein Wal|Mit seinem Sohn Racker surft er auf dem Ostaustralstrom.
+Pixar|2|Was ist das Besondere an Nemos rechter Flosse?|Sie ist kleiner als die andere;;Sie leuchtet im Dunkeln;;Sie ist blau;;Sie ist giftig|Sein Vater nennt sie die „Glücksflosse“.
+Pixar|3|Was für ein Tier ist Hank in „Findet Dorie“?|Ein Krake;;Ein Weißwal;;Ein Walhai;;Ein Seelöwe|Er hat nur noch sieben Arme und kann sich gut tarnen.
+Pixar|1|Welche Superkraft hat Elastigirl aus „Die Unglaublichen“?|Sie kann sich dehnen;;Sie kann fliegen;;Sie wird unsichtbar;;Sie liest Gedanken|Die unsichtbare in der Familie ist Tochter Violetta.
+Pixar|2|Was näht die Designerin Edna Mode aus Prinzip nie an Superheldenkostüme?|Umhänge;;Masken;;Gürtel;;Handschuhe|Sie zählt mehrere Helden auf, denen der Stoff zum Verhängnis wurde.
+Pixar|2|Wie heißt das Baby der Familie in „Die Unglaublichen“?|Jack-Jack;;Bob-Bob;;Tim-Tim;;Joe-Joe|Erst am Schluss zeigt sich, dass es besonders viele Kräfte hat.
+Pixar|2|Welche Startnummer trägt Lightning McQueen?|95;;43;;7;;101|1995 war das Jahr des ersten langen Pixar-Films.
+Pixar|1|Welcher rostige Abschleppwagen ist der beste Freund von Lightning McQueen?|Hook;;Luigi;;Guido;;Ramone|Im englischen Original heißt er Mater.
+Pixar|2|Wie heißt der kleine Ort, in dem Lightning McQueen in „Cars“ strandet?|Radiator Springs;;Bikini Bottom;;Springfield;;Paradise Falls|Er liegt an der alten Route 66 im Südwesten der USA.
+Pixar|2|Was ist Remy in „Ratatouille“ am wichtigsten?|Gutes Essen zu kochen;;Reich zu werden;;Katzen zu ärgern;;Ein Rennen zu gewinnen|Sein Vorbild ist der Meisterkoch Gusteau mit dem Motto „Jeder kann kochen“.
+Pixar|3|Wie heißt der strenge Restaurantkritiker in „Ratatouille“?|Anton Ego;;Auguste Gusteau;;Alfredo Linguini;;Monsieur Skinner|Sein Arbeitszimmer hat die Form eines Sarges.
+Pixar|1|Was räumt der kleine Roboter WALL·E auf der Erde auf?|Müll;;Schnee;;Laub;;Bücher|Er presst ihn zu Würfeln und baut daraus hohe Türme.
+Pixar|2|Was findet WALL·E auf der verlassenen Erde und bewahrt es in einem Stiefel auf?|Eine kleine Pflanze;;Eine Katze;;Einen Schatzplan;;Ein Vogelei|Sie beweist, dass auf der Erde wieder Leben möglich ist.
+Pixar|2|Wie heißt die weiße Roboterdame, in die sich WALL·E verliebt?|EVE;;AUTO;;ADA;;IRIS|Ihr Aussehen erinnert an glatte, moderne Computergeräte.
+Pixar|1|Wie heißt der alte Mann in „Oben“ mit Vornamen?|Carl;;Otto;;Walter;;Henry|Den Traum von der Reise hatte er zusammen mit seiner Frau Ellie.
+Pixar|2|Der große bunte Vogel in „Oben“ heißt Kevin, ist aber ein Weibchen.|W|Russell merkt das erst, als er von den Küken erfährt.
+Pixar|2|Wodurch können die Hunde in „Oben“ sprechen?|Durch besondere Halsbänder;;Durch einen Zaubertrank;;Durch Kopfhörer;;Durch eine Impfung|Der freundliche Hund Dug wird trotzdem von jedem Eichhörnchen abgelenkt.
+Pixar|2|In welchem Land spielt „Merida – Legende der Highlands“?|Schottland;;Irland;;Norwegen;;Island|Das Wort „Highlands“ bezeichnet das Hochland im Norden des Landes.
+Pixar|1|In welches Tier wird Meridas Mutter verwandelt?|In einen Bären;;In einen Wolf;;In ein Pferd;;In einen Hirsch|Schuld ist ein verzauberter Kuchen.
+Pixar|1|Womit schießt Merida besonders gut?|Mit Pfeil und Bogen;;Mit einer Steinschleuder;;Mit einer Armbrust;;Mit einem Blasrohr|Im Wettkampf tritt sie um ihre eigene Hand an.
+Pixar|1|Welche Farbe hat die Figur Wut in „Alles steht Kopf“?|Rot;;Grün;;Violett;;Blau|Wenn er richtig sauer wird, schlagen Flammen aus seinem Kopf.
+Pixar|1|Wie heißt das Mädchen, in dessen Kopf „Alles steht Kopf“ spielt?|Riley;;Bonnie;;Violetta;;Mei|Sie zieht mit ihren Eltern nach San Francisco und spielt gern Eishockey.
+Pixar|2|Welches neue Gefühl übernimmt in „Alles steht Kopf 2“ das Kommando?|Zweifel;;Langeweile;;Neid;;Hoffnung|Die orange Figur kommt mit viel Gepäck in Rileys Kopf an.
+Pixar|3|Was ist Bing Bong in „Alles steht Kopf“?|Ein erfundener Freund aus Kindertagen;;Ein Stofftier;;Ein Nachbar;;Ein Lehrer|Er sieht aus wie eine Mischung aus Elefant, Katze und Zuckerwatte.
+Pixar|2|Zu welchem Fest reist Miguel in „Coco“ ins Reich der Toten?|Tag der Toten;;Karneval;;Ostern;;Silvester|In Mexiko stellt man dann Fotos und Lieblingsspeisen der Verstorbenen auf.
+Pixar|1|Was wünscht sich Miguel in „Coco“, obwohl es seine Familie verbietet?|Musik zu machen;;Fußball zu spielen;;Boxer zu werden;;Zur See zu fahren|Die Familie lebt seit Generationen vom Schuhmacherhandwerk.
+Pixar|2|Welche Körperteile bekommen die Brüder in „Onward“ zuerst von ihrem Vater zurück?|Nur die Beine;;Nur die Arme;;Nur den Kopf;;Nur die Hände|Sie haben 24 Stunden Zeit, den Zauber zu vollenden.
+Pixar|2|Welchen Beruf hat Joe im Film „Soul“ am Anfang?|Musiklehrer;;Bäcker;;Polizist;;Busfahrer|Sein großer Traum ist ein Auftritt in einem Jazzclub.
+Pixar|2|Was passiert mit Luca, wenn er im gleichnamigen Film an Land trocken wird?|Er sieht aus wie ein Mensch;;Er wird unsichtbar;;Er schläft ein;;Er wird riesengroß|Schon ein paar Regentropfen können sein Geheimnis verraten.
+Pixar|2|Wovon träumen Luca und Alberto?|Von einer Vespa;;Von einem Segelboot;;Von einem Pferd;;Von einem Flugzeug|Der Film spielt an der italienischen Riviera.
+Pixar|1|In welches Tier verwandelt sich Mei in „Rot“, wenn sie aufgeregt ist?|In einen Roten Panda;;In einen Fuchs;;In eine Katze;;In ein Eichhörnchen|Die Geschichte spielt 2002 in der kanadischen Stadt Toronto.
+Pixar|2|Aus welchem Element besteht Ember in „Elemental“?|Aus Feuer;;Aus Wasser;;Aus Luft;;Aus Erde|Ihr Freund Wade bringt sie damit in feuchte Schwierigkeiten.
+Pixar|1|Welcher Gegenstand hüpft im Vorspann der Pixar-Filme durchs Bild?|Eine Schreibtischlampe;;Ein Ball;;Ein Bleistift;;Ein Stuhl|Sie stammt aus dem Kurzfilm „Luxo Jr.“ von 1986.
+Pixar|3|Welcher Computerpionier kaufte 1986 die Firma, aus der Pixar wurde?|Steve Jobs;;Bill Gates;;Konrad Zuse;;Jeff Bezos|Vorher gehörte die Abteilung zur Filmfirma von George Lucas.
+Pixar|3|Welche versteckte Zeichenfolge taucht in fast allen Pixar-Filmen auf?|A113;;B52;;X99;;C64|So hieß ein Unterrichtsraum an der Kunsthochschule vieler Zeichner.
+Pixar|2|Ordne diese Pixar-Filme nach ihrem Erscheinen. Beginne mit dem ältesten.|>Findet Nemo;;Oben;;Coco;;Elemental|Sie kamen 2003, 2009, 2017 und 2023 ins Kino.
+Pixar|2|Welche dieser Filme sind von Pixar?|+Ratatouille;;+Cars;;+Luca;;-Shrek;;-Ice Age|Shrek stammt von DreamWorks und „Ice Age“ von den Blue Sky Studios.
+Pixar|1|In „Die Monster AG“ gelangen die Monster durch Schranktüren ins Kinderzimmer.|W|In der Fabrik hängen Millionen solcher Türen an einem Schienensystem.
+Pixar|1|In „Arlo & Spot“ ist Arlo der Mensch und Spot der Dinosaurier.|F|Es ist umgekehrt: Der Saurier spricht, der kleine Junge knurrt und läuft auf allen vieren.
+Pixar|2|Die Filme „Cars“ kommen fast ganz ohne Menschen aus.|W|Selbst die Fliegen sind dort winzige Autos mit Flügeln.
+Pixar|1|Dorie aus „Findet Nemo“ kann sich alles sehr gut merken.|F|Sie leidet unter einem schlechten Kurzzeitgedächtnis.
+Pixar|1|Wie heißt der junge Pfadfinder, der in „Oben“ mit Carl auf Reisen geht?|Russell;;Miguel;;Andy;;Hiro|Ihm fehlt nur noch das Abzeichen für Hilfe an alten Menschen.
+Animationsfilme|1|Welches Tier redet in „Shrek“ ununterbrochen?|Ein Esel;;Eine Ziege;;Ein Hahn;;Ein Hund|Im englischen Original spricht ihn Eddie Murphy.
+Animationsfilme|1|Wo wohnt Shrek am liebsten?|In seinem Sumpf;;In einem Schloss;;In einer Höhle am Meer;;In einem Baumhaus|Er wird wütend, als dort lauter Märchenfiguren einziehen.
+Animationsfilme|2|Mit welchem Gemüse vergleicht Shrek die Oger, weil sie Schichten haben?|Mit Zwiebeln;;Mit Kohlköpfen;;Mit Lauch;;Mit Artischocken|Der Esel schlägt stattdessen eine Torte vor.
+Animationsfilme|1|Wie heißt die Prinzessin, die Shrek aus dem Drachenturm befreit?|Fiona;;Aurora;;Rapunzel;;Leia|Bei Sonnenuntergang zeigt sich ihr Geheimnis.
+Animationsfilme|2|Was ist an Lord Farquaad aus „Shrek“ auffällig?|Er ist sehr klein;;Er ist unsichtbar;;Er hat drei Beine;;Er schläft immer|Trotzdem lässt er sich ein riesiges Schloss bauen.
+Animationsfilme|1|Womit bekommt der Gestiefelte Kater in „Shrek 2“ fast alles, was er will?|Mit großen, traurigen Augen;;Mit einem Zauberstab;;Mit viel Gold;;Mit einem Lied|Dabei hält er seinen Hut vor der Brust.
+Animationsfilme|2|„Shrek“ gewann den ersten Oscar, der für den besten Animationsfilm vergeben wurde.|W|Die Kategorie gab es zum ersten Mal bei der Verleihung 2002.
+Animationsfilme|1|Welches Tier ist Alex in „Madagascar“?|Ein Löwe;;Ein Zebra;;Eine Giraffe;;Ein Nilpferd|Im Zoo ist er der große Star und wird mit Steaks verwöhnt.
+Animationsfilme|2|In welcher Stadt steht der Zoo, aus dem die Tiere in „Madagascar“ kommen?|New York;;London;;San Diego;;Sydney|Es ist der Zoo im Central Park.
+Animationsfilme|2|Welche Tierart herrscht unter King Julien auf Madagaskar?|Lemuren;;Schimpansen;;Erdmännchen;;Waschbären|Lemuren leben in freier Natur tatsächlich nur auf dieser Insel.
+Animationsfilme|2|Wie heißt der Anführer der Pinguine in „Madagascar“?|Skipper;;Kowalski;;Rico;;Private|Kowalski ist für die Pläne zuständig, Rico für das Werkzeug in seinem Bauch.
+Animationsfilme|2|Wovor hat die Giraffe Melman aus „Madagascar“ ständig Angst?|Vor Krankheiten;;Vor Gewittern;;Vor Spinnen;;Vor Dunkelheit|Im Zoo wird er deshalb dauernd untersucht.
+Animationsfilme|1|Was für ein Tier ist Sid aus „Ice Age“?|Ein Faultier;;Ein Säbelzahntiger;;Ein Mammut;;Ein Opossum|Riesige Verwandte dieser Tierart gab es in der Eiszeit wirklich.
+Animationsfilme|2|Für welches Tier hält sich das Mammut Ellie anfangs in „Ice Age 2“?|Für ein Opossum;;Für einen Hasen;;Für einen Biber;;Für einen Vogel|Sie wuchs bei dieser Tierfamilie auf und schläft kopfüber am Ast.
+Animationsfilme|2|Welche Tiere entdecken die Freunde in „Ice Age 3“ unter dem Eis?|Dinosaurier;;Riesenspinnen;;Seeschlangen;;Drachen|Ein einäugiges Wiesel namens Buck führt sie durch die Unterwelt.
+Animationsfilme|2|Wen bringen Manni, Sid und Diego im ersten „Ice Age“ zu seiner Familie zurück?|Ein Menschenbaby;;Ein Mammutkalb;;Ein Pinguinküken;;Einen Welpen|Diego wollte das Kind eigentlich seinem Rudel ausliefern.
+Animationsfilme|1|Wie heißt der dicke Held in „Kung Fu Panda“?|Po;;Shifu;;Pu;;Bo|Bevor er Drachenkrieger wird, arbeitet er in einer Nudelküche.
+Animationsfilme|2|Welche Tierart ist Herr Ping, der Vater des Helden in „Kung Fu Panda“?|Eine Gans;;Ein Panda;;Eine Schildkröte;;Ein Kranich|Erst im zweiten Teil wird über die Adoption gesprochen.
+Animationsfilme|2|Wer gehört in „Kung Fu Panda“ zu den Furiosen Fünf?|+Tigerin;;+Kranich;;+Affe;;-Nashorn;;-Wolf|Schlange und Gottesanbeterin machen die Gruppe vollständig.
+Animationsfilme|1|Wie heißt der Wikingerjunge, der in „Drachenzähmen leicht gemacht“ den Drachen Ohnezahn zähmt?|Hicks;;Halvar;;Rotzbakke;;Fischbein|Sein Vater Haudrauf ist der Häuptling des Dorfes.
+Animationsfilme|2|Zu welcher Drachenart gehört Ohnezahn?|Nachtschatten;;Gronckel;;Riesenhafter Albtraum;;Tödlicher Nadder|Die Art gilt als schnellste und geheimnisvollste von allen.
+Animationsfilme|2|Was baut Hicks für seinen Drachen?|Eine künstliche Schwanzflosse;;Einen Helm;;Eine Rüstung;;Ein Boot|Nur gemeinsam können die beiden damit wieder fliegen.
+Animationsfilme|1|Wen wollen die Minions immer am liebsten zum Chef haben?|Einen möglichst großen Schurken;;Einen Lehrer;;Einen Clown;;Einen Feuerwehrmann|Im ersten eigenen Film folgen sie Scarlet Overkill.
+Animationsfilme|1|Was will Gru in „Ich – Einfach unverbesserlich“ stehlen?|Den Mond;;Die Sonne;;Den Nordpol;;Den Eiffelturm|Dafür braucht er zuerst einen Schrumpfstrahler.
+Animationsfilme|1|Wie viele Mädchen adoptiert Gru?|Drei;;Zwei;;Fünf;;Eins|Sie heißen Margo, Edith und Agnes.
+Animationsfilme|1|Welches Fabelwesen liebt Grus jüngste Tochter Agnes über alles?|Einhörner;;Drachen;;Kobolde;;Meerjungfrauen|Ihr Stofftier gewinnt sie an einer Jahrmarktbude.
+Animationsfilme|2|Was für ein Vogel ist Blu im Film „Rio“?|Ein blauer Ara;;Ein Tukan;;Ein Kolibri;;Ein Wellensittich|Er wuchs in Minnesota auf und hat deshalb nie fliegen gelernt.
+Animationsfilme|2|Wem gehört das „Hotel Transsilvanien“?|Graf Dracula;;Frankenstein;;Einem Werwolf;;Einer Mumie|Menschen dürfen dort eigentlich gar nicht hinein.
+Animationsfilme|1|Aus welchem Material werden die Figuren von „Wallace & Gromit“ geformt?|Aus Knete;;Aus Holz;;Aus Papier;;Aus Wolle|Für jede kleine Bewegung macht man ein neues Foto.
+Animationsfilme|1|Welches Lebensmittel liebt der Erfinder Wallace besonders?|Käse;;Schokolade;;Fisch;;Honig|Um Nachschub zu holen, fliegt er sogar zum Mond.
+Animationsfilme|2|Was für ein Tier ist der gerissene Dieb Feathers McGraw aus „Wallace & Gromit“?|Ein Pinguin;;Ein Rabe;;Ein Fuchs;;Eine Ratte|Mit einem roten Gummihandschuh auf dem Kopf verkleidet er sich als Huhn.
+Animationsfilme|2|Woraus wollen die Hühner in „Chicken Run“ entkommen?|Aus einer Hühnerfarm;;Aus einem Zoo;;Aus einem Zirkus;;Aus einem Labor|Die Besitzerin möchte sie zu Pasteten verarbeiten.
+Animationsfilme|2|Wie heißt der Bauarbeiter, der in „The Lego Movie“ zum Helden wird?|Emmet;;Bob;;Benny;;Lloyd|Er hält sich am liebsten genau an die Bauanleitung.
+Animationsfilme|2|Was kann der Pinguin Mumble in „Happy Feet“ besonders gut?|Stepptanzen;;Singen;;Fliegen;;Jonglieren|Alle anderen Kaiserpinguine werben mit Gesang umeinander.
+Animationsfilme|1|Was fällt in „Wolkig mit Aussicht auf Fleischbällchen“ vom Himmel?|Essen;;Spielzeug;;Geld;;Frösche|Eine Erfindung von Flint Lockwood verwandelt Wasser in Mahlzeiten.
+Animationsfilme|2|Was trägt das „Boss Baby“ statt eines Stramplers?|Einen Anzug mit Krawatte;;Eine Uniform;;Einen Taucheranzug;;Ein Ritterkostüm|Es kommt mit einem Aktenkoffer zur Familie.
+Animationsfilme|1|Zu welcher Zeit leben „Die Croods“?|In der Steinzeit;;Im Mittelalter;;Im alten Rom;;In der Zukunft|Vater Grug glaubt, dass alles Neue gefährlich ist.
+Animationsfilme|1|Wen muss Mario im Kinofilm „Der Super Mario Bros. Film“ retten?|Seinen Bruder Luigi;;Den Pilz Toad;;Donkey Kong;;Yoshi|Die Brüder arbeiten im Film als Klempner in Brooklyn.
+Animationsfilme|2|Wer stiehlt in „Angry Birds – Der Film“ die Eier der Vögel?|Grüne Schweine;;Blaue Katzen;;Rote Füchse;;Graue Wölfe|Die Geschichte beruht auf einem Handyspiel aus Finnland.
+Animationsfilme|2|Was mag der Stier Ferdinand im gleichnamigen Film viel lieber als Kämpfe?|Blumen;;Rennen;;Musik;;Bücher|Die Vorlage ist ein Kinderbuch von 1936, das in Spanien spielt.
+Animationsfilme|2|In „Bee Movie“ verklagt eine Biene die Menschen. Worum geht es?|Um gestohlenen Honig;;Um laute Rasenmäher;;Um giftige Blumen;;Um zerstörte Nester|Barry freundet sich dabei mit einer Floristin an.
+Animationsfilme|3|Was haben die „anderen“ Eltern in „Coraline“ statt Augen?|Knöpfe;;Münzen;;Perlen;;Murmeln|Der Film wurde Bild für Bild mit Puppen gedreht.
+Animationsfilme|3|Welche Technik benutzte Lotte Reiniger 1926 für „Die Abenteuer des Prinzen Achmed“?|Scherenschnitte;;Knetfiguren;;Computerbilder;;Sandbilder|Es ist der älteste erhaltene abendfüllende Animationsfilm.
+Animationsfilme|3|Welches Tier ist die Hauptfigur im wortlosen Film „Flow“ aus Lettland?|Eine Katze;;Ein Hund;;Ein Otter;;Ein Storch|2025 gewann er den Oscar als bester Animationsfilm.
+Animationsfilme|2|Wen zieht die Roboterfrau Roz in „Der wilde Roboter“ groß?|Ein Gänseküken;;Ein Fuchsjunges;;Ein Bärenkind;;Einen Biber|Sie muss dem Kleinen Essen, Schwimmen und Fliegen beibringen.
+Animationsfilme|1|Was sucht das letzte Einhorn im gleichnamigen Zeichentrickfilm?|Die anderen Einhörner;;Ein goldenes Horn;;Seine Eltern;;Den Heiligen Gral|Der Rote Stier hat sie ins Meer getrieben.
+Animationsfilme|1|Welche Farbe hat die Mütze von Papa Schlumpf?|Rot;;Weiß;;Blau;;Grün|Alle anderen Schlümpfe tragen fast immer weiße Mützen.
+Animationsfilme|1|Schlumpfine wurde vom Zauberer Gargamel erschaffen.|W|Sie sollte Unruhe ins Dorf bringen, wurde aber eine echte Freundin.
+Animationsfilme|1|Shrek ist blau und wohnt in einem Leuchtturm.|F|Seine grüne Haut und die trompetenförmigen Ohren sind sein Markenzeichen.
+Animationsfilme|2|In „Ice Age“ ist Diego ein Säbelzahntiger.|W|Säbelzahnkatzen waren mit heutigen Tigern gar nicht eng verwandt.
+Animationsfilme|2|Rango im gleichnamigen Westernfilm ist ein Chamäleon.|W|Er landet in der Wüstenstadt Dreck, wo das Wasser knapp ist.
+Animationsfilme|2|Der Film „Findet Nemo“ wurde mit echten Fischen gedreht.|F|Alle Figuren sind am Computer entstanden, doch die Zeichner lernten vorher tauchen.
+Animationsfilme|2|Ordne diese Filme nach ihrem Erscheinen. Beginne mit dem ältesten.|>Shrek;;Madagascar;;Rio;;Minions|Sie liefen 2001, 2005, 2011 und 2015 an.
+Animationsfilme|1|Wie heißt die Wikingerin mit den blonden Zöpfen, in die Hicks verliebt ist?|=Astrid;;Astrit|Sie reitet auf der Drachendame Sturmpfeil.
+Animationsfilme|3|Wie viele Fotos braucht man bei Puppentrick meist für eine Sekunde Film, wenn jedes Bild neu ist?|~24;;1;;100;;4;;Bilder|Darum schafft ein Team oft nur wenige Sekunden am Tag.
+Weihnachtsfilme|1|Was für ein Tier ist Max, der treue Begleiter des Grinch?|Ein Hund;;Eine Katze;;Ein Rentier;;Ein Esel|Er muss sich ein Geweih umbinden lassen und den Schlitten ziehen.
+Weihnachtsfilme|1|Wie heißen die beiden Einbrecher, die Kevin in „Kevin – Allein zu Haus“ austrickst?|Harry und Marv;;Tom und Jerry;;Max und Moritz;;Fred und George|Sie nennen sich selbst „die feuchten Banditen“.
+Weihnachtsfilme|2|Welches Tier krabbelt einem Einbrecher in „Kevin – Allein zu Haus“ über das Gesicht?|Eine Vogelspinne;;Eine Schlange;;Eine Ratte;;Ein Krebs|Sie gehört eigentlich Kevins großem Bruder Buzz.
+Weihnachtsfilme|2|Wer hilft Kevin im zweiten Film am Ende im Central Park?|Eine Taubenfrau;;Ein Polizist;;Ein Eisverkäufer;;Ein Clown|Kevin schenkt ihr zum Dank eine von zwei Turteltauben.
+Weihnachtsfilme|3|Bei welchem Schloss in Sachsen wurde „Drei Haselnüsse für Aschenbrödel“ gedreht?|Moritzburg;;Neuschwanstein;;Sanssouci;;Pillnitz|Auf der Treppe dort ist heute ein bronzener Schuh angebracht.
+Weihnachtsfilme|2|Wie heißt der Knochenmann aus „Nightmare Before Christmas“?|Jack Skellington;;Oogie Boogie;;Jack Sparrow;;Tim Burton|Er will einmal selbst Weihnachten ausrichten und stiftet Chaos.
+Weihnachtsfilme|2|Woher stammt der Knochenmann Jack in „Nightmare Before Christmas“?|Aus Halloween Town;;Aus Transsilvanien;;Vom Nordpol;;Aus der Geisterbahn|Durch eine Tür im Baum gelangt er in die Weihnachtsstadt.
+Weihnachtsfilme|3|Wie heißt der Engel, der in „Ist das Leben nicht schön?“ George Bailey hilft?|Clarence;;Gabriel;;Raphael;;Samuel|Er muss sich erst noch seine Flügel verdienen.
+Weihnachtsfilme|2|Was wird aus Scott Calvin im Film „Santa Clause – Eine schöne Bescherung“?|Der Weihnachtsmann;;Ein Rentier;;Ein Engel;;Ein Schneemann|Als er den roten Mantel anzieht, wächst ihm ein weißer Bart.
+Weihnachtsfilme|2|Womit übertreibt es Clark Griswold in „Schöne Bescherung“ am ganzen Haus?|Mit Lichterketten;;Mit Kunstschnee;;Mit Tannenzweigen;;Mit Schneemännern|Beim Einschalten fällt in der Gegend fast der Strom aus.
+Weihnachtsfilme|1|Buddy aus dem Film „Buddy – Der Weihnachtself“ mag am liebsten süßen Sirup.|W|Er gießt ihn sogar über Spaghetti.
+Weihnachtsfilme|2|Im Film „Der kleine Lord“ von 1980 spielt Alec Guinness den Großvater.|W|Derselbe Schauspieler war auch Obi-Wan Kenobi in „Star Wars“.
+Weihnachtsfilme|2|Was hört im „Polarexpress“ nur, wer an den Weihnachtsmann glaubt?|Ein Glöckchen;;Eine Flöte;;Einen Kuckuck;;Eine Trompete|Es stammt vom Geschirr der Rentiere.
+Weihnachtsfilme|2|Worin arbeitet der Mann, der in „Das Wunder von Manhattan“ der echte Weihnachtsmann sein will?|In einem Kaufhaus;;In einer Schule;;In einem Zirkus;;In einer Bäckerei|Ein Gericht muss schließlich über seine Echtheit entscheiden.
+Kinderserien|1|Worin springt Peppa Wutz am allerliebsten herum?|In Matschpfützen;;In Laubhaufen;;In Heu;;In Schnee|Dabei besteht Mama Wutz auf Gummistiefeln.
+Kinderserien|1|Welches Spielzeug hat Peppas kleiner Bruder Schorsch fast immer dabei?|Einen Dinosaurier;;Einen Teddy;;Ein Auto;;Einen Ball|Im englischen Original heißt der Bruder George.
+Kinderserien|1|Wie ruft Benjamin Blümchen mit seinem Rüssel?|Törööö!;;Tatütata!;;Trallala!;;Holladrio!|So laut trompetet er zu Beginn fast jeder Folge.
+Kinderserien|1|Was isst Benjamin Blümchen besonders gern?|Zuckerstückchen;;Salzstangen;;Käsebrote;;Gurken|In Wirklichkeit fressen Elefanten Gras, Blätter und Rinde.
+Kinderserien|1|Wie heißt Benjamin Blümchens bester Freund?|Otto;;Florian;;Boris;;Alexander|Zusammen besuchen sie die Reporterin Karla Kolumna.
+Kinderserien|1|Welche Reporterin ist bei Benjamin Blümchen und Bibi Blocksberg „rasend“ unterwegs?|Karla Kolumna;;Lois Lane;;Rita Kimmkorn;;April O'Neil|Sie begrüßt fast alle mit „Hallöchen!“.
+Kinderserien|1|Wie heißt der Hexenbesen von Bibi Blocksberg?|Kartoffelbrei;;Nudelsuppe;;Apfelmus;;Erbseneintopf|Jede Hexe in der Serie hat einen eigenen Besennamen.
+Kinderserien|1|Mit welchen Worten beendet Bibi Blocksberg ihre Hexsprüche?|Hex-hex!;;Simsalabim!;;Abrakadabra!;;Hokuspokus!|Danach hört man ein klingelndes Zaubergeräusch.
+Kinderserien|1|Wie heißt das Pferd von Bibi in „Bibi & Tina“?|Sabrina;;Amadeus;;Maharadscha;;Cleopatra|Tina reitet auf dem Hengst Amadeus.
+Kinderserien|2|Auf welchem Hof verbringt Bibi in „Bibi & Tina“ ihre Ferien?|Martinshof;;Falkenhof;;Lindenhof;;Birkenhof|Er gehört Tinas Mutter Susanne Martin.
+Kinderserien|1|Welcher Hund ist bei „Paw Patrol“ der Polizist?|Chase;;Marshall;;Rubble;;Skye|Der Schäferhund muss niesen, sobald Katzen in der Nähe sind.
+Kinderserien|1|Was macht Skye bei „Paw Patrol“?|Sie fliegt einen Hubschrauber;;Sie löscht Feuer;;Sie baut Häuser;;Sie taucht im Meer|Mit ihrem Rucksack kann sie sogar ohne Fahrzeug abheben.
+Kinderserien|2|Welche Hunderasse ist der Feuerwehrhund Marshall?|Dalmatiner;;Bulldogge;;Labrador;;Pudel|Diese Rasse lief früher in den USA neben Feuerwehrkutschen her.
+Kinderserien|2|In welchem Ort arbeitet Feuerwehrmann Sam?|Pontypandy;;Neustadt;;Lummerland;;Sodor|Der erfundene Ort liegt in Wales.
+Kinderserien|1|Welcher Junge löst bei „Feuerwehrmann Sam“ die meisten Einsätze aus?|Norman Price;;Elvis Cridlington;;James Jones;;Mike Flood|Seine Mutter Dilys führt den Laden im Ort.
+Kinderserien|1|Was antwortet die Mannschaft auf die Frage „Können wir das schaffen?“|Yo, wir schaffen das!;;Nein, morgen erst!;;Aye, aye, Käpt'n!;;Alles klar, Chef!|So lautet der Schlachtruf von Bob dem Baumeister.
+Kinderserien|1|Was für ein Fahrzeug ist Thomas aus der Serie mit den „Freunden“?|Eine Lokomotive;;Ein Traktor;;Ein Feuerwehrauto;;Ein Schiff|Er ist blau und trägt die Nummer 1.
+Kinderserien|2|Auf welcher Insel fährt die Lokomotive Thomas?|Sodor;;Lummerland;;Saltkrokan;;Neuwerk|Die erfundene Insel liegt zwischen England und der Isle of Man.
+Kinderserien|1|Welche Farbe hat das kleinste Teletubby, Po?|Rot;;Gelb;;Grün;;Lila|Po fährt gern Roller und trägt einen Ring auf dem Kopf.
+Kinderserien|1|Was ist in der Sonne der „Teletubbies“ zu sehen?|Ein lachendes Babygesicht;;Eine Uhr;;Eine Katze;;Ein Regenbogen|Auf den Bäuchen der Figuren laufen kleine Filme.
+Kinderserien|1|Was frisst das Krümelmonster am liebsten?|Kekse;;Bananen;;Nudeln;;Eis|Für die Aufnahmen werden besonders krümelige, bemalte Reiskekse verwendet.
+Kinderserien|1|Wie heißt der Freund von Bert in der „Sesamstraße“?|Ernie;;Elmo;;Grobi;;Samson|Er badet gern mit einer Quietscheente.
+Kinderserien|2|Was sammelt Bert aus der „Sesamstraße“?|Büroklammern;;Briefmarken;;Muscheln;;Kastanien|Außerdem liebt er Tauben, was sein Mitbewohner komisch findet.
+Kinderserien|1|Worin wohnt Oskar aus der „Sesamstraße“?|In einer Mülltonne;;In einem Baum;;In einem Keller;;In einem Briefkasten|Er ist grün, griesgrämig und freut sich über Unordnung.
+Kinderserien|2|Welches Tier ist Samson aus der deutschen „Sesamstraße“?|Ein Bär;;Ein Hund;;Ein Löwe;;Ein Biber|Er wurde für das deutsche Fernsehen erfunden, genau wie Tiffy.
+Kinderserien|1|Was streut das Sandmännchen den Kindern in die Augen?|Schlafsand;;Schnee;;Zucker;;Goldstaub|Danach gähnen am Bildschirm alle Kinder.
+Kinderserien|3|In welchem Jahr lief im DDR-Fernsehen zum ersten Mal „Unser Sandmännchen“?|~1959;;1935;;1990;;3;;|Es kam einem ähnlichen Plan im Westen nur wenige Tage zuvor.
+Kinderserien|2|Welche Ente gehört zu den Freunden des Kobolds Pittiplatsch?|Schnatterinchen;;Alfred J. Kwak;;Daisy;;Quietschi|Mit dabei ist auch der Hund Moppi.
+Kinderserien|1|Was für ein Tier ist Flip, der Freund der Biene Maja?|Ein Grashüpfer;;Eine Fliege;;Ein Käfer;;Eine Spinne|Er trägt einen Zylinder und gibt Maja kluge Ratschläge.
+Kinderserien|2|Welches Tier ist Thekla in „Die Biene Maja“?|Eine Spinne;;Eine Hornisse;;Eine Schnecke;;Eine Raupe|Mit ihrem Netz möchte sie Maja und Willi fangen.
+Kinderserien|1|Was tut Wickie, kurz bevor er eine gute Idee hat?|Er reibt sich die Nase;;Er klatscht in die Hände;;Er macht einen Handstand;;Er zählt bis zehn|Danach funkeln Sterne und er ruft: „Ich hab's!“
+Kinderserien|1|Wie heißt Wickies Vater, der Häuptling?|Halvar;;Faxe;;Tjure;;Snorre|Tjure und Snorre streiten sich auf dem Schiff fast pausenlos.
+Kinderserien|1|Bei wem lebt Heidi auf der Alm?|Bei ihrem Großvater;;Bei ihrer Oma;;Bei ihrem Bruder;;Bei einer Lehrerin|Die Leute im Dorf nennen ihn Almöhi.
+Kinderserien|1|In welche deutsche Stadt muss Heidi zu Klara ziehen?|Frankfurt;;Hamburg;;München;;Stuttgart|Dort bekommt sie so starkes Heimweh, dass sie schlafwandelt.
+Kinderserien|2|In welchem Land wurde die bekannte Zeichentrickserie „Heidi“ von 1974 hergestellt?|Japan;;Schweiz;;Deutschland;;USA|Die Zeichner reisten vorher extra in die Schweizer Berge.
+Kinderserien|1|Was für ein Wesen ist Pumuckl?|Ein Kobold;;Ein Zwerg;;Ein Elf;;Ein Gespenst|Für die meisten Menschen bleibt er unsichtbar.
+Kinderserien|1|Welchen Beruf hat Pumuckls Freund Meister Eder?|Schreiner;;Schuster;;Bäcker;;Schlosser|Sein kleiner Mitbewohner blieb in der Werkstatt am Leimtopf kleben.
+Kinderserien|1|Worin wohnte Peter Lustig in „Löwenzahn“?|In einem Bauwagen;;In einem Leuchtturm;;In einem Zelt;;In einem Schiff|Am Ende forderte er die Kinder auf, den Fernseher abzuschalten.
+Kinderserien|2|Wie heißt der Hund von Fritz Fuchs in „Löwenzahn“?|Keks;;Krümel;;Struppi;;Rex|Fritz Fuchs zog nach Peter Lustig in den Wagen ein.
+Kinderserien|1|Welche Farbe hat der Pullover, den Christoph in der „Sendung mit der Maus“ fast immer trägt?|Grün;;Rot;;Gelb;;Blau|Er erklärt darin seit den 1980er-Jahren Dinge aus Natur und Alltag.
+Kinderserien|1|Was macht Käpt'n Blaubär in seinen Geschichten?|Er flunkert;;Er singt;;Er rechnet;;Er zaubert|Seine drei Enkel, die Bärchen, glauben ihm kein Wort.
+Kinderserien|2|Wie heißt der tollpatschige Matrose von Käpt'n Blaubär?|Hein Blöd;;Fiete Arp;;Smutje Piet;;Jan Klops|Er ist eine Ratte und trägt einen Ringelpullover.
+Kinderserien|1|Wie heißt das Haus von Pippi Langstrumpf?|Villa Kunterbunt;;Villa Sonnenschein;;Haus Sausewind;;Schloss Bunt|Für die Dreharbeiten wurde ein Haus auf Gotland bunt gestrichen.
+Kinderserien|1|Wie heißen die Nachbarskinder von Pippi Langstrumpf?|Tommy und Annika;;Lasse und Inga;;Ole und Britta;;Michel und Ida|Die beiden sind viel braver als ihre rothaarige Freundin.
+Kinderserien|1|Wohin wird Michel aus Lönneberga nach seinen Streichen gesperrt?|In den Tischlerschuppen;;In den Keller;;In den Hühnerstall;;Auf den Dachboden|Dort schnitzt er jedes Mal ein Holzmännchen.
+Kinderserien|2|Worin blieb Michel aus Lönneberga mit dem Kopf stecken?|In einer Suppenschüssel;;In einem Zaun;;In einem Eimer;;In einem Kürbis|Er wollte den letzten Rest Fleischbrühe auslecken.
+Kinderserien|1|Was für ein Tier ist Pingu?|Ein Pinguin;;Ein Seehund;;Ein Eisbär;;Eine Möwe|Seine Fantasiesprache versteht man in allen Ländern gleich gut.
+Kinderserien|2|Aus welchem Land kommt „Der kleine Maulwurf“?|Aus der Tschechoslowakei;;Aus Polen;;Aus Schweden;;Aus der DDR|Sein Erfinder Zdeněk Miler ließ ihn meist nur lachen statt sprechen.
+Kinderserien|2|Wodurch kann sich Pan Tau verwandeln?|Durch seine Melone;;Durch seinen Schirm;;Durch einen Ring;;Durch einen Zaubertrank|Er streicht über den Rand des Hutes und wird klein wie eine Puppe.
+Kinderserien|1|Was für Tiere sind Bluey und ihre Familie?|Hunde;;Katzen;;Bären;;Kängurus|Die Serie kommt aus Australien; dort gibt es die Rasse „Blue Heeler“.
+Kinderserien|1|Wie heißt Blueys kleine Schwester?|Bingo;;Muffin;;Chilli;;Socks|Papa Bandit und Mama Chilli spielen mit den beiden fantasievolle Spiele.
+Kinderserien|2|Wie heißt die Superheldin, in die sich Marinette bei „Miraculous“ verwandelt?|Ladybug;;Owlette;;Rena Rouge;;Supergirl|Das Wort bedeutet auf Deutsch Marienkäfer.
+Kinderserien|1|In welcher Stadt spielt „Miraculous – Geschichten von Ladybug und Cat Noir“?|Paris;;London;;Rom;;New York|Der Eiffelturm ist dort Schauplatz vieler Kämpfe.
+Kinderserien|1|Womit kann sich der Sioux-Junge Yakari unterhalten?|Mit Tieren;;Mit Bäumen;;Mit Geistern;;Mit Steinen|Sein Pony heißt Kleiner Donner.
+Kinderserien|1|Was können die Barbapapas besonders gut?|Ihre Form verändern;;Unsichtbar werden;;Feuer spucken;;In die Zukunft sehen|Der Name erinnert an das französische Wort für Zuckerwatte.
+Kinderserien|1|Shaun das Schaf spricht in der Serie ganze Sätze.|F|Alle Figuren blöken, grunzen oder brummen nur, sogar der Bauer.
+Kinderserien|2|Pippi Langstrumpfs Vater ist Kapitän und Südseekönig.|W|Von ihm hat sie auch den Koffer voller Goldstücke.
+Kinderserien|2|Wer die Lösung weiß, springt bei „1, 2 oder 3“ auf ein Feld.|W|Dabei gilt: „Ob ihr wirklich richtig steht, seht ihr, wenn das Licht angeht.“
+Kinderserien|2|Was für ein Brot ist Bernd das Brot?|Ein Kastenweißbrot;;Ein Roggenbrot;;Ein Knäckebrot;;Ein Baguette|Er ist schlecht gelaunt, hat zu kurze Arme und starrt gern seine Raufasertapete an.
+Kinderserien|2|Wie heißt der freche Rabe in der Sendung „Siebenstein“?|Rudi;;Abraxas;;Socke;;Hugo|Sein Mitbewohner ist ein sprechender Koffer.
+Kinderserien|2|Welche dieser Figuren gehören zur Augsburger Puppenkiste?|+Jim Knopf;;+Urmel aus dem Eis;;+Kater Mikesch;;-Pumuckl;;-Käpt'n Blaubär|Das Theater lässt seit 1948 die „Stars an Fäden“ tanzen.
+Kinderserien|1|Welche dieser Figuren sind Teletubbies?|+Dipsy;;+Laa-Laa;;+Tinky-Winky;;-Pingu;;-Bibo|Zwischen ihnen putzt der Staubsauger Noo-Noo.
+Kinderserien|1|Wie heißt der Kater, der bei Pettersson lebt und eine grüne Hose trägt?|=Findus;;Findus der Kater;;Findes|An manchen Tagen feiert er dreimal im Jahr Geburtstag.
+Kinderserien|3|In welchem Jahr lief die erste „Sendung mit der Maus“ im Fernsehen?|~1971;;1950;;2000;;3;;|Anfangs hieß sie noch „Lach- und Sachgeschichten für Fernsehanfänger“.
+Harry Potter|1|Welche Form hat die Narbe auf Harry Potters Stirn?|Ein Blitz;;Ein Stern;;Ein Mond;;Ein Kreuz|Sie schmerzt, wenn sein großer Gegner in der Nähe ist.
+Harry Potter|1|Wie heißt Harry Potters rothaariger bester Freund?|Ron Weasley;;Neville Longbottom;;Draco Malfoy;;Seamus Finnigan|Er hat fünf Brüder und eine Schwester.
+Harry Potter|1|Wo schläft Harry anfangs bei den Dursleys?|Im Schrank unter der Treppe;;Auf dem Dachboden;;In der Garage;;Im Gartenhaus|Seine Adresse lautet Ligusterweg 4.
+Harry Potter|1|An welchem Gleis fährt der Hogwarts-Express ab?|9 ¾;;7 ½;;13;;10 ¼|Im Londoner Bahnhof King's Cross erinnert heute ein Gepäckwagen daran.
+Harry Potter|1|Wie heißt der Sport, den Zauberer auf fliegenden Besen spielen?|Quidditch;;Polo;;Krocket;;Zauberball|Der goldene Schnatz bringt beim Fangen 150 Punkte.
+Harry Potter|1|Was entscheidet, in welches Haus neue Schüler in Hogwarts kommen?|Ein sprechender Hut;;Ein Zauberspiegel;;Ein Würfel;;Eine Eule|Harry bittet ihn, nicht nach Slytherin zu müssen.
+Harry Potter|1|Wie heißt der Halbriese, der in Hogwarts auf die Ländereien aufpasst?|Hagrid;;Filch;;Snape;;Lupin|Er hat ein Herz für gefährliche Tiere und backt steinharte Kekse.
+Harry Potter|1|Wie heißt der weißbärtige Schulleiter von Hogwarts in den ersten Filmen?|Dumbledore;;Gandalf;;Flitwick;;Slughorn|Sein Vogel Fawkes ist ein Phönix.
+Harry Potter|1|Welches Tier ist das Wappentier von Slytherin?|Schlange;;Löwe;;Adler;;Dachs|Die Farben des Hauses sind Grün und Silber.
+Harry Potter|2|Der Dachs ist das Wappentier von Hufflepuff.|W|Dieses Haus schätzt besonders Fleiß, Treue und Gerechtigkeit.
+Harry Potter|1|Wie heißt der Hauself, den Harry mit einer Socke befreit?|Dobby;;Kreacher;;Winky;;Griphook|Vorher musste er für die Familie Malfoy arbeiten.
+Harry Potter|2|Was muss ein Hauself bekommen, damit er frei ist?|Ein Kleidungsstück;;Eine Goldmünze;;Einen Zauberstab;;Einen Schlüssel|Deshalb tragen die Elfen nur Lumpen oder Kissenbezüge.
+Harry Potter|2|Was für ein Tier ist Fluffy, der im ersten Band eine Falltür bewacht?|Ein dreiköpfiger Hund;;Ein riesiger Troll;;Eine weiße Schlange;;Ein kleiner Drache|Bei Musik schläft er sofort ein.
+Harry Potter|2|Welches Fach unterrichtet Professor Snape viele Jahre lang?|Zaubertränke;;Verwandlung;;Kräuterkunde;;Besenflug|Schauspieler Alan Rickman spielte ihn in allen acht Filmen.
+Harry Potter|2|In welches Tier kann sich Professor McGonagall verwandeln?|In eine Katze;;In eine Eule;;In einen Hirsch;;In eine Ratte|Um die Augen hat das Tier dasselbe Muster wie ihre Brille.
+Harry Potter|2|Welches Tier ist Harrys Patronus?|Ein Hirsch;;Ein Otter;;Ein Pferd;;Ein Phönix|Sein Vater James konnte sich in genau dieses Tier verwandeln.
+Harry Potter|2|Welche Gestalt hat Hermines Patronus?|Otter;;Hirschkuh;;Hase;;Schwan|Jeder Patronus braucht eine sehr glückliche Erinnerung.
+Harry Potter|2|Wie heißt das Zauberergefängnis?|Askaban;;Durmstrang;;Gringotts;;Nurmengard|Unheimliche Dementoren bewachen dort die Gefangenen.
+Harry Potter|1|Wie heißt die Bank der Zauberer in der Winkelgasse?|Gringotts;;Hogsmeade;;Ollivanders;;Askaban|Dort arbeiten Kobolde.
+Harry Potter|1|Was verkauft Mr. Ollivander?|Zauberstäbe;;Eulen;;Besen;;Bücher|Er sagt, der Stab suche sich den Zauberer aus.
+Harry Potter|2|Welcher Zauberspruch lässt Dinge schweben?|Wingardium Leviosa;;Expelliarmus;;Lumos;;Alohomora|Hermine verbessert dabei Rons Aussprache.
+Harry Potter|2|Was bewirkt der Zauberspruch „Lumos“?|Der Zauberstab leuchtet;;Türen gehen auf;;Gegner werden entwaffnet;;Wunden heilen|Mit „Nox“ geht das Licht wieder aus.
+Harry Potter|2|Was bewirkt der Zauberspruch „Alohomora“?|Er öffnet Schlösser;;Er löscht Feuer;;Er macht unsichtbar;;Er holt Dinge herbei|Hermine benutzt ihn schon in ihrem ersten Schuljahr.
+Harry Potter|2|Mit welchem Zauberspruch holt man Gegenstände zu sich?|Accio;;Reparo;;Riddikulus;;Obliviate|Im Trimagischen Turnier ruft Harry damit seinen Besen.
+Harry Potter|1|Was trägt Harry, um nicht gesehen zu werden?|Einen Tarnumhang;;Einen Zauberring;;Eine Maske;;Einen Schatten-Hut|Er bekommt ihn zu Weihnachten; früher gehörte er seinem Vater.
+Harry Potter|2|Was zeigt die „Karte des Rumtreibers“?|Hogwarts und alle, die dort herumlaufen;;Schätze in England;;Den Weg zum Nordpol;;Das Wetter von morgen|Die Zwillinge Fred und George schenken sie Harry.
+Harry Potter|2|Was sieht man im Spiegel Nerhegeb?|Den eigenen Herzenswunsch;;Die Zukunft;;Böse Zauberer;;Seine Vorfahren als Kinder|Rückwärts gelesen ergibt der Name das Wort „Begehren“.
+Harry Potter|1|Was haben Fred und George Weasley gemeinsam?|Sie sind Zwillinge;;Sie sind Lehrer;;Sie sind Hauselfen;;Sie sind Muggel|Später eröffnen sie einen Laden für Scherzartikel.
+Harry Potter|1|Wie nennen Zauberer Menschen, die nicht zaubern können?|Muggel;;Squib;;Animagus;;Kobold|Die Eltern von Hermine sind solche Menschen und arbeiten als Zahnärzte.
+Harry Potter|1|Wie heißt Rons Ratte?|Krätze;;Krummbein;;Trevor;;Errol|Trevor ist die Kröte von Neville und Errol die alte Familieneule.
+Harry Potter|2|Was für ein Tier ist Hermines Krummbein?|Eine Katze;;Eine Kröte;;Eine Ratte;;Eine Eule|Sie kauft es im dritten Schuljahr in der Winkelgasse.
+Harry Potter|1|Welche Farbe hat der Hogwarts-Express?|Rot;;Grün;;Blau;;Gelb|In den Filmen fährt er über das berühmte Glenfinnan-Viadukt in Schottland.
+Harry Potter|2|Wer fliegt in „Harry Potter und die Kammer des Schreckens“ mit Harry im Auto nach Hogwarts?|Ron;;Hermine;;Hagrid;;Neville|Der blaue Ford Anglia landet in der Peitschenden Weide.
+Harry Potter|2|Welches Ungeheuer lebt in der Kammer des Schreckens?|Ein Basilisk;;Ein Drache;;Ein Werwolf;;Eine Acromantula|Sein direkter Blick ist tödlich.
+Harry Potter|2|Welches Geheimnis hat Professor Lupin?|Er ist ein Werwolf;;Er ist ein Vampir;;Er ist ein Gespenst;;Er ist ein Muggel|Sein Nachname erinnert an „lupus“, das lateinische Wort für Wolf.
+Harry Potter|2|Wer ist Harrys Patenonkel?|Sirius Black;;Remus Lupin;;Arthur Weasley;;Severus Snape|Er kann sich in einen großen schwarzen Hund verwandeln.
+Harry Potter|2|Wie heißt das Wesen Seidenschnabel?|Hippogreif;;Einhorn;;Zentaur;;Thestral|Man muss sich höflich verbeugen, bevor man sich ihm nähert.
+Harry Potter|3|Was benutzt Hermine im dritten Schuljahr, um mehrere Fächer gleichzeitig zu besuchen?|Einen Zeitumkehrer;;Einen Doppelgängertrank;;Einen Tarnumhang;;Ein Denkarium|Das Gerät sieht aus wie eine kleine Sanduhr an einer Kette.
+Harry Potter|2|Welcher Trank lässt einen aussehen wie eine andere Person?|Vielsaft-Trank;;Felix Felicis;;Skele-Wachs;;Veritaserum|Man braucht dafür zum Beispiel ein Haar dieser Person.
+Harry Potter|3|Was bewirkt der Trank „Felix Felicis“?|Er bringt Glück;;Er macht müde;;Er lässt Knochen wachsen;;Er macht riesig|Das lateinische Wort „felix“ bedeutet glücklich.
+Harry Potter|3|Wie nennt Lord Voldemort die Gegenstände, in denen er Teile seiner Seele versteckt?|Horkruxe;;Patroni;;Portschlüssel;;Denkarien|Ein altes Tagebuch gehörte auch dazu.
+Harry Potter|2|Wie hieß Lord Voldemort als Schüler?|Tom Riddle;;Peter Pettigrew;;Barty Crouch;;Lucius Malfoy|Aus den Buchstaben des vollen Namens entsteht sein späterer Name.
+Harry Potter|2|Wie viele Kinofilme erzählen die sieben Harry-Potter-Bücher?|Acht;;Sieben;;Sechs;;Neun|Der letzte Band wurde auf zwei Teile verteilt.
+Harry Potter|2|Ordne diese Harry-Potter-Bände nach ihrer Reihenfolge. Beginne mit dem ersten.|>Der Stein der Weisen;;Die Kammer des Schreckens;;Der Gefangene von Askaban;;Der Feuerkelch|Danach folgen Orden des Phönix, Halbblutprinz und Heiligtümer des Todes.
+Harry Potter|1|Welche sind Häuser von Hogwarts?|+Ravenclaw;;+Hufflepuff;;+Slytherin;;-Durmstrang;;-Hogsmeade|Jedes ist nach einem der vier Schulgründer benannt.
+Harry Potter|2|Wie heißt der blonde Junge aus Slytherin, der Harry ständig ärgert?|=Draco Malfoy;;Malfoy;;Draco|Seine Begleiter heißen Crabbe und Goyle.
+Harry Potter|2|Harry Potter kann mit Schlangen sprechen.|W|Diese seltene Sprache heißt Parsel.
+Harry Potter|2|Butterbier ist in „Harry Potter“ das liebste Futter der Eulen.|F|Es ist ein Getränk, das man im Dorf Hogsmeade in den „Drei Besen“ bekommt.
+Harry Potter|3|Wer führte bei den ersten beiden Harry-Potter-Filmen Regie?|Chris Columbus;;David Yates;;Steven Spielberg;;Peter Jackson|Er drehte vorher auch „Kevin – Allein zu Haus“.
+Harry Potter|2|Welcher Forscher sucht in „Phantastische Tierwesen“ entlaufene Zauberwesen?|Newt Scamander;;Gilderoy Lockhart;;Rubeus Hagrid;;Cedric Diggory|Seine Tiere leben in einem verzauberten Koffer.
+Star Wars|1|Welche Waffe benutzt ein Jedi-Ritter?|Ein Lichtschwert;;Einen Bogen;;Eine Peitsche;;Einen Hammer|Das typische Summen entstand unter anderem aus dem Geräusch eines alten Filmprojektors.
+Star Wars|1|Wie heißt die geheimnisvolle Energie der Jedi?|Die Macht;;Das Chi;;Der Zauber;;Die Aura|Der bekannteste Gruß wünscht, dass sie mit einem sein möge.
+Star Wars|1|Welches Wesen ist Chewbacca?|Ein Wookiee;;Ein Ewok;;Ein Jawa;;Ein Hutte|Regisseur George Lucas ließ sich von seinem Hund auf dem Beifahrersitz anregen.
+Star Wars|1|Wie heißt das Raumschiff von Han Solo?|Millennium Falke;;Todesstern;;Enterprise;;Nautilus|Er hat es beim Kartenspiel gewonnen.
+Star Wars|1|Welche Farbe hat der Roboter C-3PO?|Gold;;Blau;;Schwarz;;Grün|Er beherrscht über sechs Millionen Formen der Kommunikation.
+Star Wars|1|Wie heißt der junge Held im ersten „Star Wars“-Film von 1977?|Luke Skywalker;;Kylo Ren;;Poe Dameron;;Lando Calrissian|Er wächst als Farmerjunge auf.
+Star Wars|2|Auf welchem Wüstenplaneten wächst Luke Skywalker auf?|Tatooine;;Hoth;;Endor;;Naboo|Am Himmel stehen dort zwei Sonnen.
+Star Wars|2|Prinzessin Leia und Luke Skywalker sind Geschwister.|W|Dass sie Zwillinge sind, erfahren beide erst nach Jahren.
+Star Wars|1|Wer ist der Vater von Luke Skywalker?|Darth Vader;;Obi-Wan Kenobi;;Han Solo;;Der Imperator|Die Enthüllung im Film von 1980 überraschte sogar viele Mitarbeiter am Set.
+Star Wars|2|Wie hieß Darth Vader, bevor er böse wurde?|Anakin Skywalker;;Ben Kenobi;;Mace Windu;;Qui-Gon Jinn|Schon als Kind gewann er ein gefährliches Podrennen.
+Star Wars|1|Was ist der Todesstern?|Eine riesige Raumstation;;Ein Komet;;Ein Lichtschwert;;Ein Roboter|Er kann mit einem einzigen Schuss einen Planeten zerstören.
+Star Wars|2|Wie heißen die pelzigen kleinen Wesen vom Waldmond Endor?|Ewoks;;Jawas;;Wookiees;;Porgs|Mit Steinen und Baumstämmen helfen sie gegen das Imperium.
+Star Wars|2|Wie sieht der Planet Hoth aus?|Von Eis und Schnee bedeckt;;Von Wasser bedeckt;;Voller Lava;;Eine einzige Stadt|Die Szenen wurden in Norwegen gedreht.
+Star Wars|2|Worin wird Han Solo in „Das Imperium schlägt zurück“ eingefroren?|In Karbonit;;In Eis;;In Bernstein;;In Glas|Danach hängt er als Wandschmuck beim Gangster Jabba.
+Star Wars|2|Wie heißt der Kopfgeldjäger mit Helm, der Han Solo zu Jabba bringt?|Boba Fett;;Darth Maul;;Greedo;;General Grievous|Sein Vater Jango war die Vorlage für die Klonarmee.
+Star Wars|1|Wie heißt der kugelrunde orange-weiße Roboter aus „Das Erwachen der Macht“?|BB-8;;K-2SO;;C-3PO;;WALL·E|Für viele Szenen wurde wirklich eine rollende Puppe gebaut.
+Star Wars|2|Wie heißt die Schrottsammlerin, die in „Das Erwachen der Macht“ zur Heldin wird?|Rey;;Padmé;;Ahsoka;;Jyn|Sie lebt am Anfang allein auf dem Wüstenplaneten Jakku.
+Star Wars|1|Wie wird das kleine grüne Kind aus „The Mandalorian“ von Fans oft genannt?|Baby Yoda;;Mini-Shrek;;Klein-Luke;;Baby Groot|Sein richtiger Name in der Serie ist Grogu.
+Star Wars|3|Welche Farbe hat das Lichtschwert von Mace Windu?|Violett;;Gelb;;Rot;;Orange|Schauspieler Samuel L. Jackson hatte sich diese Farbe gewünscht.
+Star Wars|3|Welche Waffe macht Darth Maul so auffällig?|Ein Lichtschwert mit zwei Klingen;;Eine Laserpeitsche;;Zwei Äxte;;Ein leuchtender Bogen|Er tritt in „Die dunkle Bedrohung“ auf und hat Hörner auf dem Kopf.
+Star Wars|1|Wie nennt man die Schüler der Jedi?|Padawane;;Klone;;Droiden;;Knappen|Sie tragen oft einen dünnen geflochtenen Zopf.
+Star Wars|2|Wer spielte Han Solo in den ersten Star-Wars-Filmen?|Harrison Ford;;Mark Hamill;;Kurt Russell;;Alec Guinness|Vor seinem Durchbruch arbeitete er auch als Tischler.
+Star Wars|2|Wer spielte Prinzessin Leia?|Carrie Fisher;;Sigourney Weaver;;Natalie Portman;;Daisy Ridley|Ihre Frisur mit den zwei Schnecken wurde weltberühmt.
+Star Wars|3|Wie heißt der schleimige Verbrecherboss, der wie eine Riesenschnecke aussieht?|=Jabba;;Jabba the Hutt;;Jabba der Hutte;;Jaba|Seine Puppe musste von mehreren Menschen gleichzeitig bewegt werden.
+Star Wars|2|Mit welchem Teil begann die Star-Wars-Reihe 1977 im Kino?|Episode IV;;Episode I;;Episode II;;Episode VII|Die Vorgeschichte mit den Teilen I bis III folgte erst ab 1999.
+Star Wars|2|Ordne diese Star-Wars-Filme nach ihrem Kinostart. Beginne mit dem ältesten.|>Eine neue Hoffnung;;Das Imperium schlägt zurück;;Die Rückkehr der Jedi-Ritter;;Die dunkle Bedrohung|Sie kamen 1977, 1980, 1983 und 1999 heraus.
+Star Wars|1|Star Wars spielt „vor langer Zeit in einer weit, weit entfernten Galaxis“.|W|Mit diesem Satz beginnt jeder Hauptfilm, danach läuft gelbe Schrift ins All.
+Star Wars|1|Darth Vader trägt eine weiße Rüstung.|F|Sein Helm und Umhang sind schwarz; Weiß tragen die Sturmtruppen.
+Star Wars|1|R2-D2 spricht in ganzen, gut verständlichen Sätzen.|F|Er piept und pfeift; C-3PO muss oft übersetzen.
+Star Wars|2|Welche dieser Figuren sind Droiden, also Roboter?|+C-3PO;;+BB-8;;+R2-D2;;-Chewbacca;;-Yoda|Das Wort kommt von „Androide“, einem menschenähnlichen Roboter.
+Star Wars|3|Welcher Konzern kaufte 2012 die Star-Wars-Firma Lucasfilm?|Disney;;Sony;;Netflix;;Lego|Zur selben Firma gehört auch die Filmreihe „Indiana Jones“.
+Star Wars|3|Wie alt wird Yoda ungefähr?|~900;;50;;1500;;50;;Jahre|Er stirbt in „Die Rückkehr der Jedi-Ritter“ in einem Sumpf.
+Star Wars|2|Auf welchem Planeten versteckt sich Yoda in einem Sumpf?|Dagobah;;Coruscant;;Naboo;;Alderaan|Luke muss dort beim Üben auch Steine schweben lassen.
+Star Wars|1|Als was wird der 4. Mai von vielen Fans gefeiert?|Star-Wars-Tag;;Harry-Potter-Tag;;Hobbit-Tag;;Batman-Tag|„May the Fourth“ klingt wie der Anfang des bekannten Jedi-Grußes.
+Herr der Ringe|1|Was ist Frodo in „Der Herr der Ringe“?|Ein Hobbit;;Ein Elb;;Ein Zwerg;;Ein Zauberer|Sein Volk ist klein, isst gern und hat behaarte Füße.
+Herr der Ringe|1|Wie heißt der Zauberer mit Bart und Spitzhut in „Der Herr der Ringe“?|Gandalf;;Merlin;;Saruman;;Radagast|Für seine Feuerwerke ist er bei den Hobbits berühmt.
+Herr der Ringe|1|Wie nennt Gollum den Ring immer wieder?|Mein Schatz;;Mein Glück;;Mein König;;Mein Freund|Durch die lange Zeit mit dem Ring veränderte er sich völlig.
+Herr der Ringe|2|Wie hieß Gollum, bevor der Ring ihn veränderte?|Sméagol;;Déagol;;Gríma;;Boromir|Sein Freund Déagol fand den Ring beim Angeln, und er nahm ihn ihm weg.
+Herr der Ringe|1|Wie heißt die grüne Heimat der Hobbits?|Auenland;;Bruchtal;;Rohan;;Gondor|Die Filmkulisse mit den runden Türen kann man noch heute besuchen.
+Herr der Ringe|2|In welchem Land wurden „Der Herr der Ringe“-Filme gedreht?|Neuseeland;;Irland;;Kanada;;Norwegen|Viele Reisende besuchen dort seither die Drehorte.
+Herr der Ringe|2|Wer führte bei „Der Herr der Ringe“ Regie?|Peter Jackson;;Ridley Scott;;George Lucas;;Tim Burton|In jedem der drei Teile ist er kurz selbst zu sehen.
+Herr der Ringe|2|Wohin muss der Eine Ring gebracht werden, damit er zerstört wird?|Zum Schicksalsberg;;Zum Einsamen Berg;;Nach Bruchtal;;Zum Nebelgebirge|Nur in dem Feuer, in dem er geschmiedet wurde, kann er schmelzen.
+Herr der Ringe|1|Wie heißt Frodos treuer Begleiter und Gärtner?|Sam;;Merry;;Pippin;;Bilbo|Am Ende trägt er seinen erschöpften Freund den Berg hinauf.
+Herr der Ringe|1|Mit welcher Waffe kämpft der Elb Legolas meistens?|Mit Pfeil und Bogen;;Mit einer Axt;;Mit einem Hammer;;Mit einem Speer|Mit dem Zwerg Gimli zählt er um die Wette besiegte Gegner.
+Herr der Ringe|1|Zu welchem Volk gehört Gimli?|Zu den Zwergen;;Zu den Elben;;Zu den Hobbits;;Zu den Orks|Sein Darsteller John Rhys-Davies war in Wirklichkeit der größte der neun Gefährten.
+Herr der Ringe|2|Wie viele Gefährten ziehen in „Der Herr der Ringe“ mit dem Ring los?|Neun;;Sieben;;Fünf;;Zwölf|Sie sollen den neun Schwarzen Reitern gegenüberstehen.
+Herr der Ringe|2|Unter welchem Namen lernen die Hobbits Aragorn kennen?|Streicher;;Wanderer;;Falkenauge;;Schattenmann|Sie treffen ihn im Gasthaus „Zum Tänzelnden Pony“.
+Herr der Ringe|2|Welcher böse Herrscher hat den Einen Ring geschmiedet?|Sauron;;Saruman;;Smaug;;Denethor|Im Film sieht man ihn meist als riesiges flammendes Auge.
+Herr der Ringe|2|Wie heißt das düstere Land des dunklen Herrschers?|Mordor;;Gondor;;Rohan;;Lothlórien|Gebirge umgeben es wie eine Mauer von drei Seiten.
+Herr der Ringe|2|Was sind Ents?|Baumhirten;;Riesenadler;;Bergtrolle;;Wassergeister|Der bekannteste heißt Baumbart und lässt sich beim Reden viel Zeit.
+Herr der Ringe|2|Wofür sind die Menschen von Rohan bekannt?|Für ihre Pferde;;Für ihre Schiffe;;Für ihre Bergwerke;;Für ihre Drachen|Ihr König Théoden reitet an der Spitze seines Heeres.
+Herr der Ringe|2|Was passiert mit dem Hobbit, der den Ring an den Finger steckt?|Er wird unsichtbar;;Er kann fliegen;;Er wird größer;;Er schläft ein|Bilbo nutzt das für einen Scherz auf seinem Geburtstagsfest.
+Herr der Ringe|3|Wie alt wird Bilbo auf dem großen Fest am Anfang der Geschichte?|~111;;30;;200;;5;;Jahre|In den alten deutschen Büchern heißt das „einundelfzigster Geburtstag“.
+Herr der Ringe|2|Wie leuchtet das Schwert „Stich“, wenn Orks in der Nähe sind?|Blau;;Rot;;Grün;;Golden|Bilbo schenkt es später seinem Neffen.
+Herr der Ringe|1|Wie heißt der Drache im „Hobbit“?|Smaug;;Fafnir;;Fuchur;;Ancalagon|Er schläft auf einem riesigen Berg aus Gold.
+Herr der Ringe|2|Wie viele Zwerge ziehen im „Hobbit“ mit Bilbo los?|13;;7;;9;;20|Ihr Anführer heißt Thorin Eichenschild.
+Herr der Ringe|2|Welches Tier ist die gefährliche Kankra?|Eine Riesenspinne;;Eine Schlange;;Ein Wolf;;Ein Krake|Regisseur Peter Jackson fürchtet sich selbst vor diesen Tieren.
+Herr der Ringe|3|Wie heißt das feurige Ungeheuer, dem Gandalf in den Minen von Moria begegnet?|Balrog;;Warg;;Troll;;Nazgûl|Danach kehrt der Zauberer in weißem Gewand zurück.
+Herr der Ringe|3|Welcher Schauspieler lieh Gollum Bewegungen und Stimme im Original?|Andy Serkis;;Ian McKellen;;Orlando Bloom;;Sean Bean|Sensoren übertrugen jede seiner Gesten auf die Computerfigur.
+Herr der Ringe|3|Wie viele Oscars gewann „Die Rückkehr des Königs“?|~11;;0;;20;;1;;Oscars|Der Film siegte in jeder Kategorie, für die er nominiert war.
+Herr der Ringe|2|Ordne die Teile von „Der Herr der Ringe“. Beginne mit dem ersten.|>Die Gefährten;;Die zwei Türme;;Die Rückkehr des Königs|Gedreht wurden alle drei Filme größtenteils am Stück.
+Herr der Ringe|1|Welche dieser Figuren sind Hobbits?|+Frodo;;+Pippin;;+Bilbo;;-Legolas;;-Aragorn|Pippin heißt mit vollem Namen Peregrin Tuk.
+Herr der Ringe|1|Hobbits laufen am liebsten barfuß.|W|Ihre Fußsohlen sind dick und ledrig wie Schuhe.
+Herr der Ringe|1|Gandalf ist in „Der Herr der Ringe“ ein Zwerg.|F|Er ist ein Zauberer und gehört zu den uralten Istari.
+Herr der Ringe|2|Wer schrieb die Bücher „Der Herr der Ringe“?|=J. R. R. Tolkien;;Tolkien;;JRR Tolkien;;Tolkin|Er war Professor für Sprachen in Oxford und erfand mehrere Elbensprachen.
+Superhelden|1|Wie heißt Batmans junger Helfer?|Robin;;Alfred;;Joker;;Flash|Sein Kostüm leuchtet meist in Rot, Grün und Gelb.
+Superhelden|1|Welchen Beruf hat Alfred bei Bruce Wayne?|Butler;;Chauffeur eines Busses;;Bürgermeister;;Polizist|Er zieht den Jungen nach dem Tod der Eltern groß.
+Superhelden|1|Womit fährt Batman durch Gotham City?|Mit dem Batmobil;;Mit einem Taxi;;Mit einer Kutsche;;Mit einem Tretroller|Für die Filme wurden mehrere fahrbereite Wagen gebaut.
+Superhelden|1|Welcher Gegner von Batman sieht aus wie ein grinsender Clown?|Der Joker;;Der Pinguin;;Der Riddler;;Bane|Seine Haare sind grün und sein Mund ist knallrot geschminkt.
+Superhelden|2|Batman hat angeborene Superkräfte.|F|Er verlässt sich auf Training, Klugheit und viel Technik.
+Superhelden|1|Wie heißt Superman, wenn er sein Kostüm nicht trägt?|Clark Kent;;Peter Parker;;Bruce Wayne;;Steve Rogers|Seine Verkleidung besteht vor allem aus einer Brille.
+Superhelden|1|Als was arbeitet Superman im Alltag?|Als Reporter;;Als Lehrer;;Als Arzt;;Als Koch|Seine Zeitung heißt „Daily Planet“.
+Superhelden|2|Welcher grüne Stoff schwächt Superman?|Kryptonit;;Vibranium;;Adamantium;;Smaragd|Er stammt aus den Trümmern seines Heimatplaneten.
+Superhelden|1|Welcher Buchstabe prangt auf Supermans Brust?|S;;K;;B;;M|In den neueren Filmen ist es das Familienzeichen und steht für Hoffnung.
+Superhelden|1|Wie wurde Peter Parker zu Spider-Man?|Durch den Biss einer Spinne;;Durch einen Blitz;;Durch einen Zauberspruch;;Durch ein Meteoritenstück|Seitdem kann er an Wänden hochklettern.
+Superhelden|2|Bei wem wächst Peter Parker auf?|Bei seiner Tante May;;Bei seiner Oma Anna;;Bei Tony Stark;;Bei seinem Bruder|Onkel Ben gab ihm den Rat zur Verantwortung.
+Superhelden|1|Welche Farbe hat der wütende Hulk?|Grün;;Blau;;Rot;;Gelb|Im allerersten Comic war er noch grau, doch der Druck gelang schlecht.
+Superhelden|2|Wer verwandelt sich in Hulk?|Bruce Banner;;Clint Barton;;Scott Lang;;Stephen Strange|Der Wissenschaftler bekam zu viel Gammastrahlung ab.
+Superhelden|1|Womit kämpft Thor?|Mit einem Hammer;;Mit einem Schild;;Mit einem Bogen;;Mit einem Lasso|Nur wer würdig ist, kann ihn hochheben.
+Superhelden|2|Wie heißt Thors hinterlistiger Bruder?|Loki;;Odin;;Heimdall;;Fenris|In der nordischen Sagenwelt sind die beiden gar keine Brüder.
+Superhelden|1|Welche Form hat der Schild von Captain America?|Rund;;Dreieckig;;Viereckig;;Herzförmig|In der Mitte ist ein weißer Stern.
+Superhelden|1|Aus welchem erfundenen Land kommt Black Panther?|Wakanda;;Asgard;;Latveria;;Genosha|Dort gibt es den wertvollen Stoff Vibranium.
+Superhelden|1|Was für ein Wesen ist Groot aus „Guardians of the Galaxy“?|Ein Baumwesen;;Ein Waschbär;;Ein Roboter;;Ein Geist|Er sagt fast immer nur denselben kurzen Satz mit seinem Namen.
+Superhelden|1|Wie sieht Rocket aus „Guardians of the Galaxy“ aus?|Wie ein Waschbär;;Wie ein Fuchs;;Wie ein Dachs;;Wie ein Hase|Er ist ein Meister im Basteln von Geräten und Fluchtplänen.
+Superhelden|1|Welche Kraft hat Ant-Man?|Er kann winzig klein werden;;Er kann fliegen;;Er wird unsichtbar;;Er spuckt Feuer|Ameisen helfen ihm bei seinen Einsätzen.
+Superhelden|1|Welche Fähigkeit hat „Flash“?|Er ist blitzschnell;;Er kann fliegen;;Er wird unsichtbar;;Er spricht mit Tieren|Auf seinem roten Anzug ist ein gelber Blitz.
+Superhelden|2|Was zwingt Menschen bei Wonder Woman, die Wahrheit zu sagen?|Ihr goldenes Lasso;;Ihr Schild;;Ihre Krone;;Ihr Schwert|Ihr Erfinder arbeitete im Leben auch an einem Lügendetektor.
+Superhelden|2|Zu welchem Volk gehört Wonder Woman?|Zu den Amazonen;;Zu den Walküren;;Zu den Atlantern;;Zu den Spartanern|Sie wächst auf der versteckten Insel Themyscira auf.
+Superhelden|1|Über welches Reich herrscht Aquaman?|Atlantis;;Asgard;;Olymp;;Avalon|Er kann unter Wasser atmen und mit Meerestieren sprechen.
+Superhelden|1|Was fährt Wolverine von den X-Men aus seinen Händen aus?|Krallen;;Flammen;;Seile;;Eiszapfen|Seine Wunden heilen außergewöhnlich schnell.
+Superhelden|3|Was kann Magneto aus den „X-Men“?|Metall bewegen;;Wetter machen;;Gedanken lesen;;Durch Wände gehen|Um das Wetter kümmert sich seine Gegnerin Storm.
+Superhelden|2|Wie viele Infinity-Steine braucht Thanos für seinen Handschuh?|Sechs;;Fünf;;Sieben;;Drei|Einer davon ist der grüne Zeitstein von Doctor Strange.
+Superhelden|1|Wie heißt die Heldengruppe mit Iron Man, Thor und Hulk?|Avengers;;X-Men;;Justice League;;Fantastische Vier|Der erste gemeinsame Film kam 2012 ins Kino.
+Superhelden|3|Welcher Comic-Autor hatte in vielen Marvel-Filmen kurze Gastauftritte?|Stan Lee;;Walt Disney;;Bob Kane;;Carl Barks|Er dachte sich Spider-Man zusammen mit Zeichner Steve Ditko aus.
+Superhelden|2|Womit schießt Hawkeye?|Mit Pfeil und Bogen;;Mit Laseraugen;;Mit Wurfsternen;;Mit einer Schleuder|Sein Name bedeutet auf Deutsch „Falkenauge“.
+Superhelden|3|Wer spielte Superman im Kinofilm von 1978?|Christopher Reeve;;Michael Keaton;;Henry Cavill;;Adam West|Er war damals noch ein recht unbekannter Theaterschauspieler.
+Superhelden|2|Welche dieser Helden gehören zu Marvel?|+Spider-Man;;+Iron Man;;+Thor;;-Batman;;-Superman|Batman und Superman kommen vom Konkurrenten DC.
+Superhelden|1|Welche Tiere liebt Catwoman?|Katzen;;Hunde;;Papageien;;Fische|Ihre Peitsche und ihr Anzug sind ihr Markenzeichen.
+Superhelden|3|Wie heißt die Hilfsstimme aus dem Computer, die Tony Stark im ersten „Iron Man“ unterstützt?|Jarvis;;Alexa;;HAL;;Friday|Im Comic war Jarvis noch ein echter Butler.
+Superhelden|1|Iron Man braucht für seine Kräfte einen Hightech-Anzug.|W|Den ersten baute er in einer Höhle aus Schrott.
+Superhelden|2|In welcher Stadt lebt und arbeitet Superman als Erwachsener?|Metropolis;;Gotham City;;New York;;Star City|Aufgewachsen ist er aber in der Kleinstadt Smallville.
+Superhelden|3|Welchen Beruf hatte Doctor Strange, bevor er zaubern lernte?|Chirurg;;Zahnarzt;;Tierarzt;;Physiklehrer|Nach einem Autounfall konnte er seine Hände nicht mehr ruhig halten.
+Superhelden|2|Miles Morales wird im Film „Spider-Man: A New Universe“ zu Spider-Man.|W|Er trifft dort andere Spinnenhelden, sogar ein Schwein namens Spider-Ham.
+Superhelden|2|Welcher Bösewicht aus Gotham trägt Frack, Zylinder und Regenschirm?|Der Pinguin;;Two-Face;;Scarecrow;;Der Joker|Sein richtiger Name ist Oswald Cobblepot.
+Superhelden|1|Wie rufen die Menschen in Gotham City Batman zu Hilfe?|Mit einem Lichtzeichen am Himmel;;Mit einer Trompete;;Mit einer Brieftaube;;Mit Kirchenglocken|Kommissar Gordon schaltet den Scheinwerfer auf dem Polizeidach ein.
+Märchenfilme|1|Wie heißt der Glücksdrache aus „Die unendliche Geschichte“?|Fuchur;;Smaug;;Ohnezahn;;Frau Mahlzahn|Im Film hat er ein Fell und ein hundeähnliches Gesicht.
+Märchenfilme|2|Welche Gefahr bedroht Phantásien in „Die unendliche Geschichte“?|Das Nichts;;Die Finsternis;;Der Große Winter;;Das Feuer|Es breitet sich aus, weil Menschen keine Fantasie mehr haben.
+Märchenfilme|2|Wie heißt der Junge, der „Die unendliche Geschichte“ liest?|Bastian;;Atréju;;Artax;;Momo|Er versteckt sich mit dem Buch auf dem Dachboden der Schule.
+Märchenfilme|2|Wer spielte 2014 die Titelrolle in „Maleficent – Die dunkle Fee“?|Angelina Jolie;;Julia Roberts;;Nicole Kidman;;Charlize Theron|Als kleine Aurora war ihre Tochter Vivienne zu sehen.
+Märchenfilme|2|Aus welcher Sicht erzählt „Maleficent“ das Märchen von Dornröschen?|Aus der Sicht der bösen Fee;;Aus der Sicht des Prinzen;;Aus der Sicht des Königs;;Aus der Sicht des Kochs|Dabei erfährt man, warum sie so verbittert ist.
+Märchenfilme|2|In welche Stadt gerät die Märchenprinzessin Giselle in „Verwünscht“?|New York;;Paris;;London;;Berlin|Der Film beginnt gezeichnet und geht dann mit echten Menschen weiter.
+Märchenfilme|2|Wer spielt Belle im Realfilm „Die Schöne und das Biest“ von 2017?|Emma Watson;;Lily James;;Emma Stone;;Anne Hathaway|Lily James war zwei Jahre vorher Disneys Cinderella.
+Märchenfilme|3|Aus welchem Land kam die Serie „Die Märchenbraut“ mit Prinzessin Arabella?|Tschechoslowakei;;Polen;;Ungarn;;DDR|Mit einem Zauberring kann man dort zwischen den Welten reisen.
+Märchenfilme|3|Wie heißt die ARD-Reihe, in der seit 2008 neue Märchenfilme laufen?|Sechs auf einen Streich;;Märchenperlen;;Es war einmal;;Tausend Sterne|Der Titel spielt auf das tapfere Schneiderlein an.
+Märchenfilme|3|Von wem stammt das Märchen hinter dem DEFA-Film „Die Geschichte vom kleinen Muck“?|Wilhelm Hauff;;Brüder Grimm;;Hans Christian Andersen;;Ludwig Bechstein|Muck hat Zauberpantoffeln, mit denen er allen davonläuft.
+Märchenfilme|3|Was gibt Peter Munk in „Das kalte Herz“ dem Holländer-Michel für Reichtum?|Sein Herz;;Seinen Schatten;;Sein Lachen;;Seinen Namen|Dafür bekommt er einen Stein in die Brust gesetzt.
+Märchenfilme|1|Was passiert in Märchenfilmen, wenn Frau Holle ihre Betten schüttelt?|Es schneit;;Es regnet Gold;;Es donnert;;Es wird Nacht|Goldregen gibt es bei ihr nur als Lohn für die Fleißige.
+Märchenfilme|1|Was holt der Froschkönig für die Prinzessin aus dem Brunnen?|Eine goldene Kugel;;Einen Ring;;Eine Krone;;Einen Schuh|Dafür möchte er von ihrem Teller essen.
+Märchenfilme|1|Was muss Rumpelstilzchens Gegnerin herausfinden?|Seinen Namen;;Sein Alter;;Sein Versteck;;Sein Lieblingsessen|Ein Bote belauscht das Männchen beim Tanz ums Feuer.
+Märchenfilme|1|Aus wem bestehen die „Bremer Stadtmusikanten“?|Esel, Hund, Katze und Hahn;;Pferd, Hund, Maus und Huhn;;Esel, Wolf, Katze und Gans;;Kuh, Hund, Igel und Hahn|In Bremen selbst kommen die vier im Märchen gar nicht an.
+Märchenfilme|1|Was trägt der Gestiefelte Kater seinem Namen nach?|Stiefel;;Sandalen;;Handschuhe;;Eine Rüstung|Im Märchen macht er aus dem armen Müllerssohn einen Grafen.
+Märchenfilme|1|In welchem Märchen steckt die Hexe Kinder in ein Haus aus Süßigkeiten?|Hänsel und Gretel;;Schneewittchen;;Rotkäppchen;;Rapunzel|Engelbert Humperdinck machte aus dem Stoff sogar eine Oper.
+Märchenfilme|1|In den Filmen um den „Räuber Hotzenplotz“ stiehlt dieser Großmutters Kaffeemühle.|W|Kasperl und Seppel wollen sie unbedingt zurückholen.
+Märchenfilme|2|In welchem Tier steckt in „Schneeweißchen und Rosenrot“ ein verzauberter Prinz?|In einem Bären;;In einem Wolf;;In einem Adler;;In einem Hirsch|Ein undankbarer Zwerg hat ihn verwünscht.
+Märchenfilme|3|In „Das singende, klingende Bäumchen“ wird ein Prinz in welches Tier verwandelt?|In einen Bären;;In einen Fisch;;In einen Schwan;;In ein Reh|Der Film von 1957 lief auch im britischen Kinderfernsehen.
+Märchenfilme|2|In welche Tiere verwandeln sich in „Krabat“ die Müllerburschen?|Raben;;Wölfe;;Eulen;;Fledermäuse|Die Geschichte beruht auf einer Sage der Sorben in der Lausitz.
+Märchenfilme|2|Im Film „Die Brautprinzessin“ liest ein Großvater seinem kranken Enkel vor.|W|Der Junge findet Küsse langweilig und möchte lieber Kämpfe hören.
+Märchenfilme|1|In den Filmen über Aschenputtel verliert die Heldin ihren Hut auf der Treppe.|F|Es ist ein Schuh, und nur ihr Fuß passt hinein.
+Deutsche Filme|2|Welche Farbe hatten die Haare von Lola im Film „Lola rennt“?|Rot;;Blau;;Blond;;Grün|Die Geschichte wird dreimal hintereinander mit anderem Ausgang erzählt.
+Deutsche Filme|3|Wie viel Zeit hat die Hauptfigur in „Lola rennt“, um 100.000 Mark zu besorgen?|20 Minuten;;2 Stunden;;24 Stunden;;5 Minuten|Der Film von Tom Tykwer spielt in Berlin.
+Deutsche Filme|2|Was soll die kranke Mutter in „Good Bye, Lenin!“ nicht erfahren?|Dass es die DDR nicht mehr gibt;;Dass ihr Sohn heiratet;;Dass sie im Lotto gewann;;Dass ihr Haus verkauft ist|Ihr Sohn füllt sogar neue Gurken in alte Gläser um.
+Deutsche Filme|2|Welches Fußballspiel steht im Mittelpunkt von „Das Wunder von Bern“?|Das WM-Finale von 1954;;Das WM-Finale von 1974;;Das WM-Finale von 1990;;Das EM-Finale von 1996|Matthias, ein Junge aus Essen, gilt im Film als Glücksbringer des Spielers Helmut Rahn.
+Deutsche Filme|2|Welche Filmart nimmt „Der Schuh des Manitu“ auf den Arm?|Western;;Krimi;;Ritterfilm;;Piratenfilm|Vorbild waren die Winnetou-Filme der 1960er-Jahre.
+Deutsche Filme|2|Wer führte bei „Der Schuh des Manitu“ Regie und spielte auch mit?|Michael Herbig;;Til Schweiger;;Otto Waalkes;;Matthias Schweighöfer|Er drehte später auch einen Kinofilm über Wickie.
+Deutsche Filme|1|Wie heißt der Apachen-Häuptling, den Pierre Brice in vielen Filmen spielte?|Winnetou;;Sitting Bull;;Chingachgook;;Yakari|Der Schauspieler kam aus Frankreich.
+Deutsche Filme|3|In welchem heutigen Land entstanden die meisten Landschaftsbilder der Winnetou-Filme?|Kroatien;;Spanien;;USA;;Italien|Die Plitvicer Seen waren zum Beispiel der Silbersee.
+Deutsche Filme|2|Wie heißt der Blutsbruder von Winnetou?|Old Shatterhand;;Old Surehand;;Sam Hawkens;;Buffalo Bill|Er wurde meist vom Amerikaner Lex Barker gespielt.
+Deutsche Filme|2|Welche Rolle spielt Heinz Rühmann in „Die Feuerzangenbowle“?|Einen falschen Schüler;;Einen Schuldirektor;;Einen Kellner;;Einen Detektiv|Hans Pfeiffer hatte Privatlehrer und will den Schulspaß nachholen.
+Deutsche Filme|3|Wer drehte den Stummfilm „Metropolis“?|Fritz Lang;;Friedrich Wilhelm Murnau;;Ernst Lubitsch;;Billy Wilder|Er zeigt eine riesige Zukunftsstadt und einen Maschinenmenschen.
+Deutsche Filme|3|Welche Schauspielerin wurde 1930 durch „Der blaue Engel“ weltberühmt?|Marlene Dietrich;;Romy Schneider;;Zarah Leander;;Hildegard Knef|Danach ging sie nach Hollywood.
+Deutsche Filme|3|Wie heißt der unheimliche Graf im deutschen Stummfilm „Nosferatu“ von 1922?|Graf Orlok;;Graf Dracula;;Graf Zahl;;Graf Dooku|Die Macher besaßen die Rechte am Roman „Dracula“ nicht und änderten die Namen.
+Deutsche Filme|2|Worum geht es im Film „Das Boot“ von 1981?|Um ein U-Boot im Zweiten Weltkrieg;;Um ein Piratenschiff;;Um die Titanic;;Um ein Segelrennen|Regisseur Wolfgang Petersen drehte später große Filme in Hollywood.
+Deutsche Filme|2|Welcher deutsche Film gewann 2007 den Oscar als bester fremdsprachiger Film?|Das Leben der Anderen;;Good Bye, Lenin!;;Das Boot;;Lola rennt|Er erzählt von einem Stasi-Mann, der ein Künstlerpaar abhört.
+Deutsche Filme|1|Welcher Beruf wird in „Fack ju Göhte“ von einem Ex-Häftling ausgeübt?|Lehrer;;Koch;;Pfarrer;;Arzt|Eigentlich sucht Zeki Müller nur seine vergrabene Beute unter der Turnhalle.
+Deutsche Filme|2|Woran leidet der Großvater in „Honig im Kopf“?|An Alzheimer;;An einem Beinbruch;;An Schlaflosigkeit;;An Heuschnupfen|Enkelin Tilda fährt mit ihm nach Venedig. Gespielt wird er von Dieter Hallervorden.
+Deutsche Filme|1|Was machen „Die wilden Kerle“ am liebsten?|Fußball spielen;;Reiten;;Musik machen;;Segeln|Die Kinofilme beruhen auf Büchern von Joachim Masannek.
+Deutsche Filme|1|Was für ein Tier ist „Ostwind“ in den gleichnamigen Filmen?|Ein Pferd;;Ein Hund;;Ein Falke;;Ein Wolf|Das Mädchen Mika entdeckt, dass sie das scheue Tier versteht.
+Deutsche Filme|2|Was für ein Tier bringt Zuppi in „Rennschwein Rudi Rüssel“ mit nach Hause?|Ein Ferkel;;Ein Fohlen;;Ein Kaninchen;;Ein Lamm|Sie hat es bei einer Tombola gewonnen.
+Deutsche Filme|1|Was bekommen Kinder in „Die Schule der magischen Tiere“?|Ein sprechendes Tier als Freund;;Ein fliegendes Fahrrad;;Einen Zauberstab;;Einen Roboter|Mr. Morrison bringt die Gefährten aus seiner magischen Zoohandlung.
+Deutsche Filme|2|Welche Tiere bekommen Ida und Benni im ersten Film „Die Schule der magischen Tiere“?|Fuchs und Schildkröte;;Hund und Katze;;Pinguin und Affe;;Löwe und Maus|Der Fuchs heißt Rabbat, die uralte Schildkröte Henrietta.
+Deutsche Filme|2|Wofür brauchen Emil und seine Freunde in „Emil und die Detektive“ einen Plan?|Um einen Dieb zu fangen;;Um ein Haus zu bauen;;Um ein Rennen zu gewinnen;;Um wegzulaufen|Im Zug wurde Emil sein Geld aus der Jackentasche gestohlen.
+Deutsche Filme|1|Was tun die Zwillinge Luise und Lotte in „Das doppelte Lottchen“?|Sie tauschen die Rollen;;Sie gehen zum Zirkus;;Sie lösen einen Bankraub;;Sie bauen ein Floß|Sie wollen damit ihre getrennten Eltern wieder zusammenbringen.
+Deutsche Filme|2|Welcher Komiker spielt in „7 Zwerge – Männer allein im Wald“ den Zwerg Bubi?|Otto Waalkes;;Mirco Nontschew;;Heinz Hoenig;;Ralf Schmitz|Der Komiker aus Emden zeichnet auch die bekannten Ottifanten.
+Deutsche Filme|2|Welche Tiere zeichnet und erfindet der Komiker Otto Waalkes?|Ottifanten;;Ottigatoren;;Ottilopen;;Ottipusse|Er ist außerdem die deutsche Stimme des Faultiers Sid.
+Deutsche Filme|3|Wie heißt Loriots Film, in dem er einen frisch pensionierten Direktor spielt?|Pappa ante portas;;Ödipussi;;Die Feuerzangenbowle;;Männer|Die Hauptfigur kauft gleich am Anfang viel zu viel Senf.
+Deutsche Filme|2|Woraus entsteht im Film „Ballon“ das selbst gebaute Fluchtfahrzeug?|Aus vielen Stoffbahnen;;Aus alten Autoreifen;;Aus Holzfässern;;Aus Zeitungspapier|Der Film erzählt eine wahre Flucht aus der DDR im Jahr 1979.
+Deutsche Filme|3|Bei welcher Stadt liegt das berühmte Filmstudio Babelsberg?|Potsdam;;München;;Köln;;Leipzig|Es wurde 1912 eröffnet und ist das älteste große Filmstudio der Welt.
+Deutsche Filme|1|Welches Tier aus Edelmetall wird beim Filmfest Berlinale verliehen?|Ein Bär;;Ein Löwe;;Ein Adler;;Ein Hirsch|Auch auf dem Wappen von Berlin ist er zu sehen.
+Deutsche Filme|3|Wie heißt die Trophäe des Deutschen Filmpreises?|Lola;;Oskar;;Heidi;;Bambi|Beim Namen dachte man an mehrere bekannte Filmheldinnen.
+Deutsche Filme|2|„Der blaue Engel“ ist ein Zeichentrickfilm für Kinder.|F|Es ist ein früher Tonfilm über einen Lehrer, der sich in eine Sängerin verliebt.
+Deutsche Filme|2|„Metropolis“ von 1927 ist ein Stummfilm.|W|Verschollene Szenen tauchten erst 2008 in Buenos Aires wieder auf.
+Deutsche Filme|1|In den „Sissi“-Filmen geht es um eine Kaiserin von Österreich.|W|Karlheinz Böhm, der den Kaiser spielte, half später Menschen in Äthiopien.
+Deutsche Filme|2|Ordne diese deutschen Filme nach ihrem Erscheinen. Beginne mit dem ältesten.|>Metropolis;;Die Feuerzangenbowle;;Das Boot;;Good Bye, Lenin!|Sie stammen aus den Jahren 1927, 1944, 1981 und 2003.
+Deutsche Filme|2|Was hat das Sams im gleichnamigen Film im Gesicht?|Blaue Punkte;;Grüne Streifen;;Rote Sterne;;Goldene Herzen|Damit kann Herr Taschenbier sich etwas wünschen.
+Deutsche Filme|2|In welchem Beruf arbeitet die Hauptfigur der Kinofilme mit Checker Tobi?|Fernsehreporter für Kinder;;Pilot;;Tierarzt;;Astronaut|Im ersten Film reist er dem Geheimnis des Planeten Erde hinterher.
+Deutsche Filme|3|Was machen die Freunde in „Das perfekte Geheimnis“ mit ihren Handys?|Sie legen sie offen auf den Tisch;;Sie werfen sie ins Meer;;Sie tauschen sie im Zug;;Sie vergraben sie|Jede Nachricht wird beim Abendessen laut vorgelesen.
+Deutsches Fernsehen|1|Um wie viel Uhr beginnt abends die bekannteste Ausgabe der „Tagesschau“?|Um 20 Uhr;;Um 18 Uhr;;Um 19 Uhr;;Um 22 Uhr|Sie dauert normalerweise eine Viertelstunde.
+Deutsches Fernsehen|1|Wie heißen die kleinen Figuren zwischen den Werbespots im ZDF?|Mainzelmännchen;;Heinzelmännchen;;Schlümpfe;;Wichtel|Ihr Name spielt auf die Stadt an, in der der Sender sitzt.
+Deutsches Fernsehen|2|Wie heißt die Dame, die in „Dinner for One“ Geburtstag feiert?|Miss Sophie;;Miss Marple;;Miss Molly;;Miss Lucy|Sie wird 90 Jahre alt, ihre Gäste sind aber längst gestorben.
+Deutsches Fernsehen|1|Worüber stolpert Butler James in „Dinner for One“ immer wieder?|Über einen Tigerkopf;;Über einen Hocker;;Über eine Katze;;Über eine Vase|Einmal schafft er es zu seinem eigenen Erstaunen ohne Stolpern.
+Deutsches Fernsehen|1|An welchem Tag läuft „Dinner for One“ jedes Jahr auf vielen Sendern?|An Silvester;;An Ostern;;An Nikolaus;;An Pfingsten|In Großbritannien selbst ist der Sketch kaum bekannt.
+Deutsches Fernsehen|3|„Dinner for One“ wurde 1963 in Hamburg aufgezeichnet.|W|Zu Beginn erklärt ein deutscher Ansager kurz die Handlung.
+Deutsches Fernsehen|1|Was sieht man im Vorspann des „Tatorts“?|Augen, Fadenkreuz und rennende Beine;;Eine Lupe auf einer Landkarte;;Einen Hund mit Hut;;Eine tickende Uhr|Er ist seit 1970 fast unverändert geblieben.
+Deutsches Fernsehen|2|In welcher Stadt ermitteln Thiel und Professor Boerne im „Tatort“?|Münster;;Kiel;;Dresden;;Stuttgart|Ihre Folgen sind für besonders viel Humor bekannt.
+Deutsches Fernsehen|3|Welche Krimireihe stammt ursprünglich aus dem DDR-Fernsehen?|Polizeiruf 110;;Tatort;;Derrick;;Ein Fall für zwei|Die Zahl im Titel ist die Notrufnummer.
+Deutsches Fernsehen|2|Worum geht es bei „Bares für Rares“?|Alte Schätze zu verkaufen;;Autos zu reparieren;;Schnell zu kochen;;Lieder zu erraten|Vor dem Verkauf schätzen Experten den Wert der Stücke.
+Deutsches Fernsehen|2|Wer moderiert „Bares für Rares“ mit auffälligem Schnurrbart?|Horst Lichter;;Kai Pflaume;;Johannes B. Kerner;;Jörg Pilawa|Bekannt wurde er zuvor als Koch.
+Deutsches Fernsehen|2|Wie hieß der erste Moderator von „Wetten, dass..?“?|Frank Elstner;;Rudi Carrell;;Hans Rosenthal;;Wim Thoelke|Er hat sich die Show auch selbst ausgedacht.
+Deutsches Fernsehen|2|Was rief Hans Rosenthal bei „Dalli Dalli“ und sprang dabei in die Luft?|Das war spitze!;;Top, die Wette gilt!;;Der Preis ist heiß!;;Lass dich überraschen!|Das Publikum löste den Sprung vorher per Knopfdruck aus.
+Deutsches Fernsehen|2|Aus welchem Land stammte der Showmaster Rudi Carrell?|Niederlande;;Dänemark;;Belgien;;Schweden|Seine Show „Am laufenden Band“ war in den 1970ern ein Straßenfeger.
+Deutsches Fernsehen|3|Was bekamen Gäste bei „Was bin ich?“ für jedes Nein des Rateteams?|Fünf Mark ins Sparschwein;;Einen Keks;;Einen Luftballon;;Eine rote Rose|Robert Lemke fragte vorher: „Welches Schweinderl hätten S' denn gern?“
+Deutsches Fernsehen|2|Wie heißt der rot-schwarze Trostpreis aus „Geh aufs Ganze!“?|Zonk;;Wum;;Bambi;;Joker|Das Stofftier wartete hinter einem der drei Tore.
+Deutsches Fernsehen|1|Wie viele Euro kann man bei „Wer wird Millionär?“ höchstens gewinnen?|Eine Million;;Zwei Millionen;;Hunderttausend;;Zehn Millionen|Anfangs ging es noch um eine Million Mark.
+Deutsches Fernsehen|1|Was darf man bei „Wer wird Millionär?“ benutzen, wenn man nicht weiterweiß?|Einen Joker;;Ein Lexikon;;Einen Spickzettel;;Ein Handy|Beim bekanntesten verschwinden zwei falsche Antworten.
+Deutsches Fernsehen|1|Was erklären Kinder in der alten Ratesendung „Dingsda“?|Begriffe, ohne sie zu nennen;;Mathematikaufgaben;;Verkehrszeichen;;Kochrezepte|Rutscht ihnen das Wort heraus, macht es „Ups!“.
+Deutsches Fernsehen|1|Womit filmt „Verstehen Sie Spaß?“ die Menschen?|Mit versteckter Kamera;;Mit einer Drohne;;Mit einer Unterwasserkamera;;Mit einer Wärmebildkamera|Kurt und Paola Felix machten die Sendung berühmt.
+Deutsches Fernsehen|1|Was schießen Gäste im „aktuellen Sportstudio“ auf eine Wand mit zwei Löchern?|Fußbälle;;Pfeile;;Tennisbälle;;Schneebälle|Ein Loch ist unten rechts, das andere oben links.
+Deutsches Fernsehen|2|In welcher Stadt hat das ZDF seinen Sitz?|Mainz;;Köln;;Berlin;;München|Das Sendezentrum steht auf dem Lerchenberg am Rand der Stadt.
+Deutsches Fernsehen|3|In welcher Stadt sitzt der Kinderkanal KiKA?|Erfurt;;Leipzig;;Mainz;;Hamburg|In der Stadt stehen viele Fernsehfiguren als Statuen herum.
+Deutsches Fernsehen|2|Aus welchen beiden Ländern kommt der Sender Arte?|Deutschland und Frankreich;;Deutschland und Polen;;Österreich und Italien;;Schweiz und Belgien|Die Zentrale steht in Straßburg.
+Deutsches Fernsehen|3|Welcher Politiker startete 1967 mit einem Knopfdruck das Farbfernsehen in der Bundesrepublik?|Willy Brandt;;Konrad Adenauer;;Helmut Schmidt;;Ludwig Erhard|Der Knopf war nur eine Attrappe, und die Farbe erschien etwas zu früh.
+Deutsches Fernsehen|2|Wo spielte die Serie „Die Schwarzwaldklinik“?|In einem Krankenhaus;;In einem Hotel;;In einer Schule;;In einem Forsthaus|Professor Brinkmann war in den 1980ern der beliebteste Fernseharzt.
+Deutsches Fernsehen|2|Worauf reisen die Gäste in „Das Traumschiff“?|Auf einem Kreuzfahrtschiff;;Auf einem Segelboot;;Auf einem Floß;;Auf einem Flussdampfer|Beim Abschlussessen wurde traditionell eine Eistorte mit Wunderkerzen gereicht.
+Deutsches Fernsehen|2|In welcher Umgebung arbeitet die Polizei bei „Alarm für Cobra 11“?|Auf der Autobahn;;Auf See;;Im Hochgebirge;;Im Flughafen|Die Serie ist für ihre spektakulären Autostunts bekannt.
+Deutsches Fernsehen|2|In welcher Serie behandelt Martin Gruber Patienten in den Tiroler Alpen?|Der Bergdoktor;;Der Landarzt;;Der Zahnarzt;;Der Tierarzt|Gedreht wird rund um den Wilden Kaiser.
+Deutsches Fernsehen|3|Aus welcher Dauerserie kennt man die Familie Beimer?|Lindenstraße;;Marienhof;;Verbotene Liebe;;Unter uns|Die Serie lief von 1985 bis 2020 jeden Sonntag.
+Deutsches Fernsehen|3|Wie heißt der schimpfende Familienvater in „Ein Herz und eine Seele“?|Alfred Tetzlaff;;Heinz Becker;;Bernd Stromberg;;Hansjörg Beimer|Man nannte ihn auch „Ekel Alfred“.
+Deutsches Fernsehen|1|Welche Zeichentrickfiguren von Loriot traten in der Show „Der große Preis“ auf?|Wum und Wendelin;;Tim und Struppi;;Max und Moritz;;Fix und Foxi|Ein Hund und ein Elefant warben damit für die Aktion Sorgenkind.
+Deutsches Fernsehen|1|Was für ein Tier ist „Kommissar Rex“?|Ein Schäferhund;;Ein Dackel;;Ein Kater;;Ein Papagei|Er liebt Wurstsemmeln und ermittelte zuerst in Wien.
+Deutsches Fernsehen|1|Was tragen die Stars bei „The Masked Singer“?|Aufwendige Ganzkörperkostüme;;Nur eine Brille;;Schwarze Umhänge;;Taucheranzüge|Das Publikum soll allein an der Stimme erkennen, wer darunter steckt.
+Deutsches Fernsehen|3|Welcher Haushaltsgegenstand diente in „Raumpatrouille Orion“ als Teil der Raumschiff-Steuerung?|Ein Bügeleisen;;Ein Toaster;;Ein Staubsauger;;Ein Waffeleisen|Die Serie von 1966 hatte wenig Geld, aber viele Ideen.
+Deutsches Fernsehen|2|Das ZDF gibt es schon länger als das Erste (ARD).|F|Der Name verrät es: ZDF heißt „Zweites Deutsches Fernsehen“.
+Deutsches Fernsehen|2|„Wer weiß denn sowas?“ hat zwei Teamkapitäne.|W|Bernhard Hoëcker und Elton rieten jahrelang mit prominenten Gästen.
+Deutsches Fernsehen|1|Beim „Traumschiff“ geht es um ein Raumschiff im Weltall.|F|Die Serie zeigt seit 1981 Reisen zu schönen Zielen auf der Erde.
+Deutsches Fernsehen|3|In welchem Jahr lief der erste „Tatort“?|~1970;;1950;;2000;;3;;|Er hieß „Taxi nach Leipzig“.
+Deutsches Fernsehen|1|Welche dieser Abkürzungen und Namen gehören zu Fernsehsendern?|+RTL;;+ProSieben;;+KiKA;;-ADAC;;-TÜV|Privates Fernsehen gibt es in Deutschland seit 1984.
+Deutsches Fernsehen|3|Seit wann gibt es im deutschen Fernsehen die „Tagesschau“?|~1952;;1930;;1990;;3;;|Anfangs kam sie nur dreimal pro Woche.
+Deutsches Fernsehen|2|Welche Sendung beginnt im Ersten mit einem Gong?|Die Tagesschau;;Die Sportschau;;Das Wetter;;Das Sandmännchen|Eine Uhr zählt davor die letzten Sekunden herunter.
+Filmklassiker|1|Was war das Besondere an den ersten Filmen vor etwa 1927?|Man hörte keine Stimmen;;Man sah sie nur im Fernsehen;;Sie dauerten zehn Stunden;;Es spielten nur Kinder mit|Im Kino spielte dazu oft ein Klavierspieler live.
+Filmklassiker|1|Was trug Charlie Chaplin als „Tramp“ auf dem Kopf?|Eine Melone;;Einen Cowboyhut;;Eine Krone;;Eine Pudelmütze|Zur Figur gehörten auch Stöckchen, Schnurrbart und viel zu große Schuhe.
+Filmklassiker|2|Was isst Charlie Chaplin in „Goldrausch“ aus lauter Hunger?|Einen Schuh;;Einen Hut;;Ein Buch;;Eine Kerze|Für den Dreh wurde das Requisit aus Lakritz gemacht.
+Filmklassiker|2|Wo arbeitet Charlie Chaplin am Anfang von „Moderne Zeiten“?|Am Fließband einer Fabrik;;In einer Bank;;Auf einem Bauernhof;;In einem Hotel|Er gerät dabei zwischen die riesigen Zahnräder.
+Filmklassiker|3|Welcher Stummfilmkomiker verzog fast nie eine Miene?|Buster Keaton;;Charlie Chaplin;;Harold Lloyd;;Oliver Hardy|Seine gefährlichen Stunts machte er selbst.
+Filmklassiker|2|Wie nannte man Stan Laurel und Oliver Hardy in Deutschland?|Dick und Doof;;Pat und Patachon;;Max und Moritz;;Tom und Jerry|Laurel war Engländer, Hardy kam aus den USA.
+Filmklassiker|1|In welcher Farbe ist die Ziegelsteinstraße in „Der Zauberer von Oz“?|Gelb;;Rot;;Blau;;Weiß|Sie führt Dorothy zur Smaragdstadt.
+Filmklassiker|2|Was wünscht sich die Vogelscheuche im „Zauberer von Oz“?|Verstand;;Ein Herz;;Mut;;Flügel|Der Blechmann und der Löwe haben jeweils einen anderen Wunsch.
+Filmklassiker|2|Wie heißt Dorothys kleiner Hund in „Der Zauberer von Oz“?|Toto;;Lassie;;Struppi;;Rexi|Ein Wirbelsturm trägt die beiden samt Haus davon.
+Filmklassiker|3|In welchem Land liegt die Stadt, in der Rick im Klassiker von 1942 sein „Café Américain“ betreibt?|Marokko;;Ägypten;;Tunesien;;Türkei|Gedreht wurde „Casablanca“ aber fast ganz in Studios in Kalifornien.
+Filmklassiker|3|Wer spielte in „Casablanca“ den Barbesitzer Rick?|Humphrey Bogart;;Cary Grant;;Clark Gable;;James Stewart|Seine Partnerin war die Schwedin Ingrid Bergman.
+Filmklassiker|3|Wie heißt die Heldin in „Vom Winde verweht“?|Scarlett O'Hara;;Holly Golightly;;Ilsa Lund;;Mary Poppins|Gespielt wurde die Südstaatlerin von der Britin Vivien Leigh.
+Filmklassiker|1|Auf welches Gebäude klettert King Kong im Film von 1933?|Empire State Building;;Eiffelturm;;Big Ben;;Freiheitsstatue|Das Hochhaus in New York war damals erst zwei Jahre alt.
+Filmklassiker|2|Aus welchem Land kommt das Filmmonster Godzilla?|Japan;;USA;;China;;Mexiko|1954 stapfte ein Schauspieler im Gummikostüm durch Modellhäuser.
+Filmklassiker|2|Was für ein Fahrzeug ist die Zeitmaschine in „Zurück in die Zukunft“?|Ein DeLorean;;Ein VW Käfer;;Ein Motorrad;;Eine Telefonzelle|Das echte Auto hatte wirklich solche Flügeltüren.
+Filmklassiker|2|In welches Jahr reist Marty McFly in „Zurück in die Zukunft“ zuerst?|1955;;1885;;2015;;1929|Dort trifft er seine eigenen Eltern als Jugendliche.
+Filmklassiker|2|Wer erfindet in „Zurück in die Zukunft“ die Zeitmaschine?|Doc Brown;;Biff Tannen;;George McFly;;Professor Bienlein|Die Idee kam ihm, als er im Bad ausrutschte und sich den Kopf stieß.
+Filmklassiker|3|Wie schnell muss das Auto in „Zurück in die Zukunft“ für die Zeitreise fahren?|~88;;20;;300;;5;;Meilen pro Stunde|Das entspricht etwa 140 Kilometern pro Stunde.
+Filmklassiker|1|Welche Tiere leben im „Jurassic Park“?|Dinosaurier;;Mammuts;;Drachen;;Riesenaffen|Im Film stammt ihr Erbgut aus Mücken in Bernstein.
+Filmklassiker|2|Woran merkt man im Auto in „Jurassic Park“, dass sich der T. rex nähert?|An Ringen im Wasserglas;;An einem Schatten;;An fliehenden Vögeln;;An einer Sirene|Erzeugt wurden die Wellen mit einer Gitarrensaite unter dem Armaturenbrett.
+Filmklassiker|1|Was fangen die „Ghostbusters“?|Geister;;Vampire;;Außerirdische;;Bankräuber|Auf dem Logo ist ein Gespenst in einem Verbotsschild zu sehen.
+Filmklassiker|2|Welche riesige Süßigkeiten-Figur stapft in „Ghostbusters“ durch New York?|Ein Marshmallow-Mann;;Ein Schokohase;;Ein Lebkuchenmann;;Ein Gummibär|Er trägt einen Matrosenkragen und eine passende Mütze.
+Filmklassiker|1|Wie kommen Elliott und E.T. in der berühmten Szene am Mond vorbei?|Auf einem fliegenden Fahrrad;;In einer Rakete;;Auf einem Drachen;;In einem Ballon|Das Bild wurde später das Logo von Spielbergs Firma Amblin.
+Filmklassiker|2|Welches Tier macht in einem Film von 1975 den Badeort Amity unsicher?|Ein Weißer Hai;;Ein Riesenkrake;;Ein Krokodil;;Ein Pottwal|Das Hai-Modell ging ständig kaputt und ist deshalb erst spät zu sehen.
+Filmklassiker|2|Welchen Tag erlebt Phil in einem Film mit Bill Murray immer wieder?|Den Murmeltiertag;;Den Heiligabend;;Den Valentinstag;;Seinen Geburtstag|In Punxsutawney soll das Tier am 2. Februar das Wetter voraussagen.
+Filmklassiker|1|Worauf sitzt Forrest Gump, während er sein Leben erzählt?|Auf einer Bank;;Auf einem Pferd;;Auf einem Traktor;;Auf einem Dach|Er wartet dort auf den Bus und bietet Pralinen an.
+Filmklassiker|2|Womit vergleicht Forrest Gumps Mutter das Leben?|Mit einer Schachtel Pralinen;;Mit einer Zugfahrt;;Mit einem Puzzle;;Mit einem Regentag|Gemeint ist, dass man nie weiß, was man bekommt.
+Filmklassiker|1|Was für ein Auto ist Herbie aus „Ein toller Käfer“?|Ein VW Käfer;;Ein Trabant;;Ein Fiat 500;;Ein Mini|Er trägt die Startnummer 53 und hat seinen eigenen Kopf.
+Filmklassiker|3|Welche Schauspielerin steht am Anfang von „Frühstück bei Tiffany“ vor dem Schaufenster?|Audrey Hepburn;;Marilyn Monroe;;Grace Kelly;;Sophia Loren|Ihr schwarzes Kleid wurde Jahrzehnte später für eine Rekordsumme versteigert.
+Filmklassiker|2|Womit fahren Audrey Hepburn und Gregory Peck in „Ein Herz und eine Krone“ durch Rom?|Mit einer Vespa;;Mit einer Kutsche;;Mit einem Tandem;;Mit einem Bus|Sie spielt eine Prinzessin, die heimlich ausgerissen ist.
+Filmklassiker|3|Als was verkleiden sich zwei Musiker in „Manche mögen's heiß“?|Als Frauen;;Als Clowns;;Als Matrosen;;Als Mönche|Sie verstecken sich so vor Gangstern in einer Damenkapelle.
+Filmklassiker|3|In welcher Stadt spielt „Der dritte Mann“?|Wien;;Prag;;Berlin;;Budapest|Eine Verfolgungsjagd führt dort durch die Kanalisation.
+Filmklassiker|3|Wie heißt der Bordcomputer in „2001: Odyssee im Weltraum“?|HAL 9000;;R2-D2;;Skynet;;Jarvis|Verschiebt man jeden seiner drei Buchstaben um eins, erhält man IBM.
+Filmklassiker|3|Was zeigte einer der ersten Filme der Brüder Lumière, der 1896 vorgeführt wurde?|Einen einfahrenden Zug;;Eine Mondrakete;;Ein Pferderennen;;Einen Ballonflug|Der Bahnhof steht in La Ciotat in Südfrankreich.
+Filmklassiker|3|Worin bleibt die Rakete in „Die Reise zum Mond“ von 1902 stecken?|Im Auge des Mondes;;In einer Wolke;;In einem Kirchturm;;In einem Vulkan|Regisseur Georges Méliès war ursprünglich Zauberkünstler.
+Filmklassiker|2|Welcher Franzose spielte den hektischen „Gendarm von Saint Tropez“?|Louis de Funès;;Jean Gabin;;Pierre Richard;;Alain Delon|In seinem Garten züchtete er privat Rosen.
+Filmklassiker|2|Wer streitet sich in den Filmen über Don Camillo dauernd mit dem Pfarrer?|Bürgermeister Peppone;;Der Bischof;;Kommissar Brunetti;;Graf Olaf|Wenn es darauf ankommt, helfen sich beide aber doch.
+Filmklassiker|2|Aus welchem Land kommt die „Olsenbande“?|Dänemark;;Schweden;;Norwegen;;Finnland|Egon Olsen hat jedes Mal einen „genialen Plan“.
+Filmklassiker|1|Welches Tier spielt die Titelrolle in „Lassie“?|=Hund;;Ein Hund;;Collie;;Ein Collie;;Hündin|Die kluge Hündin wurde meist von Rüden dargestellt.
+Filmklassiker|2|Was schrumpft der Erfinder in „Liebling, ich habe die Kinder geschrumpft“ versehentlich?|Seine und die Nachbarskinder;;Sein Auto;;Den Familienhund;;Das ganze Haus|Der Weg durch den Garten wird dadurch zum Abenteuer.
+Filmklassiker|3|Wer spielte in den 1960er-Jahren Miss Marple und trug dabei ein Cape?|Margaret Rutherford;;Angela Lansbury;;Maggie Smith;;Judi Dench|Ihr Ehemann Stringer Davis spielte darin den Freund Mr. Stringer.
+Filmklassiker|1|In welchem Sport tritt die Filmfigur Rocky Balboa an?|Boxen;;Ringen;;Judo;;Laufen|Die Treppe, die er beim Training hochrennt, gehört zu einem Museum in Philadelphia.
+Filmklassiker|1|Im Film „Titanic“ stößt das Schiff mit einem Eisberg zusammen.|W|Für die Aufnahmen baute man das Schiff fast in Originalgröße nach.
+Filmklassiker|2|„Casablanca“ ist im Original ein Farbfilm.|F|Er wurde in Schwarz-Weiß gedreht; bunte Fassungen entstanden erst viel später.
+Filmklassiker|2|Im „Zauberer von Oz“ ist Dorothys Heimat Kansas farblos zu sehen.|W|Erst im Zauberland wird das Bild plötzlich bunt.
+Filmklassiker|3|Ordne diese Filmklassiker nach ihrem Erscheinen. Beginne mit dem ältesten.|>Moderne Zeiten;;Casablanca;;Der weiße Hai;;Jurassic Park|Sie kamen 1936, 1942, 1975 und 1993 heraus.
+Filmklassiker|2|In welchem Jahr kam der Film „Titanic“ mit Leonardo DiCaprio heraus?|~1997;;1960;;2015;;3;;|Das echte Schiff sank im April 1912.
+Regisseure|1|Was macht ein Regisseur beim Film?|Er leitet die Dreharbeiten;;Er verkauft Popcorn;;Er zeichnet das Plakat;;Er reißt die Karten ab|Er entscheidet zum Beispiel, wie eine Szene gespielt wird.
+Regisseure|2|Welcher Regisseur drehte „E.T.“ und „Jurassic Park“?|Steven Spielberg;;George Lucas;;James Cameron;;Ron Howard|Schon als Kind filmte er mit Vaters Schmalfilmkamera.
+Regisseure|2|Wer dachte sich „Star Wars“ aus und drehte den ersten Film?|George Lucas;;Steven Spielberg;;J. J. Abrams;;Stanley Kubrick|Mit seiner Firma ILM veränderte er die Welt der Filmtricks.
+Regisseure|2|Wer führte bei „Titanic“ und „Avatar“ Regie?|James Cameron;;Christopher Nolan;;Peter Jackson;;Michael Bay|Er tauchte selbst mehrmals zum echten Wrack hinab.
+Regisseure|1|Für welche Art Filme ist Alfred Hitchcock berühmt?|Spannende Thriller;;Lustige Musicals;;Zeichentrick;;Western|Man nannte ihn „Meister der Spannung“.
+Regisseure|3|Was machte Alfred Hitchcock in fast allen seinen Filmen?|Er trat kurz selbst auf;;Er sang ein Lied;;Er trug eine Maske;;Er erzählte das Ende zuerst|Mal steigt er in einen Bus, mal führt er kleine Hunde aus.
+Regisseure|2|Welche Tiere greifen in einem Hitchcock-Film von 1963 ein Küstenstädtchen an?|Vögel;;Bienen;;Ratten;;Wölfe|Eine kurze Erzählung von Daphne du Maurier lieferte die Idee.
+Regisseure|3|Wer drehte „Edward mit den Scherenhänden“ und „Charlie und die Schokoladenfabrik“ (2005)?|Tim Burton;;Wes Anderson;;Terry Gilliam;;Chris Columbus|In beiden Filmen spielt Johnny Depp die Hauptrolle.
+Regisseure|3|Aus welchem Land stammte der Regisseur Billy Wilder ursprünglich?|Österreich-Ungarn;;Frankreich;;Schweden;;Italien|Er schrieb in Berlin am Drehbuch zu „Emil und die Detektive“ von 1931 mit.
+Regisseure|3|Welcher deutsche Regisseur drehte „Die unendliche Geschichte“ und „Das Boot“?|Wolfgang Petersen;;Wim Wenders;;Roland Emmerich;;Werner Herzog|Geboren wurde er in Emden in Ostfriesland.
+Regisseure|3|Welcher Regisseur aus Stuttgart drehte „Independence Day“?|Roland Emmerich;;Wolfgang Petersen;;Tom Tykwer;;Volker Schlöndorff|In seinen Filmen geht oft die halbe Welt unter.
+Regisseure|3|Welcher Regisseur verfilmte Günter Grass' Roman „Die Blechtrommel“?|Volker Schlöndorff;;Wim Wenders;;Wolfgang Petersen;;Edgar Reitz|Der Film gewann 1980 einen Oscar und zuvor die Goldene Palme.
+Regisseure|3|Welcher Regisseur zeigt gern genau in der Bildmitte ausgerichtete, bunte Bilder wie in „Grand Budapest Hotel“?|Wes Anderson;;Ridley Scott;;Woody Allen;;Tim Burton|Gedreht wurde der Film zum großen Teil in Görlitz.
+Regisseure|3|Welche Regisseurin drehte 2023 den Kinofilm „Barbie“?|Greta Gerwig;;Sofia Coppola;;Jane Campion;;Kathryn Bigelow|Sie ist auch Schauspielerin und verfilmte vorher „Little Women“.
+Regisseure|3|Von wem stammt der Film „Inception“, in dem Menschen durch Träume reisen?|Christopher Nolan;;David Fincher;;Peter Jackson;;Ridley Scott|Er drehte auch drei Filme über Batman.
+Regisseure|2|Charlie Chaplin war nicht nur Schauspieler, sondern auch Regisseur.|W|Er schrieb außerdem die Drehbücher und oft sogar die Musik selbst.
+Regisseure|2|Steven Spielberg hat alle Harry-Potter-Filme gedreht.|F|Vier verschiedene Regisseure teilten sich die Reihe.
+Regisseure|3|Welche dieser Filme stammen von Steven Spielberg?|+Der weiße Hai;;+E.T.;;+Hook;;-Titanic;;-Star Wars|In „Hook“ spielt Robin Williams einen erwachsenen Peter Pan.
+Regisseure|3|Welcher Regisseur aus Japan drehte „Die sieben Samurai“?|Akira Kurosawa;;Hayao Miyazaki;;Yasujiro Ozu;;Takeshi Kitano|Daraus entstand später der Western „Die glorreichen Sieben“.
+Regisseure|2|Was ruft der Regisseur traditionell, wenn eine Szene beginnen soll?|Und bitte!;;Zugabe!;;Vorhang zu!;;Licht aus!|In Amerika heißt es dagegen „Action!“.
+Oscars|1|Was für eine Figur stellt der Oscar dar?|Einen Ritter mit Schwert;;Einen Engel mit Flügeln;;Einen Löwen mit Krone;;Eine Frau mit Fackel|Er steht auf einer Filmrolle.
+Oscars|1|Welche Farbe hat die Oscar-Statue?|Gold;;Silber;;Schwarz;;Weiß|Innen besteht sie aus Bronze.
+Oscars|2|Wie heißt der Oscar offiziell?|Academy Award;;Golden Globe;;Emmy;;Goldene Palme|Vergeben wird er von einer Akademie, in der Filmleute selbst abstimmen.
+Oscars|2|In welcher Stadt werden die Oscars normalerweise verliehen?|Los Angeles;;New York;;Las Vegas;;Chicago|Seit 2002 findet die Feier meist im Dolby Theatre in Hollywood statt.
+Oscars|1|Welche Farbe hat der Teppich, über den die Stars zur Verleihung gehen?|Rot;;Blau;;Gold;;Grün|2023 war er ausnahmsweise champagnerfarben.
+Oscars|3|In welchem Jahr wurden die ersten Oscars verliehen?|~1929;;1880;;1990;;3;;|Die Feier dauerte damals nur etwa eine Viertelstunde.
+Oscars|3|Welcher Deutsche gewann den allerersten Oscar als bester Hauptdarsteller?|Emil Jannings;;Heinz Rühmann;;Gustaf Gründgens;;Curd Jürgens|Er wurde für zwei Stummfilme geehrt.
+Oscars|3|Welche Schauspielerin gewann vier Oscars als beste Hauptdarstellerin?|Katharine Hepburn;;Meryl Streep;;Ingrid Bergman;;Bette Davis|Zu den Verleihungen erschien sie dafür nie persönlich.
+Oscars|3|Welcher österreichische Schauspieler gewann zwei Oscars als bester Nebendarsteller?|Christoph Waltz;;Arnold Schwarzenegger;;Klaus Maria Brandauer;;Maximilian Schell|Beide Male spielte er in einem Film von Quentin Tarantino.
+Oscars|3|Welcher Kinofilm über ein Schiff gewann 1998 elf Oscars?|Titanic;;Das Boot;;Master and Commander;;Moby Dick|Vor ihm hatte das nur „Ben Hur“ geschafft.
+Oscars|3|Welcher südkoreanische Film gewann 2020 als erster nicht englischsprachiger den Oscar als bester Film?|Parasite;;Oldboy;;Minari;;Snowpiercer|Er erzählt von einer armen und einer reichen Familie.
+Oscars|3|Wie viele kleine Oscars bekam Walt Disney für „Schneewittchen“ zusätzlich zum großen?|Sieben;;Drei;;Einen;;Zwölf|Überreicht wurden sie von Kinderstar Shirley Temple.
+Oscars|1|Wer einen Oscar gewinnt, muss ihn nach einem Jahr zurückgeben.|F|Behalten darf man ihn, aber man verpflichtet sich, ihn nicht einfach zu verkaufen.
+Oscars|2|Es gibt auch einen Oscar für die besten Kostüme.|W|Auch Maske, Ton und Spezialeffekte werden ausgezeichnet.
+Oscars|2|Wo liegen die Namen der Gewinner bis zur Verkündung?|In verschlossenen Umschlägen;;In einer Glaskugel;;Auf dem Teppich;;In der Zeitung|2017 wurde versehentlich der falsche geöffnet und „La La Land“ ausgerufen.
+Oscars|3|Welcher deutsche Film gewann 2023 vier Oscars?|Im Westen nichts Neues;;Toni Erdmann;;Das Lehrerzimmer;;Systemsprenger|Die Vorlage schrieb Erich Maria Remarque.
+Oscars|3|Welche dieser Preise sind Filmpreise?|+Goldene Palme;;+Goldener Löwe;;+Goldener Bär;;-Goldener Schuh;;-Goldene Schallplatte|Sie werden in Cannes, Venedig und Berlin vergeben.
+Oscars|2|Wie viele Oscars gewann Leonardo DiCaprio für seine Rolle in „Titanic“?|Keinen;;Einen;;Zwei;;Drei|Er war dafür nicht einmal nominiert und siegte erst 2016 mit „The Revenant“.
+Buchverfilmungen|1|Durch welches Möbelstück gelangt Lucy nach Narnia?|Durch einen Kleiderschrank;;Durch ein Bett;;Durch eine Truhe;;Durch einen Schreibtisch|Dahinter steht im verschneiten Wald eine Laterne.
+Buchverfilmungen|1|Was für ein Tier ist Aslan aus „Die Chroniken von Narnia“?|Ein Löwe;;Ein Bär;;Ein Adler;;Ein Pferd|Sein Name ist das türkische Wort für genau dieses Tier.
+Buchverfilmungen|1|Welche Jahreszeit herrscht in Narnia, solange die Weiße Hexe regiert?|Winter;;Sommer;;Herbst;;Frühling|Schlimm für die Bewohner: Weihnachten kommt dabei nie.
+Buchverfilmungen|1|Was muss man in einer Schokoladentafel finden, um Willy Wonkas Fabrik zu besuchen?|Eine goldene Eintrittskarte;;Einen Schlüssel;;Eine Silbermünze;;Einen Ring|Weltweit gibt es davon in der Geschichte nur fünf Stück.
+Buchverfilmungen|2|Wie heißen die kleinen Arbeiter in Willy Wonkas Schokoladenfabrik?|Umpa-Lumpas;;Minions;;Heinzelmännchen;;Munchkins|Nach jedem Missgeschick eines Kindes stimmen sie ein Lied an.
+Buchverfilmungen|2|Womit kann Matilda in der Verfilmung nach Roald Dahl Dinge bewegen?|Mit der Kraft ihrer Gedanken;;Mit einem Zauberstab;;Mit einem Magneten;;Mit unsichtbaren Fäden|Damit bringt sie die schreckliche Schulleiterin Fräulein Knüppelkuh aus der Fassung.
+Buchverfilmungen|1|Was stehlen die grauen Herren in „Momo“ den Menschen?|Zeit;;Geld;;Träume;;Stimmen|Sie rauchen ständig Zigarren aus getrockneten Blütenblättern.
+Buchverfilmungen|2|Was für ein Tier ist Kassiopeia in „Momo“?|Eine Schildkröte;;Eine Katze;;Eine Eule;;Ein Igel|Auf ihrem Panzer erscheinen Leuchtbuchstaben.
+Buchverfilmungen|1|Wie heißt die Lokomotive in „Jim Knopf und Lukas der Lokomotivführer“?|Emma;;Molly;;Thomas;;Lisi|Ihr Kind bekommt später den Namen Molly.
+Buchverfilmungen|1|Auf welcher kleinen Insel lebt Jim Knopf?|Lummerland;;Titiwu;;Taka-Tuka-Land;;Sodor|Jim kam dort als Baby in einem Postpaket an.
+Buchverfilmungen|1|Wie heißt der Rabe der kleinen Hexe?|Abraxas;;Socke;;Rudi;;Korax|Mit 127 Jahren gilt sie unter Hexen noch als viel zu jung.
+Buchverfilmungen|2|Wie heißt der Junge aus der feindlichen Bande, mit dem sich Ronja Räubertochter anfreundet?|Birk;;Mattis;;Lasse;;Skalle-Per|In der Nacht ihrer Geburt spaltete ein Blitz die Burg.
+Buchverfilmungen|1|Wie heißt der Hund der „Fünf Freunde“?|Timmy;;Lassie;;Struppi;;Rex|Er gehört George, die eigentlich Georgina heißt.
+Buchverfilmungen|2|Wie heißt das U-Boot von Kapitän Nemo?|Nautilus;;Orca;;Seaview;;Black Pearl|Auch das erste Atom-U-Boot der USA bekam 1954 diesen Namen.
+Buchverfilmungen|1|In wie vielen Tagen will Phileas Fogg um die Erde reisen?|80;;100;;365;;30|Er wettet darum mit den Herren seines Londoner Clubs.
+Buchverfilmungen|2|Welcher Autor lieferte die Vorlage zu „Reise um die Erde in 80 Tagen“?|Jules Verne;;Karl May;;Mark Twain;;Alexandre Dumas|Er schrieb über Mondflüge, lange bevor es Raketen dafür gab.
+Buchverfilmungen|2|Welcher Detektiv ermittelt in „Mord im Orient-Express“?|Hercule Poirot;;Sherlock Holmes;;Nick Knatterton;;Philip Marlowe|Er ist Belgier und sehr stolz auf seinen Schnurrbart.
+Buchverfilmungen|3|Wer spielt den Mönch William von Baskerville im Film „Der Name der Rose“?|Sean Connery;;Anthony Hopkins;;Alec Guinness;;Roger Moore|Einige Szenen entstanden im Kloster Eberbach in Hessen.
+Buchverfilmungen|2|Mit welcher Waffe kämpft Katniss in „Die Tribute von Panem“ am liebsten?|Mit Pfeil und Bogen;;Mit einem Schwert;;Mit einem Dreizack;;Mit einer Axt|Jennifer Lawrence bekam dafür Unterricht bei einer Olympia-Teilnehmerin.
+Buchverfilmungen|1|Welchen Brotaufstrich liebt der Bär Paddington?|Orangenmarmelade;;Honig;;Erdnussbutter;;Schokocreme|Ein belegtes Brot hat er für Notfälle unter dem Hut.
+Buchverfilmungen|1|Was ist der Titelheld aus „Stuart Little“?|Eine Maus;;Ein Hamster;;Ein Kaninchen;;Ein Igel|Die Familie adoptiert ihn, sehr zum Ärger von Kater Snowbell.
+Buchverfilmungen|2|Was passiert bei „Jumanji“, wenn man würfelt?|Dschungelgefahren werden echt;;Man wird unsichtbar;;Man wird jünger;;Es regnet Gold|Alan Parrish saß 26 Jahre lang im Spiel fest.
+Buchverfilmungen|2|Wie heißt der Junge, der in den Filmen von „Gregs Tagebuch“ Gregs bester Freund ist?|Rupert;;Rodrick;;Manni;;Fregley|Rodrick und Manni sind Gregs Brüder.
+Buchverfilmungen|2|Auf welchem Tier fliegt Nils Holgersson durch Schweden?|Auf einer Gans;;Auf einem Schwan;;Auf einem Adler;;Auf einem Storch|Ein Wichtel hat ihn zur Strafe für seine Streiche geschrumpft.
+Buchverfilmungen|1|In „Die Schatzinsel“ suchen Seeleute nach einem Piratenschatz.|W|Der Schiffskoch Long John Silver hat nur ein Bein.
+Buchverfilmungen|1|Moby Dick ist in Buch und Film ein weißer Hai.|F|Er ist ein weißer Pottwal, den Kapitän Ahab verfolgt.
+Buchverfilmungen|2|Die Vorlage zum Film „Heidi“ schrieb die Schweizerin Johanna Spyri.|W|Den ersten Band veröffentlichte sie 1880.
+Buchverfilmungen|2|Welche dieser Filmgeschichten hat Astrid Lindgren geschrieben?|+Ronja Räubertochter;;+Die Brüder Löwenherz;;+Karlsson vom Dach;;-Die kleine Hexe;;-Emil und die Detektive|Ihre Bücher wurden in über 100 Sprachen übersetzt.
+Buchverfilmungen|2|Welche dieser Geschichten hat sich Michael Ende ausgedacht?|+Momo;;+Jim Knopf;;+Die unendliche Geschichte;;-Das kleine Gespenst;;-Tintenherz|Mit der Verfilmung von 1984 war er gar nicht zufrieden.
+Anime|1|Aus welchem Land kommen Anime?|Japan;;China;;Südkorea;;Thailand|Das Wort ist eine Kurzform von „Animation“.
+Anime|1|Womit fängt man wilde Pokémon?|Mit einem Pokéball;;Mit einem Netz;;Mit einer Angel;;Mit einem Lasso|Er ist meistens oben rot und unten weiß.
+Anime|1|Welche Farbe hat Pikachu?|Gelb;;Blau;;Grün;;Orange|Seine Wangen sind rot, und dort speichert es Strom.
+Anime|2|Wie heißt das sprechende Pokémon von Team Rocket?|Mauzi;;Enton;;Glurak;;Relaxo|Zusammen mit Jessie und James scheitert es in fast jeder Folge.
+Anime|2|Welchen Traum hat Ash in „Pokémon“?|Pokémon-Meister zu werden;;Astronaut zu werden;;König zu werden;;Koch zu werden|Nach 25 Jahren gewann er 2022 tatsächlich die Weltmeisterschaft.
+Anime|2|Zu welchem Pokémon entwickelt sich Pikachu mit einem Donnerstein?|Raichu;;Pichu;;Glumanda;;Evoli|Pikachu von Ash weigert sich aber, sich zu verwandeln.
+Anime|1|Wie viele Dragon Balls muss man sammeln, um den Drachen zu rufen?|Sieben;;Drei;;Fünf;;Zwölf|Auf jeder Kugel sind Sterne zu sehen, von einem bis sieben.
+Anime|2|Was hat der kleine Son-Goku aus „Dragon Ball“, das andere Kinder nicht haben?|Einen Affenschwanz;;Zwei Hörner;;Flügel;;Vier Arme|Vorbild war der Affenkönig aus einer alten chinesischen Geschichte.
+Anime|1|Was möchte Ruffy aus „One Piece“ werden?|König der Piraten;;Kaiser von Japan;;Der stärkste Boxer;;Admiral der Marine|An seinem Strohhut erkennt man ihn sofort.
+Anime|1|Woraus scheint der Körper von Ruffy in „One Piece“ zu bestehen?|Aus Gummi;;Aus Eisen;;Aus Sand;;Aus Eis|Er hat eine Teufelsfrucht gegessen und kann seitdem nicht mehr schwimmen.
+Anime|1|Was ist Naruto von Beruf?|Ninja;;Samurai;;Pirat;;Polizist|Sein Lieblingsessen ist Ramen, eine japanische Nudelsuppe.
+Anime|2|Welches Tierwesen steckt in Naruto?|Ein neunschwänziger Fuchs;;Ein weißer Tiger;;Ein schwarzer Drache;;Ein riesiger Adler|Deshalb gingen ihm als Kind viele Dorfbewohner aus dem Weg.
+Anime|1|Was für ein Tier ist Luna, die Beraterin von „Sailor Moon“?|Eine Katze;;Ein Hase;;Eine Eule;;Ein Hund|Auf ihrer Stirn trägt sie einen Halbmond.
+Anime|2|Was passierte mit „Detektiv Conan“ durch ein Gift?|Er wurde wieder zum Kind;;Er wurde unsichtbar;;Er wurde zur Katze;;Er wurde riesengroß|Eigentlich ist er der Oberschüler Shinichi Kudo.
+Anime|2|Welche Sportart betreibt „Mila Superstar“?|Volleyball;;Tennis;;Schwimmen;;Turnen|Die Serie löste bei Mädchen in vielen Ländern Begeisterung für den Sport aus.
+Anime|2|Wer ist Totoro im Film „Mein Nachbar Totoro“?|Ein großer Waldgeist;;Ein alter Fischer;;Ein sprechender Hund;;Ein Roboter|Er ist heute das Wappenzeichen des Studios Ghibli.
+Anime|2|Welches ungewöhnliche Fahrzeug fährt in „Mein Nachbar Totoro“ durch den Wald?|Ein Katzenbus;;Ein Drachenzug;;Eine Kürbiskutsche;;Ein Schneckentaxi|Seine Augen leuchten im Dunkeln wie Scheinwerfer.
+Anime|3|Was macht die junge Hexe Kiki in einem Film des Studios Ghibli?|Sie liefert Pakete aus;;Sie backt Hochzeitstorten;;Sie jagt Gespenster;;Sie lehrt Zaubern|Begleitet wird sie vom schwarzen Kater Jiji.
+Anime|3|In welche Tiere werden die Eltern in „Chihiros Reise ins Zauberland“ verwandelt?|In Schweine;;In Frösche;;In Gänse;;In Ziegen|Sie hatten von Speisen gegessen, die für Geister bestimmt waren.
+Anime|3|Was geschieht zwei Jugendlichen im Film „Your Name.“ immer wieder?|Sie tauschen die Körper;;Sie werden zu Fischen;;Sie verlieren ihre Stimme;;Sie schrumpfen|Sie hinterlassen sich gegenseitig Nachrichten auf dem Handy.
+Anime|1|Womit wird in „Yu-Gi-Oh!“ gekämpft?|Mit Spielkarten;;Mit Kreiseln;;Mit Würfeln;;Mit Schachfiguren|Die Figuren und Fallen darauf erscheinen als Bilder im Raum.
+Anime|1|Was benutzen die Kinder in „Beyblade“ für ihre Wettkämpfe?|Kreisel;;Jojos;;Murmeln;;Drachen|Vorbild war ein altes japanisches Spielzeug namens Beigoma.
+Anime|3|Was für ein Wesen ist Doraemon aus Japan?|Eine Roboterkatze;;Ein Drachenkind;;Ein Teddybär;;Ein Wassergeist|Aus seiner Bauchtasche holt er Geräte aus der Zukunft.
+Anime|2|Auch „Wickie und die starken Männer“ und „Die Biene Maja“ entstanden in japanischen Studios.|W|Das ZDF arbeitete dafür in den 1970er-Jahren mit Zeichnern in Tokio zusammen.
+Anime|2|Japanische Mangas liest man im Original von rechts nach links.|W|Für uns fängt das Heft also scheinbar hinten an.
+Anime|1|Das Pokémon Glurak ist eine kleine Wasserschildkröte.|F|Es ist ein großer, orangefarbener Feuerdrache; die Schildkröte heißt Schiggy.
+Anime|2|Welche dieser Pokémon kann man in den ersten Spielen als Start-Partner wählen?|+Bisasam;;+Glumanda;;+Schiggy;;-Relaxo;;-Mewtu|Sie gehören zu den Typen Pflanze, Feuer und Wasser.
+Anime|3|Wie heißt das Studio, das Hayao Miyazaki mitgegründet hat?|=Ghibli;;Studio Ghibli;;Gibli;;Ghibly|Benannt ist es nach einem italienischen Flugzeug und einem Wüstenwind.
+Filmtechnik|1|Was schlägt man vor jeder Aufnahme beim Film zusammen?|Eine Klappe;;Zwei Topfdeckel;;Zwei Holzschuhe;;Eine Trommel|Das Geräusch hilft später, Bild und Ton genau zusammenzusetzen.
+Filmtechnik|1|Wer übernimmt gefährliche Szenen für die Schauspieler?|Ein Stuntman;;Ein Kameramann;;Ein Cutter;;Ein Statist|Stürze werden vorher genau geplant und oft auf Matten geübt.
+Filmtechnik|1|Welche Farbe hat die Wand oft, wenn der Hintergrund später am Computer eingesetzt wird?|Grün;;Rosa;;Schwarz;;Gold|Diese Farbe kommt in menschlicher Haut kaum vor.
+Filmtechnik|1|Wie heißt der Text, in dem alle Szenen und Dialoge eines Films stehen?|Drehbuch;;Tagebuch;;Kochbuch;;Wörterbuch|Eine Seite entspricht ungefähr einer Minute Film.
+Filmtechnik|2|Wie heißen die Menschen, die im Film nur im Hintergrund durchs Bild laufen?|Komparsen;;Souffleure;;Regisseure;;Cutter|Im Monumentalfilm „Gandhi“ waren es für eine Szene rund 300.000.
+Filmtechnik|1|Wie nennt man es, wenn ein Film in eine andere Sprache übertragen und neu gesprochen wird?|Synchronisation;;Projektion;;Animation;;Restauration|In Deutschland haben viele Stars eine feste deutsche Stimme.
+Filmtechnik|1|Was ist ein Trailer?|Ein kurzer Werbefilm für einen Kinofilm;;Das Ende eines Films;;Ein Kinosessel;;Ein Fehler beim Drehen|Früher liefen solche Vorschauen nach dem Film, daher der Name.
+Filmtechnik|1|Was läuft ganz am Ende eines Kinofilms über die Leinwand?|Der Abspann;;Der Vorspann;;Die Klappe;;Der Trailer|Manche Filme verstecken danach noch eine kurze Extraszene.
+Filmtechnik|2|Was macht ein Cutter oder Filmeditor?|Er schneidet die Szenen zusammen;;Er näht Kostüme;;Er mäht den Rasen am Set;;Er schneidet den Stars die Haare|Früher arbeitete er wirklich mit Schere und Klebeband.
+Filmtechnik|1|Was machen Geräuschemacher häufig mit zwei Kokosnusshälften?|Pferdegetrappel;;Donner;;Regen;;Türklingeln|Für Schritte im Schnee knetet man gern einen Beutel Speisestärke.
+Filmtechnik|2|Was ist ein Storyboard?|Ein Film als gezeichnete Bilderfolge;;Ein Brett zum Sitzen;;Eine Liste der Eintrittspreise;;Ein Kamerawagen|So sieht das Team schon vor dem Dreh, wie jede Einstellung aussehen soll.
+Filmtechnik|2|Was ist ein Casting?|Die Suche nach passenden Darstellern;;Die Premierenfeier;;Das Bauen der Kulissen;;Der Verkauf der Karten|Oft spielen Bewerber dabei eine kurze Szene vor.
+Filmtechnik|2|Was entsteht, wenn man viel mehr Bilder pro Sekunde aufnimmt als später abspielt?|Eine Zeitlupe;;Ein Zeitraffer;;Ein Standbild;;Ein Schwarz-Weiß-Film|So kann man sogar den Flügelschlag eines Kolibris sehen.
+Filmtechnik|1|Womit zeigt man in wenigen Sekunden, wie eine Blume aufblüht?|Mit Zeitraffer;;Mit Zeitlupe;;Mit einer 3D-Brille;;Mit Untertiteln|Die Kamera macht dafür nur alle paar Minuten ein Bild.
+Filmtechnik|2|Wie viele Bilder pro Sekunde zeigt ein normaler Kinofilm?|24;;5;;100;;12|Unser Auge sieht dann keine Einzelbilder mehr, sondern eine Bewegung.
+Filmtechnik|2|Warum braucht man im Kino eine 3D-Brille?|Jedes Auge soll ein eigenes Bild sehen;;Die Leinwand ist zu hell;;Der Ton klingt besser;;Das Bild wird größer|Das Gehirn setzt daraus einen räumlichen Eindruck zusammen.
+Filmtechnik|1|Was trägt man beim „Motion Capture“?|Einen Anzug mit Messpunkten;;Einen Taucherhelm;;Eine Ritterrüstung;;Einen Bademantel|Computer übertragen die Bewegungen dann auf eine künstliche Figur.
+Filmtechnik|2|Wofür braucht man beim Film eine „Tonangel“?|Für das Mikrofon;;Für die Lampen;;Für Unterwasseraufnahmen;;Für die Kostüme|Das Fell darüber schützt vor Windgeräuschen.
+Filmtechnik|2|Was ist eine Requisite?|Ein Gegenstand, der in der Szene benutzt wird;;Eine Pause beim Drehen;;Ein Vertrag;;Eine Filmkritik|Getränke sind oft nur gefärbter Saft oder Tee.
+Filmtechnik|1|Von wo filmt man bei der Vogelperspektive?|Von oben;;Von unten;;Von hinten;;Aus dem Wasser|Schaut die Kamera dagegen von ganz unten hoch, spricht man von Froschperspektive.
+Filmtechnik|2|Wie nennt man die Fortsetzung eines Films in der Fachsprache?|Sequel;;Remake;;Trailer;;Cameo|Eine Vorgeschichte heißt dagegen Prequel.
+Filmtechnik|2|Was ist ein Remake?|Eine Neuverfilmung;;Ein Filmriss;;Ein Filmpreis;;Eine Kinokarte|Disney machte so aus Zeichentrickfilmen neue Realfilme.
+Filmtechnik|2|Wie nennt man ein offenes, spannendes Ende einer Folge?|Cliffhanger;;Happy End;;Rückblende;;Blackout|Das Wort bedeutet wörtlich, dass jemand an einer Klippe hängt.
+Filmtechnik|2|Was ist ein Cameo?|Ein kurzer Gastauftritt;;Eine Kameralinse;;Ein Kostüm;;Ein Stummfilm|Oft winkt dabei ein berühmter Mensch nur kurz ins Bild.
+Filmtechnik|3|Worauf achtet die Person, die für „Continuity“ zuständig ist?|Dass zwischen Aufnahmen alles gleich aussieht;;Dass niemand zu spät kommt;;Dass das Essen reicht;;Dass die Musik laut ist|Sonst wäre das Glas plötzlich voll, das eben noch leer war.
+Filmtechnik|2|Welche Buchstaben am Kinofilm sagen in Deutschland, ab welchem Alter man ihn sehen darf?|=FSK|Ausgeschrieben heißt das „Freiwillige Selbstkontrolle der Filmwirtschaft“.
+Filmtechnik|1|Was knabbern viele Leute im Kino aus einem großen Eimer?|=Popcorn;;Pop Corn;;Puffmais|Ein Maiskorn platzt, weil das Wasser darin zu Dampf wird.
+Filmtechnik|3|Woher hat Hollywoods weißer Schriftzug ursprünglich seine Bedeutung?|Er war Werbung für Häuser;;Er war ein Wegweiser für Piloten;;Er war eine Filmkulisse;;Er war ein Geburtstagsgeschenk|1923 stand dort noch „Hollywoodland“.
+Filmtechnik|1|Was ist auf dem „Walk of Fame“ in Hollywood in den Boden eingelassen?|Sterne mit Namen;;Goldene Schuhe;;Filmrollen;;Spiegel|Auch Micky Maus hat dort einen bekommen.
+Filmtechnik|1|Ein Daumenkino ist ein sehr kleines Kinogebäude.|F|Es ist ein Büchlein, dessen Bilder sich beim schnellen Blättern zu bewegen scheinen.
+Filmtechnik|2|Filmszenen werden meistens genau in der Reihenfolge gedreht, in der man sie später sieht.|F|Man dreht alles, was an einem Ort spielt, möglichst auf einmal.
+Filmtechnik|2|Echter Regen ist im Film oft kaum zu sehen, deshalb nimmt man Regenmaschinen.|W|Ihre Tropfen sind dicker und werden von hinten beleuchtet.
+Filmtechnik|2|Beim Stop-Motion-Trick werden Figuren zwischen zwei Bildern ein kleines Stück bewegt.|W|So lief auch der erste King Kong über die Leinwand.
+Filmtechnik|2|Ordne die Arbeitsschritte beim Film. Beginne mit dem ersten.|>Drehbuch schreiben;;Szenen drehen;;Film schneiden;;Premiere feiern|Zwischen der ersten Idee und dem Kinostart vergehen oft mehrere Jahre.
+Filmtechnik|1|Welche dieser Berufe gibt es am Filmset?|+Beleuchter;;+Maskenbildnerin;;+Kamerafrau;;-Lokführer;;-Zahnarzt|Bei großen Filmen stehen mehrere Hundert Namen im Abspann.
+Zeichentrickserien|1|Was isst Homer Simpson besonders gern?|Donuts;;Brokkoli;;Fischstäbchen;;Müsli|Am bekanntesten ist der Kringel mit rosa Glasur und bunten Streuseln.
+Zeichentrickserien|1|Welche Haarfarbe hat Marge Simpson?|Blau;;Rot;;Schwarz;;Grün|Ihre Turmfrisur ist fast so lang wie ihr Oberkörper.
+Zeichentrickserien|1|Welches Instrument spielt Lisa Simpson?|Saxofon;;Geige;;Klavier;;Trompete|Sie ist die Klügste in der Familie und isst kein Fleisch.
+Zeichentrickserien|1|Womit fährt Bart im Vorspann der „Simpsons“ nach Hause?|Mit dem Skateboard;;Mit dem Roller;;Mit dem Fahrrad;;Mit Rollschuhen|Vorher muss er zur Strafe Sätze an die Tafel schreiben.
+Zeichentrickserien|2|Wo arbeitet Homer Simpson?|In einem Atomkraftwerk;;In einer Brauerei;;In einer Schule;;In einem Supermarkt|Dort ist er ausgerechnet für die Sicherheit zuständig.
+Zeichentrickserien|2|Wie viele Finger haben die Simpsons an jeder Hand?|Vier;;Fünf;;Drei;;Sechs|Das spart beim Zeichnen Zeit; bei Micky Maus ist es genauso.
+Zeichentrickserien|1|Als was arbeitet SpongeBob?|Als Burgerbrater;;Als Taucher;;Als Friseur;;Als Lehrer|Sein Arbeitsplatz ist die „Krosse Krabbe“.
+Zeichentrickserien|1|Was für ein Haustier ist SpongeBobs Gary?|Eine Schnecke;;Ein Hummer;;Ein Seepferdchen;;Ein Wurm|Es miaut wie eine Katze.
+Zeichentrickserien|2|Welches Instrument spielt Thaddäus aus „SpongeBob Schwammkopf“ schauderhaft?|Klarinette;;Geige;;Trommel;;Harfe|Er selbst hält sich für einen großen Künstler.
+Zeichentrickserien|1|Was für ein Tier ist SpongeBobs Freundin Sandy?|Ein Eichhörnchen;;Ein Biber;;Eine Robbe;;Eine Krabbe|Unter Wasser trägt sie einen Anzug mit Luftglocke.
+Zeichentrickserien|2|Was will Plankton in „SpongeBob Schwammkopf“ ständig stehlen?|Eine geheime Burger-Formel;;Einen Goldschatz;;Eine Ananas;;Ein Boot|Sein eigenes Lokal, der Abfalleimer, hat nie Gäste.
+Zeichentrickserien|1|Welches Essen liebt der Kater Garfield?|Lasagne;;Sushi;;Salat;;Pfannkuchen|Montage kann er überhaupt nicht leiden.
+Zeichentrickserien|1|Wie heißt der Hund, der mit Garfield zusammenwohnt?|Odie;;Snoopy;;Spike;;Pluto|Er sabbert viel und wird gern vom Tisch geschubst.
+Zeichentrickserien|1|Womit lassen sich Scooby-Doo und Shaggy zu mutigen Taten überreden?|Mit Scooby-Snacks;;Mit Geld;;Mit Gummistiefeln;;Mit Comics|Hinter den Gespenstern steckt fast immer ein verkleideter Mensch.
+Zeichentrickserien|1|In welcher Zeit spielt „Familie Feuerstein“?|In der Steinzeit;;Im Mittelalter;;In der Zukunft;;Im Wilden Westen|Ihre Autos treiben sie mit den eigenen Füßen an.
+Zeichentrickserien|1|Wie heißen die Nachbarn der Feuersteins?|Geröllheimer;;Steinbeißer;;Kieselmann;;Felsenburg|Barney und Betty adoptieren später den bärenstarken Bamm-Bamm.
+Zeichentrickserien|1|Was knabbert Bugs Bunny fast immer?|Eine Karotte;;Einen Apfel;;Ein Salatblatt;;Eine Banane|Bugs' Art zu kauen war einem Filmstar der 1930er-Jahre nachempfunden.
+Zeichentrickserien|1|Welchen Vogel will Kater Sylvester fressen?|Tweety;;Woodstock;;Daffy Duck;;Woody|Der kleine gelbe Kanarienvogel wird von einer Großmutter beschützt.
+Zeichentrickserien|2|Wer jagt in den Wüsten-Trickfilmen vergeblich den Road Runner?|Ein Kojote;;Ein Puma;;Ein Fuchs;;Ein Geier|Seine Geräte bestellt er stets bei der Firma ACME.
+Zeichentrickserien|2|Welche Maus ist die schnellste von Mexiko?|Speedy Gonzales;;Jerry;;Stuart Little;;Danger Mouse|Sie trägt einen riesigen gelben Sombrero.
+Zeichentrickserien|1|Welches Gemüse macht Popeye stark?|=Spinat;;Dosenspinat|Texanische Spinatbauern errichteten ihm sogar ein Denkmal.
+Zeichentrickserien|2|Wie heißt die Freundin des Seemanns Popeye?|Olivia;;Betty;;Minnie;;Wilma|Im Original heißt sie Olive Oyl, also Olivenöl.
+Zeichentrickserien|1|Welche Farbe hat der Panther, der stumm und elegant durch seine Trickserie schleicht?|Rosarot;;Schwarz;;Himmelblau;;Goldgelb|Er entstand 1963 zunächst nur für den Vorspann eines Kinofilms.
+Zeichentrickserien|1|Was für Tiere sind die „Teenage Mutant Ninja Turtles“?|Schildkröten;;Frösche;;Krokodile;;Eidechsen|Sie leben in der Kanalisation und lieben Pizza.
+Zeichentrickserien|1|Nach wem sind Leonardo, Raphael, Donatello und Michelangelo bei den „Turtles“ benannt?|Nach italienischen Künstlern;;Nach Fußballspielern;;Nach römischen Kaisern;;Nach Pizzasorten|Alle vier lebten in der Zeit der Renaissance.
+Zeichentrickserien|2|Was für ein Tier ist Meister Splinter bei den „Turtles“?|Eine Ratte;;Ein Dachs;;Eine Eule;;Ein Affe|Er bringt den vier Brüdern die Kunst der Ninjas bei.
+Zeichentrickserien|1|Wer schießt schneller als sein eigener Schatten?|Lucky Luke;;Asterix;;Popeye;;Buffalo Bill|Sein kluges Pferd heißt Jolly Jumper.
+Zeichentrickserien|1|Welche Gangster verfolgt Lucky Luke am häufigsten?|Die Daltons;;Die Panzerknacker;;Die Olsenbande;;Die Schurken von Oz|Die vier Brüder stehen wie Orgelpfeifen nebeneinander.
+Zeichentrickserien|2|Welches Haustier von Phineas und Ferb ist heimlich Geheimagent?|Das Schnabeltier Perry;;Der Hund Bello;;Die Katze Mia;;Der Hamster Rudi|Sein Gegner Dr. Doofenshmirtz baut jeden Tag eine neue Maschine.
+Zeichentrickserien|1|Wem gehört der Beagle Snoopy?|Charlie Brown;;Garfields Herrchen Jon;;Tim;;Bart Simpson|Er schläft lieber auf seiner Hundehütte als darin.
+Zeichentrickserien|1|Welche Figur aus den „Peanuts“ trägt immer ihre Schmusedecke mit sich?|Linus;;Lucy;;Schroeder;;Sally|Seine große Schwester Lucy ärgert ihn deswegen.
+Zeichentrickserien|1|Wie viele Elemente gibt es in „Avatar – Der Herr der Elemente“?|Vier;;Drei;;Fünf;;Sieben|Der Junge Aang muss lernen, sie alle zu beherrschen.
+Zeichentrickserien|2|In „Tom und Jerry“ hat Tom Angst vor der Bulldogge Spike.|W|Der Hund hat einen kleinen Sohn namens Tyke, den er sehr liebt.
+Zeichentrickserien|2|Maggie Simpson spricht in jeder Folge sehr viel.|F|Sie nuckelt fast nur laut an ihrem Schnuller.
+Zeichentrickserien|2|Lucky Luke raucht heute nicht mehr, sondern kaut auf einem Grashalm.|W|Für die Änderung bekam sein Zeichner 1988 eine Auszeichnung der Weltgesundheitsorganisation.
+Zeichentrickserien|2|Welche dieser Figuren wohnen in Bikini Bottom?|+Mr. Krabs;;+Patrick;;+Thaddäus;;-Garfield;;-Scooby-Doo|Der Ort liegt am Meeresgrund unter einer kleinen Insel.
+Zeichentrickserien|3|In welchem Jahr startete die Serie „Die Simpsons“ in den USA?|~1989;;1960;;2015;;3;;|Vorher gab es schon kurze Filmchen der Familie in einer anderen Show.
+Bekannte Serien|1|Wie sehen die Ohren von Mister Spock aus „Raumschiff Enterprise“ aus?|Spitz;;Rund wie Teller;;Lang wie beim Hasen;;Man sieht keine|Seine Mutter ist ein Mensch, sein Vater kommt vom Planeten Vulkan.
+Bekannte Serien|2|Wie reist die Mannschaft der „Enterprise“ vom Schiff auf einen Planeten?|Sie wird gebeamt;;Sie springt mit Fallschirmen;;Sie nimmt eine Rutsche;;Sie benutzt Besen|Diese Idee sparte das Geld für teure Lande-Aufnahmen.
+Bekannte Serien|2|Wer ist in der ersten „Raumschiff Enterprise“-Serie der Kapitän?|James T. Kirk;;Jean-Luc Picard;;Han Solo;;Leonard McCoy|Darsteller William Shatner flog 2021 mit 90 Jahren wirklich kurz ins All.
+Bekannte Serien|2|Von welchem Planeten kommt ALF?|Melmac;;Vulkan;;Krypton;;Mars|Sein Name ist die Abkürzung für „außerirdische Lebensform“.
+Bekannte Serien|1|Welche Haustiere würde ALF am liebsten verspeisen?|Katzen;;Hunde;;Hamster;;Goldfische|Der Kater der Familie Tanner heißt Lucky und bleibt zum Glück verschont.
+Bekannte Serien|1|Was ist K.I.T.T. in „Knight Rider“?|Ein sprechendes Auto;;Ein Polizeihund;;Ein Hubschrauber;;Ein Roboterarm|Vorne an der Motorhaube läuft ein rotes Licht hin und her.
+Bekannte Serien|1|Was für ein Kuscheltier hat Mr. Bean?|Einen Teddy;;Einen Elefanten;;Einen Affen;;Einen Hasen|Der braune Freund bekommt sogar Weihnachtsgeschenke.
+Bekannte Serien|1|Welches Auto fährt Mr. Bean?|Einen Mini;;Einen Trabant;;Einen Fiat;;Einen Porsche|Einmal steuert er es von einem Sessel auf dem Dach aus.
+Bekannte Serien|1|Was für ein Tier ist Kermit aus der „Muppet Show“?|Ein Frosch;;Ein Krokodil;;Ein Grashüpfer;;Eine Eidechse|Die allererste Puppe nähte Jim Henson aus dem alten Mantel seiner Mutter.
+Bekannte Serien|2|In wen ist Miss Piggy aus der „Muppet Show“ verliebt?|In Kermit;;In Fozzie;;In Gonzo;;In Rowlf|Wer sie ärgert, bekommt einen Karateschlag.
+Bekannte Serien|2|Was machen Waldorf und Statler in der „Muppet Show“?|Sie meckern in der Loge;;Sie kochen;;Sie jonglieren;;Sie spielen Klavier|Benannt sind die beiden alten Herren nach New Yorker Hotels.
+Bekannte Serien|1|Was trägt Inspektor Columbo fast immer?|Einen zerknitterten Mantel;;Einen Zylinder;;Eine Uniform;;Einen roten Schal|Beim Gehen fällt ihm meist noch eine letzte Frage ein.
+Bekannte Serien|3|Womit reist der „Doctor“ in der britischen Serie „Doctor Who“?|Mit einer Polizei-Notrufzelle;;Mit einem Sportwagen;;Mit einem Heißluftballon;;Mit einem Fahrstuhl|Innen ist die TARDIS viel größer als außen.
+Bekannte Serien|1|Was für ein Tier ist Flipper?|Ein Delfin;;Ein Seehund;;Ein Wal;;Ein Hai|Er wurde in den 1960ern abwechselnd von mehreren Tieren gespielt.
+Bekannte Serien|2|Was ist an der Hand namens „Eiskaltes Händchen“ in der „Addams Family“ besonders?|Sie lebt ganz ohne Körper;;Sie ist aus Gold;;Sie leuchtet grün;;Sie hat zehn Finger|In der Serie „Wednesday“ hilft sie der Tochter der Familie.
+Bekannte Serien|2|In welchem Café treffen sich die Freunde der Serie „Friends“?|Central Perk;;Café Einstein;;Café Hag;;Monk's Café|Der Name spielt auf den Central Park in New York an.
+Bekannte Serien|2|Welchen Beruf haben Sheldon und Leonard in „The Big Bang Theory“?|Physiker;;Köche;;Musiker;;Piloten|Auf der Couch hat Sheldon einen festen Platz, den niemand sonst benutzen darf.
+Bekannte Serien|2|Wie zaubert Samantha in „Verliebt in eine Hexe“?|Sie wackelt mit der Nase;;Sie klatscht in die Hände;;Sie pfeift;;Sie dreht sich im Kreis|Ihr Mann möchte eigentlich, dass sie ohne Zauberei auskommt.
+Bekannte Serien|1|Worin wohnt die „Bezaubernde Jeannie“?|In einer Flasche;;In einer Muschel;;In einem Koffer;;In einer Uhr|Ein Astronaut findet sie am Strand einer einsamen Insel.
+Bekannte Serien|3|Womit befreit sich MacGyver meistens aus der Klemme?|Mit Alltagsgegenständen;;Mit Zauberei;;Mit Superkräften;;Mit viel Geld|Dabei hat er fast immer Taschenmesser und Klebeband zur Hand.
+Bekannte Serien|1|Im „Tigerenten Club“ treten Kinder in zwei Teams an.|W|Die Teams heißen Tigerenten und Frösche. Die gestreifte Ente auf Rädern erfand Janosch.
+Bekannte Serien|2|Der Detektiv in der britischen Serie „Sherlock“ wohnt in der Baker Street.|W|Die Hausnummer ist wie in den alten Büchern 221B.
+Bekannte Serien|1|Mr. Bean redet in seinen Folgen ununterbrochen.|F|Er brummelt höchstens ein paar Wörter und wirkt vor allem durch sein Gesicht.
+Bekannte Serien|2|Wie heißt der zottelige Bär der „Muppet Show“, der schlechte Witze erzählt?|=Fozzie;;Fozzie Bär;;Fozzy;;Fozzi|Am Ende eines Witzes ruft er gern „Wocka wocka!“.
+Bekannte Serien|2|Welche dieser Figuren gehören zur Mannschaft der ersten „Enterprise“?|+Spock;;+Scotty;;+Uhura;;-Chewbacca;;-ALF|Scotty kümmert sich um die Maschinen, Uhura um den Funk.
+Schauspieler|2|Wer spielte den „Terminator“?|Arnold Schwarzenegger;;Sylvester Stallone;;Bruce Willis;;Dolph Lundgren|Er stammt aus Österreich und war später Gouverneur von Kalifornien.
+Schauspieler|2|Wer spielte Forrest Gump?|Tom Hanks;;Tom Cruise;;Kevin Costner;;Robin Williams|Im Original leiht er auch dem Cowboy aus „Toy Story“ seine Stimme.
+Schauspieler|2|Wer spielt den Agenten Ethan Hunt in „Mission: Impossible“?|Tom Cruise;;Brad Pitt;;Matt Damon;;Daniel Craig|Für einen der Filme hing er wirklich außen an einem startenden Flugzeug.
+Schauspieler|2|Wer spielt Mr. Bean?|Rowan Atkinson;;John Cleese;;Hugh Laurie;;Stephen Fry|Er hat eigentlich Elektrotechnik studiert.
+Schauspieler|2|Wer war der erste James Bond in der Kinoreihe?|Sean Connery;;Roger Moore;;Timothy Dalton;;Pierce Brosnan|Der erste Film hieß 1962 „James Bond jagt Dr. No“.
+Schauspieler|2|Wer verkleidet sich in „Mrs. Doubtfire“ als Kindermädchen?|Robin Williams;;Dustin Hoffman;;Jim Carrey;;Eddie Murphy|Im Film möchte ein Vater so seine Kinder öfter sehen.
+Schauspieler|2|Wer spielt in „Die Maske“ den Mann mit dem grünen Gesicht?|Jim Carrey;;Mike Myers;;Ben Stiller;;Adam Sandler|Dank seiner Grimassen brauchte man weniger Computertricks.
+Schauspieler|2|Welcher Kampfkünstler aus Hongkong macht seine gefährlichen Stunts am liebsten selbst?|Jackie Chan;;Jet Li;;Bruce Willis;;Chuck Norris|Im Abspann zeigt er oft, was beim Drehen schiefging.
+Schauspieler|3|Welcher frühere Wrestler ist im Original die Stimme von Maui in „Vaiana“?|Dwayne Johnson;;Hulk Hogan;;John Cena;;Dave Bautista|Bekannt ist er auch als „The Rock“.
+Schauspieler|3|Wie hieß Marilyn Monroe ursprünglich mit Vornamen?|Norma Jeane;;Mary Ann;;Betty Lou;;Sarah Jane|Bevor sie berühmt wurde, arbeitete sie in einer Flugzeugfabrik.
+Schauspieler|3|Welcher „Tarzan“-Darsteller war vorher Olympiasieger im Schwimmen?|Johnny Weissmüller;;Lex Barker;;Gordon Scott;;Ron Ely|Geboren wurde er im Banat, das heute zu Rumänien gehört.
+Schauspieler|2|Wer spielt Wolverine in den meisten „X-Men“-Filmen?|Hugh Jackman;;Russell Crowe;;Chris Pine;;Mel Gibson|Der Australier ist auch ein erfolgreicher Musicaldarsteller.
+Schauspieler|2|Wer spielt Will Turner in „Fluch der Karibik“?|Orlando Bloom;;Jude Law;;Heath Ledger;;Colin Farrell|Kurz vorher war er als Elb in Mittelerde unterwegs.
+Schauspieler|3|Wer spielte den Zauberer Gandalf im Kino?|Ian McKellen;;Christopher Lee;;Michael Gambon;;Patrick Stewart|In den „X-Men“-Filmen spielte er den Gegner Magneto.
+Schauspieler|3|Welcher deutsche Schauspieler spielte den Rennfahrer Niki Lauda im Film „Rush“?|Daniel Brühl;;Moritz Bleibtreu;;Til Schweiger;;August Diehl|Er war auch der Sohn in „Good Bye, Lenin!“.
+Schauspieler|2|Wer spielte den Lehrer Zeki Müller in „Fack ju Göhte“?|Elyas M'Barek;;Florian David Fitz;;Matthias Schweighöfer;;Kostja Ullmann|Bekannt wurde er zuvor in „Türkisch für Anfänger“.
+Schauspieler|2|Wer spielte Katniss in „Die Tribute von Panem“?|Jennifer Lawrence;;Shailene Woodley;;Kristen Stewart;;Emma Roberts|Mit 22 Jahren gewann sie bereits einen Oscar.
+Schauspieler|3|Wer spielte im Film von 1964 Mary Poppins?|Julie Andrews;;Audrey Hepburn;;Doris Day;;Shirley MacLaine|Sie bekam für diese Rolle gleich einen Oscar.
+Schauspieler|3|Wer spielt den dicken Obelix in den Realfilmen von 1999 und 2002?|Gérard Depardieu;;Christian Clavier;;Jean Reno;;Louis de Funès|Sein Partner Christian Clavier trug den Helm mit den Flügeln.
+Schauspieler|2|Terence Hill wurde in Venedig geboren.|W|Einen Teil seiner Kindheit verbrachte er im sächsischen Lommatzsch.
+Schauspieler|1|Charlie Chaplin wurde in den USA geboren.|F|Er kam 1889 in England zur Welt und trat schon als Kind auf.
+Schauspieler|3|Welche dieser Schauspieler haben James Bond gespielt?|+Daniel Craig;;+Roger Moore;;+Pierce Brosnan;;-Tom Cruise;;-Hugh Grant|Den Geheimagenten erfand der Schriftsteller Ian Fleming.
+Filmfiguren|1|Welchen Buchstaben ritzt Zorro mit seinem Degen ein?|Z;;S;;X;;O|Sein Name ist das spanische Wort für Fuchs.
+Filmfiguren|1|Was kann Graf Dracula überhaupt nicht ausstehen?|Knoblauch;;Kürbis;;Käse;;Kerzen|Auch Tageslicht schadet Vampiren in den meisten Filmen.
+Filmfiguren|1|Wem gibt Robin Hood, was er den Reichen wegnimmt?|Den Armen;;Dem König;;Dem Sheriff;;Seinem Pferd|Er lebt mit seinen Freunden im Sherwood Forest.
+Filmfiguren|1|Wie heißt das Schiff von Captain Jack Sparrow?|Black Pearl;;Flying Dutchman;;Jolly Roger;;Hispaniola|Es hat schwarze Segel und gilt als schnellstes Schiff der Karibik.
+Filmfiguren|2|Was ist an Jack Sparrows Kompass seltsam?|Er zeigt nicht nach Norden;;Er kann sprechen;;Er ist aus Eis;;Er leuchtet bei Gefahr|Er weist auf das, was man sich am meisten wünscht.
+Filmfiguren|1|Wovor fürchtet sich Indiana Jones am meisten?|Vor Schlangen;;Vor Spinnen;;Vor Mäusen;;Vor Hunden|Im ersten Film landet er in einer Kammer mit Tausenden davon.
+Filmfiguren|1|Welche Hautfarbe haben die Na'vi im Film „Avatar“?|Blau;;Grün;;Violett;;Silbern|Sie sind etwa drei Meter groß und leben auf dem Mond Pandora.
+Filmfiguren|2|Was tragen die Agenten der „Men in Black“ außer schwarzen Anzügen?|Sonnenbrillen;;Zylinder;;Umhänge;;Goldketten|Die schützen vor dem Blitz, der Zeugen alles vergessen lässt.
+Filmfiguren|2|Wer baut für James Bond die technischen Spezialgeräte?|Q;;M;;Miss Moneypenny;;Goldfinger|Zu seinen Erfindungen gehörte ein Auto mit Schleudersitz.
+Filmfiguren|2|Frankenstein heißt eigentlich der Wissenschaftler und nicht das Monster.|W|Autorin Mary Shelley war erst etwa 18 Jahre alt, als sie die Geschichte begann.
+Filmfiguren|1|Wer ist der dicke Freund von Asterix?|Obelix;;Miraculix;;Majestix;;Troubadix|Er trägt gern schwere Hinkelsteine auf dem Rücken.
+Filmfiguren|1|Wer kocht im gallischen Dorf von Asterix den Zaubertrank?|Miraculix;;Verleihnix;;Automatix;;Methusalix|Das Rezept wird nur von Druide zu Druide weitergegeben.
+Filmfiguren|1|Welche Farbe hat der schnelle Igel Sonic?|Blau;;Rot;;Gelb;;Grün|Seine Karriere begann 1991 in einem Videospiel.
+Filmfiguren|1|Wie heißt der treue Freund und Mitbewohner von Sherlock Holmes?|Doktor Watson;;Doktor Brown;;Doktor No;;Doktor Dolittle|Der Arzt schreibt die Abenteuer des Detektivs auf.
+Filmfiguren|1|Womit kann sich Doktor Dolittle unterhalten?|Mit Tieren;;Mit Pflanzen;;Mit Geistern;;Mit Robotern|Beigebracht hat es ihm in den Büchern der Papagei Polynesia.
+Filmfiguren|1|Welche Farbe hat das Kleid der Schneekönigin Elsa in ihrem Eispalast?|Hellblau;;Dunkelrot;;Gelb;;Schwarz|Das Kleid zauberte sie sich im Film selbst aus Eis.
+Filmfiguren|1|Welches dieser Wesen ist der Grüffelo?|Ein Waldungeheuer;;Ein Seeräuber;;Ein Roboter;;Ein Gespenst|Eine kleine Maus erfindet ihn, um größere Tiere zu erschrecken.
+Filmfiguren|3|Wie heißt der Vater von Indiana Jones mit Vornamen?|Henry;;George;;Marcus;;William|„Indiana“ war eigentlich der Name des Familienhundes.
+Filmfiguren|1|Welche dieser Figuren sind Piraten?|+Käpt'n Hook;;+Jack Sparrow;;+Long John Silver;;-Zorro;;-Robin Hood|Holzbein und Papagei kennt man vor allem aus der Geschichte „Die Schatzinsel“.
+Filmfiguren|1|Der Hund Idefix gehört in den Asterix-Filmen Obelix.|W|Er heult jedes Mal, wenn ein Baum umgeworfen wird.
+Disney|1|Rapunzels langes Haar ist im Disney-Film schwarz.|F|Golden leuchtet es sogar, wenn sie dazu ein Zauberlied anstimmt.
+Disney|1|Goofy ist ein Pferd.|F|Er ist ein aufrecht gehender Hund und hat einen Sohn namens Max.
+Disney|1|Tigger aus „Winnie Puuh“ hüpft am liebsten auf seinem Schwanz.|W|Er ist stolz darauf, der Einzige seiner Art zu sein.
+Disney|1|Wie heißt der kleine rosa Freund von Winnie Puuh?|=Ferkel;;Das Ferkel;;Piglet|Es ist ängstlich, wird aber mutig, wenn Freunde Hilfe brauchen.
+Pixar|2|Ordne diese „Toy Story“-Figuren danach, wann sie zuerst auftraten. Beginne mit der frühesten.|>Buzz Lightyear;;Jessie;;Lotso;;Forky|Jede dieser Figuren steht für einen der vier Filme von 1995 bis 2019.
+Harry Potter|1|Harry Potter trägt eine runde Brille.|W|Darsteller Daniel Radcliffe vertrug das erste Gestell nicht und bekam Ausschlag.
+Harry Potter|1|Hagrid ist kleiner als Harry Potter.|F|Er ist fast doppelt so groß wie ein normaler Mann.
+Harry Potter|2|Ordne diese Quidditch-Spieler nach ihrer Anzahl in einer Mannschaft. Beginne mit den wenigsten.|>Sucher;;Treiber;;Jäger|Zusammen mit dem Hüter besteht ein Team aus sieben Spielern.
+Star Wars|1|Yoda ist größer als Chewbacca.|F|Er misst nur etwa 66 Zentimeter, der Wookiee dagegen über zwei Meter.
+Superhelden|1|Superman kann fliegen.|W|In den allerersten Comics konnte er nur sehr weit springen.
+Superhelden|1|Spider-Man trägt einen grünen Umhang.|F|Sein Anzug ist rot und blau mit einem Netzmuster.
+Kinderserien|1|Benjamin Blümchen kann sprechen.|W|Er wohnt im Zoo von Neustadt und hat dort viele Freunde.
+Kinderserien|1|Bert aus der „Sesamstraße“ hat einen runden, orangefarbenen Kopf.|F|Sein Kopf ist lang und gelb; orange und rundlich ist Ernie.
+Kinderserien|1|Wie heißt das berühmte Schaf aus dem Trickstudio von „Wallace & Gromit“?|=Shaun;;Shaun das Schaf;;Shawn;;Schaun|Es trat zuerst 1995 in einem Film mit Wallace und Gromit auf.
+Kinderserien|1|Der Kobold Pumuckl hat rote, strubbelige Haare.|W|Er behauptet stolz, von den Klabautermännern abzustammen.
+Kinderserien|2|Ordne diese Kindersendungen nach ihrem Start in Deutschland. Beginne mit der ältesten.|>Unser Sandmännchen;;Die Sendung mit der Maus;;Löwenzahn;;Paw Patrol|Vom ersten bis zum letzten Start vergingen mehr als 50 Jahre.
+Deutsches Fernsehen|2|Ordne diese Fernsehserien nach ihrem Start. Beginne mit der ältesten.|>Tatort;;Lindenstraße;;Gute Zeiten, schlechte Zeiten;;Babylon Berlin|Sie begannen 1970, 1985, 1992 und 2017.
+Deutsches Fernsehen|2|Wie viele Fragen führen bei „Wer wird Millionär?“ bis zur Million?|~15;;5;;50;;1;;Fragen|Die ersten Fragen sind oft lustige Wortspiele.
+Filmklassiker|2|In welchem Jahr zeigten die Brüder Lumière in Paris ihre ersten Filme?|~1895;;1800;;1950;;5;;|Die Vorführung fand im Keller eines Cafés statt.
+Schauspieler|1|Schauspieler müssen im Film immer ihre eigenen Haare zeigen.|F|Oft tragen sie Perücken, die aus echten Haaren geknüpft werden.
+Bekannte Serien|2|Ordne diese Serien nach ihrem Start in den USA. Beginne mit der ältesten.|>Raumschiff Enterprise;;Knight Rider;;Friends;;Stranger Things|Sie starteten 1966, 1982, 1994 und 2016.
+Animationsfilme|2|Ordne die Figuren aus „Ice Age“ nach ihrer Größe. Beginne mit der kleinsten.|>Scrat;;Sid;;Manni|Echte Wollhaarmammuts wurden etwa so groß wie heutige Elefanten.
+Filmtechnik|2|Ordne diese Erfindungen fürs Kino nach ihrem Alter. Beginne mit der ältesten.|>Stummfilm;;Tonfilm;;Computeranimierter Langfilm|Zwischen dem ersten und dem letzten Schritt lagen 100 Jahre.
+Pixar|1|Die Spielzeuge in „Toy Story“ bewegen sich nur, wenn kein Mensch zuschaut.|W|Kommt jemand ins Zimmer, lassen sie sich sofort reglos fallen.

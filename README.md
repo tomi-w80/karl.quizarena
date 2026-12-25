@@ -29,7 +29,8 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 - **Puzzles:** Buchstabenpuzzle, Buchstabieren, Satz bauen, Lückentext, Kreuzworträtsel, Bilderpuzzle, Memory, Gedächtnis,
   Zeitstrahl, Sortieren, Zahlen sortieren, Verbinden, Flaggenpuzzle
 - **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
-- **2.272 Fragen** in 10 Kategorien: 1.046 geschriebene Wissensfragen, dazu Karten-, Flaggen-, Lieder- und Puzzlefragen; 23 fertige Quizze, die bei jedem Spiel neue Fragen ziehen
+- **Eigene Fragen** direkt von der Startseite: Quizfrage, Richtig oder falsch, Schätzfrage, Tippfrage, Verschiebefrage und alle übrigen Arten; allein spielen oder unter andere Fragen mischen
+- **10.985 Fragen** in 9 Kategorien: 8.275 geschriebene Wissensfragen, dazu Karten, Flaggen, Länderumrisse, Autokennzeichen, Lieder und Puzzles; 25 fertige Quizze, die bei jedem Spiel neue Fragen ziehen
 - 17 bewegte Spielwelten, Grafikstufen von Niedrig bis Ultra, reduzierte Bewegung, größere Schrift, stärkerer Kontrast
 - eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
 - Freiwillige Konten und ein Administrationsbereich
@@ -85,7 +86,7 @@ Mit `BASE=https://…` prüfen Lasttest, Browser- und PWA-Test eine laufende Ins
 - Vergessene Passwörter setzt ein Administrator zurück, denn E-Mail-Adressen werden bewusst nicht erfragt.
 - Die Fragenbibliothek ist öffentlich einsehbar, einschließlich der Lösungen.
 - Alle Räume laufen in einem Serverprozess; mehrere parallele Container für dieselbe Datenbank sind nicht vorgesehen.
-- Die Ländergrenzen der Karten stammen unverändert aus Natural Earth.
+- Die Ländergrenzen der Karten stammen unverändert aus Natural Earth. Für die Umrisse wurden weit entfernte Gebiete weggelassen, Nordzypern zu Zypern, Somaliland zu Somalia und die Krim zur Ukraine gezählt.
 
 ## Lizenz
 

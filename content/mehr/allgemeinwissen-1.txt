@@ -1,0 +1,747 @@
+Essen und Trinken|1|Aus welchem Gemüse macht man Pommes frites?|Kartoffeln;;Karotten;;Kohlrabi;;Rettich|Knusprig werden sie, wenn man sie zweimal frittiert.
+Essen und Trinken|2|Welche Hülsenfrucht ist die Grundlage von Hummus?|Kichererbsen;;Kidneybohnen;;Linsen;;Erdnüsse|Dazu kommt Tahin, eine Paste aus gemahlenem Sesam.
+Essen und Trinken|1|Was sind Spätzle?|Eine süddeutsche Nudelart;;Kleine Würstchen;;Gebratene Vögel;;Süße Kekse|Traditionell schabt man den Teig von einem Brett ins kochende Wasser.
+Essen und Trinken|2|Welches Gewürz ist gemessen am Gewicht das teuerste der Welt?|Safran;;Pfeffer;;Zimt;;Kümmel|Für ein Kilogramm braucht man die Blütennarben von weit über 100.000 Krokussen.
+Essen und Trinken|2|Aus welcher Pflanze gewinnt man echte Vanille?|Aus einer Orchidee;;Aus einem Kaktus;;Aus einer Lilie;;Aus einer Palme|Die Schoten sind die Früchte einer Kletterpflanze aus Mexiko.
+Essen und Trinken|1|Welches Getränk wird aus gerösteten Bohnen gebrüht?|Kaffee;;Tee;;Limonade;;Apfelschorle|Streng genommen sind die Bohnen die Samen einer kirschähnlichen Frucht.
+Essen und Trinken|2|Grüner und schwarzer Tee stammen von derselben Pflanzenart.|W|Der Unterschied entsteht erst durch die Verarbeitung der Blätter.
+Essen und Trinken|1|Popcorn wird aus Reiskörnern gemacht.|F|Es ist Mais: Das Wasser im Korn wird zu Dampf und sprengt die harte Schale.
+Essen und Trinken|2|Welche drei Farben zeigt der Belag der Pizza Margherita?|Rot, Weiß und Grün;;Rot, Gelb und Blau;;Gelb, Braun und Weiß;;Grün, Gelb und Schwarz|Tomate, Mozzarella und Basilikum erinnern an die italienische Flagge.
+Essen und Trinken|2|Was ist Sashimi?|Roher Fisch in Scheiben ohne Reis;;Süßer Reiskuchen;;Eine Nudelsuppe;;Frittiertes Gemüse|Gegessen wird es meist mit Sojasoße und scharfem Wasabi.
+Essen und Trinken|3|Wie heißt die japanische Geschmacksrichtung, die man mit „herzhaft“ übersetzt?|=Umami|Sie gilt neben süß, sauer, salzig und bitter als fünfte Geschmacksrichtung.
+Essen und Trinken|2|Welche Zutaten gehören in einen klassischen Pfannkuchenteig?|+Mehl;;+Eier;;+Milch;;-Essig;;-Senf|Mit einem Schuss Sprudelwasser wird er besonders locker.
+Essen und Trinken|2|Woraus besteht Marzipan hauptsächlich?|Mandeln und Zucker;;Haselnüsse und Honig;;Kokos und Sahne;;Mohn und Butter|Lübeck ist in Deutschland besonders berühmt für diese Süßigkeit.
+Essen und Trinken|2|Welche Nüsse stecken in Nougat für Nuss-Nougat-Creme?|Haselnüsse;;Walnüsse;;Erdnüsse;;Cashewkerne|Rund um den italienischen Ort Alba mischte man sie früher in die teure Schokolade.
+Essen und Trinken|3|Wie nennt man Nudeln, die „bissfest“ gekocht sind, auf Italienisch?|=al dente;;aldente|Wörtlich heißt das „für den Zahn“.
+Essen und Trinken|1|Welche Farbe hat eine reife Aubergine meistens?|Dunkelviolett;;Knallgelb;;Hellblau;;Orange|Auf Englisch heißt sie in den USA „eggplant“, also Eierpflanze.
+Essen und Trinken|1|Welches dieser Lebensmittel wächst unter der Erde?|Karotte;;Erbse;;Tomate;;Paprika|Wir essen bei ihr die verdickte Wurzel.
+Essen und Trinken|2|Was macht einen Rahmspinat besonders cremig?|Sahne;;Essig;;Zucker;;Brühe|Das Wort „Rahm“ ist ein anderes Wort für diese Zutat.
+Essen und Trinken|2|Was ist der Hauptbestandteil von Mayonnaise?|Pflanzenöl;;Mehl;;Joghurt;;Wasser|Eigelb sorgt dafür, dass sich das Öl nicht wieder absetzt.
+Essen und Trinken|1|Wie heißt das ringförmig geschlungene Laugengebäck aus Süddeutschland?|Brezel;;Croissant;;Baguette;;Berliner|Das Wort geht auf das lateinische „bracchium“ für Arm zurück.
+Essen und Trinken|2|Das Croissant ist aus Blätterteig mit Hefe gemacht, der viele Schichten Butter enthält.|W|Durch das mehrfache Falten entstehen die hauchdünnen Lagen.
+Essen und Trinken|2|Welches Getreide gehört in klassischen italienischen Risotto?|Reis;;Weizen;;Mais;;Hafer|Beim Rühren löst sich Stärke und macht das Gericht sämig.
+Essen und Trinken|2|Woraus wird Polenta gekocht?|Maisgrieß;;Kartoffelstärke;;Haferflocken;;Buchweizen|Fest geworden kann man sie in Scheiben schneiden und braten.
+Essen und Trinken|2|Was ist Pesto alla genovese?|Eine Soße mit Basilikum;;Ein süßer Kuchen;;Ein Hartkäse;;Eine Wurstsorte|Dazu gehören Pinienkerne, Knoblauch, Käse und Olivenöl.
+Essen und Trinken|3|Aus welchem Land stammt die Suppe Phở?|Vietnam;;Korea;;Indien;;Philippinen|Die Nudelsuppe wird dort oft schon zum Frühstück gegessen.
+Essen und Trinken|3|Was ist Kimchi?|Scharf eingelegtes Gemüse;;Gegrilltes Fleisch;;Ein grüner Tee;;Ein süßes Gebäck|In Korea kommt es zu fast jeder Mahlzeit auf den Tisch.
+Essen und Trinken|2|Welche Speise wird traditionell aus Roter Bete gekocht?|Borschtsch;;Gazpacho;;Minestrone;;Gulasch|Ein Klecks Schmand ist in Osteuropa die klassische Krönung.
+Essen und Trinken|2|Was ist an der spanischen Suppe Gazpacho besonders?|Sie wird kalt gegessen;;Sie ist süß;;Sie enthält Schokolade;;Sie wird mit Stäbchen gegessen|An heißen Sommertagen in Andalusien ist sie eine beliebte Erfrischung.
+Essen und Trinken|2|Woher hat der Hamburger seinen Namen?|Von einer deutschen Stadt;;Von seinem Erfinder;;Vom englischen Wort für Schinken;;Von einem Schiff|Berühmt gemacht hat ihn trotzdem Amerika.
+Essen und Trinken|1|Welches Obst hat seine Kerne außen auf der Schale?|Erdbeere;;Birne;;Kirsche;;Wassermelone|Botanisch sind die gelben Körnchen winzige Nüsse.
+Essen und Trinken|2|Woran wachsen Datteln?|An Palmen;;An Sträuchern;;An Ranken;;An Nadelbäumen|In heißen, trockenen Gegenden sind sie seit Jahrtausenden ein wichtiges Nahrungsmittel.
+Essen und Trinken|2|Woraus wird Tahin hergestellt?|Sesam;;Mohn;;Leinsamen;;Kürbiskerne|Die Paste steckt auch in der Süßigkeit Halva.
+Essen und Trinken|1|Welche Zutat liegt beim Bienenstich obenauf?|Mandeln;;Erdbeeren;;Rosinen;;Gummibärchen|Gefüllt ist der Hefekuchen meist mit Vanillecreme.
+Essen und Trinken|2|Welche Frucht gehört in eine Schwarzwälder Kirschtorte neben Sahne und Schokolade?|Sauerkirschen;;Himbeeren;;Zwetschgen;;Brombeeren|Kirschwasser gibt der Erwachsenenversion ihr Aroma.
+Essen und Trinken|2|Was ist Kaiserschmarrn?|Ein zerrupfter Pfannkuchen;;Eine Wurstplatte;;Eine kalte Suppe;;Ein Käsegericht|Dazu gibt es in Österreich gern Zwetschgenröster.
+Essen und Trinken|2|Aus welchem Fleisch muss ein echtes Wiener Schnitzel sein?|Kalb;;Schwein;;Pute;;Lamm|Mit anderem Fleisch heißt es „Schnitzel Wiener Art“.
+Essen und Trinken|2|Labskaus ist ein typisches Gericht aus welcher Gegend?|Norddeutsche Küste;;Oberbayern;;Schwaben;;Tirol|Seeleute aßen den Brei aus Pökelfleisch und Kartoffeln auf langen Fahrten.
+Essen und Trinken|2|Was steckt in einer schwäbischen Maultasche?|Eine Füllung im Nudelteig;;Ein ganzer Apfel;;Eine Scheibe Speck im Brot;;Ein Ei im Hackfleisch|Im Schwäbischen trägt sie den Spitznamen „Herrgottsbscheißerle“.
+Essen und Trinken|2|Was ist Tempeh?|Ein Lebensmittel aus Sojabohnen;;Ein Fischgericht;;Eine Obstsorte;;Ein Gewürz|Ein essbarer Pilz verbindet die Bohnen zu einem festen Block.
+Essen und Trinken|3|Welche Pflanze liefert den Stoff Agar-Agar, eine Alternative zu Gelatine?|Algen;;Farne;;Kakteen;;Bambus|In Asien geliert man damit seit Jahrhunderten Süßspeisen.
+Essen und Trinken|2|Reife Bananen sinken in Wasser wie ein Stein.|F|Bananen schwimmen, weil sie eine etwas geringere Dichte als Wasser haben.
+Essen und Trinken|1|In einem Rührei stecken Eier.|W|Damit es zart bleibt, brät man es bei schwacher Hitze.
+Essen und Trinken|2|Weiße Schokolade enthält Kakaobutter, aber kein Kakaopulver.|W|Deshalb fehlt ihr die braune Farbe.
+Essen und Trinken|2|Wasabi ist eine scharfe Paste aus Chilischoten.|F|Echter Wasabi wird aus einer grünen Pflanze gerieben, die mit dem Meerrettich verwandt ist.
+Essen und Trinken|2|Welcher Käse hat typischerweise große Löcher?|Emmentaler;;Parmesan;;Feta;;Camembert|Gas von Bakterien bildet beim Reifen die Blasen im Käse.
+Essen und Trinken|2|Welche Käsesorten stammen ursprünglich aus Italien?|+Mozzarella;;+Parmesan;;+Gorgonzola;;-Gouda;;-Cheddar|Italien kennt mehrere Hundert Käsesorten.
+Essen und Trinken|2|Aus welcher Milch wird griechischer Feta vor allem gemacht?|Schafsmilch;;Stutenmilch;;Kamelmilch;;Kokosmilch|Ein kleiner Anteil Ziegenmilch ist ebenfalls erlaubt.
+Essen und Trinken|2|Was gibt Curry-Gewürzmischungen meist ihre gelbe Farbe?|Kurkuma;;Zimt;;Muskat;;Pfeffer|Die Wurzel färbt auch Finger und Kochlöffel hartnäckig gelb.
+Essen und Trinken|3|Wie heißt die Skala, mit der man die Schärfe von Chilis angibt?|Scoville-Skala;;Richterskala;;Beaufortskala;;Celsius-Skala|Ein Apotheker aus den USA entwickelte sie 1912.
+Essen und Trinken|1|Welches Getränk entsteht, wenn man Apfelsaft mit Sprudelwasser mischt?|Apfelschorle;;Apfelmus;;Apfelessig;;Apfelstrudel|Außerhalb des deutschen Sprachraums ist es kaum bekannt.
+Essen und Trinken|1|Was braucht man für ein Butterbrot unbedingt?|Brot und Butter;;Brot und Honig;;Knäcke und Käse;;Toast und Marmelade|Je nach Gegend sagt man dazu auch „Stulle“ oder „Bütterken“.
+Essen und Trinken|2|Was sind „Pellkartoffeln“?|Mit Schale gekochte Kartoffeln;;Rohe Kartoffelscheiben;;Süßkartoffeln;;Kartoffeln aus der Fritteuse|Erst nach dem Kochen wird die Schale abgezogen.
+Essen und Trinken|3|Wie heißt das äthiopische Fladenbrot, das zugleich als Teller dient?|Injera;;Naan;;Tortilla;;Pita|Es wird aus dem winzigen Getreide Teff gebacken.
+Essen und Trinken|2|Welches Land gilt als Heimat der Tortilla aus Maismehl?|Mexiko;;Italien;;Türkei;;Thailand|Schon lange vor Kolumbus wurden dort Fladen aus Mais gebacken.
+Essen und Trinken|3|Zu welcher Pflanzenfamilie gehören Tomate, Kartoffel und Paprika?|Nachtschattengewächse;;Kürbisgewächse;;Rosengewächse;;Korbblütler|Auch die Aubergine zählt dazu.
+Essen und Trinken|3|Welcher Snack soll nach einem britischen Grafen benannt sein?|Sandwich;;Popcorn;;Brownie;;Muffin|John Montagu soll so gegessen haben, um den Spieltisch nicht verlassen zu müssen.
+Essen und Trinken|2|Ordne die Schritte beim Brotbacken in der richtigen Reihenfolge.|>Zutaten kneten;;Teig gehen lassen;;Brot backen;;Brot anschneiden|Beim Gehen bilden Hefepilze Gasblasen, die das Brot locker machen.
+Essen und Trinken|1|Wie viel Gramm wiegt ein klassisches deutsches Päckchen Butter?|~250;;50;;1000;;10;;Gramm|Für ein Kilogramm Butter braucht man ungefähr 20 Liter Milch.
+Essen und Trinken|1|Welche dieser Lebensmittel sind Gemüse?|+Brokkoli;;+Blumenkohl;;+Kohlrabi;;-Birne;;-Mango|Alle drei gehören sogar zur selben Pflanzenart, dem Gemüsekohl.
+Essen und Trinken|2|Was ist Ayran?|Ein Getränk aus Joghurt und Wasser;;Ein Früchtetee;;Ein Kaffee mit Eis;;Eine Art Fladenbrot|Eine Prise Salz macht ihn in der Türkei zum Durstlöscher.
+Essen und Trinken|2|Was versteht man unter „veganem“ Essen?|Essen ohne tierische Produkte;;Essen ohne Salz;;Essen ohne Zucker;;Essen ohne Kochen|Auch Milch, Eier und Honig gehören dann nicht auf den Teller.
+Bücher und Autoren|1|Welches kleine Mädchen mit roten Zöpfen wohnt in der Villa Kunterbunt?|Pippi Langstrumpf;;Ronja Räubertochter;;Heidi;;Momo|Mit ihr wohnen dort ein Affe und ein Pferd.
+Bücher und Autoren|2|Wer erfand die Figur Heidi, die beim Alm-Öhi lebt?|Johanna Spyri;;Astrid Lindgren;;Ottilie Wildermuth;;Selma Lagerlöf|Die Schweizerin veröffentlichte den ersten Band um 1880.
+Bücher und Autoren|1|Welches Tier frisst sich in einem Bilderbuch von Eric Carle durch viel Obst?|Raupe;;Schnecke;;Hase;;Maus|Auf die Idee mit den Löchern im Papier brachte ihn ein Locher.
+Bücher und Autoren|1|Wovor sollen sich in Julia Donaldsons Reimbuch Fuchs, Eule und Schlange fürchten?|Vor dem Grüffelo;;Vor dem Drachen;;Vor dem Löwen;;Vor dem Riesen|Eine clevere kleine Maus erfindet das Ungeheuer und trifft es dann wirklich.
+Bücher und Autoren|1|Was verschenkt der Regenbogenfisch im Bilderbuch an die anderen Fische?|Seine Glitzerschuppen;;Seine Muscheln;;Seine Goldmünzen;;Seine Perlen|Marcus Pfister aus der Schweiz schrieb und malte das Buch 1992.
+Bücher und Autoren|2|Wer schrieb das Buch „Momo“ über die grauen Herren?|Michael Ende;;James Krüss;;Peter Härtling;;Paul Maar|Die grauen Herren stehlen den Menschen die Zeit.
+Bücher und Autoren|2|Wer schrieb „Oh, wie schön ist Panama“ mit Tiger und Bär?|Janosch;;Ali Mitgutsch;;Leo Lionni;;Tomi Ungerer|Die Tigerente ist die berühmteste Nebenfigur des Zeichners.
+Bücher und Autoren|2|Wer schrieb die Geschichten vom Sams?|Paul Maar;;Max Kruse;;Kirsten Boie;;Erich Kästner|Mit den Punkten im Gesicht des Wesens kann man sich etwas wünschen.
+Bücher und Autoren|1|Womit kann man sich beim Sams etwas wünschen?|Mit den blauen Punkten;;Mit einer Lampe;;Mit einem Zauberstab;;Mit einem Ring|Herr Taschenbier muss dabei sehr genau formulieren.
+Bücher und Autoren|2|Wer schrieb „Tintenherz“?|Cornelia Funke;;Kirsten Boie;;Mirjam Pressler;;Joanne K. Rowling|In der Geschichte kann ein Vater Figuren aus Büchern herauslesen.
+Bücher und Autoren|1|Auf welcher Insel leben Jim Knopf und Lukas der Lokomotivführer?|Lummerland;;Nimmerland;;Saltkrokan;;Taka-Tuka-Land|Weil die Insel zu klein wird, ziehen die beiden mit der Lok Emma los.
+Bücher und Autoren|2|Welches Tier ist Hedwig bei Harry Potter?|Eule;;Kröte;;Ratte;;Phönix|Die Schneeeule bringt ihm die Post.
+Bücher und Autoren|3|Wer schrieb „Die Chroniken von Narnia“?|C. S. Lewis;;Lewis Carroll;;Philip Pullman;;Roald Dahl|Der Weg in die Zauberwelt führt durch einen Kleiderschrank.
+Bücher und Autoren|2|Wer schrieb „Alice im Wunderland“?|Lewis Carroll;;Charles Dickens;;Oscar Wilde;;Rudyard Kipling|Im Hauptberuf war der Autor Mathematiker.
+Bücher und Autoren|2|Wer schrieb „Das Dschungelbuch“?|Rudyard Kipling;;Jack London;;Jules Verne;;Mark Twain|1907 bekam er als bis heute jüngster Autor den Literaturnobelpreis.
+Bücher und Autoren|2|Wer schrieb „Robinson Crusoe“?|Daniel Defoe;;Herman Melville;;Robert Louis Stevenson;;James Cook|Der Roman von 1719 war von einem wirklich ausgesetzten Seemann angeregt.
+Bücher und Autoren|1|Nach welchem Wochentag ist Robinsons Gefährte auf der Insel benannt?|Freitag;;Montag;;Mittwoch;;Sonntag|An diesem Tag begegnen sich die beiden im Roman.
+Bücher und Autoren|2|In welchem Land der Winzlinge landet Gulliver zuerst?|Liliput;;Brobdingnag;;Laputa;;Phantásien|Dort fesseln ihn die nur etwa handgroßen Bewohner mit vielen Fäden.
+Bücher und Autoren|2|Wer schrieb „Tom Sawyer“?|Mark Twain;;Jack London;;Ernest Hemingway;;Harriet Beecher Stowe|Der Autor war früher Lotse auf Mississippi-Dampfern.
+Bücher und Autoren|2|Was muss Tom Sawyer zur Strafe streichen und lässt es andere tun?|Einen Zaun;;Ein Boot;;Eine Scheune;;Eine Brücke|Er tut so, als sei die Arbeit ein großes Vergnügen.
+Bücher und Autoren|2|Wer schrieb „In 80 Tagen um die Welt“?|Jules Verne;;H. G. Wells;;Alexandre Dumas;;Victor Hugo|Die Reporterin Nellie Bly schaffte die Reise 1890 in 72 Tagen.
+Bücher und Autoren|2|Welches Tier jagt Kapitän Ahab?|Einen weißen Wal;;Einen Riesenkraken;;Einen Eisbären;;Einen Hai|Moby Dick ist auf der Grundlage echter Walfängergeschichten entstanden.
+Bücher und Autoren|2|Wer erfand den Detektiv Sherlock Holmes?|Arthur Conan Doyle;;Agatha Christie;;Edgar Wallace;;Edgar Allan Poe|Der Schriftsteller war eigentlich Arzt.
+Bücher und Autoren|2|Wie heißt der Freund und Mitbewohner von Sherlock Holmes?|Dr. Watson;;Dr. Jekyll;;Dr. Dolittle;;Inspektor Lestrade|Er erzählt die meisten der Fälle.
+Bücher und Autoren|2|Welche Autorin erfand Miss Marple und Hercule Poirot?|Agatha Christie;;Virginia Woolf;;Dorothy Sayers;;Donna Leon|Ihr Theaterstück „Die Mausefalle“ läuft in London seit 1952.
+Bücher und Autoren|2|Wo haben die „Drei Fragezeichen“ ihre geheime Zentrale?|Auf einem Schrottplatz;;In einem Leuchtturm;;In einer alten Mühle;;Unter der Schule|Sie steckt in einem alten Wohnwagen unter Bergen von Altmetall.
+Bücher und Autoren|2|Welche Figuren gehören zu den „Drei Fragezeichen“?|+Justus Jonas;;+Peter Shaw;;+Bob Andrews;;-Emil Tischbein;;-Kalle Blomquist|Im Original kommt die Reihe aus den USA.
+Bücher und Autoren|2|Wer schrieb „Fünf Freunde“?|Enid Blyton;;Astrid Lindgren;;Agatha Christie;;Beatrix Potter|Sie schrieb mehrere Hundert Kinderbücher.
+Bücher und Autoren|2|Wer schrieb „Charlie und die Schokoladenfabrik“?|Roald Dahl;;David Walliams;;Michael Bond;;Jules Verne|Als Schüler durfte er selbst neue Schokoladensorten testen.
+Bücher und Autoren|2|Wer schrieb „Der kleine Prinz“?|Antoine de Saint-Exupéry;;Victor Hugo;;René Goscinny;;Jean de La Fontaine|Der Autor war auch Pilot und zeichnete die Bilder selbst.
+Bücher und Autoren|2|Welche Blume liebt der kleine Prinz auf seinem Planeten?|Eine Rose;;Eine Tulpe;;Eine Sonnenblume;;Eine Lilie|Sie ist ziemlich eitel und verlangt nach einem Schutz vor Zugluft.
+Bücher und Autoren|2|Wer schrieb „Winnetou“?|Karl May;;James Fenimore Cooper;;Friedrich Gerstäcker;;Jack London|Nach Amerika reiste er erst 1908, den Wilden Westen sah er nie.
+Bücher und Autoren|3|Wie heißt das Pferd von Old Shatterhand, der Bruder von Winnetous Iltschi?|Hatatitla;;Fury;;Black Beauty;;Rih|Der Name soll „Blitz“ bedeuten, Iltschi dagegen „Wind“.
+Bücher und Autoren|3|Welcher Autor schrieb „Die Verwandlung“, in der ein Mann als Ungeziefer erwacht?|Franz Kafka;;Hermann Hesse;;Thomas Mann;;Robert Musil|Viele seiner Werke erschienen erst nach seinem Tod.
+Bücher und Autoren|3|Welcher Schriftsteller schrieb „Buddenbrooks“?|Thomas Mann;;Heinrich Mann;;Theodor Fontane;;Günter Grass|Der Roman erzählt vom Niedergang einer Lübecker Kaufmannsfamilie.
+Bücher und Autoren|3|Wer schrieb „Die Blechtrommel“?|Günter Grass;;Heinrich Böll;;Siegfried Lenz;;Max Frisch|Die Hauptfigur Oskar beschließt mit drei Jahren, nicht mehr zu wachsen.
+Bücher und Autoren|2|Wer schrieb das Schauspiel „Wilhelm Tell“?|Friedrich Schiller;;Gotthold Ephraim Lessing;;Georg Büchner;;Bertolt Brecht|Der Dichter war selbst nie in der Schweiz.
+Bücher und Autoren|3|Wer schrieb „Nathan der Weise“?|Gotthold Ephraim Lessing;;Friedrich Schiller;;Heinrich von Kleist;;Johann Gottfried Herder|Kern des Stücks ist die Ringparabel über drei Religionen.
+Bücher und Autoren|3|Wer schrieb „Effi Briest“?|Theodor Fontane;;Theodor Storm;;Gottfried Keller;;Thomas Mann|Der Autor begann als Apotheker und schrieb seine Romane erst im Alter.
+Bücher und Autoren|3|Wer schrieb die Novelle „Der Schimmelreiter“?|Theodor Storm;;Theodor Fontane;;Adalbert Stifter;;Eduard Mörike|Sie handelt vom Deichgrafen Hauke Haien an der Nordsee.
+Bücher und Autoren|2|Wer schrieb die Ballade „Der Zauberlehrling“?|Johann Wolfgang von Goethe;;Theodor Fontane;;Heinrich Heine;;Annette von Droste-Hülshoff|Der Lehrling vergisst das Zauberwort, mit dem er den Besen stoppen kann.
+Bücher und Autoren|3|Wer dichtete die „Loreley“ mit dem Anfang „Ich weiß nicht, was soll es bedeuten“?|Heinrich Heine;;Joseph von Eichendorff;;Eduard Mörike;;Novalis|Die Melodie von Friedrich Silcher machte das Gedicht zum Volkslied.
+Bücher und Autoren|1|Welches Buch von Heinrich Hoffmann erzählt vom Suppen-Kaspar und vom Daumenlutscher?|Struwwelpeter;;Max und Moritz;;Häschenschule;;Hans Huckebein|Der Arzt schrieb es als Weihnachtsgeschenk für seinen Sohn.
+Bücher und Autoren|2|Wem spielen Max und Moritz ihren ersten Streich?|Witwe Bolte;;Lehrer Lämpel;;Schneider Böck;;Onkel Fritz|Dabei geht es ihren Hühnern an den Kragen. Insgesamt sind es sieben Streiche.
+Bücher und Autoren|2|Welche dieser Bücher schrieb Erich Kästner?|+Das doppelte Lottchen;;+Pünktchen und Anton;;+Das fliegende Klassenzimmer;;-Momo;;-Die kleine Hexe|Der Autor stammte aus Dresden und schrieb auch für Erwachsene.
+Bücher und Autoren|2|Welche dieser Bücher schrieb Astrid Lindgren?|+Ronja Räubertochter;;+Michel aus Lönneberga;;+Die Brüder Löwenherz;;-Heidi;;-Pinocchio|Ihre Bücher wurden in über 100 Sprachen übersetzt.
+Bücher und Autoren|1|Was macht Michel aus Lönneberga im Tischlerschuppen, wenn er zur Strafe dort sitzt?|Er schnitzt Holzmännchen;;Er liest Zeitung;;Er malt Bilder;;Er backt Brot|Im schwedischen Original heißt der Junge Emil.
+Bücher und Autoren|1|Wo hat Karlsson aus dem Buch von Astrid Lindgren seinen Propeller?|Auf dem Rücken;;Auf dem Kopf;;An den Füßen;;An der Nase|Er wohnt in einem kleinen Haus auf dem Dach.
+Bücher und Autoren|2|Wie alt ist „Die kleine Hexe“ von Otfried Preußler?|~127;;5;;500;;5;;Jahre|Für eine Hexe ist das noch viel zu jung für die Walpurgisnacht.
+Bücher und Autoren|3|Welche Dichterin schrieb die Novelle „Die Judenbuche“?|Annette von Droste-Hülshoff;;Bettina von Arnim;;Marie von Ebner-Eschenbach;;Else Lasker-Schüler|Ihr Porträt war früher auf dem 20-Mark-Schein zu sehen.
+Bücher und Autoren|2|„Pinocchio“ stammt von einem italienischen Autor.|W|Carlo Collodi veröffentlichte die Geschichte zuerst in Fortsetzungen in einer Kinderzeitung.
+Bücher und Autoren|2|Peter Pan möchte so schnell wie möglich erwachsen werden.|F|Er bleibt für immer ein Kind und lebt im Nimmerland.
+Bücher und Autoren|2|Wie heißt der Piratenkapitän, der Peter Pan jagt?|Hook;;Sparrow;;Silver;;Flint|Ein Krokodil hat eine Uhr verschluckt und tickt, wenn es ihm nahekommt.
+Bücher und Autoren|3|Welcher spanische Dichter schrieb „Don Quijote“?|Miguel de Cervantes;;Lope de Vega;;Federico García Lorca;;Pablo Neruda|Der Ritter hält Windmühlen für Riesen.
+Bücher und Autoren|3|Ordne diese Bücher nach dem Jahr ihres Erscheinens, das älteste zuerst.|>Don Quijote;;Robinson Crusoe;;Heidi;;Der kleine Prinz|Zwischen dem ersten und dem letzten Buch liegen fast 340 Jahre.
+Bücher und Autoren|1|Wie viele Bände hat die Harry-Potter-Romanreihe?|~7;;1;;20;;1;;Bände|Jeder Band erzählt ungefähr von einem Schuljahr.
+Bücher und Autoren|2|In „Gregs Tagebuch“ sind die Texte mit Comiczeichnungen gemischt.|W|Der Autor Jeff Kinney aus den USA zeichnet die Figuren selbst.
+Märchen und Sagen|1|Wer küsst im Märchen „Dornröschen“ die schlafende Königstochter wach?|Ein Prinz;;Ein Frosch;;Ein Zwerg;;Ein Jäger|Mit ihr erwacht das ganze Schloss, sogar die Fliegen an der Wand.
+Märchen und Sagen|1|Wie lange schläft Dornröschen nach dem Stich an der Spindel?|100 Jahre;;7 Tage;;12 Monate;;1.000 Jahre|Währenddessen wächst eine Dornenhecke um das Schloss.
+Märchen und Sagen|1|Was lässt Rapunzel vom Turm herunter?|Ihr langes Haar;;Eine Strickleiter;;Einen Korb;;Einen Vorhang|Benannt ist das Mädchen nach einer Salatpflanze.
+Märchen und Sagen|1|Wer schüttelt im Märchen die Betten, damit es auf der Erde schneit?|Frau Holle;;Die Schneekönigin;;Rumpelstilzchen;;Die Gänsemagd|Zu ihr gelangt man im Märchen durch einen Brunnen.
+Märchen und Sagen|1|Womit wird die fleißige Marie bei Frau Holle belohnt?|Mit Gold;;Mit Pech;;Mit Äpfeln;;Mit Perlen|Ihre faule Schwester wird dagegen mit klebrigem Pech übergossen.
+Märchen und Sagen|1|Was kann Rumpelstilzchen aus Stroh spinnen?|=Gold;;Goldfäden;;Goldfaden;;Zu Gold|Zum Lohn verlangt es das erste Kind der Königin.
+Märchen und Sagen|2|Wodurch wird die Königin Rumpelstilzchen los?|Sie errät seinen Namen;;Sie singt ein Lied;;Sie gibt ihm Gold;;Sie sperrt es ein|Ein Bote hört, wie das Männchen am Feuer seinen Namen verrät.
+Märchen und Sagen|1|Was verschluckt der Wolf außer Rotkäppchen?|Die Großmutter;;Den Jäger;;Den Vater;;Die Katze|Der Jäger befreit am Ende beide aus dem Bauch.
+Märchen und Sagen|1|Wie viele Geißlein leben im Märchen mit ihrer Mutter und fürchten den Wolf?|Sieben;;Drei;;Fünf;;Zwölf|Das jüngste versteckt sich im Uhrkasten und wird nicht gefunden.
+Märchen und Sagen|2|Was frisst der Wolf bei den Geißlein, damit seine Stimme fein klingt?|Kreide;;Honig;;Butter;;Zucker|Daher stammt eine Redewendung für jemanden, der sich plötzlich sanft gibt.
+Märchen und Sagen|2|Welches Versteck findet der Wolf bei den Geißlein nicht?|Den Uhrkasten;;Das Bett;;Den Ofen;;Die Waschschüssel|Dort sitzt das jüngste und kann der Mutter alles erzählen.
+Märchen und Sagen|1|Womit vergiftet die Königin Schneewittchen beim dritten Versuch?|Mit einem Apfel;;Mit einer Suppe;;Mit einem Kuchen;;Mit einer Birne|Vorher hatte sie es mit einem Schnürriemen und einem Kamm versucht.
+Märchen und Sagen|1|Welchen Gegenstand fragt die Königin nach der Schönsten im ganzen Land?|Einen Spiegel;;Eine Kugel;;Ein Buch;;Eine Lampe|In Lohr am Main zeigt ein Museum einen alten „sprechenden“ Spiegel.
+Märchen und Sagen|1|Was streut Hänsel beim zweiten Mal auf den Weg?|Brotkrumen;;Kieselsteine;;Federn;;Erbsen|Die Vögel picken sie auf, und die Kinder finden nicht zurück.
+Märchen und Sagen|1|Was spürt die echte Prinzessin durch viele Matratzen hindurch?|Eine Erbse;;Einen Stein;;Eine Nadel;;Eine Nuss|Hans Christian Andersen veröffentlichte die kurze Geschichte 1835.
+Märchen und Sagen|1|Was hat der Kaiser im Märchen von den neuen Kleidern in Wahrheit an?|So gut wie nichts;;Eine goldene Rüstung;;Einen Mantel aus Seide;;Ein Kleid aus Spinnweben|Nur ein Kind traut sich, die Wahrheit laut zu sagen.
+Märchen und Sagen|1|Was wird aus dem hässlichen Entlein?|Ein Schwan;;Ein Pfau;;Ein Storch;;Ein Adler|Der Dichter Andersen erkannte sich selbst ein wenig darin wieder.
+Märchen und Sagen|2|Aus welchem Land kam der Märchendichter Hans Christian Andersen?|=Dänemark;;Daenemark|Sein Geburtstag, der 2. April, ist heute der Internationale Kinderbuchtag.
+Märchen und Sagen|2|Welche Märchen stammen von Hans Christian Andersen?|+Die kleine Meerjungfrau;;+Die Schneekönigin;;+Des Kaisers neue Kleider;;-Der gestiefelte Kater;;-Rapunzel|Er schrieb über 150 Märchen.
+Märchen und Sagen|2|Worauf verzichtet die kleine Meerjungfrau, um Beine zu bekommen?|Auf ihre Stimme;;Auf ihr Haar;;Auf ihre Augen;;Auf ihren Namen|Eine Bronzefigur von ihr sitzt am Hafen von Kopenhagen.
+Märchen und Sagen|2|Wen bringt der gestiefelte Kater mit einer List dazu, sich in eine Maus zu verwandeln?|Einen Zauberer;;Einen König;;Eine Hexe;;Einen Drachen|Dann frisst er ihn und schenkt dessen Schloss seinem Herrn.
+Märchen und Sagen|1|Was sagt man im Märchen, damit das Tischlein sich mit Speisen füllt?|Tischlein, deck dich;;Sesam, öffne dich;;Hokuspokus;;Simsalabim|Dazu gehören im Märchen noch ein Goldesel und ein Knüppel im Sack.
+Märchen und Sagen|2|Was kommt aus dem Mund des Esels im Märchen vom Tischlein, wenn man „Bricklebrit“ sagt?|Goldstücke;;Edelsteine;;Heu;;Wein|Ein betrügerischer Wirt tauscht das Tier heimlich aus.
+Märchen und Sagen|1|Welche Zauberworte öffnen bei Ali Baba die Höhle?|Sesam, öffne dich;;Abrakadabra;;Tischlein, deck dich;;Dreimal schwarzer Kater|Seinem Bruder fällt drinnen nur noch der falsche Name eines Getreides ein.
+Märchen und Sagen|2|Wie viele Räuber gibt es in der Geschichte von Ali Baba?|~40;;3;;200;;1;;Räuber|Die kluge Dienerin Mardschana rettet ihm mehrmals das Leben.
+Märchen und Sagen|1|Was reibt Aladin, damit der Dschinni erscheint?|Eine Lampe;;Einen Teppich;;Einen Stein;;Einen Krug|In der alten Erzählung gibt es außerdem einen Geist in einem Ring.
+Märchen und Sagen|2|Wer erzählt in „Tausendundeine Nacht“ jede Nacht eine Geschichte?|Scheherazade;;Fatima;;Nofretete;;Jasmin|Weil sie immer an der spannendsten Stelle aufhört, bleibt sie am Leben.
+Märchen und Sagen|2|Ordne die Tausche von Hans im Glück in der richtigen Reihenfolge.|>Goldklumpen;;Pferd;;Kuh;;Schwein|Danach folgen noch eine Gans und ein Schleifstein.
+Märchen und Sagen|2|Wie viele Fliegen erschlägt das tapfere Schneiderlein auf einen Streich?|Sieben;;Drei;;Neun;;Zwölf|Alle denken, er meine Riesen oder Krieger.
+Märchen und Sagen|2|Im Märchen vom Hasen und Igel gewinnt der Igel mithilfe seiner Frau.|W|Sie sieht genauso aus wie er und wartet am anderen Ende der Furche.
+Märchen und Sagen|2|In „Sterntaler“ bekommt ein Mädchen vom Himmel fallende Goldmünzen, weil es alles verschenkt hat.|W|Die Szene war früher auf dem 1.000-Mark-Schein zu sehen.
+Märchen und Sagen|2|Bei den Brüdern Grimm hat die Hexe aus „Hänsel und Gretel“ den Namen „Gothel“.|F|Frau Gothel ist die Zauberin im Märchen „Rapunzel“.
+Märchen und Sagen|2|Welche Brüder verwandeln sich in dem Märchen, in dem ein Mädchen zum Glasberg wandert?|Sieben Raben;;Sechs Schwäne;;Zwölf Bären;;Drei Füchse|Das Mädchen fragt unterwegs auch Sonne, Mond und Sterne um Rat.
+Märchen und Sagen|2|Wie heißen die Schwestern, von denen eine Rosen, die andere Schnee im Namen trägt?|Schneeweißchen und Rosenrot;;Jorinde und Joringel;;Brüderchen und Schwesterchen;;Goldmarie und Pechmarie|Ein Bär, der eigentlich ein Prinz ist, besucht sie im Winter.
+Märchen und Sagen|2|Was wünscht sich die Frau des Fischers im Märchen „Vom Fischer und seiner Frau“ zuerst?|Eine kleine Hütte;;Einen Palast;;Den Papstthron;;Eine Königskrone|Der Butt erfüllt ihr alles, bis sie zu viel will.
+Märchen und Sagen|2|Wen lockte der Rattenfänger von Hameln nach den Ratten aus der Stadt?|Die Kinder;;Die Kühe;;Den Bürgermeister;;Die Musikanten|Die Stadt hatte ihm den versprochenen Lohn nicht gezahlt.
+Märchen und Sagen|1|Auf welchem Instrument spielt der Rattenfänger von Hameln?|Flöte;;Geige;;Trommel;;Harfe|In einer Hamelner Gasse darf bis heute keine Musik gespielt werden.
+Märchen und Sagen|2|Welcher Held badete in Drachenblut und wurde fast unverwundbar?|Siegfried;;Hagen;;Parzival;;Dietrich von Bern|Ein Lindenblatt ließ zwischen den Schultern eine Stelle frei.
+Märchen und Sagen|3|Wohin versenkt Hagen den Schatz der Nibelungen?|In den Rhein;;In die Donau;;In die Elbe;;In den Bodensee|Schatzsucher haben immer wieder danach gesucht, gefunden wurde er nie.
+Märchen und Sagen|1|Was schießt Wilhelm Tell seinem Sohn vom Kopf?|=Apfel;;Einen Apfel;;Ein Apfel|Benutzt hat der Schweizer Sagenheld dafür eine Armbrust.
+Märchen und Sagen|1|Welche Form hat der berühmte Tisch von König Artus?|Rund;;Dreieckig;;Quadratisch;;Sternförmig|So hatte kein Ritter einen besseren Platz als der andere.
+Märchen und Sagen|1|In welchem Wald lebte Robin Hood der Sage nach?|Sherwood Forest;;Schwarzwald;;Teutoburger Wald;;Böhmerwald|Er nahm den Reichen und gab den Armen.
+Märchen und Sagen|2|Welcher Berggeist lebt der Sage nach im Riesengebirge?|Rübezahl;;Krampus;;Klabautermann;;Hans Trapp|Das Gebirge liegt an der Grenze zwischen Tschechien und Polen.
+Märchen und Sagen|2|Auf welchem Berg feiern die Hexen der Sage nach die Walpurgisnacht?|Brocken;;Zugspitze;;Feldberg;;Watzmann|Er ist der höchste Berg im Harz.
+Märchen und Sagen|3|Wer schrieb die Märchen „Zwerg Nase“ und „Der kleine Muck“?|Wilhelm Hauff;;Ludwig Bechstein;;Clemens Brentano;;Theodor Storm|Der Dichter wurde nur 24 Jahre alt.
+Märchen und Sagen|3|Welches Zauberwort vergisst der Kalif Storch in Hauffs Märchen?|Mutabor;;Abrakadabra;;Simsalabim;;Bricklebrit|Es ist Lateinisch und heißt „Ich werde verwandelt werden“.
+Märchen und Sagen|2|Welche Wesen halfen der Sage nach nachts heimlich in Köln bei der Arbeit?|Heinzelmännchen;;Trolle;;Elfen;;Nixen|Eine neugierige Schneidersfrau streute Erbsen und vertrieb sie.
+Märchen und Sagen|3|Welche Stadt soll laut Lügengeschichte ein Rathaus ohne Fenster gebaut haben?|Schilda;;Buxtehude;;Krähwinkel;;Entenhausen|Die Bürger wollten das Tageslicht in Säcken hineintragen.
+Märchen und Sagen|2|Auf welchem ungewöhnlichen Gefährt will Baron Münchhausen geritten sein?|Auf einer Kanonenkugel;;Auf einem Besen;;Auf einem Wal;;Auf einer Wolke|Der echte Freiherr lebte im 18. Jahrhundert in Bodenwerder.
+Märchen und Sagen|2|Wie heißt der Spaßvogel mit Narrenkappe, der Redensarten immer wörtlich nahm?|Till Eulenspiegel;;Baron Münchhausen;;Kaspar Hauser;;Hans im Glück|In Mölln wird er mit Museum und Brunnen geehrt.
+Kunst|1|Welche drei Farben gelten im Malkasten als Grundfarben?|Rot, Gelb, Blau;;Grün, Orange, Lila;;Schwarz, Weiß, Grau;;Braun, Rosa, Türkis|Aus ihnen lassen sich viele andere Farben mischen.
+Kunst|1|Welche Farbe erhält man, wenn man Rot und Gelb mischt?|Orange;;Lila;;Grün;;Braun|Im Farbkreis liegt sie genau zwischen den beiden.
+Kunst|1|Was bekommt man, wenn man zu roter Farbe viel Weiß gibt?|Rosa;;Braun;;Violett;;Türkis|Maler nennen so etwas „eine Farbe aufhellen“.
+Kunst|1|Wie nennt man die Platte, auf der Maler ihre Farben mischen?|Palette;;Staffelei;;Leinwand;;Rahmen|Oft hat sie ein Loch für den Daumen.
+Kunst|1|Worauf stellt eine Malerin ihr Bild beim Arbeiten?|Staffelei;;Palette;;Sockel;;Notenständer|Das englische Wort „easel“ dafür kommt vom niederländischen „ezel“, also Esel.
+Kunst|2|Wie nennt man ein Bild, das ein Künstler von sich selbst malt?|=Selbstporträt;;Selbstportrait;;Selbstbildnis;;Selbstporträit|Rembrandt schuf davon rund 80 Stück.
+Kunst|2|Was zeigt ein Stillleben?|Unbewegte Gegenstände;;Einen Sturm auf See;;Eine Schlacht;;Tanzende Menschen|Beliebt waren Obst, Blumen und gedeckte Tische.
+Kunst|1|Wie heißt ein Bild aus vielen kleinen Steinchen?|Mosaik;;Aquarell;;Collage;;Graffiti|Schon die Römer schmückten damit ihre Fußböden.
+Kunst|1|Wie nennt man ein Bild, das aus aufgeklebten Schnipseln besteht?|Collage;;Skulptur;;Radierung;;Fresko|Das Wort kommt vom französischen „coller“ für kleben.
+Kunst|1|Was braucht man zum Malen eines Aquarells?|Wasserfarben;;Wachsmalstifte;;Kohle;;Kreide|Das Weiß entsteht meist dadurch, dass das Papier frei bleibt.
+Kunst|2|Was ist ein Fresko?|Ein Bild auf feuchtem Putz;;Eine Figur aus Bronze;;Ein Teppich mit Muster;;Ein Fenster aus Buntglas|Weil die Farbe mit dem Putz trocknet, hält sie jahrhundertelang.
+Kunst|2|Wie nennt man eine Statue oder Figur als Kunstwerk noch?|Skulptur;;Partitur;;Gravur;;Karikatur|Das Wort stammt vom lateinischen Wort für schnitzen oder meißeln.
+Kunst|2|Welcher Maler ist für seine vielen Seerosenbilder bekannt?|Claude Monet;;Edvard Munch;;Rembrandt;;Caspar David Friedrich|Die Blumen wuchsen in seinem eigenen Garten in Giverny.
+Kunst|2|Welche Blumen malte Vincent van Gogh mehrfach in einer Vase?|Sonnenblumen;;Tulpen;;Veilchen;;Orchideen|Er wollte damit das Zimmer seines Freundes Gauguin schmücken.
+Kunst|2|Welcher Künstler malte „Der Schrei“?|Edvard Munch;;Paul Klee;;Gustav Klimt;;Ernst Ludwig Kirchner|Der Norweger schuf mehrere Fassungen, eine davon in Pastell.
+Kunst|2|Wer malte „Der Kuss“ mit viel Gold?|Gustav Klimt;;Egon Schiele;;Wassily Kandinsky;;Edgar Degas|Das Gemälde hängt im Schloss Belvedere in Wien.
+Kunst|2|Welche schmelzenden Gegenstände malte Salvador Dalí in seinem berühmtesten Bild?|Uhren;;Kerzen;;Schneemänner;;Telefone|Das Bild ist überraschend klein, kaum größer als ein Schulheft.
+Kunst|2|Welches Motiv malte Albrecht Dürer 1502 fast fotografisch genau als Aquarell?|Einen Feldhasen;;Einen Löwen;;Einen Schwan;;Einen Igel|Das Original liegt in Wien und wird nur selten gezeigt.
+Kunst|3|Welcher Maler schuf den „Wanderer über dem Nebelmeer“?|Caspar David Friedrich;;Carl Spitzweg;;Adolph Menzel;;Philipp Otto Runge|Das Bild ist eine Ikone der Romantik und hängt in Hamburg.
+Kunst|3|Wer malte „Der arme Poet“ in der Dachkammer mit Regenschirm?|Carl Spitzweg;;Caspar David Friedrich;;Max Liebermann;;Franz Marc|Der Maler hatte eigentlich Apotheker gelernt.
+Kunst|2|Welche Farbe haben die berühmten Pferde des Malers Franz Marc?|Blau;;Grün;;Rosa;;Schwarz|Mit Kandinsky gab er den Almanach „Der Blaue Reiter“ heraus.
+Kunst|2|Wer malte „Das Mädchen mit dem Perlenohrgehänge“?|Jan Vermeer;;Rembrandt;;Frans Hals;;Peter Paul Rubens|Es hängt im Mauritshuis in Den Haag.
+Kunst|2|Von wem stammt das riesige Gemälde „Die Nachtwache“ in Amsterdam?|Rembrandt;;Jan Vermeer;;Hieronymus Bosch;;Vincent van Gogh|Eigentlich zeigt es eine Szene am Tag, der Firnis war nachgedunkelt.
+Kunst|2|Welche Suppendosen machte Andy Warhol zu Kunst?|Campbell’s;;Maggi;;Heinz;;Knorr|Er malte 1962 gleich 32 Bilder, für jede Sorte eines.
+Kunst|2|Zu welcher Kunstrichtung zählt Andy Warhol?|Pop-Art;;Barock;;Romantik;;Jugendstil|Sie machte Werbung, Comics und Alltagsdinge zu Kunst.
+Kunst|3|Welcher Künstler verhüllte 1995 gemeinsam mit seiner Frau den Berliner Reichstag?|Christo;;Joseph Beuys;;Gerhard Richter;;Friedensreich Hundertwasser|Rund fünf Millionen Menschen bestaunten das Werk in zwei Wochen.
+Kunst|2|Welcher Künstler aus Wien liebte krumme Linien, bunte Fassaden und Bäume auf Dächern?|Friedensreich Hundertwasser;;Gustav Klimt;;Oskar Kokoschka;;Otto Wagner|Gerade Linien hielt er für gottlos.
+Kunst|3|Welcher Bildhauer schuf „Der Denker“?|Auguste Rodin;;Michelangelo;;Alberto Giacometti;;Henry Moore|Ursprünglich gehörte die Figur zu einem großen Portal, dem Höllentor.
+Kunst|2|Vincent van Gogh war schon zu Lebzeiten ein reicher und gefeierter Maler.|F|Er verkaufte nur sehr wenige Bilder und lebte vom Geld seines Bruders Theo.
+Kunst|1|Eine Skizze ist eine schnelle, einfache Zeichnung.|W|Viele Künstler probieren so ihre Ideen aus, bevor sie zu malen beginnen.
+Kunst|3|Welcher Maler unterteilte seine Bilder in rote, gelbe und blaue Flächen mit schwarzen Linien?|Piet Mondrian;;Joan Miró;;Henri Matisse;;Marc Chagall|Die Muster des Niederländers fanden sich später sogar auf Kleidern wieder.
+Kunst|3|Wie heißt die Maltechnik, bei der ein Bild aus vielen kleinen Farbtupfern entsteht?|Pointillismus;;Kubismus;;Expressionismus;;Dadaismus|Georges Seurat machte sie berühmt; erst aus der Ferne mischen sich die Tupfer im Auge.
+Kunst|3|Ordne die Kunstepochen von der frühesten zur spätesten.|>Gotik;;Renaissance;;Barock;;Impressionismus|Vor der Gotik war in Europa die Romanik verbreitet.
+Kunst|3|Welche dieser Künstler gehören zur italienischen Renaissance?|+Raffael;;+Leonardo da Vinci;;+Michelangelo;;-Rembrandt;;-Claude Monet|Alle drei waren um 1500 aktiv und kannten die Werke der anderen.
+Kunst|2|Wie heißt der anonyme britische Straßenkünstler mit den Schablonenbildern?|Banksy;;Keith Haring;;Damien Hirst;;David Hockney|Ein Bild von ihm zerschredderte sich 2018 direkt nach einer Auktion.
+Sprache und Redewendungen|1|Was bedeutet „Tomaten auf den Augen haben“?|Etwas Offensichtliches nicht sehen;;Sehr hungrig sein;;Eine rote Brille tragen;;Gern im Garten arbeiten|Gemeint sind wohl gerötete, müde Augen.
+Sprache und Redewendungen|1|Was bedeutet „jemandem die Daumen drücken“?|Ihm Glück wünschen;;Ihm wehtun;;Ihn grüßen;;Ihn bezahlen|In England kreuzt man dafür zwei Finger.
+Sprache und Redewendungen|1|Was heißt „Ich verstehe nur Bahnhof“?|Ich verstehe gar nichts;;Ich will verreisen;;Mein Zug hat Verspätung;;Ich arbeite bei der Bahn|Vielleicht stammt der Satz von Soldaten, die nur noch nach Hause wollten.
+Sprache und Redewendungen|1|Welches Tier bindet man jemandem auf, wenn man ihm Unsinn erzählt?|=Bär;;Bären;;Einen Bären;;Ein Bär|Die Redensart ist schon seit Jahrhunderten bekannt.
+Sprache und Redewendungen|1|Was ist gemeint, wenn es „Bindfäden regnet“?|Es regnet sehr stark;;Es nieselt kaum;;Es schneit;;Es wird sonnig|In England fallen dann sprichwörtlich „Katzen und Hunde“ vom Himmel.
+Sprache und Redewendungen|1|Was hat jemand, der „Schmetterlinge im Bauch“ hat?|Er ist verliebt;;Er hat Bauchweh;;Er ist satt;;Er ist wütend|Das Kribbeln kommt von Stoffen, die der Körper bei Aufregung ausschüttet.
+Sprache und Redewendungen|1|Wie geht das Sprichwort weiter: „Wer anderen eine Grube gräbt, …“?|fällt selbst hinein;;braucht einen Spaten;;findet einen Schatz;;wird schmutzig|Der Gedanke steht schon in der Bibel.
+Sprache und Redewendungen|1|Wie geht das Sprichwort weiter: „Der Apfel fällt nicht weit …“?|vom Stamm;;vom Zaun;;vom Haus;;vom Himmel|Man sagt es, wenn Kinder ihren Eltern sehr ähnlich sind.
+Sprache und Redewendungen|1|Wie geht das Sprichwort weiter: „Wenn die Katze aus dem Haus ist, …“?|tanzen die Mäuse auf dem Tisch;;schläft der Hund im Bett;;singen die Vögel im Garten;;bleibt die Milch im Napf|Gemeint ist: Ohne Aufsicht macht jeder, was er will.
+Sprache und Redewendungen|1|Welches Metall ist laut Sprichwort Schweigen?|Gold;;Silber;;Eisen;;Kupfer|Reden kommt im selben Sprichwort nur auf den zweiten Platz.
+Sprache und Redewendungen|1|Was soll man dem „geschenkten Gaul“ nicht tun?|Ins Maul schauen;;Hafer geben;;Den Schweif kämmen;;Einen Namen geben|An den Zähnen kann man das Alter eines Pferdes abschätzen.
+Sprache und Redewendungen|2|Was bedeutet „den Nagel auf den Kopf treffen“?|Genau das Richtige sagen;;Sich verletzen;;Etwas kaputt machen;;Gut handwerken können|Der Ausdruck könnte auch vom Schützen stammen, der die Mitte der Scheibe trifft.
+Sprache und Redewendungen|2|Was bedeutet „ins Fettnäpfchen treten“?|Etwas Peinliches sagen oder tun;;Viel essen;;Beim Kochen kleckern;;Schnell reich werden|In Bauernhäusern stand früher wohl ein Napf mit Stiefelfett am Boden.
+Sprache und Redewendungen|2|Was bedeutet „etwas auf die lange Bank schieben“?|Etwas immer wieder aufschieben;;Geld sparen;;Möbel umstellen;;Eine Pause machen|Der Ausdruck kommt wohl von Akten, die bei Gericht in langen Truhen lagerten.
+Sprache und Redewendungen|2|Was meint man mit „Das ist mir Wurst“?|Es ist mir egal;;Ich habe Hunger;;Das ist lecker;;Das ist zu teuer|In Süddeutschland spricht man es gern „wurscht“ aus.
+Sprache und Redewendungen|2|Was bedeutet „jemandem einen Korb geben“?|Ihn abweisen;;Ihn einladen;;Ihm etwas schenken;;Mit ihm einkaufen|Der Bräutigam soll früher in einem Korb zum Fenster hochgezogen worden sein.
+Sprache und Redewendungen|2|Was bedeutet „den Kopf in den Sand stecken“?|Ein Problem nicht sehen wollen;;Am Strand liegen;;Müde sein;;Etwas suchen|Der Vogel Strauß tut das in Wirklichkeit gar nicht.
+Sprache und Redewendungen|2|Was bedeutet „Schwein gehabt“?|Man hatte Glück;;Man hat gut gegessen;;Man ist schmutzig;;Man war faul|Bei Wettkämpfen soll der Letzte früher ein Ferkel als Trostpreis bekommen haben.
+Sprache und Redewendungen|2|Was ist ein „Drahtesel“?|Ein Fahrrad;;Ein Zaun;;Ein altes Telefon;;Ein Spielzeugtier|Das Wort entstand als Scherz über die Räder mit Metallspeichen.
+Sprache und Redewendungen|2|Was ist ein „Angsthase“ in anderen Worten?|Ein furchtsamer Mensch;;Ein junges Kaninchen;;Ein schneller Läufer;;Ein schlechter Koch|Hasen flüchten bei Gefahr erst im letzten Moment.
+Sprache und Redewendungen|2|Was ist ein „Eselsohr“?|Eine umgeknickte Buchecke;;Eine Pflanze am Teich;;Ein schlechtes Gehör;;Eine Mütze|Freundlicher zum Buch ist ein Lesezeichen.
+Sprache und Redewendungen|2|Was ist ein „Ohrwurm“ in der Umgangssprache?|Eine Melodie, die im Kopf bleibt;;Ein kleiner Kopfhörer;;Ein lauter Ruf;;Ein Schmuckstück|Oft hilft es, das Lied einmal ganz bis zum Ende zu hören.
+Sprache und Redewendungen|2|Woher kommt der „Kater“ im Wort Muskelkater vermutlich?|Vom Wort „Katarrh“;;Von der männlichen Katze;;Von einem Arzt namens Kater;;Vom Wort „Katapult“|Katarrh war früher ein allgemeines Wort für Unwohlsein und Schnupfen.
+Sprache und Redewendungen|1|Welcher Buchstabe kommt im Alphabet direkt nach dem K?|L;;J;;M;;N|Unser Alphabet geht über die Römer und Griechen auf die Phönizier zurück.
+Sprache und Redewendungen|1|Welche dieser Buchstaben sind Vokale?|+A;;+E;;+U;;-K;;-T|Auf Deutsch nennt man sie auch Selbstlaute.
+Sprache und Redewendungen|1|Wie nennt man Wörter wie „laufen“, „essen“ und „singen“?|Verben;;Nomen;;Adjektive;;Artikel|In der Grundschule heißen sie oft Tunwörter.
+Sprache und Redewendungen|1|Welches Satzzeichen steht am Ende einer Frage?|=Fragezeichen;;Ein Fragezeichen;;?;;Das Fragezeichen|Im Spanischen steht zusätzlich ein umgedrehtes am Satzanfang.
+Sprache und Redewendungen|1|Wie lautet die Mehrzahl von „Museum“?|Museen;;Museums;;Museumse;;Museümer|Das Wort bezeichnete ursprünglich einen Ort der Musen, der Göttinnen der Künste.
+Sprache und Redewendungen|1|Welches Wort ist das Gegenteil von „mutig“?|Ängstlich;;Tapfer;;Kühn;;Fröhlich|Gegenteile nennt man in der Sprachwissenschaft Antonyme.
+Sprache und Redewendungen|2|Wie nennt man Wörter mit gleicher oder sehr ähnlicher Bedeutung?|Synonyme;;Antonyme;;Pronomen;;Anagramme|Ein Beispiel sind „Sonnabend“ und „Samstag“.
+Sprache und Redewendungen|2|Wie nennt man ein Wort wie „Otto“, das rückwärts gelesen gleich bleibt?|Palindrom;;Akronym;;Reim;;Synonym|Sehr lang ist das Beispiel „Reliefpfeiler“.
+Sprache und Redewendungen|2|Wie viele Fälle hat die deutsche Sprache bei Nomen?|Vier;;Zwei;;Sechs;;Acht|Finnisch kommt auf etwa 15 davon.
+Sprache und Redewendungen|2|Welcher Fall antwortet auf die Frage „Wessen?“?|Genitiv;;Dativ;;Akkusativ;;Nominativ|Ein bekannter Buchtitel macht sich darüber lustig, dass er seltener wird.
+Sprache und Redewendungen|1|Was heißt „Danke“ auf Englisch?|=Thank you;;Thanks;;Thankyou;;Thank you very much|Das deutsche und das englische Wort haben denselben Ursprung.
+Sprache und Redewendungen|1|Was bedeutet das französische Wort „Merci“?|Danke;;Bitte;;Hallo;;Tschüss|Auch in der Schweiz bedankt man sich auf Deutsch oft so.
+Sprache und Redewendungen|1|Was bedeutet das spanische Wort „Hola“?|Hallo;;Welle;;Danke;;Gute Nacht|Das H am Anfang spricht man im Spanischen nicht aus.
+Sprache und Redewendungen|2|In welcher Sprache begrüßt man sich mit „Merhaba“?|Türkisch;;Finnisch;;Polnisch;;Portugiesisch|Das Wort kam aus dem Arabischen.
+Sprache und Redewendungen|2|In welcher Sprache sagt man „Dobry dzień“ für „Guten Tag“?|Polnisch;;Ungarisch;;Griechisch;;Schwedisch|Verwandte Grüße gibt es in fast allen slawischen Sprachen.
+Sprache und Redewendungen|2|Was bedeutet das italienische Wort „Ciao“ ursprünglich?|Diener oder Sklave;;Sonne;;Guter Freund;;Auf See|Es kommt aus Venedig und hieß etwa „Ich bin dein Diener“, ähnlich wie „Servus“.
+Sprache und Redewendungen|2|Aus welcher Sprache kommt das Wort „Servus“?|Latein;;Ungarisch;;Tschechisch;;Italienisch|Es bedeutet eigentlich „Diener“.
+Sprache und Redewendungen|2|In welchen Ländern ist Deutsch eine Amtssprache?|+Österreich;;+Liechtenstein;;+Luxemburg;;-Dänemark;;-Tschechien|Auch in Teilen Italiens und Belgiens gilt es vor Ort als Amtssprache.
+Sprache und Redewendungen|3|Zu welcher Sprachfamilie gehört das Ungarische?|Uralische Sprachen;;Slawische Sprachen;;Romanische Sprachen;;Germanische Sprachen|Damit ist es entfernt mit dem Finnischen verwandt.
+Sprache und Redewendungen|2|Welche Sprachen haben sich aus dem Lateinischen entwickelt?|+Spanisch;;+Französisch;;+Rumänisch;;-Schwedisch;;-Russisch|Man nennt sie romanische Sprachen.
+Sprache und Redewendungen|3|Welche Kunstsprache erfand Ludwik Zamenhof im Jahr 1887?|=Esperanto|Der Name heißt in dieser Sprache „Hoffender“.
+Sprache und Redewendungen|2|Welche Schrift benutzt man für Russisch und Bulgarisch?|Kyrillische Schrift;;Lateinische Schrift;;Arabische Schrift;;Hebräische Schrift|Benannt ist sie nach dem Gelehrten Kyrill.
+Sprache und Redewendungen|2|In welche Richtung schreibt man Arabisch?|Von rechts nach links;;Von links nach rechts;;Von unten nach oben;;In Spiralen|Zahlen schreibt man dabei trotzdem wie wir von links nach rechts.
+Sprache und Redewendungen|3|Welches ist der letzte Buchstabe des griechischen Alphabets?|Omega;;Zeta;;Sigma;;Delta|Darum steht das Zeichen oft sinnbildlich für das Ende.
+Sprache und Redewendungen|2|Das Wort „Handy“ für Mobiltelefon benutzen auch Engländer so.|F|In England sagt man „mobile phone“, und „handy“ heißt dort „praktisch“.
+Sprache und Redewendungen|2|Das deutsche Wort „Kindergarten“ wird auch im Englischen benutzt.|W|Auswanderer brachten Idee und Wort im 19. Jahrhundert in die USA.
+Sprache und Redewendungen|1|Im Deutschen schreibt man alle Nomen groß.|W|Unter den großen Sprachen ist das heute eine echte Besonderheit.
+Sprache und Redewendungen|1|„Schnell“ und „flink“ bedeuten genau das Gegenteil.|F|Beide beschreiben, dass sich jemand rasch bewegt.
+Sprache und Redewendungen|3|Aus welcher Sprache stammt das Wort „Ketchup“ wahrscheinlich ursprünglich?|Aus einem chinesischen Dialekt;;Aus dem Isländischen;;Aus dem Latein;;Aus dem Griechischen|Gemeint war zuerst eine würzige Fischsoße ohne Tomaten.
+Sprache und Redewendungen|3|Aus welcher Sprache kommen die Wörter „Zucker“ und „Kaffee“ über Umwege?|Arabisch;;Russisch;;Finnisch;;Keltisch|Auch „Algebra“ und „Matratze“ haben dort ihre Wurzeln.
+Sprache und Redewendungen|3|Aus welcher Sprache stammt das Wort „Sauna“?|=Finnisch;;Finnische Sprache|In dem Land gibt es Millionen davon.
+Sprache und Redewendungen|3|Was bedeutet das lateinische „carpe diem“?|Nutze den Tag;;Hüte dich vor dem Hund;;Im Wein liegt Wahrheit;;Ich kam und siegte|Der Spruch stammt vom römischen Dichter Horaz.
+Sprache und Redewendungen|3|Wofür steht die Abkürzung „etc.“?|Et cetera;;Ex tempore;;Et tu, Caesar;;Extra centum|Auf Deutsch heißt das „und das Übrige“, also „und so weiter“.
+Sprache und Redewendungen|2|Wofür steht die Abkürzung „z. B.“?|Zum Beispiel;;Zur Beratung;;Zum Briefkasten;;Zu Besuch|Nach jedem Punkt gehört eigentlich ein kleiner Abstand.
+Sprache und Redewendungen|1|Welche Farbe wird man sprichwörtlich vor Neid?|Grün;;Blau;;Weiß;;Orange|Neben Grün gibt es dafür auch die Farbe Gelb.
+Sprache und Redewendungen|1|Welche Farbe trägt man sprichwörtlich als Brille, wenn man alles zu schön sieht?|Rosarot;;Dunkelgrün;;Himmelblau;;Pechschwarz|Verliebten sagt man sie besonders oft nach.
+Sprache und Redewendungen|2|Welchen Tag macht man „blau“, wenn man blaumacht?|Einen Arbeits- oder Schultag;;Einen Geburtstag;;Einen Feiertag;;Den Neujahrstag|Eine Erklärung führt das Wort auf das Jiddische zurück.
+Sprache und Redewendungen|3|Wie nennt man eine Übertreibung wie „tausendmal gesagt“ in der Stilkunde?|Hyperbel;;Metapher;;Alliteration;;Ironie|Der Fachbegriff kommt aus dem Griechischen.
+Sprache und Redewendungen|2|Wie nennt man Wortfolgen mit gleichem Anfangslaut wie „Milch macht müde Männer munter“?|Alliteration;;Endreim;;Palindrom;;Metapher|Die Werbung liebt sie, weil man sie sich gut merken kann.
+Mythologie|1|Welche Haare hat die Gorgone Medusa auf dem Kopf?|Schlangen;;Stroh;;Federn;;Flammen|Wer sie ansah, wurde der Sage nach zu Stein.
+Mythologie|1|Wie viele Augen hat ein Zyklop?|~1;;0;;10;;1;;Augen|Odysseus blendete den Zyklopen Polyphem und entkam unter einem Schaf.
+Mythologie|1|Welche Waffe trägt der Meeresgott Poseidon?|Einen Dreizack;;Eine Keule;;Einen Bogen;;Einen Hammer|Der Sage nach konnte er damit Erdbeben auslösen.
+Mythologie|1|Welche Waffe gehört dem Gott Thor?|Ein Hammer;;Ein Speer;;Eine Sichel;;Ein Dreizack|Er heißt Mjölnir und kehrt nach jedem Wurf zurück.
+Mythologie|2|Welcher Wochentag ist nach dem germanischen Donnergott benannt?|=Donnerstag|Im Englischen steckt in „Thursday“ der Name Thor.
+Mythologie|2|Wie heißt der höchste Gott der nordischen Sagen?|Odin;;Loki;;Balder;;Freyr|Sein achtbeiniges Pferd heißt Sleipnir, und Raben flogen für ihn täglich um die Welt.
+Mythologie|3|Wie heißen die beiden Raben Odins?|Hugin und Munin;;Fenrir und Garm;;Romulus und Remus;;Kastor und Pollux|Ihre Namen stehen für Gedanke und Erinnerung.
+Mythologie|2|Wie heißt die große Halle, in die gefallene Wikingerkrieger kommen sollten?|Walhall;;Olymp;;Avalon;;Elysium|Der Bau bei Regensburg mit ähnlichem Namen ist eine Ruhmeshalle.
+Mythologie|2|Welcher nordische Gott ist für seine Listen und Streiche bekannt?|Loki;;Thor;;Tyr;;Heimdall|Er kann seine Gestalt verwandeln, zum Beispiel in einen Lachs.
+Mythologie|2|Welche Göttin der Weisheit gab einer europäischen Hauptstadt ihren Namen?|Athene;;Aphrodite;;Artemis;;Demeter|Sie schenkte der Stadt der Sage nach den Olivenbaum.
+Mythologie|2|Welcher Gott schießt mit Pfeilen, die verliebt machen?|Amor;;Mars;;Merkur;;Vulkan|Bei den Griechen hieß er Eros.
+Mythologie|2|Wie hieß der griechische Götterbote mit den Flügelschuhen?|Hermes;;Ares;;Hephaistos;;Dionysos|Er beschützte auch Reisende, Kaufleute und sogar Diebe.
+Mythologie|2|Wie hieß der römische Gott des Krieges?|Mars;;Jupiter;;Neptun;;Apollo|Nach ihm sind ein Planet und ein Monat benannt.
+Mythologie|2|Welcher römische Gott entspricht dem griechischen Zeus?|Jupiter;;Mars;;Saturn;;Vulkan|Der größte Planet unseres Sonnensystems trägt seinen Namen.
+Mythologie|3|Wie heißt die Frau des Zeus?|Hera;;Persephone;;Aphrodite;;Gaia|Ihr heiliges Tier war der Pfau.
+Mythologie|2|Über welches Reich herrschte Hades?|Die Unterwelt;;Das Meer;;Den Himmel;;Den Wald|Er entführte Persephone, und so erklärten sich die Griechen den Winter.
+Mythologie|2|Wie heißt der mehrköpfige Hund, der den Eingang der Unterwelt bewacht?|Zerberus;;Minotaurus;;Fenris;;Hydra|Strenge Türsteher nennt man noch heute nach ihm.
+Mythologie|1|Welche zwei Wesen stecken im Minotaurus?|Mensch und Stier;;Mensch und Pferd;;Löwe und Adler;;Mensch und Fisch|Er lebte in einem Labyrinth auf Kreta.
+Mythologie|1|Welche zwei Wesen stecken in einem Zentaur?|Mensch und Pferd;;Mensch und Ziege;;Löwe und Schlange;;Adler und Stier|Der weise Cheiron soll viele griechische Helden erzogen haben.
+Mythologie|2|Womit fand Theseus den Weg aus dem Labyrinth?|Mit einem Faden;;Mit einer Karte;;Mit Brotkrumen;;Mit einer Fackel|Die Königstochter Ariadne hatte ihm den Trick verraten.
+Mythologie|2|Was passierte mit den Flügeln des Ikarus?|Das Wachs schmolz in der Sonne;;Sie wurden gestohlen;;Sie froren ein;;Ein Adler zerriss sie|Sein Vater Dädalus hatte ihn vor dem zu hohen Flug gewarnt.
+Mythologie|2|Wie viele Aufgaben musste Herakles für den König Eurystheus lösen?|~12;;1;;50;;1;;Aufgaben|Zu ihnen gehörte auch das Ausmisten eines riesigen Stalls.
+Mythologie|2|Was versteckten die Griechen im hölzernen Trojanischen Pferd?|Krieger;;Gold;;Getreide;;Tiere|Heute nennt man auch getarnte Schadprogramme am Computer „Trojaner“.
+Mythologie|3|Was suchten Jason und die Argonauten?|Das Goldene Vlies;;Den Heiligen Gral;;Den Stein der Weisen;;Das Trojanische Pferd|Gemeint ist das Fell eines goldenen Widders.
+Mythologie|3|Was musste Sisyphos in der Unterwelt immer wieder tun?|Einen Felsen bergauf rollen;;Wasser aus dem Meer schöpfen;;Sand zählen;;Ein Tor bewachen|Eine endlose, vergebliche Mühe nennt man deshalb Sisyphusarbeit.
+Mythologie|2|Was fand man am Ende noch in der Büchse der Pandora?|Die Hoffnung;;Einen Ring;;Die Sonne;;Einen Schlüssel|Zuvor waren alle Übel der Welt daraus entwichen.
+Mythologie|2|Was geschah mit allem, was König Midas berührte?|Es wurde zu Gold;;Es wurde zu Eis;;Es verschwand;;Es fing Feuer|Dummerweise galt das auch für sein Essen.
+Mythologie|2|Der Titan Atlas musste der Sage nach den Himmel tragen.|W|Später benannte man Sammlungen von Landkarten nach ihm.
+Mythologie|2|Der Phönix ist ein Vogel, der aus seiner Asche neu entsteht.|W|Er ist deshalb ein Zeichen für einen neuen Anfang.
+Mythologie|2|Die Sirenen lockten Seefahrer mit herrlichem Essen an.|F|Sie sangen so schön, dass Odysseus sich an den Mast binden ließ.
+Mythologie|3|Welcher altägyptische Gott hat den Kopf eines Schakals?|Anubis;;Horus;;Thot;;Sobek|Er galt als Beschützer der Toten und der Mumien.
+Mythologie|3|Welche altägyptische Göttin wird als Katze dargestellt?|Bastet;;Isis;;Hathor;;Nut|In ihrer Stadt Bubastis wurden Tausende Katzenmumien gefunden.
+Berufe|1|Wer repariert undichte Wasserrohre im Haus?|Klempner;;Schreiner;;Maler;;Dachdecker|Je nach Gegend heißt der Beruf auch Installateur, Spengler oder Flaschner.
+Berufe|1|Wer backt Brötchen und steht dafür oft mitten in der Nacht auf?|Bäcker;;Metzger;;Gärtner;;Optiker|Deutschland ist bekannt für seine riesige Auswahl an Brotsorten.
+Berufe|1|Welcher Beruf fegt Kamine und gilt als Glücksbringer?|=Schornsteinfeger;;Schornsteinfegerin;;Kaminkehrer;;Kaminfeger;;Rauchfangkehrer;;Essenkehrer|Er schützte die Häuser vor Bränden und brachte so wirklich Glück.
+Berufe|1|Wer schneidet anderen Menschen die Haare?|Friseur;;Schneider;;Optiker;;Juwelier|Früher zogen Barbiere oft auch noch Zähne.
+Berufe|1|Welches Handwerkszeug benutzt eine Zimmerin besonders oft?|Hammer und Säge;;Nadel und Faden;;Schere und Kamm;;Kelle und Schneebesen|Sie baut zum Beispiel die Holzgerüste für Dächer.
+Berufe|1|Wer verkauft Brillen und passt sie an?|Optiker;;Akustiker;;Apotheker;;Juwelier|Schon vor über 700 Jahren gab es in Italien Lesehilfen für die Augen.
+Berufe|1|Was stellt ein Tischler vor allem her?|Möbel aus Holz;;Torten;;Schuhe;;Schmuck|In Süddeutschland nennt man denselben Beruf Schreiner.
+Berufe|1|Wo arbeitet eine Kapitänin?|Auf einem Schiff;;In einer Bäckerei;;Im Bergwerk;;In der Bibliothek|Auch im Flugzeug-Cockpit gibt es diesen Titel.
+Berufe|1|Wer hilft kranken Tieren?|Tierärztin;;Zahnärztin;;Försterin;;Metzgerin|Um den Beruf auszuüben, muss man mehrere Jahre studieren.
+Berufe|1|Welche dieser Berufe haben direkt mit Essen zu tun?|+Koch;;+Konditor;;+Metzger;;-Maurer;;-Schlosser|Eine lange weiße Kochmütze heißt auf Französisch „toque“.
+Berufe|2|Was hält ein Imker?|Bienen;;Schafe;;Pferde;;Hühner|Mit Rauch werden die Insekten ruhiger, wenn der Stock geöffnet wird.
+Berufe|2|Was stellt ein Winzer her?|Wein;;Käse;;Wurst;;Kerzen|In den Weinbergen beginnt die Lese meist im Spätsommer oder Herbst.
+Berufe|2|Was baute oder reparierte ein Böttcher?|Fässer;;Schuhe;;Uhren;;Dächer|Vom gleichen Beruf kommen die Namen Büttner, Küfer und Schäffler.
+Berufe|2|Was stellte ein Wagner früher her?|Räder und Wagen;;Musikinstrumente;;Töpfe;;Seile|Heute lebt der Beruf vor allem als häufiger Nachname weiter.
+Berufe|2|Woran arbeitete ein Küster?|An der Pflege der Kirche;;An der Küste als Lotse;;In der Schmiede;;In der Mühle|Oft läutete er auch die Glocken; anderswo heißt er Mesner.
+Berufe|2|Was tut eine Dolmetscherin?|Sie übersetzt Gesprochenes;;Sie malt Porträts;;Sie prüft Rechnungen;;Sie leitet ein Orchester|Beim Simultandolmetschen hört und spricht sie gleichzeitig.
+Berufe|2|Was prüft und stimmt ein Klavierstimmer?|Die Tonhöhe der Saiten;;Die Farbe der Tasten;;Die Notenblätter;;Die Lautstärke des Raums|Ein Klavier hat über 200 Saiten.
+Berufe|2|Was macht eine Kfz-Mechatronikerin?|Sie repariert Autos;;Sie baut Häuser;;Sie programmiert Spiele;;Sie prüft Lebensmittel|„Kfz“ ist die Abkürzung für Kraftfahrzeug.
+Berufe|2|Welche Fachärztin behandelt vor allem Kinder?|Pädiaterin;;Dermatologin;;Kardiologin;;Radiologin|Das Wort beruht auf dem griechischen Wort für Kind.
+Berufe|2|Um welches Organ kümmert sich ein Dermatologe?|Um die Haut;;Um das Herz;;Um die Lunge;;Um die Leber|Er untersucht auch Haare und Nägel.
+Berufe|2|Was macht ein Steinmetz?|Er bearbeitet Naturstein;;Er schlachtet Tiere;;Er schleift Brillengläser;;Er verlegt Kabel|Am Kölner Dom gibt es dafür eine eigene Werkstatt, die Dombauhütte.
+Berufe|2|Was leitet ein Dirigent?|Ein Orchester;;Ein Bergwerk;;Einen Bahnhof;;Einen Bauernhof|Den Taktstock gibt es so erst seit dem 19. Jahrhundert.
+Berufe|2|Was stellt eine Goldschmiedin her?|Schmuck;;Münzautomaten;;Türen;;Kochtöpfe|Ein kleiner Stempel im Ring verrät den Goldgehalt.
+Berufe|3|Was untersucht ein Numismatiker?|Münzen;;Briefmarken;;Schmetterlinge;;Fossilien|Briefmarkenkunde heißt dagegen Philatelie.
+Berufe|3|Was macht ein Restaurator im Museum?|Er erhält und repariert alte Werke;;Er kocht für die Gäste;;Er verkauft Karten;;Er baut neue Säle|Manchmal findet er unter einem Gemälde ein zweites, älteres Bild.
+Berufe|3|Was machte eine Marketenderin?|Sie verkaufte Soldaten Waren;;Sie malte Karten;;Sie webte Teppiche;;Sie leitete ein Kloster|Bertolt Brechts „Mutter Courage“ übt diesen Beruf aus.
+Berufe|2|Eine Hebamme hilft bei der Geburt von Babys.|W|Auch Männer können diesen Beruf ergreifen.
+Berufe|2|Ein Apotheker stellt auch heute noch manche Arzneien selbst her.|W|Salben auf Rezept werden oft direkt im Labor der Apotheke gemischt.
+Berufe|1|Ein Gärtner arbeitet vor allem mit Metall und Schweißgerät.|F|Er pflanzt, gießt und schneidet Blumen, Bäume und Sträucher.
+Berufe|2|Ein Lotse steuert Touristen durch Museen.|F|Er kennt schwierige Gewässer und berät die Kapitäne großer Schiffe.
+Berufe|2|Was ist in Deutschland die richtige Reihenfolge im Handwerk?|>Lehrling;;Geselle;;Meister|Wandernde Gesellen heißen auch „auf der Walz“.
+Verkehr und Fahrzeuge|1|Bei welcher Ampelfarbe dürfen Fußgänger gehen?|Grün;;Rot;;Gelb;;Blau|Die erste Verkehrsampel leuchtete 1868 in London mit Gaslicht.
+Verkehr und Fahrzeuge|1|Wie viele Räder hat ein Fahrrad normalerweise?|=2;;Zwei;;2 Räder;;Zwei Räder|Das Wort „bicycle“ bedeutet im Englischen genau das: Zweirad.
+Verkehr und Fahrzeuge|1|Womit warnt man beim Radfahren andere durch ein helles Geräusch?|Mit der Klingel;;Mit dem Pedal;;Mit der Kette;;Mit dem Ständer|In Deutschland ist sie am Fahrrad Pflicht.
+Verkehr und Fahrzeuge|1|Welche Farbe haben Feuerwehrautos in Deutschland meistens?|Rot;;Blau;;Weiß;;Grün|In manchen Orten in den USA fahren auch gelbgrüne Wagen.
+Verkehr und Fahrzeuge|1|Welches Fahrzeug fährt unter der Stadt durch Tunnel?|U-Bahn;;Straßenbahn;;Seilbahn;;Doppeldeckerbus|Die älteste der Welt eröffnete 1863 in London.
+Verkehr und Fahrzeuge|1|Was solltest du zum Schutz beim Radfahren auf dem Kopf tragen?|Helm;;Zylinder;;Mütze;;Stirnband|Nach einem Sturz sollte man ihn austauschen, auch wenn man nichts sieht.
+Verkehr und Fahrzeuge|1|Was muss man im Auto vor der Fahrt anlegen?|Sicherheitsgurt;;Handschuhe;;Schal;;Schwimmweste|Der moderne Dreipunktgurt wurde 1959 bei Volvo entwickelt.
+Verkehr und Fahrzeuge|1|Welches Fahrzeug kann senkrecht starten und in der Luft stehen?|Hubschrauber;;Segelflugzeug;;Passagierjet;;Propellerflugzeug|Das Fachwort Helikopter bedeutet etwa „Schraubenflügel“.
+Verkehr und Fahrzeuge|1|Womit steuert man ein Segelboot im Wasser?|Mit dem Ruder;;Mit dem Anker;;Mit der Hupe;;Mit dem Mast|Der hölzerne Griff daran heißt Pinne.
+Verkehr und Fahrzeuge|1|Welches Fahrzeug sammelt den Müll vor den Häusern ein?|Müllwagen;;Kran;;Betonmischer;;Mähdrescher|Eine Presse im Inneren drückt den Abfall eng zusammen.
+Verkehr und Fahrzeuge|1|Wie heißt der Weg mit weißen Streifen, auf dem Fußgänger Vorrang haben?|Zebrastreifen;;Mittelstreifen;;Standstreifen;;Tigerweg|Ein blaues Schild mit einem Fußgänger macht auf ihn aufmerksam.
+Verkehr und Fahrzeuge|2|Auf welcher Straßenseite fährt man in Großbritannien?|Links;;Rechts;;In der Mitte;;Je nach Wochentag|Auch in Australien, Japan und Indien gilt das so.
+Verkehr und Fahrzeuge|2|Was bedeutet ein rundes Schild mit rotem Rand und einer 30 darin?|Höchstens 30 km/h;;Mindestens 30 km/h;;Noch 30 Kilometer;;30 Parkplätze|Vor Schulen und Kindergärten sieht man es besonders oft.
+Verkehr und Fahrzeuge|2|Was bedeutet die Regel „rechts vor links“?|Wer von rechts kommt, hat Vorfahrt;;Man muss rechts parken;;Man darf nur rechts abbiegen;;Man überholt nur rechts|Sie gilt an Kreuzungen ohne Schilder und Ampeln.
+Verkehr und Fahrzeuge|2|Welche Farbe hat der Hintergrund von Autobahnschildern in Deutschland?|Blau;;Grün;;Gelb;;Braun|In der Schweiz und in Italien sind sie dagegen grün.
+Verkehr und Fahrzeuge|2|Für welche Stadt steht das Autokennzeichen „M“?|München;;Mainz;;Magdeburg;;Mannheim|Ein einzelner Buchstabe steht meist für eine besonders große Stadt.
+Verkehr und Fahrzeuge|2|Welche Stadt hat das Autokennzeichen „HH“?|=Hamburg|Der Doppelbuchstabe erinnert an die Hansestadt.
+Verkehr und Fahrzeuge|3|Für welche Stadt steht das Autokennzeichen „L“?|Leipzig;;Lübeck;;Ludwigshafen;;Leverkusen|Lübeck zeigt mit „HL“ noch heute seine Hansegeschichte.
+Verkehr und Fahrzeuge|2|Für welches Land steht das Autokennzeichen „CH“?|Schweiz;;China;;Chile;;Tschechien|Es steht für den lateinischen Namen „Confoederatio Helvetica“.
+Verkehr und Fahrzeuge|2|Wie heißt der schnellste Zugtyp der Deutschen Bahn?|ICE;;TGV;;S-Bahn;;Regionalexpress|Seit 1991 fährt er planmäßig durch Deutschland.
+Verkehr und Fahrzeuge|3|Wie heißt der Hochgeschwindigkeitszug aus Japan?|Shinkansen;;Transrapid;;Thalys;;Eurostar|Die erste Strecke wurde kurz vor den Olympischen Spielen 1964 eröffnet.
+Verkehr und Fahrzeuge|2|Durch welchen Tunnel fährt der Zug von Frankreich nach England?|Eurotunnel;;Gotthardtunnel;;Elbtunnel;;Brennertunnel|Er ist rund 50 Kilometer lang und verläuft unter dem Ärmelkanal.
+Verkehr und Fahrzeuge|2|Welche Seite eines Schiffes heißt „Backbord“?|Links;;Rechts;;Vorne;;Hinten|Nachts erkennt man sie an einem roten Licht.
+Verkehr und Fahrzeuge|3|Welche Farbe hat das Positionslicht auf der Steuerbordseite?|Grün;;Rot;;Weiß;;Blau|Auch an den Flügeln von Flugzeugen gilt diese Regel.
+Verkehr und Fahrzeuge|2|Wie heißt der vordere Teil eines Schiffes?|Bug;;Heck;;Kiel;;Reling|Früher schmückten ihn oft geschnitzte Galionsfiguren.
+Verkehr und Fahrzeuge|2|In welcher Einheit gibt man die Geschwindigkeit von Schiffen an?|Knoten;;Faden;;Hertz;;Bar|Früher zählte man wirklich die Knoten an einer ausgeworfenen Leine.
+Verkehr und Fahrzeuge|2|Woran erkennt man auf der Straße einen Krankenwagen im Einsatz?|Blaulicht und Martinshorn;;Gelbes Licht;;Weiße Fahne;;Dauerndes Hupen|Dann müssen alle anderen sofort Platz machen.
+Verkehr und Fahrzeuge|2|Was bildet man bei stockendem Verkehr auf der Autobahn für Helfer?|Rettungsgasse;;Fahrgemeinschaft;;Umleitung;;Wagenburg|Autos auf der linken Spur fahren nach links, alle anderen nach rechts.
+Verkehr und Fahrzeuge|3|Was bedeutet die Abkürzung „TÜV“?|Technischer Überwachungsverein;;Täglicher Überlandverkehr;;Tübinger Verkehrsamt;;Technische Übung für Verkehr|Seine Wurzeln liegen in der Prüfung von Dampfkesseln.
+Verkehr und Fahrzeuge|3|Wer baute 1885 den ersten Motorwagen mit drei Rädern?|Carl Benz;;Henry Ford;;Rudolf Diesel;;Ferdinand Porsche|Seine Frau Bertha machte 1888 damit die erste Fernfahrt.
+Verkehr und Fahrzeuge|3|Welches Auto wurde ab 1908 als „Tin Lizzie“ berühmt?|Ford Modell T;;VW Käfer;;Fiat 500;;Rolls-Royce Silver Ghost|Durch die Fließbandfertigung wurde es für viele bezahlbar.
+Verkehr und Fahrzeuge|1|Welches Auto von Volkswagen hat den Namen eines Insekts?|Käfer;;Golf;;Polo;;Passat|Über 21 Millionen Stück wurden von ihm gebaut.
+Verkehr und Fahrzeuge|1|Elektroautos tanken Benzin.|F|Sie laden ihren Akku mit Strom an einer Ladesäule oder zu Hause.
+Verkehr und Fahrzeuge|2|Ein Segelflugzeug kann ohne Motor stundenlang fliegen.|W|Es nutzt aufsteigende warme Luft, die sogenannte Thermik.
+Verkehr und Fahrzeuge|2|Ein Tandem ist ein Boot für zwei Personen.|F|Es ist ein Fahrrad, auf dem zwei Menschen hintereinander treten.
+Verkehr und Fahrzeuge|2|Das Reifenprofil hilft, Wasser zwischen Reifen und Straße abzuleiten.|W|In Deutschland sind bei Autos mindestens 1,6 Millimeter Tiefe vorgeschrieben.
+Verkehr und Fahrzeuge|2|Ordne die Verkehrsmittel nach ihrer üblichen Geschwindigkeit, das langsamste zuerst.|>Fußgänger;;Fahrrad;;ICE;;Passagierflugzeug|Ein Verkehrsflugzeug erreicht im Reiseflug rund 900 km/h.
+Verkehr und Fahrzeuge|2|Wie schnell darf man in Deutschland innerorts normalerweise höchstens fahren?|~50;;10;;130;;1;;km/h|Seit 1957 gilt diese Grenze in der Bundesrepublik.
+Spiele und Spielzeug|1|Wie viele Augen hat die höchste Seite eines normalen Würfels?|Sechs;;Fünf;;Acht;;Zehn|Gegenüberliegende Seiten ergeben zusammen immer sieben.
+Spiele und Spielzeug|1|Welche Zahl muss man bei „Mensch ärgere Dich nicht“ würfeln, um eine Figur herauszusetzen?|Sechs;;Eins;;Drei;;Zwei|Josef Friedrich Schmidt erfand das Spiel in München.
+Spiele und Spielzeug|1|Was sucht man beim Memory-Spiel?|Gleiche Bildpaare;;Den kürzesten Weg;;Versteckte Wörter;;Die höchste Karte|Kinder schlagen dabei oft sogar Erwachsene.
+Spiele und Spielzeug|1|Was ruft man bei UNO, wenn man nur noch eine Karte hat?|UNO;;Stopp;;Fertig;;Bingo|Das Wort bedeutet auf Italienisch und Spanisch „eins“.
+Spiele und Spielzeug|1|Wie heißen die ineinandergreifenden Teile, aus denen man ein Bild zusammensetzt?|Puzzleteile;;Dominosteine;;Murmeln;;Spielkegel|Die ersten entstanden im 18. Jahrhundert aus zersägten Landkarten.
+Spiele und Spielzeug|1|Welche Figur muss man beim Schach matt setzen?|Den König;;Die Dame;;Den Turm;;Den Bauern|Das Wort „Schachmatt“ geht auf das Persische zurück.
+Spiele und Spielzeug|1|Welche zwei Farben haben die Felder auf einem Schachbrett meistens?|Schwarz und Weiß;;Rot und Grün;;Blau und Gelb;;Grau und Rosa|Rechts unten muss vor jedem Spieler ein helles Feld liegen.
+Spiele und Spielzeug|2|Mit wie vielen Bauern beginnt jeder Spieler beim Schach?|Acht;;Sechs;;Zehn;;Zwölf|Erreicht einer die letzte Reihe, darf er sich verwandeln.
+Spiele und Spielzeug|2|Welche Schachfigur kann am weitesten in alle Richtungen ziehen?|Dame;;König;;Springer;;Läufer|Früher durfte sie nur ein einziges Feld weit ziehen.
+Spiele und Spielzeug|3|Bei welchem Zug bewegt man im Schach zwei eigene Figuren gleichzeitig?|=Rochade;;Rochieren;;Bei der Rochade|Beteiligt sind immer der König und ein Turm.
+Spiele und Spielzeug|1|Welches Handzeichen gewinnt bei „Schnick, Schnack, Schnuck“ gegen den Stein?|Papier;;Schere;;Ein anderer Stein;;Kein Zeichen|Es wickelt den Stein einfach ein.
+Spiele und Spielzeug|1|Womit spielt man beim Kegeln oder Bowling?|Mit einer Kugel;;Mit einem Schläger;;Mit Karten;;Mit einem Seil|Beim Kegeln stehen neun, beim Bowling zehn Figuren am Ende der Bahn.
+Spiele und Spielzeug|1|Welches Spielzeug lässt man an einer Schnur im Wind steigen?|Drachen;;Kreisel;;Jo-Jo;;Murmel|Schon vor über 2.000 Jahren gab es solche Geräte in China.
+Spiele und Spielzeug|1|Wie heißt das Spielzeug, das an einer Schnur auf und ab rollt?|=Jo-Jo;;Jojo;;Yo-Yo;;Yoyo;;Jo Jo|Astronauten haben es sogar in der Schwerelosigkeit getestet.
+Spiele und Spielzeug|1|Was macht man beim Spiel „Blinde Kuh“?|Mit verbundenen Augen jemanden fangen;;Eine Kuh melken;;Tiere nachmachen;;Mit einem Ball werfen|Gespielt wurde es schon vor Jahrhunderten, auch von Erwachsenen.
+Spiele und Spielzeug|1|Worauf hüpft man bei „Himmel und Hölle“ auf dem Gehweg?|Auf Kästchen aus Kreide;;Auf Kissen;;Auf Reifen;;Auf Steinen|Ein geworfener Stein zeigt, welches Feld man überspringen muss.
+Spiele und Spielzeug|1|Was fehlt einem Mitspieler bei der „Reise nach Jerusalem“, wenn die Musik stoppt?|Ein Stuhl;;Ein Ball;;Eine Karte;;Ein Hut|In jeder Runde wird einer weggenommen.
+Spiele und Spielzeug|1|Womit schlägt man beim Topfschlagen auf den Topf?|Mit einem Kochlöffel;;Mit einem Regenschirm;;Mit einem Schuh;;Mit einem Buch|„Heiß“ und „kalt“ rufen die anderen, um zu helfen.
+Spiele und Spielzeug|2|Welche Karte ist im Skat unter den Bauern die höchste?|Kreuz-Bube;;Herz-Bube;;Karo-Bube;;Pik-Bube|Man nennt ihn auch den „Alten“.
+Spiele und Spielzeug|3|In welcher deutschen Stadt entstand um 1810 das Skatspiel?|Altenburg;;Köln;;Stralsund;;Freiburg|Dort gibt es bis heute eine Spielkartenfabrik und einen Skatbrunnen.
+Spiele und Spielzeug|2|Welche Symbole gibt es im französischen Kartenblatt?|+Herz;;+Pik;;+Karo;;-Eichel;;-Schellen|Kreuz ist das vierte Zeichen im Bunde.
+Spiele und Spielzeug|2|Was baut man bei „Die Siedler von Catan“ mit Rohstoffen?|Straßen und Siedlungen;;Raketen;;Schiffsmotoren;;Pyramiden|Klaus Teuber erfand das Spiel, das 1995 Spiel des Jahres wurde.
+Spiele und Spielzeug|2|Wie heißt bei Monopoly die teuerste Straße in der deutschen Ausgabe?|Schlossallee;;Parkstraße;;Badstraße;;Goethestraße|In der ersten US-Ausgabe hießen die Felder nach Straßen in Atlantic City.
+Spiele und Spielzeug|2|Welche Farbe haben die beiden billigsten Straßen bei Monopoly?|Braun oder Violett;;Rot;;Grün;;Gelb|Es sind in Deutschland die Badstraße und die Turmstraße.
+Spiele und Spielzeug|2|Wen jagen die Detektive im Spiel „Scotland Yard“?|Mister X;;Professor Moriarty;;Jack Black;;Doktor Bibber|Seine Verkehrsmittel verrät er, seinen Standort nur ab und zu.
+Spiele und Spielzeug|3|Wie viele kleine Farbflächen hat ein klassischer Zauberwürfel?|~54;;10;;200;;2;;Flächen|Auf sechs Seiten gibt es je neun bunte Felder.
+Spiele und Spielzeug|2|Aus welchem Land kam der Erfinder des Zauberwürfels, Ernő Rubik?|Ungarn;;Italien;;Finnland;;Österreich|Er selbst brauchte zunächst einen ganzen Monat, um ihn zu lösen.
+Spiele und Spielzeug|2|Wie heißen die kleinen Kunststofffiguren mit Greifhänden aus Bayern?|Playmobil;;Lego;;Schleich;;Barbie|Hans Beck entwickelte sie, 1974 kamen sie auf den Markt.
+Spiele und Spielzeug|2|Welche Puppe wurde 1959 in New York erstmals vorgestellt?|Barbie;;Käthe Kruse;;Baby Born;;Monchhichi|Ihr Vorbild war die deutsche Puppe „Bild-Lilli“.
+Spiele und Spielzeug|2|Aus welchen Teilen besteht ein Domino?|Steine mit zwei Zahlenfeldern;;Runde Karten;;Holzringe;;Bunte Stäbe|Eine lange Reihe umfallender Steine nennt man Dominoeffekt.
+Spiele und Spielzeug|2|Was muss man beim Mikado vermeiden?|Dass andere Stäbe wackeln;;Dass man spricht;;Dass man lacht;;Dass Karten fehlen|Der wertvollste Stab heißt ebenfalls Mikado, ein altes Wort für den Kaiser.
+Spiele und Spielzeug|3|Welches Brettspiel aus Ostasien spielt man mit schwarzen und weißen Steinen auf 19 mal 19 Linien?|Go;;Mühle;;Backgammon;;Halma|2016 besiegte ein Computerprogramm einen der weltbesten Spieler.
+Spiele und Spielzeug|2|Wie viele Steine muss man bei „Mühle“ in eine Reihe bringen?|Drei;;Vier;;Fünf;;Sechs|Danach darf man dem Gegner einen Stein wegnehmen.
+Spiele und Spielzeug|1|Bei „Vier gewinnt“ gewinnt, wer zuerst vier Steine in einer Reihe hat.|W|Die Reihe darf auch schräg verlaufen.
+Spiele und Spielzeug|1|Beim Verstecken schaut der Suchende zu, wohin die anderen laufen.|F|Er hält sich die Augen zu und zählt laut.
+Spiele und Spielzeug|2|Beim Domino gibt es Karo, Herz, Pik und Kreuz.|F|Diese Zeichen gehören zu Spielkarten, Dominosteine tragen Punkte.
+Spiele und Spielzeug|3|Beim Backgammon spielt man mit Würfeln.|W|Es gehört zu den ältesten Brettspielfamilien der Welt.
+Haushalt|1|Womit saugt man Staub vom Teppich?|Staubsauger;;Bügeleisen;;Mixer;;Toaster|Die ersten Geräte waren so groß, dass man sie mit Pferden vorfuhr.
+Haushalt|1|Welches Gerät hält Milch und Käse kühl?|=Kühlschrank;;Der Kühlschrank;;Eisschrank|Früher legte man große Eisblöcke in einen isolierten Schrank.
+Haushalt|1|Womit macht man Falten aus dem Hemd?|Bügeleisen;;Föhn;;Staubsauger;;Pürierstab|Vor der Zeit des Stroms wurde es mit glühenden Kohlen gefüllt.
+Haushalt|1|Was gehört in Deutschland in die Papiertonne?|Alte Zeitungen;;Bananenschalen;;Leere Batterien;;Porzellan|Aus altem Papier kann mehrmals neues werden.
+Haushalt|1|Was kommt in die Biotonne?|Apfelreste;;Plastiktüten;;Glühlampen;;Zeitschriften|Daraus entstehen Kompost und oft auch Biogas.
+Haushalt|1|Wo wirft man leere Marmeladengläser ohne Pfand hin?|In den Glascontainer;;In die Papiertonne;;In die Biotonne;;In den Ausguss|Getrennt wird dort nach weißem, braunem und grünem Glas.
+Haushalt|2|In welchen Altglascontainer gehört eine blaue Flasche?|Grünglas;;Weißglas;;Braunglas;;Keinen davon|Diese Farbe verträgt beim Schmelzen andere Töne am besten.
+Haushalt|2|Was löst Kalk im Wasserkocher?|Essig oder Zitronensäure;;Speiseöl;;Zucker;;Mehl|Dabei entstehen kleine Bläschen aus Kohlendioxid.
+Haushalt|2|Womit löscht man brennendes Fett in der Pfanne auf keinen Fall?|Mit Wasser;;Mit einem Deckel;;Mit einer Löschdecke;;Mit einem Fettbrandlöscher|Es würde schlagartig verdampfen und das Fett explosionsartig verspritzen.
+Haushalt|1|Womit rührt man Eischnee steif?|Schneebesen;;Kartoffelstampfer;;Nudelholz;;Pfannenwender|Schon ein Rest Eigelb kann verhindern, dass er steif wird.
+Haushalt|1|Womit rollt man Plätzchenteig aus?|Nudelholz;;Sieb;;Reibe;;Trichter|Etwas Mehl verhindert, dass der Teig daran klebt.
+Haushalt|1|Was benutzt man, um Nudeln vom Kochwasser zu trennen?|Ein Sieb;;Eine Reibe;;Eine Gabelzange;;Einen Messbecher|Ein wenig Kochwasser macht jede Soße sämiger.
+Haushalt|2|Was zeigt das Symbol einer Schüssel mit einer Hand darin auf dem Kleideretikett?|Nur Handwäsche;;Nicht anfassen;;Handschuh waschen;;Heiß kochen|Ein durchgestrichenes Dreieck heißt dagegen: nicht bleichen.
+Haushalt|2|Was sollte man vor dem Wechsel einer Lampe tun?|Den Strom ausschalten;;Das Fenster öffnen;;Die Hände nass machen;;Die Lampe anlassen|Am sichersten ist es, zusätzlich die Sicherung auszuschalten.
+Haushalt|3|Wofür steht die Abkürzung LED bei Lampen?|Light Emitting Diode;;Low Energy Device;;Long Electric Day;;Light Energy Display|Solche Lampen brauchen nur einen Bruchteil des Stroms einer alten Glühlampe.
+Haushalt|2|Wie viel Gramm sind ein Pfund in Deutschland?|~500;;50;;2000;;10;;Gramm|Offiziell gilt die Einheit nicht mehr, auf dem Markt hört man sie noch.
+Haushalt|3|Welcher Stoff steckt in Backpulver und setzt das Gas frei, das den Kuchen lockert?|Natron;;Kochsalz;;Puderzucker;;Gelatine|August Oetker machte Backpulver in kleinen Tütchen bekannt.
+Haushalt|2|Rotweinflecken gehen am besten heraus, wenn man sie erst Wochen trocknen lässt.|F|Je schneller man einen Fleck behandelt, desto besser.
+Haushalt|1|Einen Topfuntersetzer legt man unter heiße Töpfe, um den Tisch zu schützen.|W|Kork eignet sich dafür gut, weil er Wärme schlecht leitet.
+Haushalt|2|Man sollte heiße Speisen ohne Abkühlen direkt in den Gefrierschrank stellen, das spart Strom.|F|Das Gerät muss dann viel mehr arbeiten und andere Waren können antauen.
+Haushalt|1|Ordne die Schritte beim Wäschewaschen.|>Sortieren;;Waschen;;Trocknen;;Zusammenlegen|Vor 100 Jahren dauerte ein Waschtag wirklich oft einen ganzen Tag oder länger.
+Haushalt|1|Welche Dinge gehören zum Besteck?|+Gabel;;+Messer;;+Löffel;;-Teller;;-Serviette|Die Gabel setzte sich in Europa als letztes der drei durch.
+Haushalt|3|Womit poliert man angelaufenes Silberbesteck, ohne zu reiben, in heißem Salzwasser?|Mit Alufolie;;Mit Holzwolle;;Mit Zeitungspapier;;Mit Backpapier|Eine chemische Reaktion verwandelt den dunklen Belag zurück.
+Kleidung|1|Was zieht man über die Hände, wenn es kalt ist?|Handschuhe;;Socken;;Schal;;Stiefel|In Fäustlingen bleiben die Finger wärmer, weil sie zusammenliegen.
+Kleidung|1|Was trägt man im Regen an den Füßen, um trocken zu bleiben?|Gummistiefel;;Sandalen;;Hausschuhe;;Ballettschuhe|Im Englischen heißen sie „Wellingtons“ nach einem Herzog.
+Kleidung|1|Was schützt den Hals vor Kälte?|=Schal;;Ein Schal;;Halstuch|Fans tragen ihn auch im Stadion in den Vereinsfarben.
+Kleidung|1|Wie heißt der blaue, feste Stoff einer typischen Jeans?|Denim;;Samt;;Seide;;Filz|Der Name kommt wohl von „de Nîmes“, aus der Stadt Nîmes.
+Kleidung|2|Wer ließ sich 1873 in den USA die Hose mit Nieten patentieren, zusammen mit Jacob Davis?|Levi Strauss;;Calvin Klein;;Ralph Lauren;;Adolf Dassler|Der gebürtige Franke hieß ursprünglich Löb.
+Kleidung|2|Welches Tier liefert die Fäden für echte Seide?|Eine Raupe;;Eine Spinne;;Ein Schaf;;Eine Biene|Ein einziger Kokon kann einen fast einen Kilometer langen Faden enthalten.
+Kleidung|2|Von welchem Tier kommt Kaschmirwolle?|Ziege;;Kamel;;Hase;;Alpaka|Benannt ist sie nach einer Region im Himalaja.
+Kleidung|1|Was tragen Männer in Schottland zu feierlichen Anlässen?|Kilt;;Kimono;;Poncho;;Sari|Das Karomuster kann zu einer bestimmten Familie gehören.
+Kleidung|1|Wie heißt das traditionelle, weit geschnittene Gewand aus Japan?|Kimono;;Sari;;Toga;;Dirndl|Um die Taille bindet man einen breiten Gürtel, den Obi.
+Kleidung|2|Welches traditionelle Kleidungsstück aus Indien besteht aus einer langen Stoffbahn?|=Sari;;Saree|Gewickelt wird er aus mehreren Metern Stoff.
+Kleidung|2|Wie heißt das Kleid mit Schürze, das man beim Oktoberfest sieht?|Dirndl;;Petticoat;;Kaftan;;Sarong|An der Schleife kann man angeblich sehen, ob jemand vergeben ist.
+Kleidung|2|Welcher warme Überwurf aus Südamerika hat in der Mitte ein Loch für den Kopf?|Poncho;;Kimono;;Schal;;Frack|Gewebt wird er in den Anden oft aus Alpakawolle.
+Kleidung|2|Wie heißt der breitkrempige Hut aus Mexiko?|Sombrero;;Fez;;Melone;;Turban|Im Namen steckt „sombra“, das spanische Wort für Schatten.
+Kleidung|2|Welcher Hut trägt den Namen einer Frucht?|Melone;;Zylinder;;Barett;;Fedora|Charlie Chaplin machte die Kopfbedeckung auf der Leinwand berühmt.
+Kleidung|2|Wie heißt das Kleidungsstück der alten Römer aus einem riesigen Wolltuch?|Toga;;Rüstung;;Kilt;;Sari|Tragen durften es nur römische Bürger.
+Kleidung|2|Was hält zwei Stoffteile mit kleinen Zähnchen und einem Schieber zusammen?|Reißverschluss;;Knopf;;Haken;;Schnalle|Durchgesetzt hat er sich erst im 20. Jahrhundert.
+Kleidung|2|Womit näht man Knöpfe an?|Mit Nadel und Faden;;Mit Leim und Pinsel;;Mit Hammer und Nagel;;Mit Häkelnadel und Draht|Schon in der Steinzeit gab es Nadeln aus Knochen.
+Kleidung|2|Wie viele Nadeln braucht man zum klassischen Häkeln?|Eine;;Zwei;;Vier;;Fünf|Fürs Stricken braucht man dagegen mindestens zwei Spitzen.
+Kleidung|3|Welche Modeschöpferin machte das „kleine Schwarze“ berühmt?|Coco Chanel;;Vivienne Westwood;;Jil Sander;;Mary Quant|Aus ihrem Modehaus kommt auch das Parfüm „No. 5“.
+Kleidung|3|Wie nennt man das Karomuster, das zu schottischen Clans gehört?|Tartan;;Paisley;;Batik;;Hahnentritt|Es gibt ein eigenes Register mit Tausenden Mustern.
+Kleidung|3|Welche Technik färbt Stoffe, indem Teile mit Wachs abgedeckt werden?|Batik;;Brokat;;Klöppeln;;Filzen|In Indonesien gilt sie als Kulturerbe.
+Kleidung|3|Welches Material ist synthetisch, also künstlich hergestellt?|Polyester;;Baumwolle;;Leinen;;Seide|Oft wird es heute aus alten Plastikflaschen gewonnen.
+Kleidung|2|Baumwolle wächst auf Schafen.|F|Sie wächst als weiche Büschel an einer Pflanze mit Samenkapseln.
+Kleidung|1|Eine Fliege ist nicht nur ein Insekt, sondern auch eine Schleife, die man am Hemdkragen trägt.|W|Sie passt besonders gut zum Smoking.
+Kleidung|1|Welche Dinge trägt man an den Füßen?|+Socken;;+Sandalen;;+Stiefel;;-Mütze;;-Handschuhe|Socken mit Sandalen trugen offenbar schon die alten Römer.
+Kleidung|2|Filz entsteht, indem man Wolle webt.|F|Die Fasern werden mit Wärme, Wasser und Reibung fest ineinander verschlungen.
+Computer und Internet|1|Womit bewegt man den Pfeil auf dem Computerbildschirm?|=Maus;;Mit der Maus;;Computermaus;;Die Maus;;Touchpad|Die erste bestand 1964 aus Holz und hatte nur einen Knopf.
+Computer und Internet|1|Worauf tippt man am Computer Buchstaben ein?|Tastatur;;Drucker;;Lautsprecher;;Bildschirm|Die Anordnung der Buchstaben stammt noch von der Schreibmaschine.
+Computer und Internet|1|Was braucht man, damit niemand anderes in das eigene Online-Konto kommt?|Ein sicheres Passwort;;Eine größere Tastatur;;Einen lauten Ton;;Einen neuen Bildschirm|Lange Kombinationen sind besser als kurze, komplizierte.
+Computer und Internet|1|Wie nennt man elektronische Post?|=E-Mail;;Email;;Mail;;E Mail;;Eine E-Mail|Die erste wurde schon 1971 verschickt, lange vor dem Smartphone.
+Computer und Internet|1|Wie nennt man die kleinen Gesichter wie Lach- oder Weinsmileys in Nachrichten?|Emojis;;Cookies;;Links;;Tabs|Das Wort ist japanisch: „E“ heißt Bild und „moji“ Schriftzeichen.
+Computer und Internet|1|Wie heißt die drahtlose Internetverbindung zu Hause?|WLAN;;USB;;HDMI;;GPS|International sagt man dazu meist Wi-Fi.
+Computer und Internet|1|Wie heißt der Knopf mit dem Mülleimer-Symbol meistens?|Löschen;;Speichern;;Drucken;;Senden|Am Computer landen Dateien danach oft erst im Papierkorb.
+Computer und Internet|1|Was sollte man Fremden im Internet nicht verraten?|Seine Adresse;;Seine Lieblingsfarbe;;Das Wetter;;Einen Witz|Bei komischen Nachrichten hilft es, gleich mit Erwachsenen zu sprechen.
+Computer und Internet|1|Was macht man, wenn man eine Datei „herunterlädt“?|Man holt sie aus dem Internet;;Man löscht sie;;Man druckt sie aus;;Man benennt sie um|Das englische Wort dafür lautet „download“.
+Computer und Internet|2|An welchem Online-Lexikon kann jeder mitschreiben?|=Wikipedia|Das hawaiianische Wort „wiki“ bedeutet „schnell“.
+Computer und Internet|2|Welche Ziffern benutzt der Binärcode?|Nur 0 und 1;;Nur 1 und 2;;0 bis 9;;1 bis 5|Schon Gottfried Wilhelm Leibniz beschrieb das Rechnen damit.
+Computer und Internet|2|Aus wie vielen Bits besteht ein Byte?|~8;;1;;64;;1;;Bits|Damit lassen sich 256 verschiedene Werte darstellen.
+Computer und Internet|2|Ordne die Speichergrößen von der kleinsten zur größten.|>Kilobyte;;Megabyte;;Gigabyte;;Terabyte|Jede Stufe ist rund tausendmal so groß wie die vorige.
+Computer und Internet|2|Wie nennt man das wichtigste Rechenbauteil eines Computers?|Prozessor;;Lüfter;;Netzteil;;Grafikkabel|Heute enthält er Milliarden winziger Schalter, die Transistoren.
+Computer und Internet|2|Welches dieser Programme ist ein Internetbrowser?|Firefox;;Excel;;Photoshop;;Word|Ein Browser zeigt Internetseiten an.
+Computer und Internet|2|Welche dieser Namen sind Betriebssysteme?|+Windows;;+Android;;+Linux;;-Wikipedia;;-Instagram|Ohne ein Betriebssystem könnten andere Programme nicht laufen.
+Computer und Internet|2|Was ist ein „Link“ auf einer Internetseite?|Eine Verknüpfung zum Anklicken;;Ein Fehler;;Ein Werbefilm;;Ein Passwort|Auf den ersten Internetseiten waren sie blau und unterstrichen.
+Computer und Internet|2|Was ist eine „Firewall“ am Computer?|Ein Schutz vor unerwünschten Zugriffen;;Ein heißer Akku;;Ein Kühlsystem;;Ein Computerspiel|Das englische Wort bezeichnet eigentlich eine Brandmauer.
+Computer und Internet|2|Was wollen Betrüger mit „Phishing“ erbeuten?|Passwörter und Daten;;Angelruten;;Fotos von Fischen;;Alte Computer|Oft tarnen sie sich dabei als Bank oder Paketdienst.
+Computer und Internet|2|Welche Endung haben Internetadressen aus Österreich?|.at;;.au;;.oe;;.os|Die Buchstaben stammen vom internationalen Namen „Austria“.
+Computer und Internet|2|Wofür steht die Abkürzung „www“?|World Wide Web;;World Web Window;;Wide World Wire;;Web Without Wires|Ausgesprochen hat sie im Englischen neun Silben, länger als der volle Name.
+Computer und Internet|2|Welches Zeichen steht in jeder E-Mail-Adresse?|Das At-Zeichen;;Das Doppelkreuz;;Das Und-Zeichen;;Das Prozentzeichen|Im Deutschen nennt man es manchmal Klammeraffe.
+Computer und Internet|3|Wofür steht „PDF“ bei Dokumenten?|Portable Document Format;;Printed Data File;;Private Digital Folder;;Public Draft Form|Solche Dateien sehen auf jedem Gerät gleich aus.
+Computer und Internet|3|Welche Frau gilt als erste Programmiererin der Welt?|Ada Lovelace;;Marie Curie;;Grace Kelly;;Hedy Lamarr|Sie schrieb schon 1843 eine Rechenanleitung für eine geplante Maschine.
+Computer und Internet|3|Welche beiden Männer gründeten 1975 Microsoft?|Bill Gates und Paul Allen;;Steve Jobs und Steve Wozniak;;Larry Page und Sergey Brin;;Bill Hewlett und Dave Packard|Heute sitzt die Firma in Redmond an der Westküste der USA.
+Computer und Internet|3|Wie heißt das Computerspiel aus den 1980er-Jahren aus Moskau mit fallenden Blöcken?|Tetris;;Pong;;Pac-Man;;Space Invaders|Alexei Paschitnow programmierte es an einem Rechner der Akademie.
+Computer und Internet|1|Was frisst Pac-Man auf seinem Weg durch das Labyrinth?|Punkte;;Steine;;Blumen;;Bücher|Bunte Geister versuchen, ihn dabei zu fangen.
+Computer und Internet|1|Welchen Beruf hat Nintendos Super Mario?|Klempner;;Bäcker;;Feuerwehrmann;;Polizist|In seinem ersten Spiel „Donkey Kong“ war er noch Zimmermann.
+Computer und Internet|1|Woraus besteht die Welt im Computerspiel „Minecraft“?|Aus Blöcken;;Aus Kugeln;;Aus Wolle;;Aus Papier|Der Schwede Markus Persson entwickelte die erste Fassung.
+Computer und Internet|1|Ein Computervirus kann auch Menschen krank machen.|F|Es ist nur ein schädliches Programm, das sich verbreitet.
+Computer und Internet|1|Ein Tablet bedient man meist mit den Fingern auf dem Bildschirm.|W|Der Bildschirm bemerkt die kleine elektrische Wirkung der Fingerspitze.
+Computer und Internet|2|Künstliche Intelligenz macht niemals Fehler.|F|Programme können überzeugend klingen und trotzdem falsche Antworten geben.
+Computer und Internet|2|„Bug“ heißt ein Fehler im Computerprogramm, das englische Wort bedeutet Käfer oder Insekt.|W|1947 klebten Forscherinnen und Forscher eine Motte aus einem Rechner ins Logbuch.
+Religion und Feste|1|Was suchen Kinder an Ostern im Garten?|Bunte Eier;;Kürbisse;;Münzen;;Kastanien|Das Färben ist in vielen Ländern seit Jahrhunderten Brauch.
+Religion und Feste|1|Welches Tier bringt heute in Deutschland die Ostereier?|Hase;;Fuchs;;Storch;;Lamm|Früher waren es je nach Gegend auch Fuchs, Storch oder Hahn.
+Religion und Feste|1|Was tragen Kinder beim Martinsumzug im November?|Laternen;;Regenschirme;;Fahnen;;Blumenkränze|Der heilige Martin soll seinen Mantel mit einem Bettler geteilt haben.
+Religion und Feste|1|Womit teilte Sankt Martin seinen Mantel?|Mit einem Schwert;;Mit einer Schere;;Mit den Zähnen;;Mit einer Axt|Das Fest wird am 11. November gefeiert.
+Religion und Feste|1|Was machen viele Menschen an Karneval oder Fasching?|Sie verkleiden sich;;Sie färben Eier;;Sie pflücken Obst;;Sie fasten streng|Am Aschermittwoch ist alles vorbei.
+Religion und Feste|1|Was schießt man in Deutschland an Silvester in den Himmel?|Raketen;;Pfeile;;Drachen;;Luftballons|Das Feuerwerk kommt ursprünglich aus China.
+Religion und Feste|1|Was bekommen Kinder in Deutschland zum ersten Schultag geschenkt?|Eine Schultüte;;Einen Adventskalender;;Ein Osternest;;Einen Maibaum|Der Brauch begann im 19. Jahrhundert in Thüringen und Sachsen.
+Religion und Feste|1|Was bläst man beim Geburtstag traditionell auf dem Kuchen aus?|Kerzen;;Lampen;;Streichhölzer;;Luftballons|Wer es in einem Atemzug schafft, darf sich etwas wünschen.
+Religion und Feste|1|Wie heißt das Gebäude, in dem Muslime gemeinsam beten?|Moschee;;Synagoge;;Kirche;;Pagode|Der Turm daneben heißt Minarett.
+Religion und Feste|1|Wie heißt das Gotteshaus der Juden?|=Synagoge;;Die Synagoge|Das griechische Wort bedeutet „Versammlung“.
+Religion und Feste|1|Wie heißt das heilige Buch der Christen?|Bibel;;Koran;;Tora;;Veden|Sie ist das am weitesten verbreitete Buch der Welt.
+Religion und Feste|1|Wer baute nach der Bibel eine Arche für die Tiere?|Noah;;Mose;;David;;Abraham|Von jeder Tierart nahm er ein Paar an Bord.
+Religion und Feste|1|Welchen Riesen besiegte David in der Bibel mit einer Steinschleuder?|Goliat;;Samson;;Pharao;;Herodes|Einen Kampf Klein gegen Groß nennt man noch heute nach den beiden.
+Religion und Feste|2|Wie viele Gebote brachte Mose nach der Bibel vom Berg Sinai?|~10;;1;;100;;1;;Gebote|Sie standen der Erzählung nach auf zwei Steintafeln.
+Religion und Feste|2|Welches Tier verschluckte nach der Bibel den Propheten Jona?|Ein großer Fisch;;Eine Schlange;;Ein Löwe;;Ein Krokodil|Nach drei Tagen kam er wieder frei.
+Religion und Feste|2|Wer soll nach der Bibel das Rote Meer geteilt haben?|Mose;;Noah;;Petrus;;Salomo|Durch den trockenen Weg entkamen die Israeliten den Ägyptern.
+Religion und Feste|2|In welcher Stadt lebt der Papst?|Rom;;Mailand;;Jerusalem;;Avignon|Der Vatikan mitten darin ist der kleinste Staat der Welt.
+Religion und Feste|2|Welche Farbe hat der Rauch, wenn ein neuer Papst gewählt wurde?|=Weiß;;Weiss|Bei schwarzem Rauch wird weiter abgestimmt.
+Religion und Feste|2|In welche Stadt soll jeder Muslim möglichst einmal im Leben pilgern?|Mekka;;Medina;;Istanbul;;Kairo|Die Pilgerfahrt heißt Haddsch.
+Religion und Feste|2|Was feiern Christen an Ostern?|Die Auferstehung Jesu;;Die Geburt Jesu;;Die Taufe Jesu;;Den Turmbau zu Babel|Das Datum richtet sich nach dem ersten Vollmond im Frühling.
+Religion und Feste|2|Wie viele Tage nach Ostern ist Christi Himmelfahrt, wenn man den Ostersonntag mitzählt?|~40;;5;;100;;1;;Tage|Der Feiertag fällt deshalb immer auf einen Donnerstag.
+Religion und Feste|3|Welches Fest feiert den Heiligen Geist und liegt 50 Tage nach Ostern?|Pfingsten;;Fronleichnam;;Allerheiligen;;Epiphanias|Der Name kommt vom griechischen Wort für „fünfzigster“.
+Religion und Feste|2|Ordne die Feste nach ihrem Platz im Kalenderjahr, von Januar an.|>Heilige Drei Könige;;Ostern;;Erntedank;;Martinstag|Danach beginnt bald die Adventszeit.
+Religion und Feste|2|Was feiert Deutschland am 3. Oktober?|Tag der Deutschen Einheit;;Tag der Arbeit;;Reformationstag;;Erntedankfest|Seit 1990 ist es der Nationalfeiertag.
+Religion und Feste|2|Was feiert man am 1. Mai?|Tag der Arbeit;;Muttertag;;Valentinstag;;Weltspartag|In vielen Dörfern stellt man dann auch einen Maibaum auf.
+Religion und Feste|1|An welchem Tag im Februar schenken sich Verliebte Blumen?|Valentinstag;;Rosenmontag;;Aschermittwoch;;Muttertag|Das Fest liegt auf dem 14. Februar.
+Religion und Feste|1|An welchem Datum macht man Aprilscherze?|Am 1. April;;Am 4. April;;Am 14. April;;Am 30. April|In Frankreich klebt man anderen heimlich Papierfische auf den Rücken.
+Religion und Feste|3|Welches Lichterfest feiern Hindus im Herbst mit vielen Öllämpchen?|=Diwali;;Divali;;Dipavali;;Deepavali|Der Name bedeutet etwa „Reihe von Lichtern“.
+Religion und Feste|3|In welchem Fest bewirft man sich in Indien mit buntem Farbpulver?|Holi;;Ganesh Chaturthi;;Vesakh;;Pongal|Mit ihm begrüßen die Menschen den Frühling.
+Religion und Feste|3|Welcher Wochentag ist im Judentum der Ruhetag Sabbat?|Samstag;;Freitag;;Sonntag;;Montag|Er beginnt schon am Abend davor mit dem Sonnenuntergang.
+Religion und Feste|3|Welche Religion geht auf Siddhartha Gautama zurück?|Buddhismus;;Hinduismus;;Islam;;Judentum|Er lebte vor rund 2.500 Jahren in Nordindien und Nepal.
+Religion und Feste|3|Wie viele Arme hat der Leuchter Chanukkia, der beim Fest Chanukka benutzt wird?|Neun;;Sieben;;Fünf;;Zwölf|Mit der mittleren Kerze zündet man an acht Abenden die anderen an.
+Religion und Feste|2|In Mexiko feiert man am „Tag der Toten“ bunte und fröhliche Feste.|W|Familien schmücken Altäre mit Blumen, Fotos und Zuckerschädeln.
+Religion und Feste|2|Ostern fällt jedes Jahr auf dasselbe Datum.|F|Es kann zwischen dem 22. März und dem 25. April liegen.
+Religion und Feste|1|Im Ramadan essen und trinken gläubige Muslime tagsüber nichts.|W|Kinder, Kranke und Reisende sind davon ausgenommen.
+Geld und Wirtschaft|1|Wie viele Cent hat ein Euro?|100;;10;;50;;1.000|Das Wort Cent geht auf das lateinische „centum“ für hundert zurück.
+Geld und Wirtschaft|1|Welche Münze hat den kleinsten Wert?|1 Cent;;5 Cent;;10 Cent;;1 Euro|In Finnland und den Niederlanden rundet man an der Kasse auf fünf Cent.
+Geld und Wirtschaft|1|Welche dieser Euroscheine gibt es wirklich?|+5 Euro;;+20 Euro;;+50 Euro;;-25 Euro;;-30 Euro|Die Scheine haben alle verschiedene Größen.
+Geld und Wirtschaft|1|Welche Farbe hat der 10-Euro-Schein?|Rot;;Blau;;Grün;;Gelb|Die abgebildeten Brücken stehen für die Verbindung der Menschen in Europa.
+Geld und Wirtschaft|1|Ordne die Euromünzen nach ihrem Wert, die kleinste zuerst.|>2 Cent;;20 Cent;;1 Euro;;2 Euro|Der Rand jeder Sorte fühlt sich anders an, das hilft blinden Menschen.
+Geld und Wirtschaft|1|Worin sparen Kinder oft ihre Münzen?|Sparschwein;;Geldautomat;;Kreditkarte;;Kasse|Das Tier gilt seit Langem als Zeichen für Glück und Wohlstand.
+Geld und Wirtschaft|1|Wo zieht man mit einer Bankkarte Bargeld?|Am Geldautomaten;;Am Fahrkartenautomaten;;Am Briefkasten;;An der Ampel|Dazu braucht man eine geheime vierstellige Zahl.
+Geld und Wirtschaft|1|Was zahlt man für geliehenes Geld meist zusätzlich zurück?|Zinsen;;Porto;;Trinkgeld;;Eintritt|Wer Geld anlegt, kann sie umgekehrt selbst bekommen.
+Geld und Wirtschaft|2|Welche Währung hat Großbritannien?|Pfund Sterling;;Euro;;Dollar;;Franken|Ein Pfund besteht aus 100 Pence.
+Geld und Wirtschaft|2|Welche Währung hat Japan?|=Yen;;Der Yen|Es gibt eine Münze mit einem Loch in der Mitte.
+Geld und Wirtschaft|2|Welche Währung hat die Schweiz?|Franken;;Kronen;;Euro;;Gulden|Er ist unterteilt in Rappen.
+Geld und Wirtschaft|2|Womit bezahlte man in Deutschland vor dem Euro?|Mit der Deutschen Mark;;Mit dem Schilling;;Mit dem Franc;;Mit der Lira|Alte Scheine tauscht die Bundesbank bis heute um.
+Geld und Wirtschaft|2|Welche Währung gab es in Österreich vor dem Euro?|Schilling;;Gulden;;Lira;;Krone|Er war in 100 Groschen geteilt.
+Geld und Wirtschaft|2|In welchen Ländern bezahlt man mit dem Euro?|+Italien;;+Finnland;;+Portugal;;-Schweiz;;-Norwegen|Auch einige sehr kleine Staaten wie Monaco nutzen ihn.
+Geld und Wirtschaft|2|Was besitzt man, wenn man eine Aktie kauft?|Einen kleinen Anteil an einer Firma;;Einen Goldbarren;;Eine Versicherung;;Ein Grundstück|Gehandelt werden solche Papiere an der Börse.
+Geld und Wirtschaft|3|Welche Tiere stehen an der Börse für steigende und fallende Kurse?|Bulle und Bär;;Löwe und Lamm;;Adler und Maus;;Hase und Igel|In Frankfurt stehen beide als Bronzefiguren vor dem Gebäude.
+Geld und Wirtschaft|3|Wie heißt es, wenn Preise allgemein über längere Zeit steigen?|=Inflation;;Teuerung|1923 kostete ein Brot in Deutschland am Ende Milliarden Mark.
+Geld und Wirtschaft|3|Wie heißt die Währung von Polen?|Złoty;;Forint;;Krone;;Lew|Der Name bedeutet „golden“.
+Geld und Wirtschaft|3|Wofür steht die Abkürzung „GmbH“?|Gesellschaft mit beschränkter Haftung;;Gemeinschaft mit besonderer Hilfe;;Gewerbe mit bester Handelsware;;Gruppe mehrerer Betriebe im Handel|Bei Schulden haftet normalerweise nur das Vermögen der Firma.
+Geld und Wirtschaft|2|Was bedeutet „brutto“ beim Gehalt?|Vor allen Abzügen;;Nach allen Abzügen;;Nur in bar;;Einmal im Jahr|Was am Ende auf dem Konto ankommt, heißt netto.
+Geld und Wirtschaft|2|Der Dollar ist nur in den USA die Währung.|F|Auch Australien, Kanada und Neuseeland haben eigene Dollars.
+Geld und Wirtschaft|2|Auf 1-Euro-Münzen aus Deutschland ist der Bundesadler zu sehen.|W|Auf den kleinen Kupfermünzen ist dagegen ein Eichenzweig geprägt.
+Geld und Wirtschaft|1|Ein Kassenbon zeigt, was man gekauft und bezahlt hat.|W|Beim Umtauschen im Laden ist er sehr nützlich.
+Geld und Wirtschaft|2|Mit einem 20-Euro-Schein kann man in Schweden überall bezahlen, weil dort der Euro gilt.|F|In dem Land zahlt man mit Kronen, die meisten benutzen eine Karte.
+Comics|1|Wie heißt die berühmteste Maus von Walt Disney?|Micky Maus;;Speedy Gonzales;;Jerry;;Die Maus Frederick|Ihr erster großer Auftritt war 1928.
+Comics|1|In welcher Stadt lebt Donald Duck?|=Entenhausen;;In Entenhausen;;Duckburg|Auf Englisch heißt der Ort Duckburg.
+Comics|1|Worin badet Dagobert Duck am liebsten?|In Geld;;In Milch;;In Schokolade;;In Schaum|Als erste Münze hütet er seinen Glückszehner.
+Comics|1|Warum bekommt Obelix keinen Zaubertrank?|Er fiel als Kind hinein;;Er mag ihn nicht;;Er ist zu klein;;Er ist ein Römer|Seitdem ist er für immer superstark.
+Comics|2|Wie heißt der kleine Hund von Obelix?|Idefix;;Struppi;;Snoopy;;Pluto|Er trauert um jeden Baum, der gefällt wird.
+Comics|2|Wer braut bei Asterix den Zaubertrank?|Miraculix;;Troubadix;;Verleihnix;;Automatix|Der Druide schneidet die Misteln mit einer goldenen Sichel.
+Comics|2|Wessen Gesang ist im Dorf von Asterix gefürchtet?|Der von Troubadix;;Der von Majestix;;Der von Obelix;;Der von Gutemine|Beim Festessen am Ende hängt er oft gefesselt im Baum.
+Comics|3|Welches Duo erfand die Asterix-Comics?|René Goscinny und Albert Uderzo;;Hergé und Morris;;Stan Lee und Jack Kirby;;Siegel und Shuster|Das erste Abenteuer erschien 1959 in der Zeitschrift „Pilote“.
+Comics|2|Wie heißt der Zauberer, der die Schlümpfe fangen will?|Gargamel;;Merlin;;Catweazle;;Miraculix|Sein Kater trägt den Namen Azrael.
+Comics|3|Aus welchem Land kam Hergé, der Zeichner von „Tim und Struppi“?|Belgien;;Frankreich;;Schweiz;;Niederlande|Sein Künstlername entstand aus den vertauschten Anfangsbuchstaben R. G.
+Comics|2|Wie heißen die vier Gauner-Brüder bei Lucky Luke?|Daltons;;Panzerknacker;;Marx Brothers;;Schultzes|Je größer der Bruder, desto weniger schlau ist er.
+Comics|1|Welcher Held wurde von einer Spinne gebissen und klettert an Hauswänden?|Spider-Man;;Batman;;Superman;;Hulk|Sein bürgerlicher Name lautet Peter Parker.
+Comics|1|Welches Tier ist das Zeichen von Batman?|Fledermaus;;Eule;;Panther;;Wolf|Er hat keine Superkräfte, dafür viele Geräte und ein schnelles Auto.
+Comics|2|Von welchem Planeten stammt Superman?|Krypton;;Asgard;;Vulkan;;Mars|Als Clark Kent arbeitet er bei einer Zeitung.
+Comics|2|Wie heißt der Hund von Charlie Brown?|Snoopy;;Odie;;Goofy;;Pluto|Am liebsten liegt er auf dem Dach seiner Hütte.
+Comics|2|Wie nennt man Comics aus Japan?|=Manga;;Mangas|Man liest sie von hinten nach vorn und von rechts nach links.
+Comics|2|Tim und Struppi heißen im Original „Tintin et Milou“.|W|Das erste Abenteuer erschien 1929 und führte in die Sowjetunion.
+Comics|1|Die Panzerknacker sind Freunde von Dagobert Duck und bewachen seinen Geldspeicher.|F|Sie versuchen immer wieder, ihn auszurauben.
+Comics|3|Wie heißt der geniale, aber zerstreute Erfinder in Entenhausen?|Daniel Düsentrieb;;Gustav Gans;;Kater Karlo;;Franz Gans|Ihm hilft ein Männchen mit einer Glühbirne als Kopf.
+Comics|2|Wie nennt man die Fläche, in der bei Comics der gesprochene Text steht?|Sprechblase;;Textwolke;;Sprachrohr;;Schriftrolle|Gedanken stehen oft in Blasen mit kleinen Kreisen.
+Alltag|1|Wie viele Jahreszeiten gibt es in Deutschland?|Vier;;Zwei;;Drei;;Sechs|In vielen tropischen Ländern unterscheidet man nur Regenzeit und Trockenzeit.
+Alltag|1|Welcher Tag kommt nach Mittwoch?|=Donnerstag|Nach internationaler Zählung ist er der vierte Tag der Woche.
+Alltag|1|Welcher Monat ist der kürzeste im Jahr?|Februar;;April;;Juni;;November|Nur alle paar Jahre bekommt er einen Tag dazu.
+Alltag|1|Welche Monate haben 31 Tage?|+Januar;;+Juli;;+August;;-April;;-September|Man kann es an den Knöcheln der Faust abzählen.
+Alltag|1|Ordne die Monate in der richtigen Reihenfolge.|>März;;Mai;;Juli;;Oktober|Im alten Rom begann das Jahr zeitweise erst mit dem März.
+Alltag|1|Wie viele Sekunden hat eine Minute?|~60;;10;;200;;1;;Sekunden|Die Zählung mit dieser Zahl geht auf die Babylonier zurück.
+Alltag|1|Wie viele Minuten dauert eine Viertelstunde?|Fünfzehn;;Zehn;;Zwanzig;;Fünfundzwanzig|In manchen Gegenden sagt man „viertel zwei“ und meint 13:15 Uhr.
+Alltag|1|Wie spät ist es, wenn es „halb drei“ am Nachmittag ist?|14:30 Uhr;;15:30 Uhr;;13:30 Uhr;;14:15 Uhr|Im britischen Englisch meint „half three“ dagegen eine Stunde später.
+Alltag|1|Welcher Zeiger einer Uhr läuft am schnellsten?|Sekundenzeiger;;Stundenzeiger;;Minutenzeiger;;Alle gleich schnell|Er dreht sich 1.440-mal am Tag im Kreis.
+Alltag|1|Welches Besteck benutzt man für eine Suppe?|Löffel;;Gabel;;Messer;;Kuchenzange|Schon in der Steinzeit dienten Muscheln und Hornstücke zum Schöpfen.
+Alltag|1|Womit misst man, ob jemand Fieber hat?|Thermometer;;Lineal;;Waage;;Kompass|Ab etwa 38 Grad spricht man von Fieber.
+Alltag|1|Wie viele Finger haben zwei Hände zusammen, mit den Daumen?|Zehn;;Acht;;Zwölf;;Zwanzig|Deshalb zählen wir wahrscheinlich im Zehnersystem.
+Alltag|1|Was klebt man auf einen Brief, damit die Post ihn befördert?|Briefmarke;;Büroklammer;;Etikett;;Stempelkissen|Die erste der Welt war 1840 die „One Penny Black“.
+Alltag|1|Was benutzt man, um einen Bleistift wieder spitz zu machen?|Anspitzer;;Radiergummi;;Locher;;Tacker|Bleistifte enthalten gar kein Blei, sondern Grafit und Ton.
+Alltag|1|In einem Bleistift steckt Blei.|F|Früher hielt man das weiche Grafit irrtümlich für ein Bleierz.
+Alltag|1|Womit misst man in der Schule die Länge eines Strichs?|Lineal;;Zirkel;;Waage;;Stoppuhr|Mit einem Zirkel zeichnet man dagegen Kreise.
+Alltag|1|Welche Farbe hat ein deutscher Briefkasten der Post?|Gelb;;Rot;;Blau;;Grün|In Großbritannien leuchten sie dagegen rot.
+Alltag|1|Was bedeutet das Schild mit einer weißen Figur auf grünem Grund an einer Tür?|Notausgang;;Umkleide;;Aufzug;;Sportraum|Der Hinweis muss auch bei Stromausfall gut zu sehen sein.
+Alltag|1|Wofür steht das „H“ auf einem grün-gelben Schild an der Straße?|Haltestelle;;Hotel;;Hafen;;Hilfe|Dort halten Busse oder Straßenbahnen.
+Alltag|1|Ein Regenschirm schützt nur vor Regen, nie vor Sonne.|F|Die ersten Schirme waren im Altertum vor allem Sonnenschirme.
+Alltag|1|Eine Stunde hat 100 Minuten.|F|In Frankreich probierte man nach 1793 kurz eine solche Uhr aus.
+Alltag|2|Im Frühjahr stellt man in Deutschland die Uhren eine Stunde vor.|W|Dadurch bleibt es im Sommer abends länger hell.
+Alltag|2|Freitag, der 13., kommt in jedem Jahr mindestens einmal vor.|W|Höchstens gibt es drei davon in einem Jahr.
+Alltag|2|Welche Dinge gelten in Deutschland als Glücksbringer?|+Vierblättriges Kleeblatt;;+Hufeisen;;+Marienkäfer;;-Zerbrochener Spiegel;;-Schwarze Katze|An Silvester verschenkt man viele davon aus Marzipan.
+Alltag|2|Wie viele Zentimeter ist ein Blatt A4 hoch?|~29.7;;5;;80;;1.5;;cm|Breite und Höhe stehen bei allen A-Formaten im selben Verhältnis.
+Alltag|2|Wie viele Stück sind ein „Schock“, ein altes Zählmaß?|60;;12;;20;;144|Fünf Dutzend ergeben genau dieselbe Menge.
+Alltag|3|Wie viele Jahre feiert man bei der Goldenen Hochzeit?|50 Jahre;;25 Jahre;;60 Jahre;;75 Jahre|Zehn Jahre später folgt die Diamantene Hochzeit.
+Alltag|2|Nach wie vielen Ehejahren feiert man Silberhochzeit?|=25;;Fünfundzwanzig;;25 Jahre;;Nach 25 Jahren|Nach zehn Jahren feiert man die Rosenhochzeit.
+Alltag|2|Welche Zahl ist die römische X?|Zehn;;Fünf;;Fünfzig;;Hundert|Auf vielen Zifferblättern findet man römische Zahlen noch heute.
+Alltag|2|Was bedeuten Zahlen wie „80 %“ hinter „Baumwolle“ auf dem Etikett?|Den Anteil am Stoff;;Den Rabatt;;Die Waschtemperatur;;Die Größe|In der Europäischen Union ist die Angabe Pflicht.
+Gesellschaft|1|Was tut man, wenn man einem Baum, Tier oder Kind als „Pate“ hilft?|Man unterstützt es dauerhaft;;Man verkauft es;;Man zeichnet es;;Man zählt es|Bei der Taufe verspricht der Pate, für das Kind da zu sein.
+Gesellschaft|1|Wie nennt man die Eltern der eigenen Eltern?|Großeltern;;Tanten;;Paten;;Geschwister|Die Generation davor nennt man Urgroßeltern.
+Gesellschaft|1|Was ist die Tochter deiner Tante für dich?|=Cousine;;Kusine;;Base;;Meine Cousine|Früher sagte man dazu im Deutschen „Base“.
+Gesellschaft|1|Wie nennt man den Sohn deiner Schwester?|Neffe;;Cousin;;Onkel;;Enkel|Die Tochter wäre entsprechend deine Nichte.
+Gesellschaft|1|Wie nennt man drei Kinder, die bei einer Geburt zur Welt kommen?|Drillinge;;Zwillinge;;Vierlinge;;Trios|Eineiige Geschwister sehen sich besonders ähnlich.
+Gesellschaft|1|Mit wie vielen Jahren kommen Kinder in Deutschland meist in die Schule?|Mit sechs;;Mit drei;;Mit neun;;Mit zehn|Kurz vorher gibt es eine ärztliche Schuleingangsuntersuchung.
+Gesellschaft|1|Was sollte man bei einem Notruf zuerst sagen?|Wo etwas passiert ist;;Wie das Wetter ist;;Wie alt man ist;;Was man gegessen hat|Danach nicht auflegen, sondern auf Rückfragen warten.
+Gesellschaft|1|Die Feuerwehr in kleinen Orten besteht meist aus Freiwilligen.|W|Sie haben andere Berufe und eilen bei Alarm zum Gerätehaus.
+Gesellschaft|1|In einer Bücherei leiht man Bücher und gibt sie später zurück.|W|Viele verleihen auch Spiele, Hörspiele und Filme.
+Gesellschaft|1|In Deutschland müssen Kinder zur Schule gehen.|W|Preußen führte die Schulpflicht schon im 18. Jahrhundert ein.
+Gesellschaft|2|Welches Zeichen nutzt die Partnerorganisation des Roten Kreuzes in vielen muslimischen Ländern?|Roter Halbmond;;Grüner Stern;;Weiße Taube;;Blauer Anker|Beide Zeichen schützen Helfer und Verletzte nach dem Völkerrecht.
+Gesellschaft|2|Womit kommunizieren viele gehörlose Menschen?|Gebärdensprache;;Morsezeichen;;Flaggensprache;;Blindenschrift|Es gibt weltweit über hundert verschiedene davon.
+Gesellschaft|2|Was muss bei gespendetem Blut zum Empfänger passen?|Die Blutgruppe;;Die Schuhgröße;;Das Sternzeichen;;Die Augenfarbe|Karl Landsteiner entdeckte die Einteilung in A, B und 0.
+Gesellschaft|2|Welches Tier führt speziell ausgebildet blinde Menschen durch den Verkehr?|Hund;;Katze;;Kaninchen;;Papagei|Im Führgeschirr weiß er, dass er im Dienst ist.
+Gesellschaft|2|Gebärdensprache ist auf der ganzen Welt gleich.|F|Die Deutsche und die Amerikanische Gebärdensprache sind ganz verschieden.
+Gesellschaft|2|Ordne die Schularten nach dem üblichen Alter, die jüngsten zuerst.|>Kindergarten;;Grundschule;;Gymnasium;;Universität|Im Kindergarten lernen Kinder vor allem spielend.
+Gesellschaft|2|Welche dieser Organisationen helfen bei Unfällen und Katastrophen?|+Technisches Hilfswerk;;+Malteser;;+Johanniter;;-Stiftung Warentest;;-Goethe-Institut|Allein beim THW sind Zehntausende Ehrenamtliche aktiv.
+Gesellschaft|3|Wofür steht die Abkürzung „DLRG“?|Deutsche Lebens-Rettungs-Gesellschaft;;Deutsche Luftfahrt-Reise-Gruppe;;Deutsche Lehrer-Rat-Gemeinschaft;;Deutsche Land-Rad-Gesellschaft|Ihre Mitglieder wachen an Stränden und bringen Kindern das Schwimmen bei.
+Politik|1|Wer leitet normalerweise eine Stadt oder Gemeinde?|Bürgermeister;;Bundespräsident;;Botschafter;;Schulleiter|In vielen Orten wird das Amt direkt vom Volk gewählt.
+Politik|1|Was wirft man bei einer Wahl in die Urne?|Stimmzettel;;Geldschein;;Ausweis;;Brief an die Zeitung|Ankreuzen muss man allein in einer Kabine.
+Politik|1|Ein Klassensprecher wird normalerweise von der Klasse gewählt.|W|So lernt man schon in der Schule, wie Demokratie funktioniert.
+Politik|1|Eine Wahl zum Bundestag ist geheim, niemand darf sehen, was man ankreuzt.|W|Wahlen müssen außerdem frei, gleich, allgemein und unmittelbar sein.
+Politik|2|In welcher Stadt hat das Europäische Parlament seinen offiziellen Sitz?|Straßburg;;Wien;;Genf;;Den Haag|Viele Ausschüsse tagen allerdings in Brüssel.
+Politik|2|Wie heißt die Volksvertretung eines Bundeslandes meistens?|Landtag;;Stadtrat;;Kreistag;;Bundesrat|In Hamburg und Bremen heißt sie Bürgerschaft.
+Politik|2|In welcher Stadt sitzt das Bundesverfassungsgericht?|Karlsruhe;;Berlin;;Leipzig;;München|Seine Richterinnen und Richter tragen leuchtend rote Roben.
+Politik|2|Wie nennt man ein Bündnis mehrerer Parteien, die zusammen regieren?|Koalition;;Opposition;;Fraktion;;Petition|Vorher handeln sie meist einen gemeinsamen Vertrag aus.
+Politik|2|Wie heißen die Parteien im Parlament, die nicht mitregieren?|=Opposition;;Die Opposition;;Oppositionsparteien|Ihre Aufgabe ist es, die Regierung zu kontrollieren.
+Politik|3|Mit wie viel Prozent der Zweitstimmen kommt eine Partei normalerweise sicher in den Bundestag?|~5;;0;;50;;0.5;;Prozent|Die Hürde soll verhindern, dass das Parlament in viele Kleinstparteien zerfällt.
+Politik|3|Welche der folgenden Länder sind Monarchien?|+Schweden;;+Belgien;;+Japan;;-Italien;;-Frankreich|In allen dreien regiert in Wirklichkeit eine gewählte Regierung.
+Politik|3|Wie heißt das Parlament von Israel?|Knesset;;Sejm;;Riksdag;;Storting|Es hat 120 Mitglieder und tagt in Jerusalem.
+Politik|3|Wie heißt das Parlament von Polen, genauer dessen Unterhaus?|Sejm;;Duma;;Folketing;;Knesset|Daneben gibt es im Land noch einen Senat.
+Politik|2|Deutschland hat eine Königin.|F|Seit 1918 gibt es keinen Kaiser und keine Könige mehr.
+Politik|2|Der Bundesrat ist in Deutschland ein Gericht.|F|Dort bestimmen Vertreter der Landesregierungen bei Gesetzen mit.
+Erfindungen|1|Welche Erfindung lässt in der Wohnung abends auf Knopfdruck Licht entstehen?|Glühlampe;;Dampfmaschine;;Kompass;;Windmühle|Vorher nutzte man Kerzen, Öl- und Gaslampen.
+Erfindungen|1|Womit kann man in dunkler Nacht Sterne vergrößert betrachten?|Teleskop;;Mikroskop;;Periskop;;Stethoskop|Galileo Galilei entdeckte damit vier Monde des Jupiter.
+Erfindungen|1|Welches runde Bauteil machte Wagen und Karren erst möglich?|Rad;;Zahnrad;;Schraube;;Feder|Es wurde vor mehr als 5.000 Jahren erfunden.
+Erfindungen|1|Das Telefon gab es schon vor dem Smartphone.|W|Die ersten Apparate hatten nicht einmal eine Wählscheibe.
+Erfindungen|1|Das Rad ist eine Erfindung aus dem 20. Jahrhundert.|F|Schon Menschen der Jungsteinzeit bauten Wagen.
+Erfindungen|2|Wer erfand im 18. Jahrhundert den Blitzableiter?|Benjamin Franklin;;Isaac Newton;;Alessandro Volta;;James Watt|Er war auch einer der Gründerväter der USA.
+Erfindungen|2|Welche Brüder ließen 1783 in Frankreich einen großen Heißluftballon steigen?|Montgolfier;;Wright;;Lumière;;Grimm|Ihre Familie besaß eine Papierfabrik.
+Erfindungen|2|Welche Brüder flogen 1903 mit einem Motorflugzeug?|Wright;;Lumière;;Grimm;;Montgolfier|Der erste Flug in den USA dauerte nur zwölf Sekunden.
+Erfindungen|2|Wofür nutzte man Morsezeichen?|Zum Übermitteln von Nachrichten;;Zum Färben von Stoff;;Zum Messen von Wärme;;Zum Zählen von Geld|Sie bestehen aus kurzen und langen Signalen.
+Erfindungen|2|Wie lautet das Notrufzeichen aus drei kurzen, drei langen und drei kurzen Signalen?|=SOS;;S.O.S.;;S O S|Man wählte es, weil es leicht zu merken ist, nicht als Abkürzung.
+Erfindungen|3|Welche Schauspielerin erfand mit einem Komponisten ein Funkverfahren mit Frequenzwechseln?|Hedy Lamarr;;Marlene Dietrich;;Greta Garbo;;Romy Schneider|Die gebürtige Wienerin meldete es 1941 in den USA zum Patent an.
+Erfindungen|3|Welcher Deutsche stellte 1861 einen frühen Fernsprecher vor, vor Graham Bell?|Philipp Reis;;Werner von Siemens;;Emil Berliner;;Heinrich Hertz|Einer seiner Testsätze lautete: „Das Pferd frisst keinen Gurkensalat.“
+Erfindungen|3|Was erfand der Ungar László Bíró?|Kugelschreiber;;Füllfederhalter;;Radiergummi;;Schreibmaschine|In Großbritannien heißt das Gerät bis heute „biro“.
+Erfindungen|2|Welche dieser Dinge funktionieren ohne Strom?|+Sanduhr;;+Schere;;+Windrad aus Papier;;-Fernseher;;-Mikrowelle|Auf Schiffen maß man mit gläsernen Uhren früher die Wachzeiten.
+Berühmte Persönlichkeiten|1|Welcher Forscher mit wilder weißer Frisur streckte auf einem Foto die Zunge heraus?|Albert Einstein;;Isaac Newton;;Charles Darwin;;Max Planck|Das Bild entstand 1951 an seinem 72. Geburtstag.
+Berühmte Persönlichkeiten|1|Astrid Lindgren kam aus Schweden.|W|Ihr Porträt ist auf dem 20-Kronen-Schein zu sehen.
+Berühmte Persönlichkeiten|2|Welche Tierforscherin lebte viele Jahre bei Schimpansen in Tansania?|Jane Goodall;;Dian Fossey;;Marie Curie;;Maria Sibylla Merian|Sie beobachtete, dass die Tiere Werkzeuge benutzen.
+Berühmte Persönlichkeiten|2|Wer hielt 1963 in Washington die Rede „I Have a Dream“?|Martin Luther King;;John F. Kennedy;;Malcolm X;;Barack Obama|Rund 250.000 Menschen hörten ihm zu.
+Berühmte Persönlichkeiten|2|Welche Pakistanerin bekam mit 17 Jahren den Friedensnobelpreis?|Malala Yousafzai;;Benazir Bhutto;;Greta Thunberg;;Indira Gandhi|Sie kämpft dafür, dass alle Mädchen zur Schule gehen dürfen.
+Berühmte Persönlichkeiten|2|Welcher Forscher entwickelte die Theorie, dass sich die Arten langsam verändern?|Charles Darwin;;Alexander von Humboldt;;Gregor Mendel;;Carl von Linné|Seine Weltreise auf der „Beagle“ dauerte fast fünf Jahre.
+Berühmte Persönlichkeiten|3|Welche Engländerin gilt als Begründerin der modernen Krankenpflege?|Florence Nightingale;;Emmeline Pankhurst;;Mary Shelley;;Jane Austen|Man nannte sie „die Dame mit der Lampe“.
+Berühmte Persönlichkeiten|3|Welche Italienerin prägte mit „Hilf mir, es selbst zu tun“ eine eigene Schulform?|Maria Montessori;;Sophia Loren;;Rita Levi-Montalcini;;Grazia Deledda|Sie war eine der ersten Ärztinnen ihres Landes.
+Berühmte Persönlichkeiten|2|Welche dieser Menschen waren im Weltall?|+Alexander Gerst;;+Sigmund Jähn;;+Walentina Tereschkowa;;-Albert Einstein;;-Amelia Earhart|Alle drei schauten aus dem Fenster auf unsere Erde.
+Weltrekorde|1|Wie heißt das bekannte Buch, in dem jedes Jahr Rekorde gesammelt werden?|Guinness-Buch;;Duden;;Brockhaus;;Michelin-Führer|Die Idee kam dem Chef einer irischen Brauerei bei einem Streit über Vögel.
+Weltrekorde|1|Welches dieser Fahrzeuge ist das schnellste?|Weltraumrakete;;Rennwagen;;Hubschrauber;;Schnellzug|Um die Erde zu umkreisen, braucht man rund 28.000 km/h.
+Weltrekorde|1|Eine Schildkröte kann älter als 100 Jahre werden.|W|Die Riesenschildkröte Jonathan auf St. Helena schlüpfte wohl um 1832.
+Weltrekorde|1|Die Chinesische Mauer ist kürzer als ein Kilometer.|F|Alle Abschnitte zusammen sind viele Tausend Kilometer lang.
+Weltrekorde|2|Welche Pflanzenart bildet die höchsten Bäume der Welt?|Küstenmammutbaum;;Affenbrotbaum;;Olivenbaum;;Weißtanne|Der höchste bekannte steht in Kalifornien und überragt viele Kirchtürme.
+Weltrekorde|3|Wie alt wurde die Französin Jeanne Calment, der älteste Mensch mit gesichertem Alter?|~122;;70;;200;;3;;Jahre|Sie wurde 1875 geboren, noch vor dem Bau des Eiffelturms.
+Weltrekorde|2|Ordne die Bauwerke nach ihrer Höhe, das niedrigste zuerst.|>Brandenburger Tor;;Kölner Dom;;Eiffelturm;;Burj Khalifa|Das erste ist nur etwa 26 Meter hoch.
+Essen und Trinken|1|Gummibärchen wachsen an Sträuchern.|F|Hans Riegel aus Bonn erfand die Süßigkeit in den 1920er-Jahren.
+Essen und Trinken|1|Pommes frites und Kartoffelchips werden aus derselben Knolle gemacht.|W|Die Knolle kam erst nach den Reisen des Kolumbus aus Südamerika nach Europa.
+Essen und Trinken|1|Zum Backen von Brot braucht man immer Schokolade.|F|Für einfaches Brot reichen Mehl, Wasser, Salz und ein Triebmittel.
+Bücher und Autoren|1|In einem Wörterbuch stehen die Wörter nach dem Alphabet geordnet.|W|Der erste Duden von 1880 hatte rund 27.000 Stichwörter, heute sind es weit über 100.000.
+Bücher und Autoren|1|Das Inhaltsverzeichnis eines Buches zeigt, auf welcher Seite ein Kapitel beginnt.|W|Der Klappentext heißt so, weil er auf den Klappen des Schutzumschlags steht.
+Märchen und Sagen|1|Bei „Schneewittchen“ wohnen die Zwerge hinter den sieben Bergen.|W|Tagsüber graben sie in den Bergen nach Erz und Gold.
+Märchen und Sagen|1|Der Wolf bläst beim Märchen von den drei kleinen Schweinchen das Steinhaus um.|F|Nur Stroh und Holz geben nach, das Haus aus Stein bleibt stehen.
+Kunst|1|Eine Statue ist ein Musikstück.|F|Sie wird gemeißelt, geschnitzt, geformt oder gegossen.
+Kunst|1|Welche Dinge braucht man zum Malen mit Wasserfarben?|+Pinsel;;+Wasser;;+Papier;;-Hammer;;-Schraubenzieher|Der Malkasten in der Schule heißt offiziell Deckfarbkasten.
+Berufe|1|Ein Pilot steuert ein Flugzeug.|W|In großen Maschinen sitzen immer mindestens zwei im Cockpit.
+Berufe|1|Welche dieser Menschen arbeiten vor allem auf einer Baustelle?|+Maurerin;;+Dachdecker;;+Kranführer;;-Bibliothekar;;-Friseurin|Ein Helm ist dort meistens Pflicht.
+Verkehr und Fahrzeuge|1|Wie viele Räder hat ein normales Auto auf der Straße?|~4;;1;;12;;1;;Räder|Das Ersatzrad im Kofferraum wird oft durch ein Pannenset ersetzt.
+Verkehr und Fahrzeuge|1|Ein U-Boot kann unter Wasser fahren.|W|Zum Tauchen lässt es Wasser in große Tanks laufen.
+Spiele und Spielzeug|1|Beim Tauziehen zieht man an einem Seil.|W|Es war von 1900 bis 1920 sogar olympisch.
+Kleidung|1|Einen Bikini trägt man vor allem beim Skifahren.|F|Benannt ist er nach einer Inselgruppe im Pazifik.
+Haushalt|1|Womit wischt man verschüttetes Wasser am besten auf?|Lappen;;Kamm;;Gabel;;Trichter|Mikrofasern saugen besonders viel auf, weil sie so fein sind.
+Alltag|1|Welche Einheit ist die größte?|Kilometer;;Meter;;Zentimeter;;Millimeter|Die Silbe „Kilo“ kommt vom griechischen Wort für tausend.
+Essen und Trinken|1|Woraus besteht ein Obstsalat?|Aus klein geschnittenen Früchten;;Aus Nudeln und Wurst;;Aus Kartoffeln und Ei;;Aus Bohnen und Speck|Etwas Zitronensaft verhindert, dass Apfelstücke braun werden.
+Essen und Trinken|1|Wie nennt man ein Ei, das man ohne Schale in der Pfanne brät und nicht verrührt?|=Spiegelei;;Ein Spiegelei|Mit zerlaufenem Dotter schmeckt es vielen auf Brot am besten.
+Essen und Trinken|1|Was tunkt man beim Käsefondue in den geschmolzenen Käse?|Brotwürfel;;Eiskugeln;;Kekse;;Salatblätter|In der Schweiz ist es besonders im Winter beliebt.
+Essen und Trinken|2|Wie viele Tassen mit je 250 Millilitern ergeben einen Liter?|Vier;;Zwei;;Drei;;Acht|Ein Messbecher ist trotzdem genauer als jede Tasse.
+Essen und Trinken|2|Was ist Tiramisu?|Ein Dessert mit Kaffee und Mascarpone;;Eine Pizza mit Fisch;;Eine Suppe mit Tomaten;;Ein Brot mit Oliven|Der italienische Name bedeutet etwa „Zieh mich hoch“.
+Essen und Trinken|2|Was ist in Falafel die wichtigste Zutat?|Hülsenfrüchte;;Hackfleisch;;Fisch;;Reis|Die frittierten Bällchen sind im Nahen Osten ein beliebter Imbiss.
+Essen und Trinken|3|Welches Gewürz gibt ungarischem Gulasch seine rote Farbe?|Paprikapulver;;Kurkuma;;Zimt;;Kümmel|Es gibt milde und scharfe Sorten mit eigenen Namen wie „edelsüß“.
+Bücher und Autoren|1|Wer gibt ein Buch heraus und bringt es in die Läden?|Verlag;;Bibliothek;;Postamt;;Theater|Autorinnen und Autoren bekommen meist Geld für jedes verkaufte Exemplar.
+Bücher und Autoren|1|Um wie viel Uhr in der Nacht wacht „Das kleine Gespenst“ von Otfried Preußler auf?|Zwölf;;Drei;;Sechs;;Neun|Es wohnt auf Burg Eulenstein und möchte einmal die Welt bei Tageslicht sehen.
+Bücher und Autoren|1|Welches Tier ist „Die kleine Raupe Nimmersatt“ am Ende der Geschichte?|Schmetterling;;Marienkäfer;;Biene;;Libelle|Das Buch erschien 1969 und wurde in über 60 Sprachen übersetzt.
+Bücher und Autoren|2|In welcher Stadt spielt „Emil und die Detektive“ hauptsächlich?|Berlin;;Hamburg;;Dresden;;Wien|Unterwegs im Zug wird dem Jungen sein Geld gestohlen.
+Bücher und Autoren|2|Was stiehlt der Räuber Hotzenplotz der Großmutter?|Die Kaffeemühle;;Die Pfanne;;Die Brille;;Den Regenschirm|Sie spielt beim Drehen ihr Lieblingslied.
+Bücher und Autoren|3|Welcher Dichter schrieb das Gedicht „Der Panther“ über ein Tier im Käfig?|Rainer Maria Rilke;;Christian Morgenstern;;Joachim Ringelnatz;;Stefan George|Er beobachtete das Tier im Pariser Zoo Jardin des Plantes.
+Bücher und Autoren|3|Welche deutsche Schriftstellerin schrieb „Das siebte Kreuz“?|Anna Seghers;;Christa Wolf;;Ingeborg Bachmann;;Nelly Sachs|Sie musste vor den Nationalsozialisten fliehen und lebte in Mexiko.
+Märchen und Sagen|1|Wohin wollen die Bremer Stadtmusikanten?|=Bremen;;Nach Bremen|Angekommen sind sie im Märchen nie, sie blieben in einem Räuberhaus.
+Märchen und Sagen|1|Was haben böse Hexen im Märchen oft als Fluggerät?|Besen;;Teppich;;Koffer;;Regenschirm|Die russische Hexe Baba Jaga fliegt dagegen in einem Mörser.
+Kunst|1|Wie heißt ein Gebäude, in dem Gemälde ausgestellt werden?|Museum;;Rathaus;;Kaufhaus;;Bahnhof|An manchen Sonntagen ist der Eintritt vielerorts frei.
+Kunst|2|Welches berühmte Pariser Museum hat eine Glaspyramide als Eingang?|Louvre;;Musée d’Orsay;;Centre Pompidou;;Musée Rodin|Entworfen hat sie der Architekt Ieoh Ming Pei.
+Sprache und Redewendungen|1|Wie viele Buchstaben hat das Wort „Hund“?|Vier;;Drei;;Fünf;;Sechs|Auf Englisch heißt das Tier „dog“, „hound“ nennt man dort Jagdhunde.
+Sprache und Redewendungen|1|Welcher Artikel gehört zum Wort „Mädchen“?|Das;;Der;;Die;;Den|Alle Verkleinerungen mit „-chen“ und „-lein“ sind sächlich.
+Sprache und Redewendungen|1|Was bedeutet das englische Wort „butterfly“?|Schmetterling;;Butterbrot;;Fliege im Essen;;Käsekuchen|Auch ein Schwimmstil trägt diesen Namen.
+Sprache und Redewendungen|2|Was heißt „Hals- und Beinbruch“, wenn man es jemandem zuruft?|Viel Glück;;Gute Besserung;;Guten Appetit;;Frohes Fest|Vermutlich steckt ein jiddischer Segenswunsch dahinter.
+Sprache und Redewendungen|2|Was bedeutet „Da liegt der Hase im Pfeffer“?|Genau da ist das Problem;;Das Essen ist zu scharf;;Der Jäger hatte Erfolg;;Es gibt Ostereier|Mit „Pfeffer“ war ursprünglich eine gewürzte Soße gemeint.
+Sprache und Redewendungen|2|Was macht jemand, der „die Flinte ins Korn wirft“?|Er gibt auf;;Er erntet;;Er zielt gut;;Er feiert|Gedacht ist an Soldaten, die im Kampf ihre Waffe ins Feld warfen.
+Sprache und Redewendungen|2|Was bedeutet „um den heißen Brei herumreden“?|Nicht zur Sache kommen;;Gern kochen;;Zu laut sprechen;;Das Essen loben|Eine Katze schleicht genauso um einen zu heißen Napf.
+Sprache und Redewendungen|3|Was ist ein „Pyrrhussieg“?|Ein Sieg mit zu großen Verlusten;;Ein Sieg ohne Kampf;;Ein Sieg im Schlaf;;Ein geheimer Sieg|König Pyrrhus schlug die Römer, verlor dabei aber sehr viele Soldaten.
+Mythologie|1|Was speit ein Drache in vielen Sagen?|Feuer;;Schokolade;;Sand;;Konfetti|In China gilt das Fabelwesen dagegen als Glücksbringer und bringt Regen.
+Mythologie|1|Was hat ein Einhorn auf der Stirn?|Ein Horn;;Einen Stern;;Eine Krone;;Ein drittes Auge|Es ist das Nationaltier Schottlands.
+Mythologie|1|Welchen Unterkörper hat eine Meerjungfrau?|Einen Fischschwanz;;Vier Hufe;;Schlangenbeine;;Acht Arme|Seefahrer hielten früher vermutlich manchmal Seekühe für solche Wesen.
+Mythologie|2|Welcher römische Gott des Meeres gab einem Planeten den Namen?|=Neptun|Die Griechen nannten ihn Poseidon.
+Mythologie|2|Wie heißen die Bäume bewohnenden Naturgeister der Griechen?|Dryaden;;Sirenen;;Harpyien;;Titanen|Ihr Leben war der Sage nach mit einem bestimmten Baum verbunden.
+Mythologie|3|Wessen Köpfe wuchsen doppelt nach, wenn man sie abschlug?|Die der Hydra;;Die der Medusa;;Die des Zerberus;;Die der Sphinx|Herakles ließ die Wunden deshalb mit Fackeln ausbrennen.
+Mythologie|3|Welches Fabelwesen gab vor Theben den Reisenden ein Rätsel auf?|Sphinx;;Chimäre;;Greif;;Basilisk|Ödipus fand die Lösung: Es war der Mensch.
+Berufe|1|Wer passt am Beckenrand auf und hilft Schwimmern in Not?|Bademeisterin;;Hausmeisterin;;Kellnerin;;Schaffnerin|Der offizielle Beruf heißt Fachangestellte für Bäderbetriebe.
+Berufe|1|Wer bedient die Gäste im Restaurant?|Kellner;;Notar;;Elektriker;;Pförtner|Freut sich der Gast, gibt er ein Trinkgeld.
+Verkehr und Fahrzeuge|1|Welches Fahrzeug zieht auf dem Bauernhof den Pflug?|Traktor;;Gabelstapler;;Motorroller;;Limousine|In Süddeutschland sagt man auch Bulldog oder Schlepper.
+Verkehr und Fahrzeuge|2|Welche Fahrzeuge fahren auf dem Wasser?|+Fähre;;+Katamaran;;+Floß;;-Draisine;;-Rikscha|Eines davon hat zwei Rümpfe nebeneinander.
+Verkehr und Fahrzeuge|2|Wie heißt das dreirädrige Taxi, das in Indien und Thailand knattert?|Tuk-Tuk;;Gondel;;Trolleybus;;Kutsche|Der Name ahmt das Geräusch des Motors nach.
+Spiele und Spielzeug|1|Welches Kuscheltier heißt nach dem US-Präsidenten Theodore Roosevelt?|=Teddybär;;Teddy;;Teddybaer|Roosevelt soll sich auf der Jagd geweigert haben, einen Bären zu erschießen.
+Haushalt|1|Womit fegt man den Fußboden?|Besen;;Kochlöffel;;Schwamm;;Kelle|Im Haus nimmt man eher weiche, draußen harte Borsten.
+Kleidung|1|Womit schnürt man einen Turnschuh zu?|Schnürsenkel;;Gürtel;;Hosenträger;;Krawatte|Kinderschuhe haben stattdessen oft einen Klettverschluss.
+Computer und Internet|1|Was macht eine Webcam?|Sie nimmt Bilder auf;;Sie druckt Fotos;;Sie spielt Musik;;Sie speichert Strom|Die erste zeigte in Cambridge, ob die Kaffeekanne noch voll war.
+Computer und Internet|2|Welches Unternehmen startete als Suchmaschine mit dem Namen „BackRub“?|Google;;Yahoo;;Amazon;;Facebook|Der heutige Name spielt auf die Zahl Googol an, eine Eins mit hundert Nullen.
+Geld und Wirtschaft|1|Wo bezahlt man im Supermarkt seine Waren?|An der Kasse;;Am Kühlregal;;An der Waage;;Am Eingangstor|Die schwarzen Striche auf den Packungen verraten dem Scanner die Ware.
+Geld und Wirtschaft|1|Was bekommt man zurück, wenn man leere Pfandflaschen abgibt?|Geld;;Neue Flaschen;;Eine Urkunde;;Briefmarken|Für die meisten Einwegflaschen sind es in Deutschland 25 Cent.
+Geld und Wirtschaft|3|Welches Tier ist auf der griechischen 1-Euro-Münze zu sehen?|Eule;;Delfin;;Stier;;Schildkröte|Das Motiv stammt von einer antiken Münze aus Athen.
+Comics|1|Welches Tier ist Garfield?|Kater;;Hund;;Bär;;Hase|Sein Zeichner Jim Davis wuchs auf einem Bauernhof mit vielen Katzen auf.
+Comics|2|Wie heißt die ewige Freundin von Donald Duck?|=Daisy;;Daisy Duck|Auch der Glückspilz Gustav Gans macht ihr gern den Hof.
+Comics|2|Gegen wen verteidigen die Gallier bei Asterix ihr kleines Dorf?|Gegen die Römer;;Gegen die Hunnen;;Gegen die Ägypter;;Gegen die Perser|Angst haben sie nur davor, dass ihnen der Himmel auf den Kopf fällt.
+Alltag|1|Welche Mahlzeit isst man am Morgen?|Frühstück;;Mittagessen;;Abendbrot;;Mitternachtssnack|In der Schweiz sagt man dazu „Zmorge“.
+Alltag|1|Welche Form hat ein normaler Ball?|Kugel;;Würfel;;Kegel;;Zylinder|Beim Rugby und beim Football sieht er dagegen eher wie ein Ei aus.
+Alltag|1|Womit schließt man eine Haustür auf?|Schlüssel;;Schraubenzieher;;Löffel;;Lineal|Schon die alten Ägypter bauten Schlösser, allerdings aus Holz.
+Alltag|1|Um wie viel Uhr ist Mitternacht?|0 Uhr;;6 Uhr;;12 Uhr mittags;;18 Uhr|In diesem Moment beginnt ein neuer Kalendertag.
+Alltag|2|Wie viele Stück sind ein „Gros“, ein altes Zählmaß?|~144;;10;;1000;;4;;Stück|Es ist ein Dutzend mal ein Dutzend.
+Alltag|1|Ordne die Tageszeiten, beginne am frühen Tag.|>Morgen;;Mittag;;Nachmittag;;Abend|In Spanien isst man erst sehr spät zu Abend, oft nach 21 Uhr.
+Alltag|1|Ordne die Wochentage in der richtigen Reihenfolge.|>Montag;;Dienstag;;Donnerstag;;Samstag|In den USA beginnt die Woche im Kalender mit dem Sonntag.
+Politik|1|Wie nennt man ein Land mit einem gewählten Präsidenten statt eines Königs?|Republik;;Monarchie;;Kolonie;;Kaiserreich|Das Wort kommt vom lateinischen „res publica“, der öffentlichen Sache.
+Politik|2|Wie nennt man die Vertreterin eines Landes in einem anderen Land?|Botschafterin;;Bürgermeisterin;;Richterin;;Senatorin|Ihr Dienstgebäude steht unter besonderem Schutz.
+Politik|3|Wie heißt das Parlament von Österreich, genauer die direkt gewählte Kammer?|Nationalrat;;Bundestag;;Reichstag;;Ständerat|Die zweite Kammer heißt dort Bundesrat.
+Erfindungen|1|Welches Küchengerät wärmt Essen mit unsichtbaren Wellen auf?|=Mikrowelle;;Die Mikrowelle;;Mikrowellenherd;;Mikrowellengerät|Bei Percy Spencer schmolz bei der Arbeit am Radar ein Schokoriegel.
+Erfindungen|1|Womit fliegt ein Heißluftballon nach oben?|Mit erwärmter Luft;;Mit einem Propeller;;Mit Flügeln;;Mit Raketen|Lenken kann man ihn kaum, der Wind bestimmt die Richtung.
+Erfindungen|2|Welches Büroprodukt entstand aus einem Kleber, der nicht richtig haftete?|Haftnotizen;;Büroklammern;;Briefumschläge;;Klebestifte|Ein Mitarbeiter nutzte sie zuerst als Lesezeichen in seinem Gesangbuch.
+Erfindungen|3|Welche Frau erfand 1903 in den USA den ersten brauchbaren Scheibenwischer?|Mary Anderson;;Josephine Cochrane;;Bertha Benz;;Margarete Steiff|Die Idee kam ihr bei einer Straßenbahnfahrt im Schnee.
+Berühmte Persönlichkeiten|1|Welcher Zeichentrickpionier gründete einen Freizeitpark in Kalifornien?|Walt Disney;;Charlie Chaplin;;Steven Spielberg;;Henry Ford|Disneyland öffnete 1955 seine Tore.
+Berühmte Persönlichkeiten|2|Welcher britische Physiker schrieb im Rollstuhl über Schwarze Löcher?|Stephen Hawking;;Isaac Newton;;Peter Higgs;;Michael Faraday|Er sprach mithilfe eines Computers mit künstlicher Stimme.
+Berühmte Persönlichkeiten|2|Welche taubblinde US-Amerikanerin lernte sprechen und schrieb Bücher?|Helen Keller;;Emily Dickinson;;Clara Barton;;Louisa May Alcott|Ihre Lehrerin Anne Sullivan buchstabierte ihr Wörter in die Hand.
+Weltrekorde|2|Welches Gebäude in New York war von 1931 an rund 40 Jahre das höchste der Welt?|Empire State Building;;Chrysler Building;;Flatiron Building;;Rockefeller Center|Gebaut wurde es in nur gut einem Jahr.
+Weltrekorde|3|Welches Buch ist das am häufigsten übersetzte der Welt?|Die Bibel;;Der kleine Prinz;;Harry Potter;;Don Quijote|Vollständig gibt es sie in über 700 Sprachen.
+Sprache und Redewendungen|1|Welches Wort reimt sich auf „Tisch“?|Fisch;;Tasche;;Tasse;;Stuhl|Ein vollständiger Reim klingt ab dem letzten betonten Vokal gleich.
+Bücher und Autoren|3|Welche Autorin schrieb „Frankenstein“?|Mary Shelley;;Jane Austen;;Emily Brontë;;Virginia Woolf|Sie begann die Geschichte mit 18 Jahren in einem verregneten Sommer am Genfersee.
+Haushalt|2|Alte Handys darf man in Deutschland in den Hausmüll werfen.|F|Sie enthalten wertvolle Metalle wie Gold und gehören zum Elektroschrott.
+Verkehr und Fahrzeuge|1|Eine Lokomotive zieht oder schiebt die Wagen eines Zuges.|W|In vielen modernen Zügen sind die Motoren unter den Wagen verteilt.
+Gesellschaft|2|Was bekommt man in Deutschland mit bestandener Fahrprüfung für das Auto?|Führerschein;;Reisepass;;Fahrzeugbrief;;Gesellenbrief|Mit 17 Jahren darf man zunächst nur in Begleitung fahren.

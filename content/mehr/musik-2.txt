@@ -1,0 +1,806 @@
+Sänger|1|Welches Kleidungsstück trägt Udo Lindenberg bei fast jedem Auftritt?|Einen Hut;;Eine Krone;;Einen Umhang;;Einen Helm|Dazu gehören meist auch eine dunkle Brille und grüne Socken.
+Sänger|1|Wie nennen sich die Fans von Taylor Swift?|Swifties;;Taylors;;Tayloristen;;Beliebers|Sie tauschen bei Konzerten gern selbst gemachte Freundschaftsarmbänder.
+Sänger|1|Aus welchem Land kommt der Sänger Ed Sheeran?|Großbritannien;;Irland;;USA;;Kanada|Aufgewachsen ist er in Framlingham in der Grafschaft Suffolk.
+Sänger|1|Wonach benannte die Sängerin Adele ihre ersten Alben „19“, „21“ und „25“?|Nach ihrem Alter;;Nach ihrer Hausnummer;;Nach der Zahl der Lieder;;Nach ihrer Startnummer|2021 folgte das Album „30“.
+Sänger|1|Mit welchem Familienmitglied schreibt Billie Eilish die meisten ihrer Lieder?|Mit ihrem Bruder;;Mit ihrer Großmutter;;Mit ihrer Tochter;;Mit ihrem Onkel|Finneas nahm mit ihr die ersten Hits zu Hause im Kinderzimmer auf.
+Sänger|2|Nach dem Lied welcher Band nannte sich Lady Gaga?|Queen;;The Beatles;;Genesis;;Pink Floyd|Das Vorbild war „Radio Ga Ga“ aus dem Jahr 1984.
+Sänger|2|Welche Sängerin trägt den Beinamen „Queen of Pop“?|Madonna;;Aretha Franklin;;Tina Turner;;Céline Dion|Sie stammt aus Bay City im US-Bundesstaat Michigan.
+Sänger|2|Welche Sängerin wurde als „Queen of Soul“ verehrt?|Aretha Franklin;;Joan Baez;;Dolly Parton;;Janis Joplin|Ihr Hit „Respect“ stammt ursprünglich von Otis Redding.
+Sänger|3|In welchem Land lebte Tina Turner viele Jahre bis zu ihrem Tod 2023?|Schweiz;;Frankreich;;Schweden;;Italien|Sie wohnte in Küsnacht am Zürichsee und wurde 2013 Schweizerin.
+Sänger|3|Wie hieß Tina Turner mit bürgerlichem Namen?|Anna Mae Bullock;;Norma Jean Baker;;Robyn Fenty;;Katheryn Hudson|Sie wuchs in Nutbush in Tennessee auf und besang den Ort später.
+Sänger|2|Welcher Rocksänger aus New Jersey hat den Spitznamen „The Boss“?|Bruce Springsteen;;Bryan Adams;;Rod Stewart;;Billy Joel|Seine langjährige Begleitgruppe heißt E Street Band.
+Sänger|2|Welcher dieser Musiker ist seit seiner frühesten Kindheit blind?|Stevie Wonder;;Elton John;;Lionel Richie;;Barry Manilow|Seinen ersten Nummer-1-Hit in den USA hatte er schon mit 13 Jahren.
+Sänger|3|Welcher Musiker erfand die Kunstfigur „Ziggy Stardust“?|David Bowie;;Mick Jagger;;Peter Gabriel;;Phil Collins|Ziggy war ein außerirdischer Rockstar mit leuchtend roten Haaren.
+Sänger|2|Welcher Musiker bekam 2016 den Nobelpreis für Literatur?|Bob Dylan;;Leonard Cohen;;Paul Simon;;Neil Young|Zur Preisverleihung in Stockholm kam er nicht selbst.
+Sänger|2|Welcher Countrysänger wurde „The Man in Black“ genannt?|Johnny Cash;;John Denver;;Willie Nelson;;Kenny Rogers|Er gab berühmte Konzerte in den Gefängnissen Folsom und San Quentin.
+Sänger|1|Mit welchem Vogel verglich man die französische Sängerin Édith Piaf?|Spatz;;Nachtigall;;Schwan;;Lerche|„Piaf“ ist ein Pariser Alltagswort für diesen kleinen Vogel.
+Sänger|2|Von welcher Insel stammt die Sängerin Rihanna?|Barbados;;Jamaika;;Kuba;;Mallorca|Das Land ernannte sie 2021 zur Nationalheldin.
+Sänger|1|Aus welchem Land kommt der Sänger Justin Bieber?|Kanada;;Australien;;Irland;;Neuseeland|Bekannt wurde er durch Videos, die seine Mutter ins Internet stellte.
+Sänger|2|Aus welchem Inselstaat kommt die Sängerin Björk?|Island;;Irland;;Malta;;Neuseeland|Dort nahm sie schon mit elf Jahren ihre erste Platte auf.
+Sänger|2|Aus welchem Land kommt die Sängerin Kylie Minogue?|Australien;;England;;USA;;Südafrika|Zuerst war sie dort als Schauspielerin in der Serie „Nachbarn“ bekannt.
+Sänger|2|In welcher Gruppe sang Beyoncé vor ihrer Solokarriere?|Destiny’s Child;;Spice Girls;;No Angels;;Atomic Kitten|Zu dem Trio gehörten zuletzt auch Kelly Rowland und Michelle Williams.
+Sänger|3|Der Sänger Sting heißt eigentlich Gordon Sumner. Woher kam sein Spitzname?|Von einem schwarz-gelben Pulli;;Von seiner spitzen Frisur;;Von einem Bienenstich;;Von seiner hohen Stimme|Mit den Streifen sah er für seine Mitmusiker wie eine Wespe aus.
+Sänger|2|Welcher Sänger war zuerst Schlagzeuger der Band Genesis?|Phil Collins;;Sting;;Rod Stewart;;Robbie Williams|1975 übernahm er dort den Gesang von Peter Gabriel.
+Sänger|2|In welchem Land wurde Peter Maffay geboren?|Rumänien;;Ungarn;;Österreich;;Polen|Er kam 1963 mit seinen Eltern aus Siebenbürgen nach Bayern.
+Sänger|2|Welcher deutsche Sänger spielte im Film „Das Boot“ den Leutnant Werner?|Herbert Grönemeyer;;Udo Lindenberg;;Peter Maffay;;Klaus Lage|Seinen großen musikalischen Durchbruch hatte er erst drei Jahre später.
+Sänger|1|Was trägt der deutsche Sänger Mark Forster fast immer auf dem Kopf?|Eine Schirmmütze;;Einen Zylinder;;Ein Kopftuch;;Eine Wollmütze|Er heißt eigentlich Mark Ćwiertnia und wuchs in der Pfalz auf.
+Sänger|1|Welche Tiermaske trägt der Musiker Cro?|Panda;;Löwe;;Fuchs;;Elefant|Er kommt aus der Nähe von Stuttgart und zeichnet auch gern.
+Sänger|2|Welcher Sänger pfiff oft in seinen Liedern und wurde in Nairobi geboren?|Roger Whittaker;;Chris de Burgh;;Tom Jones;;Cliff Richard|In Deutschland sang er viele Schlager auf Deutsch, etwa „Albany“.
+Sänger|1|Sängerinnen und Sänger machen vor einem Konzert oft Stimmübungen. Wie heißt das?|Einsingen;;Einlaufen;;Einläuten;;Einpacken|Wie Muskeln beim Sport müssen auch die Stimmbänder warm werden.
+Sänger|1|Womit erzeugt der Mensch beim Singen die Töne?|Mit den Stimmbändern;;Mit den Zähnen;;Mit den Ohren;;Mit den Mandeln|Sie sitzen im Kehlkopf und schwingen hunderte Male in der Sekunde.
+Sänger|1|Wie nennt man es, wenn zwei Menschen zusammen ein Lied singen?|Duett;;Solo;;Quartett;;Sextett|Das Wort kommt vom lateinischen „duo“ für „zwei“.
+Sänger|1|Was bedeutet „Playback“ bei einem Auftritt?|Der Ton kommt vom Band;;Das Lied wird rückwärts gesungen;;Das Publikum singt mit;;Es gibt eine Zugabe|Der Sänger bewegt dann nur die Lippen oder singt zu fertiger Musik.
+Sänger|2|Wie heißt die hohe Singweise, die weit über der normalen Stimme liegt?|Falsett;;Bariton;;Crescendo;;Refrain|Die Bee Gees sind für diese Singweise besonders bekannt.
+Sänger|2|Welcher Popsänger heißt eigentlich Reginald Dwight?|Elton John;;George Michael;;Cat Stevens;;Freddie Mercury|Die Vornamen lieh er sich von zwei Musikern seiner ersten Band.
+Sänger|2|Welcher Sänger war als „Ol’ Blue Eyes“ bekannt?|Frank Sinatra;;Dean Martin;;Nat King Cole;;Bing Crosby|Der Name spielt auf seine leuchtend blauen Augen an.
+Sänger|2|Wie hieß das Anwesen mit Kirmes und Zoo, das Michael Jackson gehörte?|Neverland;;Wonderland;;Paisley Park;;Graceland|Der Name stammt aus der Geschichte von Peter Pan.
+Sänger|3|Welcher Sänger lebte und arbeitete im „Paisley Park“ bei Minneapolis?|Prince;;Eminem;;Tom Petty;;Usher|Er spielte auf seinem ersten Album fast alle Instrumente selbst.
+Sänger|1|In welchem Land war Elvis Presley von 1958 bis 1960 als Soldat stationiert?|Deutschland;;Frankreich;;Japan;;Italien|Er diente in Friedberg in Hessen und wohnte im nahen Bad Nauheim.
+Sänger|1|Shakira singt nur auf Spanisch.|F|Mit englischen Liedern wie „Whenever, Wherever“ wurde sie 2001 weltbekannt.
+Sänger|1|Der Sänger Elton John ist auch für seine auffälligen Brillen bekannt.|W|Er besitzt davon eine riesige Sammlung und spielt dazu Klavier.
+Sänger|1|Bob Marley war ein berühmter Opernsänger.|F|Er machte den Reggae in aller Welt bekannt, etwa mit „No Woman, No Cry“.
+Sänger|2|Paul McCartney ist Linkshänder und spielt den Bass deshalb andersherum.|W|Sein Bass in Form einer Geige kommt von der deutschen Firma Höfner.
+Sänger|2|Der Rapper Eminem heißt mit bürgerlichem Namen Marshall Mathers.|W|Sein Künstlername ist aus den Anfangsbuchstaben M und M entstanden.
+Sänger|1|Lady Gaga ist auch Schauspielerin.|W|Sie spielte die Hauptrolle im Film „A Star Is Born“ von 2018.
+Sänger|1|Ein Solosänger singt immer in einem großen Chor.|F|„Solo“ kommt aus dem Italienischen und bedeutet „allein“.
+Sänger|1|Welche Sängerinnen kommen aus Deutschland?|+Nena;;+Lena Meyer-Landrut;;+Sarah Connor;;-Christina Stürmer;;-Kylie Minogue|Christina Stürmer kommt aus Österreich, Kylie Minogue aus Australien.
+Sänger|2|Welche Sänger kommen aus Kanada?|+Shawn Mendes;;+Bryan Adams;;+The Weeknd;;-Bruno Mars;;-Harry Styles|Bruno Mars stammt aus Hawaii, Harry Styles aus England.
+Sänger|3|Ordne die Sänger nach ihrem Geburtsjahr. Beginne mit dem ältesten.|>Frank Sinatra;;Elvis Presley;;Michael Jackson;;Justin Bieber|Sie wurden 1915, 1935, 1958 und 1994 geboren.
+Sänger|1|Wie heißt die US-Sängerin mit den Alben „Fearless“, „Red“ und „1989“?|=Taylor Swift;;Swift|Das Album „1989“ heißt nach ihrem Geburtsjahr.
+Sänger|3|In welchem Jahr wurde Michael Jackson geboren?|~1958;;1930;;1985;;3|Er kam in Gary im Bundesstaat Indiana als achtes von zehn Kindern zur Welt.
+Sänger|3|Welche Sängerin wurde „La Divina“, die Göttliche, genannt?|Maria Callas;;Montserrat Caballé;;Anna Netrebko;;Mireille Mathieu|Die berühmte Sopranistin hatte griechische Eltern und wurde in New York geboren.
+Sänger|1|Aus welchem Land stammt Mireille Mathieu, der „Spatz von Avignon“?|Frankreich;;Belgien;;Italien;;Schweiz|Sie war das älteste von 14 Kindern einer Steinmetzfamilie.
+Sänger|2|Aus welchem Land kommt die Sängerin Dua Lipa?|Großbritannien;;Spanien;;Schweden;;USA|Sie wurde in London geboren, ihre Eltern stammen aus dem Kosovo.
+Sänger|2|Von welcher Insel kommt der Sänger Bad Bunny?|Puerto Rico;;Kuba;;Jamaika;;Ibiza|Er heißt eigentlich Benito und singt fast immer auf Spanisch.
+Sänger|2|In welchem Land wurde der Sänger Udo Jürgens geboren?|Österreich;;Schweiz;;Luxemburg;;Ungarn|Er kam in Klagenfurt zur Welt und wuchs auf einem Schloss auf.
+Sänger|3|Welche Sängerin aus Südafrika nannte man „Mama Africa“?|Miriam Makeba;;Cesária Évora;;Angélique Kidjo;;Nina Simone|Ihr bekanntestes Lied heißt „Pata Pata“.
+Sänger|3|Welche Sängerin von den Kapverden trat am liebsten barfuß auf?|Cesária Évora;;Amália Rodrigues;;Celia Cruz;;Miriam Makeba|Sie machte die sehnsüchtige Musikrichtung Morna bekannt.
+Sänger|3|Wie heißt der Rapper Jay-Z mit bürgerlichem Namen?|Shawn Carter;;Calvin Broadus;;Curtis Jackson;;Andre Young|Er stammt aus Brooklyn und ist mit Beyoncé verheiratet.
+Sänger|2|Welcher britische Sänger war Mitglied von Take That und sang später „Angels“?|Robbie Williams;;Gary Barlow;;James Blunt;;Ronan Keating|Er stammt aus Stoke-on-Trent und verließ die Gruppe 1995.
+Sänger|1|Welche deutsche Sängerin trat 2010 mit 19 Jahren in Oslo an und wurde über Nacht berühmt?|Lena Meyer-Landrut;;Yvonne Catterfeld;;Namika;;Vanessa Mai|Ausgewählt wurde sie in einer Fernsehshow von Stefan Raab.
+Bands|1|Wie viele Mitglieder hatten die Beatles in ihrer berühmten Besetzung?|Vier;;Drei;;Fünf;;Sieben|Deshalb nannte man sie auch die „Fab Four“, die fabelhaften Vier.
+Bands|1|Welches Instrument spielte Ringo Starr bei den Beatles?|Schlagzeug;;Klavier;;Geige;;Trompete|Er heißt eigentlich Richard Starkey und trug gern viele Ringe.
+Bands|1|Welche Band hat eine herausgestreckte Zunge als Zeichen?|The Rolling Stones;;AC/DC;;Kiss;;Nirvana|John Pasche entwarf das Logo um 1970 als Student.
+Bands|2|Aus welchem Land kommt die Band U2?|Irland;;Schottland;;USA;;Australien|Der Sänger nennt sich Bono, der Gitarrist The Edge.
+Bands|2|Aus welchem Land kommt die Band a-ha?|Norwegen;;Schweden;;Dänemark;;Finnland|Zum Trio gehört der Sänger Morten Harket.
+Bands|2|Aus welchem Land kam das Popduo Roxette?|Schweden;;Dänemark;;Niederlande;;England|Marie Fredriksson und Per Gessle bildeten das Duo.
+Bands|2|Aus welcher Stadt kommt die Band Kraftwerk?|Düsseldorf;;Köln;;München;;Leipzig|Ihr Tonstudio hieß „Kling Klang“.
+Bands|2|Aus welcher Stadt kommen die Scorpions?|Hannover;;Hamburg;;Stuttgart;;Bremen|Rudolf Schenker gründete die Band schon 1965.
+Bands|2|Aus welcher Stadt stammt die Band Tokio Hotel?|Magdeburg;;Dresden;;Rostock;;Erfurt|Bill und Tom Kaulitz sind Zwillinge.
+Bands|2|Aus welcher Stadt kommen Die Toten Hosen?|Düsseldorf;;Berlin;;Frankfurt;;Dortmund|Ihr Sänger Andreas Frege ist als Campino bekannt.
+Bands|1|Welche Band nennt sich selbst „die beste Band der Welt“?|Die Ärzte;;Die Prinzen;;Rammstein;;Sportfreunde Stiller|Farin Urlaub, Bela B und Rod haben viel Sinn für Quatsch.
+Bands|2|In welcher Stadt gründeten sich Die Ärzte 1982?|Berlin;;Hamburg;;Köln;;Leipzig|Ihr Lied „Schrei nach Liebe“ richtet sich gegen Rechtsextreme.
+Bands|2|Wie hieß die Band, in der Kurt Cobain sang?|Nirvana;;Pearl Jam;;Metallica;;Oasis|Der Schlagzeuger Dave Grohl gründete später die Foo Fighters.
+Bands|2|Welche beiden Brüder stritten sich bei der Band Oasis immer wieder?|Noel und Liam Gallagher;;Angus und Malcolm Young;;Ray und Dave Davies;;Barry und Robin Gibb|2025 standen sie nach vielen Jahren wieder zusammen auf der Bühne.
+Bands|2|Wie heißt der Sänger der Band Coldplay?|Chris Martin;;Thom Yorke;;Damon Albarn;;Dave Gahan|Bei Konzerten bekommt das Publikum oft leuchtende Armbänder.
+Bands|2|Wer war der Sänger der Band The Doors?|Jim Morrison;;Robert Plant;;Roger Daltrey;;Eric Burdon|„Light My Fire“ ist eines der bekanntesten Lieder der Band.
+Bands|2|Wie heißen die Brüder, die als Bee Gees auftraten, mit Nachnamen?|Gibb;;Young;;Wilson;;Jackson|Barry, Robin und Maurice wurden auf der Isle of Man geboren.
+Bands|2|Aus welchem Land kommt die Rockband AC/DC?|Australien;;USA;;Kanada;;Neuseeland|Die Gründer Angus und Malcolm Young wurden allerdings in Schottland geboren.
+Bands|1|Was trägt der Gitarrist Angus Young von AC/DC auf der Bühne?|Eine Schuluniform;;Ein Clownskostüm;;Eine Ritterrüstung;;Einen Schlafanzug|Die Idee zu dem Kostüm hatte seine Schwester.
+Bands|1|Was machen die Mitglieder der Rockband Kiss mit ihren Gesichtern?|Sie schminken sie schwarz-weiß;;Sie kleben Bärte an;;Sie tragen Skibrillen;;Sie malen sie grün an|Jeder hat eine Figur, zum Beispiel Katze, Dämon oder Sternenkind.
+Bands|2|Wie heißt das französische Elektro-Duo, das mit Roboterhelmen auftrat?|Daft Punk;;Air;;Justice;;Cassius|Ihr Hit „Get Lucky“ erschien 2013, acht Jahre später hörten sie auf.
+Bands|2|Welche Popgruppe hatte Mitglieder mit den Spitznamen Scary, Sporty, Baby, Ginger und Posh?|Spice Girls;;No Angels;;The Pussycat Dolls;;Sugababes|„Posh“ war Victoria Adams, die heute Beckham heißt.
+Bands|1|Aus welchem Land kommt die Boygroup BTS?|Südkorea;;Japan;;China;;Thailand|Ihre Fans nennen sich „Army“.
+Bands|2|In welcher Castingshow entstand 2010 die Gruppe One Direction?|The X Factor;;Popstars;;The Voice;;American Idol|Die fünf Jungen hatten sich eigentlich einzeln beworben.
+Bands|2|Durch welche Fernsehshow entstand im Jahr 2000 die Gruppe No Angels?|Popstars;;The Voice of Germany;;Deutschland sucht den Superstar;;Unser Star für Oslo|Ihre erste Single „Daylight in Your Eyes“ kam sofort auf Platz 1.
+Bands|2|Welche Familie wurde mit „An Angel“ und einem Hausboot in Köln berühmt?|Kelly Family;;Jackson Five;;Familie Trapp;;The Osmonds|Vorher machten die Geschwister jahrelang Straßenmusik in Europa.
+Bands|2|Woher stammt der Name der Band Pink Floyd?|Von zwei Bluesmusikern;;Von einer rosa Katze;;Von einem Londoner Park;;Von einem Fluglehrer|Gemeint sind Pink Anderson und Floyd Council.
+Bands|1|Was bedeutet der Name der Band „The Eagles“ auf Deutsch?|Die Adler;;Die Falken;;Die Eulen;;Die Käfer|Die US-Band wurde mit „Hotel California“ weltberühmt.
+Bands|1|Welche Band gründeten die Musiker Björn Ulvaeus und Benny Andersson mit ihren Partnerinnen?|ABBA;;Ace of Base;;Europe;;Smokie|Die beiden Männer schrieben fast alle Lieder der Gruppe.
+Bands|2|Wie heißt die Kölner Band, die mit „Verdamp lang her“ berühmt wurde?|BAP;;Bläck Fööss;;Höhner;;Brings|Sänger Wolfgang Niedecken singt auf Kölsch.
+Bands|1|Wie nennt man das Zeichen einer Band, das oft auf T-Shirts und Plakaten zu sehen ist?|Logo;;Refrain;;Verstärker;;Partitur|Manche Schriftzüge erkennt man sofort, zum Beispiel den mit dem Blitz von AC/DC.
+Bands|1|Welche norddeutsche Band singt vor allem Lieder über die Seefahrt?|Santiano;;Silbermond;;Die Prinzen;;Juli|Ihr Name geht auf ein altes Seemannslied zurück.
+Bands|2|Die Prinzen singen oft mehrstimmig. Wo hatten mehrere von ihnen das Singen gelernt?|Im Thomanerchor;;Bei den Wiener Sängerknaben;;Im Shantychor;;Im Kirchenchor von Köln|Die Gruppe kommt aus Leipzig.
+Bands|1|Welche Band sang „Hey Jude“?|The Beatles;;The Who;;The Kinks;;The Animals|Paul McCartney wollte damit den kleinen Sohn von John Lennon trösten.
+Bands|3|Mit welcher Gruppe war Diana Ross vor ihrer Solokarriere erfolgreich?|The Supremes;;The Temptations;;The Ronettes;;The Four Tops|Zu ihren Hits gehört „Stop! In the Name of Love“.
+Bands|3|Welche Band gründete Paul McCartney nach dem Ende der Beatles?|Wings;;Cream;;Traffic;;Faces|Auch seine Frau Linda spielte darin mit.
+Bands|1|Wie nennt man eine Popgruppe, die nur aus jungen Männern besteht?|Boygroup;;Bigband;;Blaskapelle;;Männerballett|Bekannte Beispiele sind Take That und die Backstreet Boys.
+Bands|1|Wie viele Personen gehören zu einem Trio?|Drei;;Zwei;;Vier;;Fünf|Eine Gruppe mit fünf Musikern heißt Quintett.
+Bands|1|Wie nennt man den Raum, in dem eine Band übt?|Proberaum;;Umkleide;;Tonleiter;;Garderobe|Viele Bands haben in Kellern oder Garagen angefangen.
+Bands|1|Wie heißt die Reise einer Band mit vielen Konzerten hintereinander?|Tournee;;Safari;;Kur;;Etappe|Kurz sagt man auch „Tour“.
+Bands|1|Wie heißt das zusätzliche Lied, das eine Band spielt, wenn das Publikum am Ende weiter klatscht?|Zugabe;;Vorspiel;;Nachtisch;;Rückrunde|Viele Bands heben sich dafür extra einen großen Hit auf.
+Bands|1|Eine Band braucht immer eine Sängerin oder einen Sänger.|F|Es gibt auch Instrumentalbands, die ganz ohne Gesang spielen.
+Bands|2|Die Beatles traten Anfang der 1960er-Jahre oft in Hamburg auf.|W|Sie spielten in Clubs auf St. Pauli, etwa im Star-Club.
+Bands|1|Die Band Modern Talking kam aus England.|F|Dieter Bohlen und Thomas Anders sind Deutsche, sangen aber auf Englisch.
+Bands|2|Bei Queen spielte der Gitarrist Brian May auf einer selbst gebauten Gitarre.|W|Er baute sie mit seinem Vater, unter anderem aus dem Holz eines alten Kamins.
+Bands|1|Die Mitglieder der Gorillaz sind gezeichnete Comicfiguren.|W|Erfunden haben sie der Musiker Damon Albarn und der Zeichner Jamie Hewlett.
+Bands|1|Die Rolling Stones lösten sich 1970 auf und traten nie wieder auf.|F|In jenem Jahr trennten sich die Beatles, die Stones machten jahrzehntelang weiter.
+Bands|1|Welche Musiker gehörten zu den Beatles?|+John Lennon;;+George Harrison;;+Ringo Starr;;-Mick Jagger;;-Keith Richards|Jagger und Richards sind von den Rolling Stones.
+Bands|1|Welche Bands kommen aus Deutschland?|+Silbermond;;+Rammstein;;+Tokio Hotel;;-Wanda;;-Coldplay|Wanda kommt aus Wien, Coldplay aus London.
+Bands|2|Ordne die Bands nach ihrer Gründung. Beginne mit der ältesten.|>The Rolling Stones;;ABBA;;Spice Girls;;One Direction|Die Gründungsjahre sind 1962, 1972, 1994 und 2010.
+Bands|1|Ordne die Gruppen nach der Zahl ihrer Mitglieder. Beginne mit der kleinsten.|>Modern Talking;;Bee Gees;;ABBA;;Spice Girls|Es waren zwei, drei, vier und fünf Personen.
+Bands|1|Wie heißt die Band des Sängers Till Lindemann, die für Feuer auf der Bühne bekannt ist?|=Rammstein;;Ramstein;;Rammstien|Die Gruppe wurde 1994 in Berlin gegründet.
+Bands|2|In welchem Jahr trennten sich die Beatles?|~1970;;1960;;1990;;2|Ihr letztes Album „Let It Be“ erschien im selben Jahr.
+Bands|3|Welche Gruppe aus Jamaika begleitete Bob Marley?|The Wailers;;The Maytals;;The Drifters;;The Crickets|„To wail“ heißt auf Deutsch „klagen“ oder „jammern“.
+Bands|2|Welche Band aus Schweden sang „The Final Countdown“?|Europe;;Roxette;;The Cardigans;;Mando Diao|Die Tastenfanfare am Anfang hört man oft in Sporthallen.
+Bands|2|Mit welcher Band wurde Sting bekannt?|The Police;;Duran Duran;;Simple Minds;;The Cure|Das Trio nahm „Roxanne“ und „Every Breath You Take“ auf.
+Bands|3|Welche Band aus Schleswig-Holstein sang „Volle Granate, Renate“?|Torfrock;;Karat;;Haindling;;Spider Murphy Gang|Bekannt wurde die Gruppe auch durch Lieder über den Wikinger Rollo.
+Bands|1|Wie kürzt man die österreichische Band „Erste Allgemeine Verunsicherung“ ab?|EAV;;EMI;;AEV;;STS|Bekannt sind „Ba-Ba-Banküberfall“ und „Küss die Hand, schöne Frau“.
+Popmusik|1|Wie heißt der Teil eines Liedes, der sich immer wiederholt und den alle mitsingen?|Refrain;;Strophe;;Vorspiel;;Pause|Das Wort kommt aus dem Französischen, auf Deutsch sagt man auch „Kehrreim“.
+Popmusik|1|Wofür steht das Wort „Pop“ in „Popmusik“?|Für „populär“, also beliebt;;Für „Popcorn“;;Für „Poesie“;;Für „Popanz“|Gemeint ist Musik, die sehr vielen Menschen gefällt.
+Popmusik|1|Wie nennt man die Liste der Lieder, die gerade am meisten gehört und verkauft werden?|Charts;;Noten;;Partitur;;Speisekarte|Früher sagte man in Deutschland oft „Hitparade“.
+Popmusik|1|Wie heißt ein besonders erfolgreiches Lied, das fast jeder kennt?|Hit;;Hop;;Hut;;Hint|Das englische Wort bedeutet eigentlich „Schlag“ oder „Treffer“.
+Popmusik|1|Wie nennt man eine Sammlung von mehreren Liedern, die zusammen veröffentlicht wird?|Album;;Refrain;;Takt;;Single|Früher waren Schallplatten wie Bücher in einem Album verpackt.
+Popmusik|1|Was ist eine „Single“ in der Musik?|Ein einzeln veröffentlichtes Lied;;Ein Lied ohne Text;;Eine Band ohne Schlagzeug;;Ein leerer Konzertsaal|Auf der Rückseite der Schallplatte war meist noch ein zweites Lied.
+Popmusik|1|Wie nennt man ein Lied, das jemand anderes neu aufnimmt, obwohl es schon bekannt ist?|Coverversion;;Zugabe;;Demo;;Generalprobe|Zu den am häufigsten neu aufgenommenen Liedern gehört „Yesterday“.
+Popmusik|1|Was ist ein „Remix“?|Eine neu abgemischte Fassung;;Ein Lied ohne Ende;;Ein Konzert im Regen;;Eine verlorene Aufnahme|Oft bekommt das Lied dabei einen schnelleren Rhythmus für die Tanzfläche.
+Popmusik|1|Was ist ein „Ohrwurm“?|Ein Lied, das im Kopf hängen bleibt;;Ein zu lautes Konzert;;Ein falsch gesungener Ton;;Ein Kabel am Kopfhörer|Kaugummikauen kann nach einer britischen Studie dagegen helfen.
+Popmusik|1|Was bekommt eine Band, wenn sie besonders viele Platten verkauft hat?|Eine Goldene Schallplatte;;Einen Goldenen Bären;;Einen Silbernen Schuh;;Eine Goldene Himbeere|Noch mehr Verkäufe werden mit Platin ausgezeichnet.
+Popmusik|2|Wie heißt der wichtigste Musikpreis der USA?|Grammy;;Oscar;;Emmy;;Tony|Die Trophäe sieht aus wie ein altes Grammofon.
+Popmusik|2|Wie heißt der wichtigste Musikpreis Großbritanniens?|Brit Award;;Grammy;;Echo;;Juno|Er wird seit 1977 vergeben, damals zum Thronjubiläum der Queen.
+Popmusik|2|Wie hieß der deutsche Musikpreis, der bis 2018 verliehen wurde?|Echo;;Bambi;;Lola;;Amadeus|Nach einem Streit über einen preisgekrönten Rap-Text wurde er abgeschafft.
+Popmusik|1|Wie heißt Rihannas Welthit, dessen englischer Titel „Regenschirm“ bedeutet?|Umbrella;;Diamonds;;Raincoat;;Sunshine|Das Lied stand 2007 in vielen Ländern wochenlang auf Platz 1.
+Popmusik|1|Welche Sängerin landete mit „Shake It Off“ einen Hit?|Taylor Swift;;Katy Perry;;Ariana Grande;;Miley Cyrus|Im Lied geht es darum, böse Worte einfach abzuschütteln.
+Popmusik|2|Welche Sängerin landete 2013 mit „Roar“ einen Hit über Mut?|Katy Perry;;Rihanna;;Shakira;;Pink|Im Video lebt sie im Dschungel und freundet sich mit einem Tiger an.
+Popmusik|2|Von wem stammt das Lied „Bad Guy“ aus dem Jahr 2019?|Billie Eilish;;Dua Lipa;;Olivia Rodrigo;;Lorde|Im Lied steckt das Geräusch einer australischen Fußgängerampel.
+Popmusik|1|Von wem stammt der Hit „Shape of You“?|Ed Sheeran;;Shawn Mendes;;Bruno Mars;;Sam Smith|Zuerst war das Lied für eine andere Sängerin gedacht.
+Popmusik|2|Welche Sängerin veröffentlichte 2015 das Lied „Hello“?|Adele;;Beyoncé;;Sia;;Ellie Goulding|Im Video benutzt sie ein altes Klapphandy.
+Popmusik|2|Welcher Sänger hatte mit „Uptown Funk“ zusammen mit Mark Ronson einen Hit?|Bruno Mars;;Justin Timberlake;;Usher;;Pharrell Williams|Er wurde auf Hawaii geboren und trat dort schon als Kind als Elvis auf.
+Popmusik|2|Welche Sängerin versteckt ihr Gesicht oft unter einer großen Perücke?|Sia;;Pink;;Lorde;;Kesha|Die Australierin schrieb auch viele Lieder für andere Stars.
+Popmusik|1|Wie hieß das Album von Michael Jackson, das als meistverkauftes der Welt gilt?|Thriller;;Bad;;Dangerous;;Off the Wall|Im berühmten Video zum Titellied tanzt er mit Zombies.
+Popmusik|2|Welcher Fernsehsender zeigte ab 1981 in den USA rund um die Uhr Musikvideos?|MTV;;CNN;;ESPN;;HBO|Das erste gezeigte Video war „Video Killed the Radio Star“.
+Popmusik|3|Welche Band sang „Video Killed the Radio Star“?|The Buggles;;The Knack;;Ultravox;;Visage|Mitglied Trevor Horn wurde danach ein berühmter Produzent.
+Popmusik|1|Wie nennt man Popmusik aus Südkorea?|K-Pop;;J-Pop;;S-Pop;;Kora-Pop|Typisch sind große Gruppen mit genau einstudierten Tänzen.
+Popmusik|2|Welche südkoreanische Mädchengruppe besteht aus Jisoo, Jennie, Rosé und Lisa?|Blackpink;;Twice;;Red Velvet;;NewJeans|Sie trat 2019 als erste K-Pop-Mädchengruppe beim Festival Coachella auf.
+Popmusik|1|Was ist ein „Fan“?|Ein begeisterter Anhänger;;Ein Kartenverkäufer;;Ein Tontechniker;;Ein Bühnenbauer|Das Wort ist die Kurzform von „fanatic“, also „fanatisch“.
+Popmusik|1|Wie nennt man es, wenn jemand in der Fußgängerzone für Spenden spielt?|Straßenmusik;;Kammermusik;;Tafelmusik;;Marschmusik|Viele spätere Stars haben so angefangen, zum Beispiel die Kelly Family.
+Popmusik|1|Wie nennt man die Unterschrift eines Stars, die Fans gern sammeln?|Autogramm;;Telegramm;;Diagramm;;Programm|Heute machen viele Fans lieber ein Selfie mit dem Star.
+Popmusik|1|Wie heißt das Vergnügen, bei dem man zu Musik vom Band selbst ins Mikrofon singt?|Karaoke;;Origami;;Sudoku;;Judo|Das japanische Wort bedeutet ungefähr „leeres Orchester“.
+Popmusik|1|In welchem Land wurde Karaoke erfunden?|Japan;;China;;USA;;Brasilien|Der Text läuft dabei passend zur Musik über einen Bildschirm.
+Popmusik|1|Was machen Backgroundsänger?|Sie singen im Hintergrund mit;;Sie malen das Bühnenbild;;Sie verkaufen Getränke;;Sie singen vor dem Konzert draußen|Einige Stars wie Sheryl Crow haben so ihre Laufbahn begonnen.
+Popmusik|1|Was macht ein DJ?|Er legt Musik auf;;Er dirigiert ein Orchester;;Er stimmt Klaviere;;Er schreibt Noten ab|DJ ist die Abkürzung für „Discjockey“.
+Popmusik|2|Woher kommt der Name „Discjockey“?|Von Scheibe und Reiter;;Von Tanz und König;;Von Licht und Kugel;;Von Radio und Spieler|„Disc“ meint die Schallplatte, ein „Jockey“ reitet im Pferderennen.
+Popmusik|2|Was ist die „Bridge“ in einem Popsong?|Ein Zwischenteil vor dem letzten Refrain;;Die erste Zeile;;Der leiseste Ton;;Das Bild auf der Hülle|Das englische Wort bedeutet „Brücke“, denn der Teil verbindet zwei andere.
+Popmusik|2|Was bedeutet die Abkürzung „feat.“ bei einem Liedtitel?|Ein Gastmusiker wirkt mit;;Das Lied ist gekürzt;;Das Lied ist sehr alt;;Es ist nur für Erwachsene|Sie steht für das englische „featuring“.
+Popmusik|2|Was meint man in der Musik mit „One-Hit-Wonder“?|Einen Künstler mit nur einem großen Hit;;Ein Lied aus nur einem Ton;;Ein Konzert für eine Person;;Eine Band mit einem Mitglied|Beispiele sind Los del Río mit „Macarena“ oder Lou Bega mit „Mambo No. 5“.
+Popmusik|3|Aus welchem Land kommt der Erfolgsproduzent Max Martin, der Hits für viele Stars schrieb?|Schweden;;USA;;Deutschland;;Niederlande|Er schrieb unter anderem „… Baby One More Time“.
+Popmusik|2|Wie heißt das Programm, das schiefe Töne beim Singen automatisch gerade rückt?|Auto-Tune;;Photoshop;;Dolby;;Bluetooth|Chers Hit „Believe“ machte den künstlichen Klang 1998 berühmt.
+Popmusik|3|Wer schrieb das Lied „I Will Always Love You“, das durch Whitney Houston weltberühmt wurde?|Dolly Parton;;Carole King;;Diane Warren;;Joni Mitchell|Sie selbst nahm es schon 1973 als Countrylied auf.
+Popmusik|3|Auf welchem Lied beruht Frank Sinatras „My Way“?|Auf dem Chanson „Comme d’habitude“;;Auf dem Schlager „Volare“;;Auf dem Marsch „Old Comrades“;;Auf dem Walzer „Moon River“|Den englischen Text schrieb Paul Anka.
+Popmusik|1|Jedes Poplied muss genau drei Minuten lang sein.|F|Viele Hits sind ungefähr so lang, weil auf frühe Schallplatten nicht mehr passte.
+Popmusik|2|Die Melodie zu „Yesterday“ fiel Paul McCartney im Traum ein.|W|Er sang zuerst einen Quatschtext über Rühreier darauf.
+Popmusik|1|Der Song „Gangnam Style“ kommt aus Japan.|F|Der Sänger Psy kommt aus Südkorea, Gangnam ist ein Stadtteil von Seoul.
+Popmusik|1|„Happy“ von Pharrell Williams bekam ein Musikvideo, das 24 Stunden lang ist.|W|Rund um die Uhr tanzen darin immer neue Menschen durch Los Angeles.
+Popmusik|1|Bei einem Konzert gibt es meistens eine Bühne.|W|Dahinter liegt der Backstage-Bereich, den nur Mitarbeiter und Künstler betreten.
+Popmusik|1|Das Lied „Happy Birthday“ wurde von Michael Jackson geschrieben.|F|Die Melodie stammt von zwei Schwestern aus Kentucky und ist über 100 Jahre alt.
+Popmusik|2|Welche Lieder stammen von Taylor Swift?|+Love Story;;+Anti-Hero;;+Blank Space;;-Firework;;-Poker Face|„Firework“ ist von Katy Perry und „Poker Face“ von Lady Gaga.
+Popmusik|2|Welche Lieder sang Michael Jackson?|+Billie Jean;;+Beat It;;+Bad;;-Purple Rain;;-Careless Whisper|„Purple Rain“ ist von Prince und „Careless Whisper“ von George Michael.
+Popmusik|1|Ordne den üblichen Ablauf eines Popsongs. Beginne mit dem Anfang.|>Intro;;Strophe;;Refrain;;Outro|„In“ und „out“ stehen im Englischen für „hinein“ und „hinaus“.
+Popmusik|2|Ordne die Alben von Adele nach dem Erscheinen. Beginne mit dem ältesten.|>19;;21;;25;;30|Sie erschienen 2008, 2011, 2015 und 2021.
+Popmusik|2|Welche Sängerin veröffentlichte 2008 das Lied „Poker Face“?|=Lady Gaga;;Ladygaga;;Gaga|Sie fiel auch mit einem Kleid aus echtem Fleisch auf.
+Popmusik|2|In welchem Jahr erschien das Album „Thriller“ von Michael Jackson?|~1982;;1965;;2000;;2|Insgesamt sieben seiner neun Lieder wurden als Singles veröffentlicht.
+Popmusik|1|Wer nahm den Sommerhit „Despacito“ auf?|Luis Fonsi;;Enrique Iglesias;;Ricky Martin;;Marc Anthony|Der Titel bedeutet „ganz langsam“. Daddy Yankee rappt darin mit.
+Popmusik|2|Welche Sängerin sang „Drivers License“ und „Good 4 U“?|Olivia Rodrigo;;Sabrina Carpenter;;Ariana Grande;;Selena Gomez|Sie war vorher schon als Schauspielerin bei Disney zu sehen.
+Popmusik|2|Welche Sängerin landete 2024 mit „Espresso“ einen Sommerhit?|Sabrina Carpenter;;Chappell Roan;;Tate McRae;;Camila Cabello|Ihr Album dazu heißt „Short n’ Sweet“.
+Popmusik|2|Wie heißt das große Musikfestival auf einer Farm im Südwesten Englands?|Glastonbury;;Woodstock;;Coachella;;Roskilde|Das Gelände gehört einem Milchbauern und ist oft sehr matschig.
+Popmusik|1|Durch welche App mit kurzen Videos und Tänzen werden heute viele Lieder zum Hit?|TikTok;;Wikipedia;;Google Maps;;PayPal|2018 wurde sie mit der App „Musical.ly“ zusammengelegt.
+Rockmusik|1|Welche Instrumente gehören zu fast jeder Rockband?|E-Gitarre, Bass und Schlagzeug;;Harfe, Flöte und Geige;;Tuba, Horn und Pauke;;Orgel, Oboe und Triangel|Diese drei reichen schon für eine komplette Rockgruppe.
+Rockmusik|1|Was braucht eine E-Gitarre, damit man sie laut hören kann?|Einen Verstärker;;Einen Bogen;;Ein Mundstück;;Einen Blasebalg|Ohne Strom klingt sie nur ganz leise, weil ihr meist der hohle Körper fehlt.
+Rockmusik|1|Wie heißt das kleine Plättchen, mit dem man die Saiten einer Gitarre anschlägt?|Plektrum;;Spektrum;;Pedal;;Kapodaster|Früher machte man es oft aus Schildpatt, heute aus Kunststoff.
+Rockmusik|1|Mit welcher Handbewegung zeigen Rockfans gern ihre Begeisterung?|Zeigefinger und kleiner Finger hoch;;Beide Daumen runter;;Hand auf den Bauch;;Finger in die Ohren|Man nennt das Zeichen auf Deutsch auch „Pommesgabel“.
+Rockmusik|1|Was heißt „Rock“ in „Rock ’n’ Roll“ ursprünglich?|Schaukeln oder wiegen;;Kleidungsstück;;Felsenberg;;Lautsprecher|„Rock and roll“ beschreibt also Schaukeln und Rollen beim Tanzen.
+Rockmusik|1|Welche Band sang „We Will Rock You“?|Queen;;Kiss;;Deep Purple;;Aerosmith|Das Stampfen und Klatschen am Anfang kann jedes Publikum mitmachen.
+Rockmusik|2|Welche Band schrieb das Lied „Smoke on the Water“?|Deep Purple;;Led Zeppelin;;Black Sabbath;;Uriah Heep|Es erzählt vom Brand eines Casinos am Genfer See.
+Rockmusik|2|Welche Band spielte „Stairway to Heaven“?|Led Zeppelin;;Pink Floyd;;Genesis;;The Doors|Das Lied dauert etwa acht Minuten und beginnt ganz leise.
+Rockmusik|2|Welche Band nahm das Album „The Dark Side of the Moon“ auf?|Pink Floyd;;Deep Purple;;The Who;;Yes|Auf der Hülle bricht ein Prisma das Licht in bunte Farben.
+Rockmusik|2|Von welcher Band stammt „Another Brick in the Wall“?|Pink Floyd;;Genesis;;Supertramp;;Queen|Im Lied singt ein Chor von Schulkindern aus London mit.
+Rockmusik|2|Von welcher Band ist „Highway to Hell“?|AC/DC;;Metallica;;Iron Maiden;;Motörhead|Den Namen der Gruppe fand man auf einem elektrischen Gerät.
+Rockmusik|2|Welche Band sang „(I Can’t Get No) Satisfaction“?|The Rolling Stones;;The Beatles;;The Kinks;;The Who|Keith Richards soll die Gitarrenmelodie im Halbschlaf eingefallen sein.
+Rockmusik|2|Von welcher Band stammt „Smells Like Teen Spirit“?|Nirvana;;Green Day;;Pearl Jam;;Soundgarden|„Teen Spirit“ war eigentlich der Name eines Deos.
+Rockmusik|2|Welche Band spielte „Nothing Else Matters“?|Metallica;;Guns N’ Roses;;Bon Jovi;;Scorpions|James Hetfield schrieb das ruhige Lied am Telefon, mit nur einer freien Hand.
+Rockmusik|2|Welche Band sang „Livin’ on a Prayer“?|Bon Jovi;;Europe;;Aerosmith;;Van Halen|Das Lied handelt vom jungen Paar Tommy und Gina.
+Rockmusik|2|Welche Band sang „Sweet Child O’ Mine“?|Guns N’ Roses;;Bon Jovi;;Mötley Crüe;;Def Leppard|Der Gitarrist Slash trägt fast immer einen Zylinder.
+Rockmusik|2|Welche Band sang „Losing My Religion“?|R.E.M.;;U2;;Radiohead;;The Cure|Das auffällige Zupfinstrument im Lied ist eine Mandoline.
+Rockmusik|2|Welche Band nahm „Seven Nation Army“ auf?|The White Stripes;;The Strokes;;The Black Keys;;Arctic Monkeys|Fußballfans in aller Welt grölen die einfache Melodie im Stadion.
+Rockmusik|2|Welche Band sang „In the End“ und „Numb“?|Linkin Park;;Limp Bizkit;;Green Day;;Evanescence|Sie mischte harte Gitarren mit Rap und Elektronik.
+Rockmusik|2|Aus welcher britischen Stadt kommt die Band Oasis?|Manchester;;London;;Glasgow;;Birmingham|Ihr größter Hit in Deutschland war „Wonderwall“.
+Rockmusik|2|Aus welchem Land kommt die Metalband Metallica?|USA;;Großbritannien;;Schweden;;Australien|Ihr Schlagzeuger Lars Ulrich stammt aber aus Dänemark.
+Rockmusik|2|Aus welcher Stadt stammt der Musikstil Grunge?|Seattle;;New York;;Detroit;;Chicago|Zerrissene Jeans und Holzfällerhemden waren dort typisch.
+Rockmusik|2|Wo fand 1969 ein weltberühmtes Rockfestival mit rund 400.000 Besuchern statt?|Woodstock;;Glastonbury;;Isle of Wight;;Altamont|Gefeiert wurde auf der Wiese eines Milchbauern im Staat New York.
+Rockmusik|2|Wie heißt das bekannteste Heavy-Metal-Festival Deutschlands?|Wacken Open Air;;Hurricane;;Melt;;Fusion|Das Dorf in Schleswig-Holstein hat nur etwa 2.000 Einwohner.
+Rockmusik|2|Wo findet das große Festival „Rock am Ring“ statt?|Am Nürburgring;;Am Hockenheimring;;Am Sachsenring;;Am Lausitzring|Die Rennstrecke liegt in der Eifel, das Festival gibt es seit 1985.
+Rockmusik|2|Welcher Gitarrist spielte in Woodstock die US-Hymne auf der E-Gitarre?|Jimi Hendrix;;Eric Clapton;;Carlos Santana;;Jimmy Page|Er ließ die Saiten dabei heulen und krachen.
+Rockmusik|2|Welcher Gitarrist nahm „Layla“ und „Tears in Heaven“ auf?|Eric Clapton;;Mark Knopfler;;Jeff Beck;;Brian May|Sein Spitzname lautet „Slowhand“, also „langsame Hand“.
+Rockmusik|2|Mit welcher Band wurde der Gitarrist Mark Knopfler bekannt?|Dire Straits;;Status Quo;;Supertramp;;Toto|Ihr erster großer Hit war „Sultans of Swing“.
+Rockmusik|2|Welcher Gitarrist mit mexikanischen Wurzeln spielte „Samba Pa Ti“?|Carlos Santana;;Ritchie Valens;;José Feliciano;;Jerry Garcia|Er mischt Rock mit lateinamerikanischen Rhythmen.
+Rockmusik|3|Welche US-Firma baut die berühmte E-Gitarre „Stratocaster“?|Fender;;Gibson;;Rickenbacker;;Ibanez|Sie kam 1954 auf den Markt und hat eine geschwungene Form.
+Rockmusik|3|Welche Firma baut die E-Gitarre „Les Paul“?|Gibson;;Fender;;Yamaha;;Höfner|Benannt ist sie nach einem Gitarristen und Erfinder.
+Rockmusik|2|Was ist ein „Riff“ in der Rockmusik?|Eine kurze, wiederholte Tonfolge;;Ein kaputter Verstärker;;Eine sehr hohe Stimme;;Das Ende eines Konzerts|Viele Rocklieder erkennt man daran schon nach zwei Sekunden.
+Rockmusik|1|Was macht man beim „Headbanging“?|Den Kopf wild im Takt schütteln;;Auf den Händen laufen;;Mit Stöcken trommeln;;Den Hut in die Luft werfen|Besonders eindrucksvoll sieht das mit langen Haaren aus.
+Rockmusik|1|Was macht jemand beim „Stagediving“?|Er springt von der Bühne ins Publikum;;Er taucht in einem See;;Er baut die Bühne ab;;Er singt unter Wasser|Das Publikum trägt ihn dann auf den Händen weiter.
+Rockmusik|2|Was bedeutet „unplugged“ bei einem Konzert?|Ohne elektrisch verstärkte Instrumente;;Ohne Publikum;;Ohne Pause;;Ohne Eintrittskarten|Wörtlich heißt es „ausgestöpselt“.
+Rockmusik|1|Welche Haarmode war für Punks typisch?|Der bunte Irokesenschnitt;;Der brave Seitenscheitel;;Der lange Zopf;;Die Dauerwelle|Dazu trug man oft Sicherheitsnadeln und Nietenjacken.
+Rockmusik|2|Welche britische Punkband sang „God Save the Queen“?|Sex Pistols;;The Clash;;The Damned;;Buzzcocks|Das freche Lied erschien 1977 zum Thronjubiläum.
+Rockmusik|3|Welche New Yorker Band trug Lederjacken und gilt als Mitbegründerin des Punk?|Ramones;;Blondie;;Talking Heads;;Kiss|Alle Mitglieder benutzten denselben erfundenen Nachnamen.
+Rockmusik|2|Welcher Musiker schrieb „Johnny B. Goode“?|Chuck Berry;;Elvis Presley;;Buddy Holly;;Little Richard|Das Lied fliegt auf einer Goldplatte an Bord der Voyager-Sonden durchs All.
+Rockmusik|2|Wer sang 1955 das Lied „Rock Around the Clock“ in die Hitparaden?|Bill Haley;;Elvis Presley;;Fats Domino;;Jerry Lee Lewis|Seine Begleitband nannte sich „The Comets“.
+Rockmusik|3|Welcher Rock-’n’-Roll-Sänger mit großer Brille starb 1959 bei einem Flugzeugabsturz?|Buddy Holly;;Chuck Berry;;Roy Orbison;;Bill Haley|„Peggy Sue“ und „That’ll Be the Day“ sind seine bekanntesten Lieder.
+Rockmusik|1|„Heavy Metal“ bedeutet auf Deutsch „Schwermetall“.|W|Als eine der ersten Bands dieser Richtung gilt Black Sabbath aus Birmingham.
+Rockmusik|2|Das Lied „Bohemian Rhapsody“ hat einen Teil, der wie eine Oper klingt.|W|Darin kommt auch die Figur Scaramouche vor.
+Rockmusik|1|Die Band Iron Maiden hat ein niedliches Kaninchen als Maskottchen.|F|Ihr Maskottchen heißt Eddie und sieht aus wie ein Untoter.
+Rockmusik|2|Der Schlagzeuger Rick Allen von Def Leppard spielt mit nur einem Arm.|W|Nach einem Unfall lernte er, viele Schläge mit den Füßen zu spielen.
+Rockmusik|1|Welche Lieder stammen von Queen?|+We Are the Champions;;+Don’t Stop Me Now;;+Radio Ga Ga;;-Angie;;-Hey Jude|„Angie“ ist von den Rolling Stones, „Hey Jude“ von den Beatles.
+Rockmusik|2|Welche dieser Musiker sind vor allem als Gitarristen berühmt?|+Jimi Hendrix;;+Slash;;+Eddie Van Halen;;-Keith Moon;;-John Bonham|Keith Moon und John Bonham waren Schlagzeuger.
+Rockmusik|3|Ordne die Rocksongs nach dem Erscheinen. Beginne mit dem ältesten.|>Satisfaction;;Stairway to Heaven;;Livin’ on a Prayer;;Smells Like Teen Spirit|Sie erschienen 1965, 1971, 1986 und 1991.
+Rockmusik|1|Wie heißt die elektrische Gitarre mit meist vier dicken Saiten für die tiefen Töne?|=E-Bass;;Bass;;Bassgitarre;;Elektrobass;;Elektrischer Bass|Sie gibt gemeinsam mit dem Schlagzeug den Rhythmus vor.
+Rockmusik|2|In welchem Jahr fand das Woodstock-Festival statt?|~1969;;1950;;1990;;2|Es dauerte vom 15. bis zum Morgen des 18. August.
+Rockmusik|2|Welche Band aus Irland sang „Zombie“?|The Cranberries;;The Corrs;;Thin Lizzy;;The Dubliners|Das Lied wendet sich gegen die Gewalt im Nordirlandkonflikt.
+Rockmusik|2|Welche US-Band sang „Californication“ und „Under the Bridge“?|Red Hot Chili Peppers;;Foo Fighters;;Blink-182;;The Offspring|Bassist Flea ist für sein schnelles Spiel berühmt.
+Rockmusik|2|Welche Band sang „American Idiot“?|Green Day;;Blink-182;;Sum 41;;Good Charlotte|Aus dem Album entstand später sogar ein Broadway-Musical.
+Rockmusik|1|Wie nennt man einen langen Teil, in dem der Gitarrist allein im Mittelpunkt steht?|Gitarrensolo;;Gitarrenkoffer;;Gitarrenchor;;Gitarrenpause|Oft werden dabei besonders schnelle und hohe Töne gespielt.
+Schlager|1|Wovon handeln die meisten Schlager?|Von der Liebe;;Von Mathematik;;Von der Arbeit im Büro;;Von Dinosauriern|Auch Fernweh, Sommer und Feiern sind sehr beliebte Themen.
+Schlager|1|In welcher Sprache werden Schlager in Deutschland meistens gesungen?|Deutsch;;Englisch;;Latein;;Französisch|Früher mussten auch viele ausländische Stars ihre Lieder dafür neu lernen.
+Schlager|1|Was machen viele Leute bei einem Schlager zum Takt der Musik?|Klatschen und schunkeln;;Einschlafen;;Stillstehen;;Bücher lesen|Beim Schunkeln hakt man sich bei den Nachbarn ein.
+Schlager|1|Was ist das Besondere an einer Polonaise auf einer Feier?|Alle laufen hintereinander her;;Alle tanzen allein im Kreis;;Alle singen rückwärts;;Alle sitzen auf dem Boden|Der Name kommt vom französischen Wort für „polnisch“.
+Schlager|2|Welcher Sänger nahm „Griechischer Wein“ auf?|Udo Jürgens;;Costa Cordalis;;Roland Kaiser;;Howard Carpendale|Es erzählt vom Heimweh griechischer Gastarbeiter in Deutschland.
+Schlager|1|Womit möchten die Damen im Lied „Aber bitte mit …“ ihren Kuchen essen?|Sahne;;Senf;;Honig;;Soße|Udo Jürgens sang 1976 über vier Freundinnen in der Konditorei.
+Schlager|1|Mit wie vielen Jahren fängt nach einem Lied von Udo Jürgens das Leben erst an?|Mit 66;;Mit 18;;Mit 40;;Mit 99|Das Lied macht älteren Menschen seit 1977 Mut.
+Schlager|1|In welcher Kleidung sang Udo Jürgens seine Zugaben?|Im weißen Bademantel;;Im roten Schlafanzug;;Im Taucheranzug;;Im Frack mit Zylinder|Der Brauch entstand, weil das Publikum ihn noch einmal aus der Garderobe rief.
+Schlager|1|In welcher Stadt war der Mann in einem Lied von Udo Jürgens noch niemals?|New York;;Paris;;Tokio;;Rio|Er geht nur Zigaretten holen und träumt dabei von der weiten Welt.
+Schlager|2|Welcher Sänger trug viele bunte Freundschaftsbänder am Arm und sang „Wahnsinn“?|Wolfgang Petry;;Matthias Reim;;Roland Kaiser;;Jürgen Drews|Auch Karohemd und Schnauzbart waren seine Markenzeichen.
+Schlager|2|Wer sang „Ein Bett im Kornfeld“?|Jürgen Drews;;Peter Maffay;;Bernhard Brink;;Michael Holm|Er wurde später scherzhaft „König von Mallorca“ genannt.
+Schlager|1|Wie geht der Titel weiter: „Marmor, Stein und …“?|Eisen bricht;;Rosen blühn;;Silber glänzt;;Wasser fließt|Drafi Deutscher machte das Lied 1965 zum Riesenhit.
+Schlager|2|Welcher Schlagersänger stammt aus Südafrika und sang „Hello Again“?|Howard Carpendale;;Roger Whittaker;;Chris Roberts;;Tony Marshall|Als junger Mann trat er in seiner Heimat als Elvis-Imitator auf.
+Schlager|1|Aus welchem Land stammte der Sänger Costa Cordalis?|Griechenland;;Spanien;;Italien;;Portugal|Bekannt wurde er mit „Anita“, außerdem gewann er das erste „Dschungelcamp“.
+Schlager|2|Wohin fahren Vicky Leandros und „Theo“ im Schlager von 1974?|Nach Lodz;;Nach Warschau;;Nach Athen;;Nach Prag|Die Stadt liegt in Polen und war für ihre Textilfabriken bekannt.
+Schlager|1|Welche Blumen aus Athen besang Nana Mouskouri?|Weiße Rosen;;Rote Tulpen;;Blaue Veilchen;;Gelbe Nelken|Die Griechin mit der schwarzen Brille nahm Lieder in vielen Sprachen auf.
+Schlager|2|Welcher Sänger feierte 1972 mit „Fiesta Mexicana“ einen Hit?|Rex Gildo;;Roy Black;;Bata Illic;;Chris Roberts|Er hieß eigentlich Ludwig Hirtreiter und kam aus Bayern.
+Schlager|3|Welcher Sänger landete 1969 mit „Mendocino“ einen Hit?|Michael Holm;;Christian Anders;;Udo Jürgens;;Peter Orloff|Der Ort liegt an der Küste Kaliforniens.
+Schlager|2|Wer sang „Er gehört zu mir“?|Marianne Rosenberg;;Mary Roos;;Juliane Werding;;Katja Ebstein|Das Lied fiel 1975 beim deutschen Grand-Prix-Vorentscheid durch und wurde trotzdem ein Klassiker.
+Schlager|2|Welchen Beinamen hatte der Sänger Karel Gott?|Goldene Stimme aus Prag;;Silberner Tenor aus Wien;;König der Moldau;;Nachtigall von Brünn|In seiner Heimat gewann er den Preis „Goldene Nachtigall“ über 40-mal.
+Schlager|1|Über welche freche Biene sang Karel Gott?|Biene Maja;;Biene Berta;;Biene Willi;;Biene Summsi|Die Trickserie lief in Deutschland ab 1976.
+Schlager|1|Mit welchem Lied wurde das Kind Heintje in den 1960er-Jahren bekannt?|Mama;;Papa;;Oma;;Schwesterlein|Der Junge kam aus den Niederlanden und verkaufte Millionen Platten.
+Schlager|1|Was sollte die kleine Cornelia Froboess 1951 im Lied einpacken?|Die Badehose;;Den Regenschirm;;Die Schultasche;;Den Teddybären|Das Lied handelt von einem Ausflug an den Berliner Wannsee.
+Schlager|3|Wer sang 1962 „Zwei kleine Italiener“?|Conny Froboess;;Caterina Valente;;Wencke Myhre;;Gitte Haenning|Das Lied erzählt vom Heimweh der ersten Gastarbeiter nach Napoli.
+Schlager|1|Welchen Mann wünschte sich die Sängerin Gitte in ihrem Hit von 1963?|Einen Cowboy;;Einen Kapitän;;Einen Millionär;;Einen Piloten|Gitte Hænning kommt aus Dänemark.
+Schlager|3|Welche Sängerin aus Schweden wusste 1964: „Liebeskummer lohnt sich nicht“?|Siw Malmkvist;;Zarah Leander;;Bibi Johns;;Agnetha Fältskog|Mit dem Lied gewann sie die Deutschen Schlager-Festspiele.
+Schlager|2|Was war laut einem Schlager von Manuela 1963 an allem schuld?|Der Bossa Nova;;Der Mondschein;;Das Eis am Stiel;;Der Tango|Der brasilianische Tanz war damals gerade Mode.
+Schlager|2|Welcher Showmaster fragte 1975 singend, wann es mal wieder richtig Sommer wird?|Rudi Carrell;;Hans-Joachim Kulenkampff;;Peter Frankenfeld;;Wim Thoelke|Die Melodie stammt vom amerikanischen Lied „City of New Orleans“.
+Schlager|2|Wer sang 1990 „Verdammt, ich lieb’ dich“?|Matthias Reim;;Wolfgang Petry;;Nino de Angelo;;Nik P.|Das Lied stand in Deutschland 16 Wochen lang auf Platz 1.
+Schlager|2|Welches Duo sang „An der Nordseeküste“?|Klaus & Klaus;;Cindy & Bert;;Die Flippers;;Hansi & Heinz|Die Melodie gehört eigentlich zu einem irischen Lied namens „The Wild Rover“.
+Schlager|1|An welchem Tag kommt bei Cindy & Bert immer wieder die Erinnerung?|Sonntags;;Montags;;Mittwochs;;Freitags|Nach dem Lied heißt sogar eine Fernsehsendung im Sommer.
+Schlager|2|Welche Band sang von der „roten Sonne von Barbados“?|Die Flippers;;Die Amigos;;Fernando Express;;Brunner & Brunner|Olaf Malolepski macht heute als „Olaf der Flipper“ weiter.
+Schlager|3|Wer moderierte ab 1969 die „ZDF-Hitparade“ und war für sein schnelles Sprechen bekannt?|Dieter Thomas Heck;;Rudi Carrell;;Ilja Richter;;Frank Elstner|Am Ende las er den Abspann rasend schnell vor.
+Schlager|2|Welcher Sänger tritt jeden Sommer bei der „Kaisermania“ in Dresden auf?|Roland Kaiser;;Andreas Gabalier;;Howard Carpendale;;Ben Zucker|Die Konzerte finden direkt am Elbufer statt.
+Schlager|2|Welche Sängerin nahm „Du hast mich tausendmal belogen“ auf?|Andrea Berg;;Michelle;;Vicky Leandros;;Claudia Jung|Vor ihrer Karriere arbeitete sie als Arzthelferin in Krefeld.
+Schlager|2|In welchem Land wurde Helene Fischer geboren?|Russland;;Polen;;Ukraine;;Rumänien|1988 zog ihre Familie aus Krasnojarsk nach Deutschland.
+Schlager|2|Aus welchem Land kommt die Schlagersängerin Beatrice Egli?|Schweiz;;Österreich;;Deutschland;;Liechtenstein|2013 gewann sie die Show „Deutschland sucht den Superstar“.
+Schlager|1|Was trägt der Sänger Heino immer?|Eine dunkle Sonnenbrille;;Einen Cowboyhut;;Eine Augenklappe;;Einen Ohrring|Er ist gelernter Bäcker und Konditor und stammt aus Düsseldorf.
+Schlager|2|Welche Blume blüht im bekannten Lied von Heino blau?|Enzian;;Edelweiß;;Kornblume;;Veilchen|Der Hit erschien 1972, die Pflanze wächst in den Alpen.
+Schlager|1|Aus welchem Bundesland Österreichs kommt „Anton“ im Partyhit von DJ Ötzi?|Tirol;;Kärnten;;Wien;;Burgenland|Der Sänger heißt eigentlich Gerhard Friedle.
+Schlager|1|Welches Himmelslicht trägt deinen Namen im Hit von DJ Ötzi und Nik P.?|Ein Stern;;Der Mond;;Die Sonne;;Ein Komet|Nik P. hatte das Lied schon Jahre vorher allein veröffentlicht.
+Schlager|2|Welche Jahreszeit begrüßt das Lied „Veronika, der Lenz ist da“?|Den Frühling;;Den Sommer;;Den Herbst;;Den Winter|„Lenz“ ist ein altes Wort dafür. Gesungen haben das Lied die Comedian Harmonists.
+Schlager|1|Welche stachelige Pflanze steht im alten Lied draußen am Balkon?|Ein kleiner grüner Kaktus;;Eine rote Rose;;Eine Distel;;Ein Brombeerstrauch|Die Comedian Harmonists machten das Lied 1934 bekannt.
+Schlager|2|Welcher Schauspieler sang „Auf der Reeperbahn nachts um halb eins“ in einem berühmten Film?|Hans Albers;;Heinz Rühmann;;Willy Fritsch;;Gustav Gründgens|Der Film heißt „Große Freiheit Nr. 7“.
+Schlager|2|Welche Sängerin nahm 1939 als Erste „Lili Marleen“ auf?|Lale Andersen;;Marlene Dietrich;;Zarah Leander;;Evelyn Künneke|Im Krieg hörten Soldaten auf allen Seiten das Lied im Radio.
+Schlager|3|Wer sang 1959 vom Heimweh des Seemanns: „Die Gitarre und das Meer“?|Freddy Quinn;;Peter Kraus;;Hans Albers;;Peter Alexander|Auch „Junge, komm bald wieder“ gehört zu seinen großen Erfolgen.
+Schlager|2|Welcher Sänger besang 1976 „Die kleine Kneipe“?|Peter Alexander;;Rex Gildo;;Roy Black;;Tony Marshall|Der Wiener hatte auch eine sehr beliebte Fernsehshow.
+Schlager|2|Welche Farbe hat das Hochzeitskleid im größten Hit von Roy Black?|Weiß;;Rosa;;Gelb;;Hellblau|„Ganz in Weiß“ erschien 1966, sein Künstlername spielte auf seine schwarzen Haare an.
+Schlager|1|Schlager hört man in Deutschland oft auf Volksfesten und beim Karneval.|W|Viele Lieder haben einen einfachen Takt, zu dem man gut mitsingen kann.
+Schlager|1|Der Discofox ist ein Paartanz, der oft zu Schlagern getanzt wird.|W|Er entstand in den 1970er-Jahren aus dem Foxtrott.
+Schlager|2|Florian Silbereisen spielt Akkordeon.|W|Er stammt aus Bayern und übernahm 2004 die „Feste der Volksmusik“.
+Schlager|1|Der Schlagersänger Andreas Gabalier kommt aus der Schweiz.|F|Er stammt aus der Steiermark in Österreich und tritt gern in Lederhose auf.
+Schlager|2|Die Gruppe Kastelruther Spatzen kommt aus Südtirol.|W|Kastelruth ist ein Dorf in den Dolomiten im Norden Italiens.
+Schlager|1|Das Wort „Schlager“ kommt daher, dass man auf eine Trommel schlägt.|F|Gemeint war ein Erfolg, der „einschlägt“, ähnlich wie das englische „Hit“.
+Schlager|2|Welche Lieder sang Udo Jürgens?|+Griechischer Wein;;+Mit 66 Jahren;;+17 Jahr, blondes Haar;;-Santa Maria;;-Anita|„Santa Maria“ sang Roland Kaiser und „Anita“ Costa Cordalis.
+Schlager|3|Ordne die Schlager nach ihrem Erscheinen. Beginne mit dem ältesten.|>Pack die Badehose ein;;Ganz in Weiß;;Ein Bett im Kornfeld;;Atemlos durch die Nacht|Sie erschienen 1951, 1966, 1976 und 2013.
+Schlager|2|Wie heißt der Schlagersänger, der „Santa Maria“ und „Joana“ sang?|=Roland Kaiser;;Kaiser|Er wuchs bei einer Pflegemutter im Berliner Stadtteil Wedding auf.
+Deutsche Musik|1|In welcher Farbe drehen sich die Sessel der Jury bei „The Voice of Germany“?|Rot;;Grün;;Blau;;Gelb|Die Jury hört zuerst nur die Stimme und drückt dann auf einen Knopf.
+Deutsche Musik|2|Wofür steht die Abkürzung „NDW“?|Neue Deutsche Welle;;Norddeutsche Woche;;Neuer Deutscher Walzer;;Nationaler Deutscher Wettbewerb|So nannte man freche deutsche Popmusik um 1980.
+Deutsche Musik|2|Welche Gruppe sang 1982 das Lied „Da Da Da“?|Trio;;Ideal;;Extrabreit;;Fehlfarben|Der Rhythmus kam aus einem kleinen Casio-Tastengerät.
+Deutsche Musik|2|Was wollte der Sänger Markus 1982 in seinem Hit haben?|Spaß;;Urlaub;;Schokolade;;Ruhe|In dem Lied braust er mit seinem Maserati durch die Gegend.
+Deutsche Musik|1|Welcher Astronaut schwebt in einem Hit von Peter Schilling völlig losgelöst durchs All?|Major Tom;;Captain Kirk;;Kapitän Nemo;;Commander Bob|Die Figur hatte vorher David Bowie erfunden.
+Deutsche Musik|3|Welche Band wollte 1983 das „Bruttosozialprodukt“ steigern?|Geier Sturzflug;;Hubert Kah;;Spliff;;Trio|Die Gruppe kam aus Bochum.
+Deutsche Musik|2|Welcher Österreicher kam mit „Rock Me Amadeus“ in den USA auf Platz 1?|Falco;;Wolfgang Ambros;;Rainhard Fendrich;;Udo Jürgens|Er hieß eigentlich Johann Hölzel und besang darin Mozart.
+Deutsche Musik|1|Nach welcher Stadt nannte Herbert Grönemeyer sein erfolgreiches Album von 1984?|Bochum;;Dortmund;;Essen;;Göttingen|Im Stadion der Stadt wird das Titellied vor Fußballspielen gesungen.
+Deutsche Musik|2|Wer soll nach einem Lied von Herbert Grönemeyer an die Macht?|Die Kinder;;Die Katzen;;Die Großeltern;;Die Köche|Das Lied erschien 1986 auf dem Album „Sprünge“.
+Deutsche Musik|1|Wohin fährt der „Sonderzug“ von Udo Lindenberg?|Nach Pankow;;Nach Spandau;;Nach Potsdam;;Nach Wannsee|Er wollte unbedingt in der DDR auftreten und schrieb deshalb dieses Lied.
+Deutsche Musik|1|In welcher Stadt wohnte Udo Lindenberg jahrzehntelang im Hotel Atlantic?|Hamburg;;Berlin;;München;;Köln|Er malt dort auch Bilder mit Eierlikör, die er „Likörelle“ nennt.
+Deutsche Musik|3|Mit welchem Rapper nahm Udo Lindenberg 2023 den Hit „Komet“ auf?|Apache 207;;Cro;;Sido;;Marteria|Er war der erste Nummer-1-Hit in Lindenbergs langer Karriere.
+Deutsche Musik|2|Welcher Sänger wäre in einem Lied gern „König von Deutschland“?|Rio Reiser;;Klaus Lage;;Heinz Rudolf Kunze;;Peter Maffay|Vorher sang er bei der Band Ton Steine Scherben.
+Deutsche Musik|3|Wer sang 1984 „1000 und 1 Nacht (Zoom!)“?|Klaus Lage;;Rio Reiser;;Purple Schulz;;Joachim Witt|Von ihm stammt auch „Faust auf Faust“ aus einem Schimanski-Film.
+Deutsche Musik|1|Wie heißt der kleine grüne Drache, den Peter Maffay mit erfand?|Tabaluga;;Grisu;;Fuchur;;Kokosnuss|Er sucht die Vernunft und kämpft gegen den Schneemann Arktos.
+Deutsche Musik|2|Welche Band feierte 2012 mit „Tage wie diese“ einen großen Hit?|Die Toten Hosen;;Die Ärzte;;Revolverheld;;Silbermond|Man hörte das Lied auch bei Feiern der Fußballnationalmannschaft.
+Deutsche Musik|2|Nach welchem Ort auf der Insel Sylt sehnen sich Die Ärzte in einem Lied?|Westerland;;List;;Kampen;;Hörnum|Die Gemeinde freute sich nicht nur über den Ansturm der Fans.
+Deutsche Musik|1|Welche Jahreszahl zur Fußball-WM fehlt: „’54, ’74, ’90, …“ sang eine Band vor dem Turnier im eigenen Land?|2006;;2010;;1998;;2002|Die Sportfreunde Stiller änderten die Zahl später noch in 2010.
+Deutsche Musik|2|Mit welchem Lied machten Die Fantastischen Vier 1992 deutschen Rap bekannt?|Die da!?!;;Jein;;Easy;;Haus am See|Darin merken zwei Freunde, dass sie dieselbe Frau treffen.
+Deutsche Musik|1|Woraus besteht der Text des Lieds „MfG“ von den Fantastischen Vier fast nur?|Aus Abkürzungen;;Aus Tiernamen;;Aus Zahlen;;Aus Städtenamen|Der Titel ist selbst eine und heißt „Mit freundlichen Grüßen“.
+Deutsche Musik|1|Wo steht das Haus, von dem Peter Fox in seinem Hit von 2008 träumt?|Am See;;Im Wald;;Auf dem Berg;;In der Wüste|Orangenbaumblätter liegen dort auf dem Weg.
+Deutsche Musik|3|Bei welcher Berliner Band singt Peter Fox außerdem?|Seeed;;Culcha Candela;;Ohrbooten;;Die Ärzte|Ihr Lied „Dickes B“ ist eine Liebeserklärung an die Hauptstadt.
+Deutsche Musik|3|Aus welcher sächsischen Stadt kommt die Band Silbermond?|Bautzen;;Zwickau;;Görlitz;;Plauen|Ihre Sängerin heißt Stefanie Kloß.
+Deutsche Musik|2|Welche Band besang 2004 „Die perfekte Welle“?|Juli;;Silbermond;;Wir sind Helden;;Mia.|Die Gruppe aus Gießen spielte das Lied nach dem Tsunami Ende 2004 eine Zeit lang nicht.
+Deutsche Musik|1|Wie viele Brücken muss man im berühmten Lied der Band Karat überqueren?|Sieben;;Drei;;Zehn;;Hundert|Die Gruppe kam aus der DDR, Peter Maffay machte das Lied auch im Westen bekannt.
+Deutsche Musik|2|Aus welchem Land kam die Rockband Puhdys?|DDR;;Österreich;;Schweiz;;Luxemburg|Sie wollten im Lied „alt wie ein Baum“ werden.
+Deutsche Musik|1|Was hatte „Michael“ im Lied von Nina Hagen aus dem Jahr 1974 vergessen?|Den Farbfilm;;Die Zahnbürste;;Den Haustürschlüssel;;Das Geburtstagsgeschenk|Deshalb gab es vom Urlaub auf Hiddensee nur Bilder in Schwarz-Weiß.
+Deutsche Musik|1|Für welchen Zweck will Tim Bendzko im Lied noch kurz unterwegs sein?|Um die Welt zu retten;;Um Brötchen zu holen;;Um den Bus zu kriegen;;Um Fußball zu spielen|Vorher muss er noch 148 Mails beantworten.
+Deutsche Musik|2|Zu welchem Ereignis wurde Andreas Bouranis Lied „Auf uns“ besonders bekannt?|Zur Fußball-WM 2014;;Zum Mauerfall 1989;;Zur Olympiade 1972;;Zur Euro-Einführung|Die ARD spielte es zu ihren Übertragungen aus Brasilien.
+Deutsche Musik|1|Wie nennt Namika in ihrem Hit von 2015 einen besonders vertrauten Menschen?|Lieblingsmensch;;Herzblatt;;Sonnenschein;;Glückskind|Sie stammt aus Frankfurt am Main.
+Deutsche Musik|1|Wie viele Millionen kommen in einem Hit von Max Giesinger vor?|80;;8;;100;;50|Er meinte damit die ungefähre Zahl der Menschen in Deutschland.
+Deutsche Musik|2|Welche Band aus Köln sang „Barfuß am Klavier“?|AnnenMayKantereit;;Kasalla;;Provinz;;Von Wegen Lisbeth|Der Name setzt sich aus den Nachnamen der Gründer zusammen.
+Deutsche Musik|2|Welche Band besang 1974 eine lange Fahrt auf der „Autobahn“?|Kraftwerk;;Can;;Tangerine Dream;;Scorpions|Das ganze Stück dauert auf der Platte über 22 Minuten.
+Deutsche Musik|2|Welche Band aus Münster sang „Forever Young“?|Alphaville;;Camouflage;;Bad Boys Blue;;Münchener Freiheit|Ihr anderer großer Hit von 1984 heißt „Big in Japan“.
+Deutsche Musik|3|Welcher Produzent steckte hinter der Gruppe Boney M.?|Frank Farian;;Dieter Bohlen;;Ralph Siegel;;Jack White|Er sang die tiefe Männerstimme im Studio selbst.
+Deutsche Musik|2|Welcher Musiker saß mit Thomas Anders bei Modern Talking auf der Bühne und später in vielen Jurys?|Dieter Bohlen;;Stefan Raab;;Peter Maffay;;Bill Kaulitz|Das Duo landete ab 1985 fünf Nummer-1-Hits hintereinander in Deutschland.
+Deutsche Musik|1|Welcher Komiker sang das Quatschlied „Katzeklo“?|Helge Schneider;;Otto Waalkes;;Mike Krüger;;Bastian Pastewka|Er ist zugleich ein sehr guter Jazzmusiker.
+Deutsche Musik|3|Wie heißt das Orchester des Sängers Max Raabe?|Palast Orchester;;Salon Orchester;;Schloss Kapelle;;Tanz Philharmonie|Es spielt Musik im Stil der 1920er- und 1930er-Jahre.
+Deutsche Musik|1|Die Prinzen sangen: Alles nur …|geklaut;;gekauft;;geträumt;;gemalt|Das Lied der Leipziger Gruppe erschien 1993.
+Deutsche Musik|3|Welcher Liedermacher schrieb „Heute hier, morgen dort“?|Hannes Wader;;Reinhard Mey;;Konstantin Wecker;;Wolf Biermann|Die Melodie stammt von einem amerikanischen Lied.
+Deutsche Musik|1|Was ist ein „Liedermacher“?|Er schreibt und singt eigene Lieder;;Er baut Musikinstrumente;;Er druckt Notenhefte;;Er leitet einen Chor|Meist begleitet er sich selbst auf der Gitarre.
+Deutsche Musik|2|Wer gewann 2003 die erste Staffel von „Deutschland sucht den Superstar“?|Alexander Klaws;;Daniel Küblböck;;Mark Medlock;;Pietro Lombardi|Später spielte er in Hamburg den Tarzan im Musical.
+Deutsche Musik|2|Welche deutsche Band mischt Rock mit Dudelsack und Schalmei?|In Extremo;;Die Prinzen;;Selig;;Wir sind Helden|Diese Richtung nennt man auch „Mittelalter-Rock“.
+Deutsche Musik|2|Wie heißt der Frontmann der Gruppe Scooter?|H. P. Baxxter;;Sven Väth;;Paul van Dyk;;WestBam|Mit „Hyper Hyper“ begann 1994 der Erfolg der Gruppe.
+Deutsche Musik|2|Welche Aufgabe hat die GEMA in Deutschland?|Sie sammelt Geld für Komponisten;;Sie baut Konzertsäle;;Sie prüft Musiklehrer;;Sie stellt Schallplatten her|Wer Musik öffentlich abspielt, muss dort meistens bezahlen.
+Deutsche Musik|1|In welcher Stadt singen Karnevalsbands wie die Höhner und Bläck Fööss auf Kölsch?|Köln;;Hamburg;;München;;Dresden|„Bläck Fööss“ bedeutet auf Hochdeutsch „nackte Füße“.
+Deutsche Musik|1|Wie nennt man Lieder, die man auf Volksfesten und in Bierzelten hört und die sehr lustig sind?|Stimmungslieder;;Wiegenlieder;;Kirchenlieder;;Klagelieder|Oft klatscht und singt dabei das ganze Zelt mit.
+Deutsche Musik|1|Das Lied „99 Luftballons“ gibt es auch mit englischem Text.|W|Die Fassung „99 Red Balloons“ kam in Großbritannien auf Platz 1.
+Deutsche Musik|1|Nena ist der Name einer Band und auch ihrer Sängerin.|W|Der Spitzname kommt vom spanischen Wort „niña“ für „kleines Mädchen“.
+Deutsche Musik|1|Die Band Rammstein singt vor allem auf Englisch.|F|Obwohl sie fast nur deutsch singt, füllt sie Stadien in der ganzen Welt.
+Deutsche Musik|2|Fettes Brot war eine Hip-Hop-Gruppe aus München.|F|Die drei Musiker kamen aus der Gegend um Hamburg und sangen „Nordisch by Nature“.
+Deutsche Musik|2|In der DDR gab es Regeln, wie viel Musik aus dem Westen in der Disco laufen durfte.|W|Mindestens 60 Prozent der Lieder sollten aus sozialistischen Ländern stammen.
+Deutsche Musik|2|Welche Künstler gehörten zur Neuen Deutschen Welle?|+Trio;;+Hubert Kah;;+Ideal;;-Helene Fischer;;-Tokio Hotel|Tokio Hotel und Helene Fischer wurden erst nach 2000 bekannt.
+Deutsche Musik|2|Ordne die Hits nach ihrem Erscheinen. Beginne mit dem ältesten.|>Da Da Da;;Die da!?!;;Perfekte Welle;;Komet|Sie erschienen 1982, 1992, 2004 und 2023.
+Deutsche Musik|2|Wie heißt die Stuttgarter Rap-Gruppe mit Smudo und Thomas D?|=Die Fantastischen Vier;;Fantastische Vier;;Fanta 4;;Fanta Vier;;Fantastischen Vier;;Die Fantastischen 4|Zur Gruppe gehören außerdem Michi Beck und And.Ypsilon.
+Deutsche Musik|3|In welchem Jahr erschien Herbert Grönemeyers Album „Mensch“?|~2002;;1980;;2020;;2|Es gehört zu den meistverkauften deutschen Alben überhaupt.
+Musicals|1|Was passiert in einem Musical?|Es wird gesungen, getanzt und gespielt;;Es wird nur gelesen;;Es wird nur gemalt;;Es wird nur geturnt|Das Wort ist die Kurzform von „musical comedy“, also „musikalische Komödie“.
+Musicals|1|Welche Tiere tanzen im Musical „Cats“ auf einer Müllkippe?|Katzen;;Hunde;;Mäuse;;Waschbären|Die Texte beruhen auf Gedichten von T. S. Eliot.
+Musicals|1|In welchem Musical geht es um den jungen Löwen Simba?|Der König der Löwen;;Cats;;Tarzan;;Das Dschungelbuch|Die Darsteller tragen kunstvolle Masken und bewegen große Tierfiguren.
+Musicals|1|In welcher deutschen Stadt läuft „Der König der Löwen“ seit 2001?|Hamburg;;Berlin;;Köln;;Stuttgart|Viele Besucher fahren mit dem Schiff über die Elbe zum Theater im Hafen.
+Musicals|1|Worauf fahren die Darsteller im Musical „Starlight Express“?|Auf Rollschuhen;;Auf Fahrrädern;;Auf Skiern;;Auf Einrädern|Sie sausen dabei auf Bahnen mitten durch das Publikum.
+Musicals|1|Was stellen die Figuren in „Starlight Express“ dar?|Züge;;Flugzeuge;;Schiffe;;Raketen|Ein Kind träumt, dass seine Spielzeugeisenbahn ein Wettrennen fährt.
+Musicals|2|In welcher Stadt steht das eigene Theater für „Starlight Express“?|Bochum;;Essen;;Hannover;;Bremen|Dort läuft die Show seit 1988 ununterbrochen im selben Haus.
+Musicals|1|Unter welchem Gebäude lebt das „Phantom der Oper“?|Unter der Pariser Oper;;Unter dem Wiener Prater;;Unter der Londoner Tower Bridge;;Unter dem Kölner Dom|Unter dem echten Gebäude gibt es wirklich ein großes Wasserbecken.
+Musicals|1|Was trägt das „Phantom der Oper“ im Gesicht?|Eine Maske;;Einen roten Bart;;Eine Brille;;Ein Pflaster|Auf den Plakaten ist sie neben einer Rose zu sehen.
+Musicals|1|Was stürzt im „Phantom der Oper“ spektakulär von der Decke?|Ein Kronleuchter;;Ein Klavier;;Ein Vorhang;;Eine Glocke|Die Romanvorlage schrieb Gaston Leroux um 1910.
+Musicals|2|Welcher Brite komponierte „Cats“, „Evita“ und „Das Phantom der Oper“?|Andrew Lloyd Webber;;Elton John;;Paul McCartney;;Phil Collins|Mit dem Texter Tim Rice schrieb er auch „Jesus Christ Superstar“.
+Musicals|1|Die Lieder welcher Gruppe hört man im Musical „Mamma Mia!“?|ABBA;;Queen;;The Beatles;;Bee Gees|Die Geschichte spielt auf einer griechischen Insel.
+Musicals|1|Was sucht Sophie in „Mamma Mia!“ kurz vor ihrer Hochzeit?|Ihren Vater;;Ihren Hund;;Einen Schatz;;Ihre Schuhe|Sie lädt drei Männer ein, ohne dass ihre Mutter davon weiß.
+Musicals|1|Was ist in der Zukunftswelt des Queen-Musicals „We Will Rock You“ verboten?|Musikinstrumente;;Bücher;;Haustiere;;Süßigkeiten|Die Rebellen dort nennen sich „Bohemians“.
+Musicals|2|Auf welchem Theaterstück beruht die „West Side Story“?|Romeo und Julia;;Hamlet;;Faust;;Wilhelm Tell|Aus zwei verfeindeten Familien wurden zwei Jugendbanden in New York.
+Musicals|2|Wie heißen die beiden Banden in der „West Side Story“?|Jets und Sharks;;Tigers und Lions;;Reds und Blues;;Stars und Stripes|Übersetzt bedeuten die Namen „Düsenflieger“ und „Haie“.
+Musicals|3|Wer komponierte die Musik zur „West Side Story“?|Leonard Bernstein;;George Gershwin;;Cole Porter;;Richard Rodgers|Er war auch ein weltberühmter Dirigent.
+Musicals|1|Was lernt das Blumenmädchen Eliza in „My Fair Lady“?|Vornehmes Sprechen;;Schwimmen;;Klavierspielen;;Kochen|Auf Deutsch übt sie mit dem Satz „Es grünt so grün“.
+Musicals|2|In welchem Musical verlieben sich Danny und Sandy an einer amerikanischen Highschool?|Grease;;Hair;;Hairspray;;Footloose|In der Verfilmung spielten John Travolta und Olivia Newton-John.
+Musicals|2|Aus welchem Land kam Eva Perón, um die es im Musical „Evita“ geht?|Argentinien;;Spanien;;Mexiko;;Chile|Sie war die Frau des Präsidenten und wurde von vielen Armen verehrt.
+Musicals|2|In welchem Land spielt „Les Misérables“?|Frankreich;;Belgien;;England;;Kanada|Der frühere Sträfling Jean Valjean wird dort von einem Inspektor gejagt.
+Musicals|2|Welcher Schriftsteller schrieb die Vorlage zu „Les Misérables“?|Victor Hugo;;Alexandre Dumas;;Jules Verne;;Émile Zola|Von ihm stammt auch „Der Glöckner von Notre-Dame“.
+Musicals|2|Von welcher Kaiserin handelt das Musical „Elisabeth“?|Von Sisi;;Von Maria Theresia;;Von Katharina der Großen;;Von Joséphine|Es wurde 1992 in Wien uraufgeführt, der Tod tritt darin als Figur auf.
+Musicals|1|Welche Wesen tanzen in einem Musical, dessen Titel mit „Tanz der …“ beginnt?|Vampire;;Elfen;;Roboter;;Piraten|Als Vorlage diente ein Gruselfilm aus den 1960er-Jahren.
+Musicals|1|Welche Geschichte erzählt „Wicked“ aus einer anderen Sicht?|Der Zauberer von Oz;;Alice im Wunderland;;Peter Pan;;Hänsel und Gretel|Im Mittelpunkt steht die Hexe, die später als böse gilt.
+Musicals|1|Welche Hautfarbe hat die Hexe Elphaba in „Wicked“?|Grün;;Blau;;Lila;;Orange|Ihre blonde Mitschülerin Glinda liebt dagegen Rosa.
+Musicals|2|Welche Musikrichtung prägt das Musical „Hamilton“ über einen Gründervater der USA?|Hip-Hop;;Walzer;;Techno;;Country|Lin-Manuel Miranda schrieb es und spielte zuerst selbst die Hauptrolle.
+Musicals|3|Welches deutsche Musical spielt in der Berliner U-Bahn?|Linie 1;;Ku’damm 56;;Hinterm Horizont;;Berlin Berlin|Das Grips-Theater führte es 1986 zum ersten Mal auf.
+Musicals|2|In welcher Stadt liegt der Kit-Kat-Klub im Musical „Cabaret“?|Berlin;;Paris;;Wien;;New York|Die Geschichte spielt um 1930, im Film spielte Liza Minnelli die Hauptrolle.
+Musicals|1|Von welcher singenden Familie handelt „The Sound of Music“?|Trapp;;Kelly;;Jackson;;Strauss|Die echte Familie stammte aus Salzburg und zog in die USA.
+Musicals|3|Wie heißt das Musical „Fiddler on the Roof“ in Deutschland?|Anatevka;;Der Geiger von Wien;;Milchmann Tevje;;Dach der Träume|Der Titel ist der Name des Dorfes, in dem Milchmann Tevje lebt.
+Musicals|1|Was will der Junge Billy Elliot im gleichnamigen Musical werden?|Balletttänzer;;Boxer;;Pilot;;Koch|Eigentlich hatte ihn sein Vater zum Boxen geschickt.
+Musicals|1|Womit fliegt das Kindermädchen Mary Poppins durch die Luft?|Mit einem Regenschirm;;Mit einem Besen;;Mit einem Teppich;;Mit einem Drachen|Ihr längstes Zauberwort beginnt mit „Super“ und hat über 30 Buchstaben.
+Musicals|2|In welchem Musical wird eine Pflanze immer größer und gefährlicher?|Der kleine Horrorladen;;Hair;;Rent;;Der geheime Garten|Sie heißt Audrey II und steht in einem Blumengeschäft.
+Musicals|2|Welcher Autor erfand das kluge Mädchen „Matilda“, das auch im Musical vorkommt?|Roald Dahl;;Erich Kästner;;Michael Ende;;Mark Twain|Von ihm stammt auch „Charlie und die Schokoladenfabrik“.
+Musicals|1|Wo versteckt sich die Nachtclubsängerin Deloris in „Sister Act“?|In einem Kloster;;In einem Zirkus;;Auf einem Schiff;;In einer Schule|Dort bringt sie Schwung in den Chor der Nonnen.
+Musicals|1|Wie heißt der singende Schneemann im Musical „Die Eiskönigin“?|Olaf;;Sven;;Kristoff;;Hans|Er träumt vom Sommer, obwohl er dann schmelzen würde.
+Musicals|1|Wie heißt die berühmte Theatergegend in New York?|Broadway;;Wall Street;;Central Park;;Harlem|Dort leuchten so viele Schilder, dass man sie „Great White Way“ nannte.
+Musicals|2|Wie heißt das Theaterviertel in London, in dem viele Musicals laufen?|West End;;East End;;Soho Park;;South Bank|Das Gegenstück in New York ist der Broadway.
+Musicals|2|Wie heißt der wichtigste Theater- und Musicalpreis der USA?|Tony Award;;Oscar;;Grammy;;Pulitzer-Preis|Er ist nach der Theaterfrau Antoinette Perry benannt.
+Musicals|2|Welcher Popmusiker schrieb die Lieder zum Disney-Musical „Tarzan“?|Phil Collins;;Elton John;;Sting;;Robbie Williams|Er sang sie im Zeichentrickfilm sogar auf Deutsch ein.
+Musicals|2|Welcher Popstar komponierte die Lieder im „König der Löwen“?|Elton John;;Phil Collins;;Billy Joel;;Paul Simon|Für eines davon, „Can You Feel the Love Tonight“, gab es einen Oscar.
+Musicals|2|Das Musical „Tina“ erzählt das Leben einer berühmten Sängerin. Wie heißt sie mit Nachnamen?|Turner;;Arena;;Fey;;Charles|Sie half selbst mit, die Show auf die Bühne zu bringen.
+Musicals|2|Von welchem König waren die sechs Frauen im Musical „Six“ verheiratet?|Heinrich VIII.;;Ludwig XIV.;;Richard Löwenherz;;Karl I.|Sie treten auf wie eine Popgruppe und erzählen ihre Sicht der Geschichte.
+Musicals|3|Von welcher Oper wurde das Musical „Miss Saigon“ angeregt?|Madama Butterfly;;Aida;;Carmen;;Tosca|Die Handlung wurde von Japan nach Vietnam verlegt.
+Musicals|2|Wessen Lieder erklingen im Musical „Hinterm Horizont“?|Udo Lindenbergs;;Herbert Grönemeyers;;Peter Maffays;;Nenas|Es erzählt eine Liebesgeschichte zwischen West und Ost.
+Musicals|1|In einem Musical dürfen die Darsteller niemals sprechen.|F|Gesprochene Szenen und Lieder wechseln sich meistens ab.
+Musicals|1|Aus dem Disney-Film „Aladdin“ wurde auch ein Musical.|W|Auf der Bühne schwebt darin wirklich ein Teppich durch die Luft.
+Musicals|2|Das Lied „Memory“ stammt aus dem Musical „Cats“.|W|Es wird von der alten Katze Grizabella gesungen.
+Musicals|1|Das Musical „Hair“ handelt von einem Friseursalon.|F|Es geht um Hippies in New York, die ihre Haare lang wachsen lassen.
+Musicals|2|„Das Phantom der Oper“ wurde in Berlin uraufgeführt.|F|Die Uraufführung war 1986 in London.
+Musicals|2|Welche Musicals haben Lieder, die vorher schon als Hits einer Band bekannt waren?|+Mamma Mia!;;+We Will Rock You;;-Cats;;-Les Misérables|So ein Stück nennt man „Jukebox-Musical“.
+Musicals|1|Welche Tiere kommen im „König der Löwen“ als wichtige Figuren vor?|+Erdmännchen;;+Warzenschwein;;+Hyänen;;-Pinguin;;-Tiger|Das Erdmännchen heißt Timon, das Warzenschwein Pumbaa.
+Musicals|2|Ordne die Musicals nach ihrer Uraufführung. Beginne mit dem ältesten.|>My Fair Lady;;Cats;;Der König der Löwen;;Hamilton|Sie kamen 1956, 1981, 1997 und 2015 auf die Bühne.
+Musicals|1|Wie heißt das Disney-Musical über ein Mädchen, das bei einem verzauberten Untier im Schloss lebt?|=Die Schöne und das Biest;;Schöne und das Biest;;Beauty and the Beast|Auch ein Kerzenleuchter und eine Uhr können darin singen.
+Musicals|3|In welchem Jahr wurde „Cats“ in London uraufgeführt?|~1981;;1950;;2010;;3|Allein in London lief die Show danach 21 Jahre lang.
+Musicals|2|Was ist eine „Swing“-Besetzung im Musical?|Ersatz für viele verschiedene Rollen;;Die Gruppe am Kartenschalter;;Eine Schaukel auf der Bühne;;Das Orchester im Graben|Diese Darsteller müssen oft zehn oder mehr Rollen beherrschen.
+Musicals|1|Wo sitzt das Orchester bei einem Musical oft?|Im Graben vor der Bühne;;Auf dem Dach;;Im Foyer;;Im Parkhaus|So sehen die Zuschauer die Darsteller trotzdem gut.
+Filmmusik|1|Welche Disney-Figur singt im Original „Let It Go“?|Elsa;;Vaiana;;Arielle;;Schneewittchen|Der Film gewann 2014 den Oscar für das beste Lied.
+Filmmusik|1|Welches Tier singt im „Dschungelbuch“ das Lied „Probier’s mal mit Gemütlichkeit“?|Der Bär Balu;;Der Panther Baghira;;Der Tiger Shir Khan;;Die Schlange Kaa|Die deutsche Stimme war Edgar Ott.
+Filmmusik|1|Was bedeutet das Lied „Hakuna Matata“ aus dem „König der Löwen“?|Keine Sorgen;;Guten Morgen;;Schlaf gut;;Komm nach Hause|Die Worte stammen aus der afrikanischen Sprache Suaheli.
+Filmmusik|1|Welches Tier singt in „Arielle, die Meerjungfrau“ das Lied „Unter dem Meer“?|Eine Krabbe;;Ein Tintenfisch;;Ein Seepferdchen;;Ein Delfin|Sie heißt Sebastian und ist der Hofmusiker des Königs.
+Filmmusik|1|Über welchen Onkel darf im Film „Encanto“ niemand reden?|Bruno;;Pedro;;Carlos;;Felix|Das Lied über ihn stand 2022 in den USA und Großbritannien auf Platz 1.
+Filmmusik|1|In welcher Filmreihe erklingt der unheimliche Marsch von Darth Vader?|Star Wars;;Harry Potter;;Star Trek;;Der Herr der Ringe|Das Stück heißt „Imperial March“ und war 1980 zum ersten Mal zu hören.
+Filmmusik|2|Wer komponierte die Musik zu „Star Wars“, „E.T.“ und „Jurassic Park“?|John Williams;;Hans Zimmer;;James Horner;;Danny Elfman|Er war mehr als 50-mal für einen Oscar nominiert.
+Filmmusik|2|Welcher Komponist aus Frankfurt schrieb die Musik zu „Gladiator“ und „Inception“?|Hans Zimmer;;Klaus Doldinger;;Harold Faltermeyer;;Ennio Morricone|Seinen zweiten Oscar bekam er 2022 für „Dune“.
+Filmmusik|2|Für welchen Film schrieb Ennio Morricone die berühmte Mundharmonika-Melodie?|Spiel mir das Lied vom Tod;;Winnetou;;Der mit dem Wolf tanzt;;Rio Bravo|Der Regisseur Sergio Leone war ein Schulfreund von ihm.
+Filmmusik|3|Wer komponierte die Musik zu „Der Herr der Ringe“?|Howard Shore;;James Newton Howard;;Alan Silvestri;;John Barry|Er gewann damit drei Oscars, zwei für Musik und einen für ein Lied.
+Filmmusik|1|Zu welchem Film gehört „My Heart Will Go On“?|Titanic;;Bodyguard;;Ghost;;Pretty Woman|Die Musik stammt von James Horner, eine Flöte spielt die Einleitung.
+Filmmusik|2|Wer sang „My Heart Will Go On“?|Céline Dion;;Whitney Houston;;Mariah Carey;;Shania Twain|Zuerst wollte die Kanadierin das Lied gar nicht aufnehmen.
+Filmmusik|2|Zu welchem Film sang Whitney Houston „I Will Always Love You“?|Bodyguard;;Titanic;;Dirty Dancing;;Notting Hill|Sie spielte darin selbst die Hauptrolle neben Kevin Costner.
+Filmmusik|2|Zu welchem Film gehört „(I’ve Had) The Time of My Life“?|Dirty Dancing;;Grease;;Flashdance;;Footloose|Zu diesem Lied gibt es am Ende die berühmte Hebefigur.
+Filmmusik|2|Zu welchem Boxfilm gehört „Eye of the Tiger“?|Rocky III;;Rocky I;;Creed;;Million Dollar Baby|Die Band Survivor schrieb es im Auftrag von Sylvester Stallone.
+Filmmusik|1|Wen soll man im Titellied der „Ghostbusters“ bei Spuk anrufen?|Die Geisterjäger;;Die Feuerwehr;;Die Großmutter;;Den Hausmeister|Ray Parker jr. nahm das Lied 1984 auf.
+Filmmusik|3|Welcher Komponist aus München schrieb die Melodie „Axel F“?|Harold Faltermeyer;;Hans Zimmer;;Giorgio Moroder;;Klaus Doldinger|Sie gehört zum Film „Beverly Hills Cop“ mit dem Polizisten Axel Foley.
+Filmmusik|3|Welcher Jazzmusiker schrieb die Titelmusik vom „Tatort“ und von „Das Boot“?|Klaus Doldinger;;Till Brönner;;Paul Kuhn;;Max Greger|Am Schlagzeug der ersten „Tatort“-Aufnahme saß Udo Lindenberg.
+Filmmusik|2|Wer sang das Lied zum James-Bond-Film „Skyfall“?|Adele;;Amy Winehouse;;Duffy;;Leona Lewis|Es war das erste Bond-Lied, das einen Oscar gewann.
+Filmmusik|2|Wer sang den Bond-Titelsong „No Time to Die“?|Billie Eilish;;Dua Lipa;;Sam Smith;;Lorde|Sie war bei der Veröffentlichung erst 18 Jahre alt.
+Filmmusik|3|Welche Sängerin sang „Goldfinger“ und noch zwei weitere Bond-Titellieder?|Shirley Bassey;;Nancy Sinatra;;Tina Turner;;Carly Simon|Die anderen beiden heißen „Diamonds Are Forever“ und „Moonraker“.
+Filmmusik|3|Welche Band sang den Bond-Titelsong „A View to a Kill“?|Duran Duran;;a-ha;;Garbage;;Wings|Er kam 1985 in den USA auf Platz 1.
+Filmmusik|2|Welche Sängerin sang 1995 „GoldenEye“ für James Bond?|Tina Turner;;Madonna;;Sheryl Crow;;Gladys Knight|Geschrieben haben das Lied Bono und The Edge von U2.
+Filmmusik|3|Welcher Komponist schrieb das Thema für den „rosaroten Panther“?|Henry Mancini;;Burt Bacharach;;Lalo Schifrin;;Nino Rota|Das schleichende Saxofon passt genau zu der Trickfigur.
+Filmmusik|2|Aus welchem Film stammt das Lied „Moon River“?|Frühstück bei Tiffany;;Casablanca;;My Fair Lady;;Ein Herz und eine Krone|Audrey Hepburn singt es darin selbst zur Gitarre auf dem Fenstersims.
+Filmmusik|2|Welches Lied wünscht sich Ilsa im Film „Casablanca“ vom Pianisten Sam?|As Time Goes By;;Over the Rainbow;;Moon River;;Singin’ in the Rain|Der Film kam 1942 heraus, das Lied war da schon elf Jahre alt.
+Filmmusik|2|Wer sang 1939 im „Zauberer von Oz“ das Lied „Over the Rainbow“?|Judy Garland;;Doris Day;;Shirley Temple;;Ginger Rogers|Beinahe wäre das Lied aus dem Film herausgeschnitten worden.
+Filmmusik|3|Wer sang das Titellied zum Film „Die unendliche Geschichte“?|Limahl;;Falco;;Nik Kershaw;;Howard Jones|Er war vorher Sänger der Band Kajagoogoo.
+Filmmusik|2|Welcher Rapper spielte in „Men in Black“ mit und sang auch das Titellied?|Will Smith;;Ice Cube;;Eminem;;LL Cool J|Als Musiker nannte er sich früher „The Fresh Prince“.
+Filmmusik|2|Für welches Lied bekam Eminem einen Oscar?|Lose Yourself;;Stan;;Without Me;;The Real Slim Shady|Bei der Verleihung 2003 war er nicht dabei, weil er nicht mit dem Sieg rechnete.
+Filmmusik|2|Welche Gruppe sang die Discohits im Film „Saturday Night Fever“?|Bee Gees;;Village People;;Boney M.;;Earth, Wind & Fire|John Travolta tanzte dazu im weißen Anzug.
+Filmmusik|1|Zu welchem Film gehört das Lied „You’ve Got a Friend in Me“?|Toy Story;;Cars;;Findet Nemo;;Shrek|Randy Newman schrieb es für Woody und Buzz.
+Filmmusik|1|Zu welchem Film gehört das Lied „Happy“ von Pharrell Williams?|Ich – Einfach unverbesserlich 2;;Minions;;Trolls;;Madagascar 3|Es erklingt, als der Bösewicht Gru frisch verliebt ist.
+Filmmusik|2|Welches Lied sang Justin Timberlake für den Film „Trolls“?|Can’t Stop the Feeling!;;Mirrors;;SexyBack;;Rock Your Body|Er sprach im Original auch den mürrischen Troll Branch.
+Filmmusik|2|Aus welchem Film stammt das Lied „This Is Me“?|Greatest Showman;;La La Land;;Wonka;;Moulin Rouge|Darin steht ein Zirkus mit außergewöhnlichen Künstlern im Mittelpunkt.
+Filmmusik|1|Welches Mädchen singt „How Far I’ll Go“ und segelt über das Meer?|Vaiana;;Merida;;Mulan;;Pocahontas|Im englischen Original heißt der Film „Moana“.
+Filmmusik|1|Welches Lied verbindet den Jungen Miguel im Film „Coco“ mit seiner Urgroßmutter?|Remember Me;;Hallelujah;;La Bamba;;You Are My Sunshine|Der Film spielt am mexikanischen Tag der Toten.
+Filmmusik|1|Aus welchem Trickfilm stammt das Lied „Golden“ der Mädchenband Huntr/x?|KPop Demon Hunters;;Trolls World Tour;;Sing 2;;Rot|Der Trickfilm wurde 2025 zum Riesenerfolg.
+Filmmusik|2|Welches Lied sangen Lady Gaga und Bradley Cooper in „A Star Is Born“?|Shallow;;City of Stars;;Falling Slowly;;Skyfall|2019 gewann es den Oscar für den besten Song.
+Filmmusik|1|Wie nennt man Musik, die extra für einen Film geschrieben wurde?|Filmmusik;;Marschmusik;;Tafelmusik;;Hausmusik|Ein Orchester spielt sie oft ein, während der Film auf einer Leinwand läuft.
+Filmmusik|1|Wie hieß die Livemusik, die man früher zu Filmen ohne Ton spielte?|Stummfilmbegleitung;;Hintergrundchor;;Tonfilmgesang;;Kinomarsch|Oft saß dafür ein Pianist oder Organist neben der Leinwand.
+Filmmusik|1|Wie heißt das englische Wort für die Musik eines Films, die man auch als Album kaufen kann?|Soundtrack;;Playlist;;Trailer;;Casting|Wörtlich bedeutet es „Tonspur“.
+Filmmusik|1|Aus wie vielen verschiedenen Tönen besteht das unheimliche Hai-Thema aus „Der weiße Hai“ am Anfang?|Zwei;;Fünf;;Acht;;Zwölf|Der Regisseur Steven Spielberg hielt das zuerst für einen Scherz.
+Filmmusik|1|Wie heißt das Titellied von „Pippi Langstrumpf“ im Fernsehen?|Hey, Pippi Langstrumpf;;Pippi geht an Bord;;Villa Kunterbunt;;Das stärkste Mädchen der Welt|Die Melodie schrieb der schwedische Jazzpianist Jan Johansson.
+Filmmusik|3|Wer schrieb die Musik zu „Drei Haselnüsse für Aschenbrödel“ und das Lied der „Biene Maja“?|Karel Svoboda;;Karel Gott;;Martin Böttcher;;Christian Bruhn|Er war einer der erfolgreichsten Komponisten Tschechiens.
+Filmmusik|3|Welcher Komponist schrieb die Musik zu den Winnetou-Filmen der 1960er-Jahre?|Martin Böttcher;;Peter Thomas;;Hans Zimmer;;Bert Kaempfert|Die „Old-Shatterhand-Melodie“ wurde ein Hit.
+Filmmusik|3|Der Komponist der „Game of Thrones“-Musik wurde in Duisburg geboren. Wie heißt er?|Ramin Djawadi;;Hans Zimmer;;Harold Faltermeyer;;Max Richter|Er schrieb auch die Musik zum ersten „Iron Man“-Film.
+Filmmusik|1|Filmmusik kann eine Szene gruseliger machen.|W|Hohe, schrille Geigentöne wirken zum Beispiel sehr bedrohlich.
+Filmmusik|1|Im Weltraum von „Star Wars“ spielt ein echtes Orchester aus Außerirdischen die Titelmusik.|F|Aufgenommen hat sie das London Symphony Orchestra.
+Filmmusik|2|Das James-Bond-Thema wurde für den ersten Bond-Film „Dr. No“ bearbeitet.|W|Die Melodie stammt von Monty Norman, bekannt wurde sie durch John Barrys Orchester.
+Filmmusik|1|Das Lied „Hedwig’s Theme“ gehört zu den „Herr der Ringe“-Filmen.|F|Es gehört zu Harry Potter und ist nach seiner Eule benannt.
+Filmmusik|3|Hans Zimmer spielte in einer Band, deren Musikvideo als erstes auf MTV lief.|W|Im Video der Buggles ist er kurz an den Tasten zu sehen.
+Filmmusik|2|Für welche Filme schrieb John Williams die Musik?|+Indiana Jones;;+Harry Potter;;+Superman;;-Titanic;;-Gladiator|„Titanic“ vertonte James Horner und „Gladiator“ Hans Zimmer.
+Filmmusik|1|Welche Lieder kommen im Film „Der König der Löwen“ vor?|+Der ewige Kreis;;+Hakuna Matata;;-Unter dem Meer;;-Lass jetzt los|Die anderen gehören zu „Arielle“ und „Die Eiskönigin“.
+Filmmusik|3|Ordne die Bond-Lieder nach ihrem Erscheinen. Beginne mit dem ältesten.|>Goldfinger;;Live and Let Die;;GoldenEye;;Skyfall|Sie erschienen 1964, 1973, 1995 und 2012.
+Filmmusik|1|Für welchen Geheimagenten gibt es zu fast jedem Film ein neues Titellied?|=James Bond;;Bond;;007;;James Bond 007|Oft singt es ein Star, der gerade besonders erfolgreich ist.
+Filmmusik|2|In welchem Jahr kam der erste „Star Wars“-Film mit der Musik von John Williams ins Kino?|~1977;;1960;;1995;;2|Der Erfolg machte große Orchestermusik im Kino wieder modern.
+Hits der 60er bis 80er|1|Wie ist das Wetter im Lied „Mr. Blue Sky“ vom Electric Light Orchestra?|Sonnig;;Neblig;;Stürmisch;;Verschneit|Jeff Lynne schrieb es, als nach Regentagen in der Schweiz die Sonne kam.
+Hits der 60er bis 80er|1|Welche Farbe hat das Unterseeboot im berühmten Lied der Beatles?|Gelb;;Rot;;Grün;;Blau|Zum Lied entstand 1968 auch ein Zeichentrickfilm.
+Hits der 60er bis 80er|1|Welche Farbe hat der Regen im Hit von Prince aus dem Jahr 1984?|Lila;;Silbern;;Blau;;Golden|„Purple Rain“ ist auch der Titel eines Films mit ihm.
+Hits der 60er bis 80er|1|Welche Bewegung macht man mit den Armen beim Lied „Y.M.C.A.“?|Man formt die Buchstaben;;Man schwimmt;;Man boxt;;Man winkt mit Tüchern|Die Gruppe Village People trat als Cowboy, Polizist oder Bauarbeiter auf.
+Hits der 60er bis 80er|1|Wie heißt der Partytanz, bei dem man mit den Flügeln schlägt und mit dem Po wackelt?|Ententanz;;Bärentanz;;Affentanz;;Froschtanz|Die Musik dazu wurde 1981 in Deutschland zum Hit.
+Hits der 60er bis 80er|1|Wer sang „Billie Jean“?|Michael Jackson;;Prince;;Stevie Wonder;;Lionel Richie|Beim Auftritt mit diesem Lied zeigte er 1983 erstmals den Moonwalk im Fernsehen.
+Hits der 60er bis 80er|2|Welche Gruppe sang 1978 „Rivers of Babylon“?|Boney M.;;ABBA;;Bee Gees;;Eruption|Der Text beruht auf einem Psalm aus der Bibel.
+Hits der 60er bis 80er|2|Wer sang 1983 „Girls Just Want to Have Fun“?|Cyndi Lauper;;Madonna;;Kim Wilde;;Bonnie Tyler|Im Video spielt ihre eigene Mutter mit.
+Hits der 60er bis 80er|2|Wer sang 1984 „Like a Virgin“ und ein Jahr später „Material Girl“?|Madonna;;Cyndi Lauper;;Kylie Minogue;;Debbie Harry|Im Video zu „Material Girl“ ahmt sie Marilyn Monroe nach.
+Hits der 60er bis 80er|2|Wer sang „I Just Called to Say I Love You“?|Stevie Wonder;;Lionel Richie;;Ray Charles;;Billy Ocean|Das Lied gewann 1985 den Oscar.
+Hits der 60er bis 80er|2|Welche Band sang „Africa“ und „Rosanna“?|Toto;;Foreigner;;Journey;;Chicago|Die Musiker waren zuvor gefragte Studiomusiker in Los Angeles.
+Hits der 60er bis 80er|2|Welche Band sang 1985 „Take On Me“ mit einem Video aus Bleistiftzeichnungen?|a-ha;;Duran Duran;;Wham!;;Alphaville|Für das Video wurden rund 3.000 Zeichnungen angefertigt.
+Hits der 60er bis 80er|2|Welches Duo sang „Sweet Dreams (Are Made of This)“?|Eurythmics;;Pet Shop Boys;;Roxette;;Soft Cell|Sängerin Annie Lennox trug dazu kurze orangefarbene Haare.
+Hits der 60er bis 80er|2|Welches Duo sang „Mrs. Robinson“ und „The Sound of Silence“?|Simon & Garfunkel;;Sonny & Cher;;The Everly Brothers;;Hall & Oates|Die beiden kannten sich schon aus der Grundschule in New York.
+Hits der 60er bis 80er|2|Wer sang 1967 „What a Wonderful World“?|Louis Armstrong;;Nat King Cole;;Ray Charles;;Frank Sinatra|Zuerst verkaufte sich das Lied in den USA kaum, in Großbritannien stand es auf Platz 1.
+Hits der 60er bis 80er|2|Wer sang 1966 „These Boots Are Made for Walkin’“?|Nancy Sinatra;;Cher;;Petula Clark;;Dusty Springfield|Ihr Vater Frank war ebenfalls ein Weltstar.
+Hits der 60er bis 80er|2|Welche Band sang „Good Vibrations“ und „Surfin’ U.S.A.“?|The Beach Boys;;The Byrds;;The Monkees;;The Mamas & the Papas|Nur Schlagzeuger Dennis Wilson konnte wirklich surfen.
+Hits der 60er bis 80er|3|Welche Gruppe sang 1965 „California Dreamin’“?|The Mamas & the Papas;;The Beach Boys;;The Turtles;;The Monkees|Das Lied träumt an einem kalten Wintertag von der Sonne.
+Hits der 60er bis 80er|3|Wer riet 1967 im Lied „San Francisco“ zu Blumen im Haar?|Scott McKenzie;;Donovan;;Joan Baez;;Cat Stevens|Das Lied wurde zur Hymne der Hippies.
+Hits der 60er bis 80er|3|Welche Band nahm „The House of the Rising Sun“ 1964 auf und kam damit auf Platz 1?|The Animals;;The Kinks;;The Who;;Manfred Mann|Das Lied selbst ist ein altes amerikanisches Volkslied.
+Hits der 60er bis 80er|2|Wer sang 1971 „Imagine“?|John Lennon;;George Harrison;;Paul McCartney;;Cat Stevens|Das Lied träumt von einer Welt ohne Krieg, gespielt an einem weißen Flügel.
+Hits der 60er bis 80er|2|Wer sang „Take Me Home, Country Roads“ als Erster in die Hitparade?|John Denver;;Kenny Rogers;;Johnny Cash;;Willie Nelson|Der besungene Staat West Virginia machte es zu einer seiner Hymnen.
+Hits der 60er bis 80er|2|Wer sang 1972 „Crocodile Rock“?|Elton John;;Billy Joel;;David Bowie;;Rod Stewart|Das Lied war sein erster Nummer-1-Hit in den USA.
+Hits der 60er bis 80er|2|Wer sang „Piano Man“?|Billy Joel;;Elton John;;Lionel Richie;;Barry Manilow|Er hatte wirklich in einer Bar in Los Angeles Klavier gespielt.
+Hits der 60er bis 80er|2|Wer sang 1969 von einem Astronauten in „Space Oddity“?|David Bowie;;Elton John;;Marc Bolan;;Peter Gabriel|Ein echter Astronaut sang das Lied 2013 auf der Raumstation ISS nach.
+Hits der 60er bis 80er|2|Welche Sängerin nahm 1978 „I Will Survive“ auf?|Gloria Gaynor;;Donna Summer;;Diana Ross;;Chaka Khan|Zuerst war es nur die Rückseite einer anderen Single.
+Hits der 60er bis 80er|3|Welche Sängerin nannte man „Queen of Disco“, zum Beispiel wegen „Hot Stuff“?|Donna Summer;;Gloria Gaynor;;Grace Jones;;Amii Stewart|Ihre Karriere begann in München, wo sie im Musical „Hair“ sang.
+Hits der 60er bis 80er|2|Welche Band sang 1979 „Message in a Bottle“?|The Police;;The Clash;;Blondie;;The Jam|Der Text erzählt von einem Schiffbrüchigen und seiner Flaschenpost.
+Hits der 60er bis 80er|2|Welche Band sang 1979 „Heart of Glass“?|Blondie;;Eurythmics;;The Pretenders;;Fleetwood Mac|Die Sängerin Debbie Harry gab der Gruppe mit ihren Haaren den Namen.
+Hits der 60er bis 80er|3|Welche Band nahm das Album „Rumours“ mit „Go Your Own Way“ auf?|Fleetwood Mac;;The Eagles;;Supertramp;;The Carpenters|Zwei Paare in der Band trennten sich, während sie daran arbeiteten.
+Hits der 60er bis 80er|2|Welche Sängerin landete 1983 mit „Total Eclipse of the Heart“ einen Welthit?|Bonnie Tyler;;Kim Wilde;;Kim Carnes;;Cher|Die Waliserin ist für ihre raue Stimme bekannt.
+Hits der 60er bis 80er|2|Welche Rocksängerin mit 44 Jahren hatte 1984 ein Comeback mit „What’s Love Got to Do with It“?|Tina Turner;;Cher;;Aretha Franklin;;Bonnie Tyler|Das Album „Private Dancer“ machte sie wieder zum Weltstar.
+Hits der 60er bis 80er|1|Welche Gruppe sang „Money, Money, Money“?|ABBA;;Pink Floyd;;Boney M.;;Middle of the Road|Das Lied erschien 1976 auf dem Album „Arrival“.
+Hits der 60er bis 80er|3|Wer sang 1980 „Upside Down“?|Diana Ross;;Donna Summer;;Gloria Gaynor;;Whitney Houston|Geschrieben haben das Lied Musiker der Gruppe Chic.
+Hits der 60er bis 80er|3|Welche australische Band sang in den 1980ern „Down Under“?|Men at Work;;INXS;;Midnight Oil;;Icehouse|Darin kommt ein Brot mit dem Aufstrich Vegemite vor.
+Hits der 60er bis 80er|2|Aus welchem Land kam die Gruppe Opus mit „Live Is Life“?|Österreich;;Deutschland;;Schweiz;;Niederlande|Das Lied entstand 1984 bei einem Konzert in Oberwart im Burgenland.
+Hits der 60er bis 80er|2|Welche Sängerin stieg 1987 mit „I Should Be So Lucky“ zum Popstar auf?|Kylie Minogue;;Samantha Fox;;Sandra;;Sabrina|Der Song wurde in weniger als einer Stunde geschrieben.
+Hits der 60er bis 80er|2|Wer sang 1987 „Never Gonna Give You Up“?|Rick Astley;;Jason Donovan;;George Michael;;Paul Young|Im Internet wird das Video gern als Scherz hinter falschen Links versteckt.
+Hits der 60er bis 80er|3|Welcher Musiker sang 1986 „Sledgehammer“ mit einem Video voller Knettricks?|Peter Gabriel;;Phil Collins;;Robert Palmer;;Steve Winwood|Die Figuren stammen von den späteren Machern von „Wallace & Gromit“.
+Hits der 60er bis 80er|3|Welcher Sänger pfeift am Ende von „(Sittin’ On) The Dock of the Bay“?|Otis Redding;;Sam Cooke;;Marvin Gaye;;Percy Sledge|Das Lied erschien 1968, kurz nach seinem Tod.
+Hits der 60er bis 80er|2|Welcher Sänger landete 1988 mit „Don’t Worry, Be Happy“ einen Hit ganz ohne Instrumente?|Bobby McFerrin;;Bob Marley;;Harry Belafonte;;Jimmy Cliff|Alle Klänge machte er mit Stimme und Körper.
+Hits der 60er bis 80er|3|Welche Gruppe sang 1984 „Do They Know It’s Christmas?“ für hungernde Menschen in Afrika?|Band Aid;;USA for Africa;;Live Aid;;Farm Aid|Bob Geldof rief dafür viele britische und irische Stars zusammen.
+Hits der 60er bis 80er|2|Wie hieß das Lied vieler US-Stars, die 1985 Geld gegen den Hunger sammelten?|We Are the World;;Heal the World;;Imagine;;Let It Be|Geschrieben haben es Michael Jackson und Lionel Richie.
+Hits der 60er bis 80er|3|In welchen beiden Städten fand 1985 das Riesenkonzert „Live Aid“ statt?|London und Philadelphia;;Paris und New York;;Berlin und Boston;;Dublin und Chicago|Phil Collins trat auf beiden Bühnen auf und flog mit der Concorde dazwischen.
+Hits der 60er bis 80er|1|In den 1980er-Jahren konnte man Musik noch auf Kassette hören.|W|Viele Kinder nahmen damit ihre Lieblingslieder aus dem Radio auf.
+Hits der 60er bis 80er|2|„Lambada“ wurde 1989 als Sommerhit und Tanz bekannt.|W|Die Gruppe Kaoma machte die Melodie berühmt, die aus Bolivien stammt.
+Hits der 60er bis 80er|2|Das Lied „La Bamba“ stammt aus Italien.|F|Es ist ein mexikanisches Volkslied, das Ritchie Valens 1958 zum Rocksong machte.
+Hits der 60er bis 80er|1|„Let It Be“ ist ein Lied der Rolling Stones.|F|Es ist von den Beatles. Die Stones nannten ein Album „Let It Bleed“.
+Hits der 60er bis 80er|3|Das Lied „Born in the U.S.A.“ erzählt vom schweren Leben eines Soldaten nach dem Vietnamkrieg.|W|Viele hielten es wegen des Refrains für ein reines Jubellied.
+Hits der 60er bis 80er|2|Welche Lieder sind von ABBA?|+Fernando;;+Super Trouper;;+Take a Chance on Me;;-Ma Baker;;-Stayin’ Alive|„Ma Baker“ ist von Boney M. und „Stayin’ Alive“ von den Bee Gees.
+Hits der 60er bis 80er|3|Welche Lieder erschienen in den 1960er-Jahren?|+She Loves You;;+Satisfaction;;-Thriller;;-Dancing Queen|„Dancing Queen“ kam 1976 und „Thriller“ in den 1980er-Jahren.
+Hits der 60er bis 80er|2|Ordne die ABBA-Hits nach dem Erscheinen. Beginne mit dem ältesten.|>Waterloo;;Dancing Queen;;Super Trouper;;I Still Have Faith in You|Sie erschienen 1974, 1976, 1980 und 2021.
+Hits der 60er bis 80er|2|Welche deutsche Gruppe sang „Daddy Cool“ und „Rasputin“?|=Boney M.;;Boney M;;Bony M;;Boney-M|Tänzer Bobby Farrell bewegte im Fernsehen nur die Lippen.
+Hits der 60er bis 80er|2|In welchem Jahr erschien „Bohemian Rhapsody“ von Queen?|~1975;;1960;;1989;;2|Die Plattenfirma fand das Lied mit fast sechs Minuten eigentlich zu lang.
+Hits der 60er bis 80er|1|Wie tanzt man passend zum Hit „Walk Like an Egyptian“?|Wie Figuren auf ägyptischen Bildern;;Wie Roboter;;Wie Pinguine;;Wie Ritter in Rüstung|Dabei winkelt man die Arme ab und hält die Hände flach. Das Lied ist von den Bangles.
+Hits der 60er bis 80er|1|Was bedeutet der Beatles-Titel „Here Comes the Sun“?|Hier kommt die Sonne;;Hier kommt der Sohn;;Der Sommer ist vorbei;;Die Sterne leuchten|George Harrison schrieb das Lied im Garten seines Freundes Eric Clapton.
+Hits der 60er bis 80er|1|Was fällt im Hit der Weather Girls statt Regen vom Himmel: „It’s Raining …“?|Men;;Cats;;Snow;;Flowers|Die beiden Sängerinnen spielen darin eine Wettervorhersage.
+Hits der 60er bis 80er|1|Welcher Wochentag gefällt den Bangles in „Manic Monday“ nicht?|Montag;;Dienstag;;Freitag;;Sonntag|Geschrieben hat das Lied der Sänger Prince unter falschem Namen.
+Hits der 60er bis 80er|1|Welche Kugel hängt in vielen Discos an der Decke?|Eine Spiegelkugel;;Eine Bowlingkugel;;Eine Billardkugel;;Eine Eiskugel|Ihre kleinen Spiegel werfen beim Drehen viele Lichtpunkte in den Raum.
+Hits der 90er bis heute|1|Welcher Partytanz aus Spanien ging 1996 mit Armbewegungen und Hüftschwung um die Welt?|Macarena;;Lambada;;Limbo;;Twist|Gesungen wurde das Lied vom Duo Los del Río.
+Hits der 90er bis heute|1|Welches Tier ahmt Psy beim Tanz zu „Gangnam Style“ nach, wenn er mit den Beinen hüpft?|Er tut, als ritte er ein Pferd;;Er flattert wie ein Huhn;;Er schleicht wie eine Katze;;Er kriecht wie eine Schlange|Das Video hatte als erstes auf YouTube eine Milliarde Aufrufe.
+Hits der 90er bis heute|1|Welche Farbe haben Haus, Auto und Welt im Hit von Eiffel 65?|Blau;;Rot;;Grün;;Gelb|„Blue (Da Ba Dee)“ der italienischen Gruppe erschien 1998.
+Hits der 90er bis heute|1|Zu welcher Puppe erschien 1997 der Hit „… Girl“ der Gruppe Aqua?|Barbie;;Baby Born;;Käthe;;Polly|Die Gruppe kommt aus Dänemark, der Hersteller der Puppe klagte vergeblich.
+Hits der 90er bis heute|1|Welches Kinderlied über einen kleinen Meeresräuber wurde das meistgesehene YouTube-Video?|Baby Shark;;Wal Willi;;Nemo Song;;Happy Fish|Das südkoreanische Video überholte 2020 „Despacito“.|2026
+Popmusik|1|Was macht das Publikum bei einer „La-Ola-Welle“?|Es steht reihum auf und reißt die Arme hoch;;Es spritzt mit Wasser;;Es setzt sich auf den Boden;;Es singt rückwärts|„La ola“ ist Spanisch und heißt „die Welle“.
+Hits der 90er bis heute|1|Welche Gruppe sang 1996 „Wannabe“?|Spice Girls;;All Saints;;TLC;;Bananarama|Es war ihre erste Single und kam in über 30 Ländern auf Platz 1.
+Hits der 90er bis heute|2|Welche Gruppe sang 1999 „I Want It That Way“?|Backstreet Boys;;*NSYNC;;Westlife;;Take That|Im Video tanzen sie auf einem Flughafen vor einem Flugzeug.
+Hits der 90er bis heute|2|Welche Sängerin landete 1998 mit „… Baby One More Time“ ihren ersten Hit?|Britney Spears;;Christina Aguilera;;Jennifer Lopez;;Jessica Simpson|Sie war 16 Jahre alt, als das Lied herauskam.
+Hits der 90er bis heute|2|Wer sang 1999 den Sommerhit „Mambo No. 5“?|Lou Bega;;Ricky Martin;;Enrique Iglesias;;Marc Anthony|Der Sänger kommt aus München, die Melodie ist von Pérez Prado.
+Hits der 90er bis heute|2|Wer sang 1999 „Livin’ la Vida Loca“?|Ricky Martin;;Lou Bega;;Marc Anthony;;Carlos Santana|Er sang als Junge in der Boygroup Menudo.
+Hits der 90er bis heute|2|Welche Gruppe hatte 2002 mit „The Ketchup Song“ einen Sommerhit?|Las Ketchup;;Los Lobos;;Las Chicas;;No Mercy|Die Schwestern sind Töchter eines Flamenco-Gitarristen mit dem Spitznamen „Tomate“.
+Hits der 90er bis heute|2|Welche Gruppe aus Moldau sang 2003 „Dragostea din tei“?|O-Zone;;Akcent;;Inna;;Zdob și Zdub|Wegen des Textes nennen viele das Lied „Numa Numa“.
+Hits der 90er bis heute|1|Wie heißt Shakiras Hit zur Fußball-WM 2010 in Südafrika?|Waka Waka;;Hips Don’t Lie;;She Wolf;;La La La|Er beruht auf einem alten Soldatenlied aus Kamerun.
+Hits der 90er bis heute|3|Von welchem Sänger aus Somalia und Kanada stammt „Wavin’ Flag“?|K’naan;;Akon;;Drake;;Wyclef Jean|Ein Getränkehersteller machte es zu seinem Lied für die Fußball-WM 2010.
+Hits der 90er bis heute|2|Wer sang 2006 „Rehab“ und später „Back to Black“?|Amy Winehouse;;Adele;;Duffy;;Lily Allen|Ihre hochgesteckte Frisur nennt man „Beehive“, also Bienenstock.
+Hits der 90er bis heute|2|Welche Sängerin nahm 2010 „Rolling in the Deep“ auf?|Adele;;Rihanna;;Beyoncé;;Leona Lewis|Das Lied brachte ihr drei Grammys ein.
+Hits der 90er bis heute|2|Wer sang 2008 „Single Ladies (Put a Ring on It)“?|Beyoncé;;Rihanna;;Jennifer Lopez;;Alicia Keys|Der Tanz aus dem schwarz-weißen Video wurde oft nachgemacht.
+Hits der 90er bis heute|2|Welche Sängerin aus Barbados sang „Diamonds“?|Rihanna;;Shakira;;Nicki Minaj;;Cardi B|Den Text schrieb die Sängerin Sia in etwa einer Viertelstunde.
+Hits der 90er bis heute|1|Welche Sängerin schwang 2013 im Video auf einer Abrissbirne?|Miley Cyrus;;Katy Perry;;Lady Gaga;;Kesha|Das Lied heißt „Wrecking Ball“, früher spielte sie „Hannah Montana“.
+Hits der 90er bis heute|2|Welche Band sang „Viva la Vida“?|Coldplay;;Keane;;Snow Patrol;;The Killers|Auf dem Album dazu ist ein Gemälde von Eugène Delacroix zu sehen.
+Hits der 90er bis heute|2|Welche Band sang „Moves Like Jagger“?|Maroon 5;;OneRepublic;;Imagine Dragons;;The Killers|Christina Aguilera singt mit, gemeint ist der Tanzstil von Mick Jagger.
+Hits der 90er bis heute|2|Welche Band sang „Radioactive“ und „Believer“?|Imagine Dragons;;Twenty One Pilots;;Fall Out Boy;;OneRepublic|Die Gruppe wurde in Las Vegas bekannt.
+Hits der 90er bis heute|2|Welcher Sänger nahm „Blinding Lights“ auf?|The Weeknd;;Drake;;Post Malone;;Bruno Mars|Im Namen des Sängers fehlt absichtlich ein „e“.
+Hits der 90er bis heute|2|Wer sang 2017 „Perfect“ und widmete es seiner späteren Frau?|Ed Sheeran;;James Arthur;;Lewis Capaldi;;Sam Smith|Von dem Lied gibt es auch Fassungen mit Beyoncé und Andrea Bocelli.
+Hits der 90er bis heute|2|Welcher schottische Sänger wurde mit „Someone You Loved“ bekannt?|Lewis Capaldi;;Tom Walker;;James Blunt;;Ed Sheeran|Er bringt seine Fans in Videos auch gern zum Lachen.
+Hits der 90er bis heute|2|Welcher schwedische DJ nahm 2013 „Wake Me Up“ auf?|Avicii;;Alesso;;Eric Prydz;;Axwell|Der Sänger des Lieds heißt Aloe Blacc.
+Hits der 90er bis heute|2|Welcher französische DJ nahm „Titanium“ mit Sia auf?|David Guetta;;Bob Sinclar;;Martin Solveig;;DJ Snake|Er wurde schon mehrfach zum besten DJ der Welt gewählt.
+Hits der 90er bis heute|2|Welcher Sänger landete 2005 mit „You’re Beautiful“ einen Welthit?|James Blunt;;James Morrison;;Daniel Powter;;Jason Mraz|Vorher war er Offizier in der britischen Armee.
+Hits der 90er bis heute|2|Wer sang 2002 „Whenever, Wherever“ auch in Deutschland auf Platz 1?|Shakira;;Jennifer Lopez;;Anastacia;;Christina Aguilera|In der spanischen Fassung heißt das Lied „Suerte“.
+Hits der 90er bis heute|3|Welche Sängerin wurde 2001 mit „Can’t Get You Out of My Head“ wieder zum Superstar?|Kylie Minogue;;Madonna;;Geri Halliwell;;Dannii Minogue|Das „La la la“ aus dem Lied ist ein berühmter Ohrwurm.
+Hits der 90er bis heute|2|Welche Sängerin landete 1998 mit „Believe“ einen Welthit, als sie schon über 50 war?|Cher;;Madonna;;Tina Turner;;Bette Midler|In den 1960er-Jahren sang sie im Duo mit Sonny Bono.
+Hits der 90er bis heute|2|Wie heißt das Lied von Elton John, das er 1997 für Prinzessin Diana neu sang?|Candle in the Wind;;Your Song;;Rocket Man;;Tiny Dancer|Ursprünglich war es Marilyn Monroe gewidmet.
+Hits der 90er bis heute|3|Welche Sängerin nahm 1990 „Nothing Compares 2 U“ auf und wurde damit weltberühmt?|Sinéad O’Connor;;Alannah Myles;;Dolores O’Riordan;;Enya|Geschrieben hatte das Lied Prince.
+Hits der 90er bis heute|3|Welche irische Sängerin wurde mit „Orinoco Flow“ und „Only Time“ berühmt?|Enya;;Andrea Corr;;Sinéad O’Connor;;Loreena McKennitt|Sie nimmt ihre eigene Stimme viele Male übereinander auf.
+Hits der 90er bis heute|2|Welche Gruppe um Will.i.am und Fergie sang „I Gotta Feeling“?|The Black Eyed Peas;;The Pussycat Dolls;;Outkast;;LMFAO|Der Name bedeutet „Augenbohnen“, eine Hülsenfrucht.
+Hits der 90er bis heute|1|Welcher Teenager wurde 2010 mit „Baby“ weltweit bekannt?|Justin Bieber;;Shawn Mendes;;Austin Mahone;;Aaron Carter|Seine Fans nennen sich „Beliebers“.
+Hits der 90er bis heute|3|Welche Sängerin aus Neuseeland landete mit 16 Jahren den Hit „Royals“?|Lorde;;Sia;;Birdy;;Ladyhawke|Sie heißt eigentlich Ella Yelich-O’Connor.
+Hits der 90er bis heute|2|Welche US-Sängerin sang „Thank U, Next“?|Ariana Grande;;Selena Gomez;;Demi Lovato;;Dua Lipa|Sie spielte auch die Glinda in der Verfilmung von „Wicked“.
+Hits der 90er bis heute|2|Welche Sängerin sang „Flowers“, den großen Hit aus dem Jahr 2023?|Miley Cyrus;;Dua Lipa;;Taylor Swift;;Selena Gomez|Im Lied kauft sie sich die Blumen einfach selbst.
+Hits der 90er bis heute|2|Welcher Sänger sang 2022 „As It Was“?|Harry Styles;;Niall Horan;;Shawn Mendes;;Charlie Puth|Vor seiner Solokarriere gehörte er zu One Direction.
+Hits der 90er bis heute|3|Welcher deutsche DJ machte 2014 aus „Prayer in C“ einen Sommerhit?|Robin Schulz;;Felix Jaehn;;Alle Farben;;Paul Kalkbrenner|Er stammt aus Osnabrück, das Original ist von Lilly Wood and the Prick.
+Hits der 90er bis heute|3|Welcher deutsche DJ mischte den Hit „Cheerleader“ von Omi neu ab?|Felix Jaehn;;Robin Schulz;;Topic;;Purple Disco Machine|Damit kam er 2015 auch in den USA auf Platz 1.
+Hits der 90er bis heute|2|Durch welche Netflix-Serie wurde Kate Bushs Lied „Running Up That Hill“ 2022 wieder zum Hit?|Stranger Things;;Wednesday;;Bridgerton;;The Crown|Das Lied war damals schon 37 Jahre alt.
+Hits der 90er bis heute|1|„Asereje“ und „Macarena“ sind bekannte Sommerhits aus Spanien.|W|Zu beiden Liedern gibt es eigene Tanzschritte.
+Hits der 90er bis heute|1|Das Lied „Baby Shark“ handelt von einer Familie von Eisbären.|F|Es kommen Baby, Mama, Papa, Oma und Opa Hai darin vor.
+Hits der 90er bis heute|2|Der Sänger Lou Bega kommt aus Kuba.|F|Er wurde in München geboren, seine Eltern stammen aus Italien und Uganda.
+Hits der 90er bis heute|2|„Shallow“ und „Bad Romance“ wurden von derselben Sängerin gesungen.|W|Es ist Lady Gaga, die auch als Schauspielerin arbeitet.
+Hits der 90er bis heute|2|Welche Lieder stammen von Ed Sheeran?|+Thinking Out Loud;;+Bad Habits;;+Castle on the Hill;;-Someone Like You;;-Sorry|„Someone Like You“ ist von Adele, „Sorry“ von Justin Bieber.
+Hits der 90er bis heute|2|Ordne die Sommerhits nach dem Erscheinen. Beginne mit dem ältesten.|>Macarena;;The Ketchup Song;;Gangnam Style;;Despacito|Sie eroberten 1996, 2002, 2012 und 2017 die Welt.
+Hits der 90er bis heute|2|Wie heißt die Sängerin, die „Firework“ und „California Gurls“ sang?|=Katy Perry;;Kate Perry;;Katie Perry;;Perry|Sie heißt eigentlich Katheryn Hudson und flog 2025 kurz ins All.
+Hits der 90er bis heute|2|In welchem Jahr erschien der Hit „Shake It Off“ von Taylor Swift?|~2014;;1998;;2024;;2|Er war die erste Single aus ihrem Album „1989“.
+Musikrichtungen|1|Was ist bei Rap besonders wichtig?|Schnelles Sprechen im Takt;;Ganz leises Summen;;Langes Trompetenspiel;;Pfeifen auf den Fingern|Die Texte reimen sich fast immer.
+Musikrichtungen|1|Wie nennt man einen Musiker, der rappt?|Rapper;;Dirigent;;Tenor;;Organist|Man sagt auch „MC“, kurz für „Master of Ceremonies“.
+Musikrichtungen|1|Was macht jemand beim „Beatboxen“?|Er ahmt ein Schlagzeug mit dem Mund nach;;Er trommelt auf Kisten;;Er boxt im Takt der Musik;;Er baut Lautsprecherboxen|In Berlin fanden schon mehrfach Weltmeisterschaften darin statt.
+Musikrichtungen|1|Welchen Tanz mit Drehungen auf dem Kopf oder Rücken machen „B-Boys“ und „B-Girls“?|Breakdance;;Ballett;;Walzer;;Stepptanz|Unter dem Namen „Breaking“ gehörte er 2024 zu den Olympischen Spielen.
+Musikrichtungen|1|Zu welcher Musik passen Cowboyhut und Westernstiefel?|Country;;Techno;;Reggae;;Hip-Hop|Typische Instrumente sind Geige, Banjo und Gitarre.
+Musikrichtungen|2|Welche US-Stadt gilt als Hauptstadt der Countrymusik?|Nashville;;New York;;Miami;;Boston|Von dort sendet seit 1925 die Radioshow „Grand Ole Opry“.
+Musikrichtungen|2|Welche elektronische Tanzmusik wurde in den 1980er-Jahren in Detroit erfunden?|Techno;;Swing;;Disco;;Samba|In Berlin wurde sie nach dem Mauerfall besonders beliebt.
+Musikrichtungen|2|Wie hieß die riesige Techno-Parade, die 1989 in Berlin begann?|Love Parade;;Mayday;;Street Beat;;Sunshine Tour|Bei der ersten tanzten nur etwa 150 Menschen mit.
+Musikrichtungen|2|In welcher US-Stadt entstand die House-Musik?|Chicago;;Boston;;Dallas;;San Diego|Der Name kommt wohl vom Club „The Warehouse“.
+Musikrichtungen|2|Was bedeutet das Wort „Punk“ in der Musik der 1970er-Jahre ursprünglich?|Etwas Wertloses, ein Rüpel;;Ein Edelstein;;Ein Tanzschritt;;Ein Schlagzeug|Die Musiker drehten das Schimpfwort um und trugen es stolz.
+Musikrichtungen|2|Auf welcher Taktzeit wird beim Reggae die Gitarre betont?|Auf den schwachen Zählzeiten;;Nur auf der Eins;;Nur am Schluss;;Überhaupt nicht|Dadurch klingt die Musik so entspannt und schaukelnd.
+Musikrichtungen|3|Welche schnellere Musik aus Jamaika war ein Vorläufer des Reggae?|Ska;;Salsa;;Soca;;Zouk|Typisch sind Bläser und das hüpfende Offbeat-Spiel der Gitarre.
+Musikrichtungen|2|Welche Tanzmusik entstand vor allem aus kubanischen Klängen in New York und heißt auf Deutsch „Soße“?|Salsa;;Rumba;;Mambo;;Merengue|Beim Paartanz dazu gibt es viele schnelle Drehungen.
+Musikrichtungen|2|Aus welchem Land stammt die Musik „Fado“?|Portugal;;Spanien;;Italien;;Griechenland|Die Lieder sind oft traurig und handeln von Sehnsucht.
+Musikrichtungen|3|Aus welchem Land kommen Merengue und Bachata?|Dominikanische Republik;;Kuba;;Mexiko;;Brasilien|Der Merengue gehört dort seit 2016 zum UNESCO-Kulturerbe.
+Musikrichtungen|2|Welche brasilianische Musik wurde mit „The Girl from Ipanema“ berühmt?|Bossa Nova;;Tango;;Calypso;;Cumbia|Ipanema ist ein Strand in Rio de Janeiro.
+Musikrichtungen|2|Von welchen Inseln stammt der Calypso?|Trinidad und Tobago;;Hawaii;;Malta;;Island|Dort wurde auch die Steeldrum aus Ölfässern erfunden.
+Musikrichtungen|1|Von welchen Inseln stammt die Musik mit Ukulele und Hula-Tanz?|Hawaii;;Balearen;;Färöer;;Azoren|Beim Hula erzählen die Hände eine Geschichte.
+Musikrichtungen|2|Welche Musikrichtung mit frommen Texten kommt aus Kirchen der Schwarzen in den USA?|Gospel;;Ragtime;;Punk;;Country|„Oh Happy Day“ ist eines der bekanntesten Lieder.
+Musikrichtungen|1|Was bedeutet das englische Wort „Soul“, nach dem eine Musikrichtung heißt?|Seele;;Sonne;;Sohle;;Straße|Sänger wie Otis Redding legten besonders viel Gefühl in ihre Stimme.
+Musikrichtungen|3|Welche Plattenfirma aus Detroit machte Soul-Stars wie die Supremes berühmt?|Motown;;Sun Records;;Atlantic;;Capitol|Der Name ist eine Abkürzung von „Motor Town“, wegen der Autofabriken.
+Musikrichtungen|3|Welche Musik mit kräftigem Bass machte vor allem James Brown bekannt?|Funk;;Folk;;Swing;;Ska|Bei ihm liegt die stärkste Betonung immer auf der Eins.
+Musikrichtungen|1|Wo tanzte man in den 1970er-Jahren zu Discomusik?|In der Diskothek;;In der Bibliothek;;In der Apotheke;;In der Pinakothek|Weite Hosen und Plateauschuhe gehörten zur Mode dieser Zeit.
+Musikrichtungen|1|Welcher Tanz kommt aus Argentinien und Uruguay und wird eng im Paar getanzt?|Tango;;Polka;;Limbo;;Sirtaki|Typisch sind langsame Schritte und plötzliche Drehungen.
+Musikrichtungen|1|Zu welchem Tanz läuft man rückwärts gebeugt unter einer Stange hindurch?|Limbo;;Polka;;Cancan;;Foxtrott|Er kommt von der Karibikinsel Trinidad.
+Musikrichtungen|1|Welche Musik passt am besten zu einem Tanz, der „Breakdance“ heißt?|Hip-Hop;;Walzer;;Blasmusik;;Kirchenmusik|Beides entstand gemeinsam auf den Straßenfesten von New York.
+Musikrichtungen|2|Zu welcher Musik wird in Irland mit schnellen Füßen und ruhigen Armen getanzt?|Irish Folk;;Heavy Metal;;Hip-Hop;;Salsa|Dazu spielen oft Geige, Flöte und die Rahmentrommel Bodhrán.
+Musikrichtungen|2|Was sind „Shantys“?|Arbeitslieder der Seeleute;;Tänze aus Indien;;Lieder der Bergsteiger;;Schlaflieder aus China|Der gemeinsame Takt half beim Ziehen an schweren Seilen.
+Musikrichtungen|3|Was ist typisch für „Ambient“-Musik?|Ruhige Klangflächen im Hintergrund;;Sehr schneller Gesang;;Laute Blasmusik;;Dreistimmiges Jodeln|Brian Eno nahm 1978 Musik extra für Flughäfen auf.
+Musikrichtungen|2|Was meint man mit „Crossover“ in der Musik?|Eine Mischung verschiedener Stile;;Ein Lied mit nur einem Ton;;Ein Tanz im Kreis;;Einen Chor ohne Leiter|Manche Bands mischen zum Beispiel Rap mit Heavy Metal.
+Musikrichtungen|1|Wie nennt man Musik, bei der man zwischen Brust- und Kopfstimme schnell hin und her springt?|Jodeln;;Rappen;;Summen;;Pfeifen|So verständigten sich Menschen in den Bergen über weite Täler.
+Musikrichtungen|1|Was kennzeichnet „elektronische Musik“?|Klänge aus Synthesizer und Computer;;Klänge aus Holzflöten;;Lieder ohne Rhythmus;;Musik nur aus Gesang|Frühe Geräte waren so groß wie Kleiderschränke.
+Musikrichtungen|1|Welche Farbe tragen Fans der düsteren Gothic-Musik am liebsten?|Schwarz;;Gelb;;Rosa;;Hellgrün|Viele von ihnen treffen sich jedes Jahr zu Pfingsten in Leipzig.
+Musikrichtungen|2|Aus welchem Land kommt die Musik „Raï“ des Sängers Khaled?|Algerien;;Türkei;;Indien;;Brasilien|Sein Hit „Aïcha“ wurde 1996 auch in Europa bekannt.
+Musikrichtungen|1|In welchem Bundesland ist die Blasmusik mit Lederhose und Dirndl besonders zu Hause?|Bayern;;Hamburg;;Bremen;;Brandenburg|Fast jedes Dorf hat dort eine eigene Blaskapelle.
+Musikrichtungen|2|Wie nennt man die Musik aus den großen, bunten Kinofilmen Indiens?|Bollywood-Musik;;Fado;;Polka;;Reggaeton|Der Name mischt „Bombay“ mit „Hollywood“.
+Musikrichtungen|3|Welche Tanzmusik aus Puerto Rico und Panama wurde mit „Gasolina“ weltbekannt?|Reggaeton;;Flamenco;;Cumbia;;Tango|Das Lied ist von Daddy Yankee und erschien 2004.
+Musikrichtungen|1|Beim Hip-Hop werden manchmal Schallplatten mit der Hand hin und her bewegt.|W|Das kratzende Geräusch heißt „Scratching“.
+Musikrichtungen|1|Techno wird vor allem mit Geige und Harfe gespielt.|F|Techno kommt aus elektronischen Geräten mit einem stampfenden Bass.
+Musikrichtungen|2|Die Polka stammt aus Polen.|F|Sie entstand im 19. Jahrhundert in Böhmen, im heutigen Tschechien.
+Musikrichtungen|1|Bob Marley machte Rockabilly weltweit bekannt.|F|Er stand für den Reggae. Rockabilly mischt Rock ’n’ Roll mit Country.
+Musikrichtungen|2|„Unplugged“-Musik und „a cappella“ sind dasselbe.|F|A-cappella-Gruppen singen nur, unplugged spielt man mit Instrumenten ohne Verstärker.
+Musikrichtungen|2|Welche Musikrichtungen sind vor allem elektronisch?|+Techno;;+House;;+Trance;;-Bluegrass;;-Swing|Bluegrass gehört zur Countrymusik und Swing zum Jazz.
+Musikrichtungen|2|Welche Tänze kommen aus Lateinamerika?|+Samba;;+Rumba;;+Cha-Cha-Cha;;-Wiener Walzer;;-Schuhplattler|Der Schuhplattler stammt aus Bayern und Österreich.
+Musikrichtungen|3|Ordne die Musikrichtungen nach ihrer Entstehung. Beginne mit der ältesten.|>Ragtime;;Rock ’n’ Roll;;Punk;;Grunge|Sie entstanden um 1895, um 1950, Mitte der 1970er und Ende der 1980er.
+Musikrichtungen|2|Ordne nach der Entstehung. Beginne mit der ältesten Richtung.|>Blues;;Swing;;Disco;;Techno|Techno ist die jüngste, er kam in den 1980er-Jahren auf.
+Musikrichtungen|1|Zu welcher Musik tanzte man in den 1970er-Jahren gern unter einer Glitzerkugel?|=Disco;;Discomusik;;Disko;;Diskomusik;;Disco-Musik|Berühmte Discogruppen waren Chic und die Bee Gees.
+Musikrichtungen|3|Wie viele Schläge pro Minute hat ein typisches Technostück ungefähr?|~130;;40;;300;;20;;Schläge|Man misst das Tempo in „bpm“, das heißt „beats per minute“.
+Musikrichtungen|1|Wie heißt ein Lied, das in den großen Ferien überall in Freibädern und am Strand läuft?|Sommerhit;;Wintertraum;;Herbstlied;;Schlaflied|Oft erinnert es die Menschen später an ihren Urlaub.
+Eurovision Song Contest|1|Was ist der Eurovision Song Contest?|Ein Musikwettbewerb vieler Länder;;Ein Tanzkurs;;Ein Fußballturnier;;Ein Kochwettbewerb|Abgekürzt sagt man „ESC“, früher hieß er „Grand Prix“.
+Eurovision Song Contest|1|Wie viele Punkte sind die höchste Wertung, die ein Land beim ESC bekommen kann?|Zwölf;;Zehn;;Zwanzig;;Hundert|Auf Französisch heißt das „douze points“.
+Eurovision Song Contest|1|Wer darf beim ESC in dem Jahr nach einem Sieg normalerweise die Show ausrichten?|Das Siegerland;;Das kleinste Land;;Immer Deutschland;;Immer die Schweiz|2023 sprang Großbritannien für die Ukraine ein, weil dort Krieg war.
+Eurovision Song Contest|2|Mit welchem Lied gewann Nicole 1982 den Wettbewerb für Deutschland?|Ein bißchen Frieden;;Wunder gibt es immer wieder;;Satellite;;Dschinghis Khan|Sie war 17 Jahre alt und spielte auf einer weißen Gitarre.
+Eurovision Song Contest|2|Mit welchem Lied gewann Lena 2010 für Deutschland?|Satellite;;Taken by a Stranger;;Stardust;;Euphoria|Ein Jahr später trat sie als Titelverteidigerin noch einmal an.
+Eurovision Song Contest|2|In welcher deutschen Stadt fand der Wettbewerb 2011 statt?|Düsseldorf;;Berlin;;Hamburg;;München|Gesungen wurde in einem umgebauten Fußballstadion.
+Eurovision Song Contest|2|Als wer war der Dirigent verkleidet, als ABBA 1974 mit „Waterloo“ antrat?|Napoleon;;Julius Caesar;;Mozart;;Robin Hood|Der echte Feldherr hatte 1815 bei Waterloo verloren, ABBA dagegen gewann.
+Eurovision Song Contest|2|Für welches Land gewann die Kanadierin Céline Dion 1988?|Schweiz;;Frankreich;;Belgien;;Luxemburg|Sie siegte in Dublin mit nur einem Punkt Vorsprung.
+Eurovision Song Contest|2|In welchem Land fand 1956 der erste Wettbewerb statt?|Schweiz;;Italien;;Frankreich;;Deutschland|In Lugano gewann gleich die Gastgeberin Lys Assia.
+Eurovision Song Contest|3|Welcher Sänger gewann den Wettbewerb zweimal für Irland, 1980 und 1987?|Johnny Logan;;Bob Geldof;;Ronan Keating;;Chris de Burgh|Er schrieb außerdem das irische Siegerlied von 1992.
+Eurovision Song Contest|2|Welche schwedische Sängerin gewann sowohl 2012 als auch 2023?|Loreen;;Agnetha;;Carola;;Zara Larsson|Ihre Siegerlieder heißen „Euphoria“ und „Tattoo“.
+Eurovision Song Contest|1|Als was waren die finnischen Sieger Lordi 2006 verkleidet?|Als Monster;;Als Clowns;;Als Feen;;Als Bauern|Ihr Lied heißt „Hard Rock Hallelujah“.
+Eurovision Song Contest|2|Wer gewann 2014 mit Bart und Abendkleid für Österreich?|Conchita Wurst;;JJ;;Udo Jürgens;;Cesár Sampson|Das Lied heißt „Rise Like a Phoenix“.
+Eurovision Song Contest|3|Mit welchem Lied gewann Udo Jürgens 1966 für Österreich?|Merci, Chérie;;Warum nur, warum?;;Griechischer Wein;;Sag ihr, ich lass sie grüßen|Es war schon seine dritte Teilnahme hintereinander.
+Eurovision Song Contest|2|Welches Instrument spielte der norwegische Sieger Alexander Rybak 2009?|Geige;;Trompete;;Akkordeon;;Harfe|Sein Lied „Fairytale“ gewann in Moskau mit riesigem Vorsprung.
+Eurovision Song Contest|2|Welche Rockband gewann 2021 für Italien?|Måneskin;;Il Volo;;Matia Bazar;;Ricchi e Poveri|Der Name ist dänisch und bedeutet „Mondschein“.
+Eurovision Song Contest|1|Welches Land gewann 2022 mit dem Kalush Orchestra?|Ukraine;;Polen;;Moldau;;Litauen|Das Lied „Stefania“ ist der Mutter eines Sängers gewidmet.
+Eurovision Song Contest|2|Für welches Land gewann Nemo 2024 mit „The Code“?|Schweiz;;Österreich;;Niederlande;;Belgien|Nemo balancierte dabei auf einer großen, drehenden Scheibe.
+Eurovision Song Contest|2|Für welches Land gewann JJ 2025 mit „Wasted Love“?|Österreich;;Schweiz;;Deutschland;;Schweden|Der Sänger ist auch als Countertenor in der Oper zu hören.
+Eurovision Song Contest|2|In welcher Stadt fand der Wettbewerb 2025 statt?|Basel;;Zürich;;Genf;;Wien|Es war das dritte Mal, dass die Schweiz Gastgeberin war.
+Eurovision Song Contest|1|Welches Land von einem anderen Kontinent macht seit 2015 beim ESC mit?|Australien;;Kanada;;Japan;;Brasilien|Dort schauen viele Fans die Show am frühen Morgen.
+Eurovision Song Contest|1|Warum fiel der Wettbewerb 2020 aus?|Wegen der Corona-Pandemie;;Wegen eines Streiks;;Wegen eines Stromausfalls;;Wegen Schneefalls|Es war die erste Absage in seiner Geschichte.
+Eurovision Song Contest|2|Welche irische Tanzshow wurde 1994 als Pausenprogramm des Wettbewerbs berühmt?|Riverdance;;Celtic Woman;;Lord of the Dance;;Stomp|Aus sieben Minuten wurde später eine ganze Bühnenshow.
+Eurovision Song Contest|2|Wie lang darf ein Lied beim ESC höchstens sein?|Drei Minuten;;Zwei Minuten;;Fünf Minuten;;Zehn Minuten|So passen alle Beiträge in einen Fernsehabend.
+Eurovision Song Contest|2|Wie viele Personen dürfen bei einem ESC-Auftritt höchstens auf der Bühne stehen?|Sechs;;Vier;;Zehn;;Zwanzig|Auch Tänzerinnen und Tänzer zählen dabei mit.
+Eurovision Song Contest|3|Welcher Komponist schrieb „Ein bißchen Frieden“?|Ralph Siegel;;Dieter Bohlen;;Frank Farian;;Christian Bruhn|Er schickte über 20 Lieder zum Wettbewerb.
+Eurovision Song Contest|2|Welcher Sänger mit langen Haaren trat 1998 mit dem Motto „Piep, piep, piep“ für Deutschland an?|Guildo Horn;;Stefan Raab;;Dieter Thomas Kuhn;;Helge Schneider|Er kletterte in Birmingham am Bühnengerüst hoch und wurde Siebter.
+Eurovision Song Contest|2|Wer sang im Jahr 2000 „Wadde hadde dudde da?“ für Deutschland?|Stefan Raab;;Guildo Horn;;Mike Krüger;;Otto Waalkes|Er kam damit in Stockholm auf den fünften Platz.
+Eurovision Song Contest|3|Welche deutsche Gruppe sang 1979 in Jerusalem ein Lied, das genauso hieß wie sie?|Dschinghis Khan;;Wind;;Silver Convention;;Texas Lightning|Sie landete auf Platz 4, auch „Moskau“ wurde ein Hit.
+Eurovision Song Contest|3|Welcher deutsche Sänger wurde 2018 Vierter mit „You Let Me Walk Alone“?|Michael Schulte;;Max Mutzke;;Roman Lob;;Ben Dolic|Das Lied ist eine Erinnerung an seinen verstorbenen Vater.
+Eurovision Song Contest|2|Was tat die Britin Sandie Shaw 1967 bei ihrem Siegerauftritt?|Sie sang barfuß;;Sie sang auf dem Kopf;;Sie sang ohne Mikrofon;;Sie sang im Sitzen|Ihr Lied hieß „Puppet on a String“, auf Deutsch „Wiedehopf im Mai“.
+Eurovision Song Contest|2|Wie viele Länder gewannen den Wettbewerb 1969 gleichzeitig?|Vier;;Zwei;;Drei;;Sechs|Für einen Gleichstand gab es damals noch keine Regel.
+Eurovision Song Contest|2|Welche Sängerin war bei ihrem Sieg 1986 erst 13 Jahre alt?|Sandra Kim;;Nicole;;France Gall;;Gigliola Cinquetti|Sie holte mit „J’aime la vie“ den ersten Sieg für Belgien.
+Eurovision Song Contest|2|Womit überraschten die Teilnehmerinnen „Buranowskije Babuschki“ aus Russland 2012?|Sie waren singende Großmütter;;Sie waren alle Schwestern;;Sie sangen unter Wasser;;Sie waren Kindergartenkinder|Sie backten auf der Bühne in einem Ofen und wurden Zweite.
+Eurovision Song Contest|3|Von welchem Komponisten stammt die Fanfare, die man am Anfang der Show hört?|Marc-Antoine Charpentier;;Georg Friedrich Händel;;Maurice Ravel;;Jean-Baptiste Lully|Das „Te Deum“, aus dem sie kommt, ist über 300 Jahre alt.
+Eurovision Song Contest|1|Wie sieht die Trophäe für das Siegerlied aus?|Wie ein gläsernes Mikrofon;;Wie eine goldene Geige;;Wie ein silberner Stern;;Wie eine Schallplatte|Sie wird seit 2008 in dieser Form verliehen.
+Eurovision Song Contest|1|Wie nennt man beim ESC die Abstimmung der Zuschauer per Telefon oder App?|Televoting;;Teleshopping;;Teleporting;;Teletexting|Für das eigene Land darf man nicht abstimmen.
+Eurovision Song Contest|1|Beim ESC darf man auch in der Sprache des eigenen Landes singen.|W|Eine Zeit lang war das sogar Pflicht, zuletzt bis 1998.
+Eurovision Song Contest|1|Beim ESC treten auch lebende Tiere auf der Bühne auf.|F|Tiere sind nach den Regeln nicht erlaubt.
+Eurovision Song Contest|1|Der Gesang beim ESC muss live sein.|W|Die Instrumente kommen dagegen seit 1999 vom Band.
+Eurovision Song Contest|2|Deutschland hat den ESC schon sieben Mal gewonnen.|F|So oft gelang das bisher nur Irland und Schweden, Deutschland siegte zweimal.|2025
+Eurovision Song Contest|1|Es gibt auch einen Junior Eurovision Song Contest für Kinder.|W|Er wird seit 2003 ausgetragen, mitmachen darf man von 9 bis 14 Jahren.
+Eurovision Song Contest|3|Das Lied „Volare“ gewann 1958 den Wettbewerb.|F|Domenico Modugno wurde nur Dritter, landete damit aber einen Welthit.
+Eurovision Song Contest|2|Welche Länder sind neben Deutschland als große Geldgeber direkt fürs Finale gesetzt?|+Frankreich;;+Italien;;+Großbritannien;;-Schweden;;-Polen|Auch der Gastgeber muss nicht durch ein Halbfinale.|2025
+Eurovision Song Contest|3|Wer vertrat Deutschland beim ESC?|+Max Mutzke;;+Katja Ebstein;;+No Angels;;-Helene Fischer;;-Herbert Grönemeyer|Katja Ebstein war sogar dreimal dabei.
+Eurovision Song Contest|2|Ordne die Sieger nach dem Jahr. Beginne mit dem ältesten Sieg.|>Udo Jürgens;;Nicole;;Lordi;;Conchita Wurst|Sie gewannen 1966, 1982, 2006 und 2014.
+Eurovision Song Contest|3|Ordne die Siegerlieder nach dem Jahr. Beginne mit dem ältesten.|>Waterloo;;Hold Me Now;;Fairytale;;Stefania|Sie siegten 1974, 1987, 2009 und 2022.
+Eurovision Song Contest|1|Welche Abkürzung hat der Eurovision Song Contest?|=ESC;;E.S.C.;;E S C|Seit 2001 benutzt man auch in Deutschland meist den englischen Namen.
+Eurovision Song Contest|3|Wie viele Länder nahmen 1956 am ersten Wettbewerb teil?|~7;;2;;40;;2;;Länder|Jedes durfte damals zwei Lieder vorstellen.
+Eurovision Song Contest|1|Womit unterstützen Fans in der Halle ihre Lieblinge beim ESC?|Mit Landesfahnen;;Mit Tröten aus Holz;;Mit Kochtöpfen;;Mit Regenschirmen|Viele verkleiden sich auch wie frühere Teilnehmer.
+Eurovision Song Contest|3|Welches Land gewann 2018 mit dem Lied „Toy“, in dem Hühnergackern vorkommt?|Israel;;Zypern;;Griechenland;;Tschechien|Die Sängerin heißt Netta und benutzte ein Gerät, das Töne wiederholt.
+Eurovision Song Contest|3|Welches Land gewann 2017 zum ersten Mal, mit einem leisen Lied von Salvador Sobral?|Portugal;;Spanien;;Malta;;Kroatien|Geschrieben hat „Amar pelos dois“ seine Schwester Luísa.
+Jazz und Blues|1|Was machen Jazzmusiker besonders gern?|Beim Spielen Melodien erfinden;;Nur nach Noten spielen;;Immer ganz leise spielen;;Ohne Instrumente auftreten|Dieses freie Spielen aus dem Moment heraus nennt man „Improvisieren“.
+Jazz und Blues|1|Welches Instrument spielte der Jazzstar Louis Armstrong?|Trompete;;Geige;;Harfe;;Blockflöte|Außerdem sang er mit einer sehr rauen, tiefen Stimme.
+Jazz und Blues|1|Welches goldglänzende Instrument mit gebogenem Trichter sieht man oft im Jazz?|Saxofon;;Pauke;;Harfe;;Cello|Es ist nach seinem Erfinder Adolphe Sax benannt.
+Jazz und Blues|1|Wie fühlt sich jemand im Englischen, der „den Blues hat“?|Traurig;;Hungrig;;Fröhlich;;Wütend|Der Ausdruck kommt von „blue devils“, den „blauen Teufeln“.
+Jazz und Blues|1|Wie nennt man ein großes Jazzorchester mit vielen Bläsern?|Bigband;;Boygroup;;Streichquartett;;Spielmannszug|Meist spielen darin mehr als ein Dutzend Musiker.
+Jazz und Blues|2|Welchen Spitznamen hatte Louis Armstrong?|Satchmo;;Duke;;Bird;;Dizzy|Er ist die Kurzform von „Satchel Mouth“, also „Taschenmund“.
+Jazz und Blues|2|Welches Instrument spielte Miles Davis?|Trompete;;Klavier;;Schlagzeug;;Kontrabass|Sein Album „Kind of Blue“ gehört zu den meistverkauften des Jazz.
+Jazz und Blues|2|Welche Sängerin nannte man „First Lady of Song“?|Ella Fitzgerald;;Bessie Smith;;Sarah Vaughan;;Nina Simone|Sie konnte mit ihrer Stimme Instrumente nachahmen.
+Jazz und Blues|3|Wie hieß die Sängerin mit dem Spitznamen „Lady Day“?|Billie Holiday;;Ella Fitzgerald;;Peggy Lee;;Etta James|Sie trug bei Auftritten oft weiße Blüten im Haar.
+Jazz und Blues|2|Wie nennt man das Singen mit Silben ohne Sinn, zum Beispiel „du-bi-du“?|Scat;;Rap;;Falsett;;Kanon|Louis Armstrong soll damit angefangen haben, als ihm das Textblatt herunterfiel.
+Jazz und Blues|2|Welche Jazzrichtung war in den 1930er-Jahren die Tanzmusik in den USA?|Swing;;Free Jazz;;Bebop;;Cool Jazz|Dazu tanzte man den schnellen Lindy Hop.
+Jazz und Blues|2|Welcher Bandleader machte im Zweiten Weltkrieg „In the Mood“ berühmt?|Glenn Miller;;Benny Goodman;;Count Basie;;Duke Ellington|Er verschwand 1944 mit einem Flugzeug über dem Ärmelkanal.
+Jazz und Blues|3|Welchen Beinamen trug der Klarinettist Benny Goodman?|King of Swing;;King of Blues;;Prince of Jazz;;Count of Rhythm|1938 spielte er als einer der ersten Jazzmusiker in der Carnegie Hall.
+Jazz und Blues|2|Welches Instrument spielte Duke Ellington in seinem Orchester?|Klavier;;Posaune;;Gitarre;;Geige|„Duke“ heißt „Herzog“, so nannte man ihn wegen seiner vornehmen Art.
+Jazz und Blues|3|Wie hieß der Saxofonist Charlie Parker mit Spitznamen?|Bird;;Duke;;Count;;Fats|Nach ihm wurde der New Yorker Club „Birdland“ benannt.
+Jazz und Blues|3|Woran erkannte man den Trompeter Dizzy Gillespie sofort?|An seinen dicken Backen;;An seiner Augenklappe;;An seinem langen Zopf;;An seiner roten Nase|Auch der Trichter seiner Trompete war nach oben gebogen.
+Jazz und Blues|2|Wie nannte der Gitarrist B. B. King seine Gitarren?|Lucille;;Layla;;Molly;;Roxanne|So hieß eine Frau, um die sich zwei Männer bei seinem Konzert gestritten hatten.
+Jazz und Blues|2|Wie viele Takte hat das typische Bluesschema?|Zwölf;;Fünf;;Sieben;;Zwanzig|Meist reichen dafür drei verschiedene Akkorde.
+Jazz und Blues|2|An welchem großen Fluss der USA liegt das Delta, aus dem viele Bluesmusiker kamen?|Mississippi;;Hudson;;Colorado;;Columbia|Dort arbeiteten viele von ihnen auf Baumwollfeldern.
+Jazz und Blues|3|Welche US-Stadt wurde für ihren elektrisch verstärkten Blues berühmt?|Chicago;;Boston;;Seattle;;Denver|Muddy Waters war dort einer der bekanntesten Musiker.
+Jazz und Blues|3|Was schob der Gitarrist beim „Bottleneck“-Spiel über die Saiten?|Einen Flaschenhals;;Eine Münze;;Einen Löffel;;Einen Kamm|Dadurch gleiten die Töne jaulend ineinander.
+Jazz und Blues|2|Welche Musik des Pianisten Scott Joplin heißt übersetzt „zerrissene Zeit“?|Ragtime;;Bebop;;Swing;;Boogie-Woogie|Sein bekanntestes Stück ist „The Entertainer“.
+Jazz und Blues|2|Auf welchem Instrument spielt man meistens Boogie-Woogie?|Klavier;;Trompete;;Geige;;Flöte|Die linke Hand wiederholt dabei ständig eine rollende Bassfigur.
+Jazz und Blues|2|Wer komponierte die „Rhapsody in Blue“, die Klassik und Jazz verbindet?|George Gershwin;;Leonard Bernstein;;Duke Ellington;;Cole Porter|Am Anfang heult eine Klarinette von unten nach ganz oben.
+Jazz und Blues|3|Aus welcher Oper stammt „Summertime“?|Porgy and Bess;;Carmen;;Die Dreigroschenoper;;La Bohème|Das Wiegenlied wurde seit 1935 tausende Male neu aufgenommen.
+Jazz und Blues|3|Welche Stadt in der Schweiz ist für ihr großes Jazzfestival bekannt?|Montreux;;Basel;;Bern;;Luzern|Es findet seit 1967 am Ufer des Genfer Sees statt.
+Jazz und Blues|3|Welcher Pianist gab 1975 das berühmte „Köln Concert“?|Keith Jarrett;;Herbie Hancock;;Chick Corea;;Bill Evans|Er musste auf einem viel zu kleinen, schlechten Flügel spielen.
+Jazz und Blues|3|Welcher belgische Gitarrist spielte virtuos, obwohl er zwei Finger kaum bewegen konnte?|Django Reinhardt;;Toots Thielemans;;Philip Catherine;;Joe Pass|Er begründete den Gypsy-Swing, seine Hand war bei einem Brand verletzt worden.
+Jazz und Blues|3|Welches Stück des Dave Brubeck Quartet steht im ungewöhnlichen Fünfvierteltakt?|Take Five;;So What;;Blue Train;;Autumn Leaves|Der Saxofonist Paul Desmond hat es komponiert.
+Jazz und Blues|2|Wie heißt der deutsche Jazztrompeter, der auch singt?|Till Brönner;;Klaus Doldinger;;Helge Schneider;;Götz Alsmann|Er fotografiert auch und zeigt seine Bilder in Ausstellungen.
+Jazz und Blues|1|Was macht das Publikum im Jazzkonzert oft schon mitten im Stück nach einem Solo?|Klatschen;;Aufstehen und gehen;;Schlafen;;Umziehen|Im klassischen Konzert wartet man damit bis zum Schluss.
+Jazz und Blues|1|Womit streicht ein Jazz-Schlagzeuger oft leise über die Trommel?|Mit einem Besen;;Mit einer Bürste für Schuhe;;Mit einem Lappen;;Mit einem Kamm|Das Werkzeug besteht aus vielen dünnen Drähten.
+Jazz und Blues|1|Wie nennt man es, wenn sich Musiker zum freien gemeinsamen Spielen treffen?|Jamsession;;Generalprobe;;Hitparade;;Hausaufgabe|„Jam“ heißt auf Englisch auch „Marmelade“.
+Jazz und Blues|1|Jazz gibt es erst seit dem Jahr 2000.|F|Die ersten Jazzplatten wurden schon 1917 aufgenommen.
+Jazz und Blues|1|Im Jazz darf man auch ohne Noten spielen.|W|Oft kennen alle nur die Grundmelodie und die Akkorde.
+Jazz und Blues|2|Der Blues entstand unter schwarzen Menschen im Süden der USA.|W|Er hat Wurzeln in den Arbeitsliedern der Felder und in Kirchenliedern.
+Jazz und Blues|1|Ella Fitzgerald war vor allem als Schlagzeugerin berühmt.|F|Sie war Sängerin und gewann 13 Grammys.
+Jazz und Blues|2|Die erste Bluesplatte einer schwarzen Sängerin erschien 1920.|W|Mamie Smith sang den „Crazy Blues“ und verkaufte davon riesige Mengen.
+Jazz und Blues|2|Welche Instrumente gehören oft zu einer Bigband?|+Trompeten;;+Posaunen;;+Saxofone;;-Harfen;;-Dudelsäcke|Dazu kommen Klavier, Bass, Gitarre und Schlagzeug.
+Jazz und Blues|2|Wer spielte im Jazz Trompete?|+Louis Armstrong;;+Miles Davis;;+Dizzy Gillespie;;-John Coltrane;;-Count Basie|Coltrane spielte Saxofon und Basie Klavier.
+Jazz und Blues|3|Welche Stilrichtungen gehören zum Jazz?|+Bebop;;+Swing;;+Dixieland;;-Grunge;;-Techno|Beim Dixieland spielen mehrere Bläser gleichzeitig verschiedene Melodien.
+Jazz und Blues|3|Ordne die Jazzstile nach ihrer Entstehung. Beginne mit dem ältesten.|>New-Orleans-Jazz;;Swing;;Bebop;;Free Jazz|Der erste entstand um 1900, der letzte um 1960.
+Jazz und Blues|1|Ordne die Gruppen nach ihrer Größe. Beginne mit der kleinsten.|>Duo;;Trio;;Quartett;;Bigband|Viele Jazzgruppen spielen als Trio mit Klavier, Bass und Schlagzeug.
+Jazz und Blues|2|Welches Instrument spielten die Jazzstars Charlie Parker und John Coltrane?|=Saxofon;;Saxophon;;Sax;;Altsaxofon;;Tenorsaxofon|Es gibt es in vielen Größen, vom kleinen Sopran bis zum riesigen Bass.
+Jazz und Blues|3|In welchem Jahr wurde Louis Armstrong geboren?|~1901;;1850;;1950;;5|Er selbst glaubte, am 4. Juli 1900 geboren zu sein.
+Jazz und Blues|3|In welchem Jahr erschien das Album „Kind of Blue“ von Miles Davis?|~1959;;1920;;1995;;4|Die Musiker nahmen es an nur zwei Tagen auf.
+Musiktechnik und Tonträger|1|Welche Form hat eine Schallplatte?|Rund;;Dreieckig;;Quadratisch;;Sternförmig|Sie hat in der Mitte ein kleines Loch für den Plattenspieler.
+Musiktechnik und Tonträger|1|Was hört man, wenn eine alte Schallplatte staubig ist?|Ein Knistern;;Ein Bellen;;Ein Klingeln;;Gar nichts|Mit einer weichen Bürste kann man den Staub entfernen.
+Musiktechnik und Tonträger|1|Womit liest ein CD-Spieler die Musik von der Scheibe?|Mit Laserlicht;;Mit einer Nadel;;Mit einer Bürste;;Mit Schallwellen|Deshalb nutzt sich die Scheibe beim Abspielen nicht ab.
+Musiktechnik und Tonträger|1|Was setzt man auf, um Musik ganz für sich allein zu hören?|Kopfhörer;;Skibrille;;Badekappe;;Hörrohr|Darin stecken zwei winzige Lautsprecher.
+Musiktechnik und Tonträger|1|Welches Gerät macht aus elektrischem Strom wieder hörbaren Schall?|Lautsprecher;;Mikrofon;;Notenständer;;Metronom|Darin schwingt eine Membran schnell vor und zurück.
+Musiktechnik und Tonträger|1|Wie nennt man es, Musik direkt aus dem Internet zu hören, ohne sie zu speichern?|Streaming;;Dreaming;;Steaming;;Screening|Das englische Wort „stream“ heißt „Strom“ oder „Bach“.
+Musiktechnik und Tonträger|1|Wie heißt eine selbst zusammengestellte Liste von Liedern?|Playlist;;Checkliste;;Speisekarte;;Bestellliste|Früher stellte man seine Lieblingslieder auf Kassette zusammen.
+Musiktechnik und Tonträger|1|Womit konnte man früher eine verhedderte Musikkassette gut wieder aufwickeln?|Mit einem Bleistift;;Mit einem Löffel;;Mit einem Hammer;;Mit einem Schwamm|Er passte genau in die kleinen Zahnräder der Spulen.
+Musiktechnik und Tonträger|1|Wo nehmen Musiker ihre Lieder in guter Qualität auf?|Im Tonstudio;;Im Schwimmbad;;Im Kino;;Im Treppenhaus|Schaumstoff an den Wänden schluckt dort den Hall.
+Musiktechnik und Tonträger|1|Was bedeutet es, wenn man die „Lautstärke“ erhöht?|Die Musik wird lauter;;Die Musik wird schneller;;Die Musik wird höher;;Die Musik wird kürzer|Zu laute Musik kann das Gehör für immer schädigen.
+Musiktechnik und Tonträger|1|Was macht die Taste mit zwei senkrechten Strichen?|Pause;;Lauter;;Aufnahme;;Nächstes Lied|Ein Dreieck, das nach rechts zeigt, bedeutet „Abspielen“.
+Musiktechnik und Tonträger|1|Welches Tier hört auf einem alten Firmenzeichen vor einem Grammofon zu?|Ein Hund;;Eine Katze;;Ein Papagei;;Ein Pferd|Er hieß Nipper und lauscht der „Stimme seines Herrn“.
+Musiktechnik und Tonträger|1|Aus welchem Teil eines alten Grammofons kam der Klang heraus?|Aus dem Trichter;;Aus der Kurbel;;Aus dem Teller;;Aus dem Deckel|Er machte den Schall ganz ohne Strom lauter.
+Musiktechnik und Tonträger|1|Womit brachte man ein altes Grammofon in Schwung?|Mit einer Kurbel;;Mit einem Pedal;;Mit Dampf;;Mit einem Schlüsselbund|Damit zog man innen eine Feder auf, ähnlich wie bei einem Uhrwerk.
+Musiktechnik und Tonträger|1|Was ist auf einer Schallplatte die lange, feine Spur, in der die Musik steckt?|Die Rille;;Die Schiene;;Die Saite;;Die Kante|Auf einer LP-Seite ist sie mehrere hundert Meter lang.
+Musiktechnik und Tonträger|3|Aus welchem Stoff bestanden Schallplatten vor dem Vinyl meistens?|Schellack;;Gummi;;Porzellan;;Kupfer|Er wird aus den Ausscheidungen von Lackschildläusen gewonnen.
+Musiktechnik und Tonträger|1|Aus welchem Kunststoff bestehen heutige Schallplatten, der ihnen auch den Namen gibt?|Vinyl;;Nylon;;Plexiglas;;Styropor|Gemeint ist PVC, das auch für Fußböden benutzt wird.
+Musiktechnik und Tonträger|3|Was passiert, wenn man eine Single mit der langsameren LP-Geschwindigkeit abspielt?|Die Musik klingt tiefer und langsamer;;Die Musik klingt höher;;Die Musik läuft rückwärts;;Man hört nur das Schlagzeug|Singles drehen sich nämlich 45-mal pro Minute.
+Musiktechnik und Tonträger|1|Was heißt die Abkürzung „LP“?|Langspielplatte;;Lautsprecherpegel;;Liederprogramm;;Leichtplatte|Auf jede Seite passen ungefähr 20 bis 25 Minuten Musik.
+Musiktechnik und Tonträger|2|Was bedeutet die Abkürzung „CD“?|Compact Disc;;Computer Data;;Clear Digital;;Classic Disc|Die ersten wurden 1982 in Langenhagen bei Hannover in Serie gepresst.
+Musiktechnik und Tonträger|2|Welche beiden Firmen entwickelten gemeinsam die CD?|Philips und Sony;;Apple und Microsoft;;Siemens und Bosch;;Nokia und Samsung|Eine kommt aus den Niederlanden, die andere aus Japan.
+Musiktechnik und Tonträger|2|In welchem Land wurde das Verfahren für MP3 maßgeblich entwickelt?|Deutschland;;Japan;;USA;;Indien|Ein Team um Karlheinz Brandenburg arbeitete daran in Erlangen.
+Musiktechnik und Tonträger|1|Was ist der große Vorteil von MP3-Dateien?|Sie brauchen wenig Speicherplatz;;Sie klingen immer lauter;;Sie duften nach Blumen;;Sie leuchten im Dunkeln|Weggelassen werden Klänge, die das Ohr kaum bemerkt.
+Musiktechnik und Tonträger|2|Welche Firma brachte 1979 den „Walkman“ auf den Markt?|Sony;;Philips;;Apple;;Panasonic|Damit konnte man zum ersten Mal bequem unterwegs Kassetten hören.
+Musiktechnik und Tonträger|2|Wie hieß der Musikspieler, den Apple 2001 vorstellte?|iPod;;iPad;;iMac;;iPhone|Er sollte „1.000 Lieder in der Hosentasche“ speichern.
+Musiktechnik und Tonträger|2|Aus welchem Land kommt der Streamingdienst Spotify?|Schweden;;USA;;Deutschland;;Südkorea|Daniel Ek und Martin Lorentzon gründeten ihn 2006 in Stockholm.
+Musiktechnik und Tonträger|2|Was bedeutet „Stereo“?|Ton aus zwei Kanälen;;Ton ohne Bass;;Ton aus dem Weltall;;Ton mit Echo|So hört man, ob ein Instrument eher links oder rechts steht.
+Musiktechnik und Tonträger|2|Wie heißt das Gegenteil von „Stereo“, wenn der Ton nur aus einem Kanal kommt?|Mono;;Solo;;Uni;;Nano|Die Vorsilbe kommt vom griechischen Wort für „allein“.
+Musiktechnik und Tonträger|2|Was ist ein Synthesizer?|Ein Gerät, das Klänge elektronisch erzeugt;;Ein Ständer für Noten;;Ein Mikrofon für Tiere;;Ein Koffer für Kabel|Bekannt wurde er durch die Geräte von Robert Moog.
+Musiktechnik und Tonträger|3|Wie heißt das Keyboard, das man sich wie eine Gitarre umhängt?|Keytar;;Mellotron;;Cembalo;;Spinett|Der Name mischt „Keyboard“ und „Guitar“, beliebt war es in den 1980ern.
+Musiktechnik und Tonträger|2|Was macht ein „Sampler“ in einem Tonstudio?|Er spielt kurze Tonaufnahmen ab;;Er kühlt die Verstärker;;Er druckt Plattenhüllen;;Er misst die Lautstärke|Im Hip-Hop baut man damit neue Stücke aus alten Aufnahmen.
+Musiktechnik und Tonträger|1|Woran dreht und schiebt ein Tontechniker bei einem Konzert?|Am Mischpult;;Am Notenpult;;Am Rednerpult;;Am Lenkrad|Damit regelt er jede Stimme und jedes Instrument einzeln.
+Musiktechnik und Tonträger|1|Was ist eine „Jukebox“?|Ein Musikautomat mit Münzeinwurf;;Ein Kasten für Schlagzeugstöcke;;Ein Lautsprecher im Auto;;Eine Spieldose für Babys|In den 1950er-Jahren stand sie in vielen Milchbars.
+Musiktechnik und Tonträger|2|In welcher Einheit misst man die Lautstärke?|Dezibel;;Hertz;;Volt;;Liter|Ein Flüstern hat etwa 30 davon, ein Rockkonzert oft über 100.
+Musiktechnik und Tonträger|3|In welcher Einheit misst man, wie hoch ein Ton ist?|Hertz;;Dezibel;;Watt;;Ampere|Sie gibt an, wie oft etwas in einer Sekunde schwingt.
+Musiktechnik und Tonträger|2|Wie nennt man das pfeifende Geräusch, wenn ein Mikrofon zu nah am Lautsprecher ist?|Rückkopplung;;Kurzschluss;;Nachhall;;Vorspann|Jimi Hendrix setzte es auf der Gitarre sogar absichtlich ein.
+Musiktechnik und Tonträger|2|Wie heißt die Seite einer Single, auf der meist das unbekanntere Lied war?|B-Seite;;A-Seite;;Z-Seite;;Kehrseite|Der Hit „We Will Rock You“ war mit „We Are the Champions“ auf einer Platte.
+Musiktechnik und Tonträger|3|Welche berühmte Straße zeigt die Plattenhülle, auf der die Beatles einen Zebrastreifen überqueren?|Abbey Road;;Penny Lane;;Oxford Street;;Baker Street|Dort steht das Tonstudio, in dem sie fast alle Lieder aufnahmen.
+Musiktechnik und Tonträger|3|Welche Raumsonden tragen eine goldene Schallplatte mit Musik der Erde?|Voyager 1 und 2;;Apollo 11 und 12;;Rosetta und Philae;;Sputnik 1 und 2|Darauf sind auch Grüße in 55 Sprachen zu hören.
+Musiktechnik und Tonträger|3|Was wurde bei einer „Drehorgel“ oder einem Lochstreifen-Klavier gespeichert?|Die Melodie als Löcher in Papier;;Die Stimme auf Wachs;;Der Text auf Magnetband;;Das Bild auf Film|Man kann sie als frühe Musikcomputer ansehen.
+Musiktechnik und Tonträger|1|Kopfhörer gibt es auch ohne Kabel.|W|Die Musik kommt dann meist über Bluetooth per Funk.
+Musiktechnik und Tonträger|1|Mit einem Radio kann man Musik hören, die gerade weit entfernt gesendet wird.|W|In Deutschland begann das regelmäßige Radioprogramm 1923.
+Musiktechnik und Tonträger|1|Sehr laute Musik ist für die Ohren völlig ungefährlich.|F|Bei lauten Konzerten schützen Ohrstöpsel das Gehör.
+Musiktechnik und Tonträger|1|Eine Musikkassette hat zwei Seiten, die man nacheinander hören kann.|W|Man musste sie umdrehen, bis es Geräte gab, die das selbst erledigten.
+Musiktechnik und Tonträger|2|Auf einer Schallplatte läuft die Nadel von innen nach außen.|F|Sie wandert in einer einzigen langen Rille von außen nach innen.
+Musiktechnik und Tonträger|2|Eine CD wird von innen nach außen gelesen.|W|Deshalb liegt das erste Lied ganz nah an der Mitte.
+Musiktechnik und Tonträger|1|Das Tonband speichert Musik mit Magnetismus.|W|Auf dem Kunststoffband sitzt eine dünne Schicht aus magnetischem Pulver.
+Musiktechnik und Tonträger|1|Auf welchen Dingen kann man Musik speichern?|+Schallplatte;;+CD;;+USB-Stick;;-Notenständer;;-Stimmgabel|Der USB-Stick speichert die Musik als digitale Daten.
+Musiktechnik und Tonträger|1|Welche dieser Geräte spielen Musik ab?|+Plattenspieler;;+Walkman;;+Jukebox;;-Metronom;;-Mikrofon|Ein Metronom tickt nur und gibt das Tempo vor.
+Musiktechnik und Tonträger|1|Welche Dinge braucht man bei einem Rockkonzert für guten Ton?|+Mikrofone;;+Lautsprecher;;+Verstärker;;-Nebelmaschine;;-Vorhang|Für große Stadien fahren ganze Lastwagen voller Technik vor.
+Musiktechnik und Tonträger|1|Ordne nach der Erfindung. Beginne mit dem ältesten Tonträger.|>Schallplatte;;Musikkassette;;CD;;MP3-Datei|Von der ersten bis zur letzten Erfindung vergingen rund 100 Jahre.
+Musiktechnik und Tonträger|1|Ordne die Dauer. Beginne mit dem kürzesten Hörvergnügen.|>Ein einzelner Ton;;Ein Popsong;;Eine LP;;Eine 24-Stunden-Playlist|Ein Popsong dauert etwa drei bis vier Minuten, eine LP ungefähr 45.
+Musiktechnik und Tonträger|3|Ordne nach dem Jahr der Einführung. Beginne mit dem ältesten Gerät.|>Grammofon;;Walkman;;iPod;;Smartspeaker|Lautsprecher, denen man Befehle zurufen kann, gibt es seit etwa 2014.
+Musiktechnik und Tonträger|1|Wie nennt man das Gerät, auf dem man Schallplatten abspielt?|=Plattenspieler;;Schallplattenspieler;;Grammofon;;Grammophon;;Turntable|DJs benutzen meistens zwei davon nebeneinander.
+Musiktechnik und Tonträger|1|Welches Gerät hält man beim Singen vor den Mund, damit alle es hören?|=Mikrofon;;Mikrophon;;Mikro;;Mic|In Sprachnachrichten und Telefonen steckt ebenfalls eines.
+Musiktechnik und Tonträger|1|Wie heißt das tragbare Kassettengerät mit Kopfhörern, das in den 1980ern jeder haben wollte?|=Walkman;;Walkmen;;Sony Walkman|Das Wort steht seit Langem auch im Duden.
+Musiktechnik und Tonträger|1|Wie heißt das Dateiformat für Musik mit drei Zeichen, das am Computer sehr beliebt wurde?|=MP3;;MP 3;;MP-3;;.mp3|Als Testlied diente den Entwicklern „Tom’s Diner“ von Suzanne Vega.
+Musiktechnik und Tonträger|1|Wie viel Zentimeter Durchmesser hat eine normale CD?|~12;;5;;30;;1;;Zentimeter|Es gibt auch Mini-CDs, die nur 8 Zentimeter messen.
+Musiktechnik und Tonträger|3|Welchen Durchmesser hat eine Langspielplatte ungefähr?|~30;;10;;60;;3;;Zentimeter|Das große Format bietet viel Platz für schöne Bilder auf der Hülle.
+Musiktechnik und Tonträger|2|Wie viele Minuten Musik passen auf eine gewöhnliche Audio-CD ungefähr?|~74;;20;;300;;8;;Minuten|So soll Beethovens neunte Sinfonie auf eine Scheibe passen.
+Musiktechnik und Tonträger|3|In welchem Jahr stellte die Firma Philips die Musikkassette vor?|~1963;;1920;;1990;;3|Gezeigt wurde sie auf der Funkausstellung in Berlin.
+Jazz und Blues|3|Wie viele Musiker hat eine typische Bigband ungefähr?|~17;;3;;80;;4;;Musiker|Meist sind es fünf Saxofone, vier Posaunen, vier Trompeten und eine Rhythmusgruppe.
+Bands|1|Der Schlagzeuger sitzt auf der Bühne meistens hinten.|W|So können die Zuschauer die Sänger und Gitarristen vorn gut sehen.
+Bands|1|Ein Duo besteht aus vier Musikern.|F|Es sind nur zwei, bei vier Musikern spricht man von einem Quartett.
+Bands|1|„The Beatles“ schreibt man genauso wie das englische Wort für Käfer.|F|Käfer heißen „beetles“. Im Bandnamen steckt „beat“, also „Schlag“ oder „Takt“.
+Bands|1|Die Gruppe ABBA bestand aus zwei Frauen und zwei Männern.|W|Zeitweise waren sie zwei Ehepaare: Agnetha und Björn, Anni-Frid und Benny.
+Popmusik|1|Ein Musikvideo zeigt bewegte Bilder zu einem Lied.|W|Manche Videos erzählen eine kleine Geschichte wie ein Kurzfilm.
+Popmusik|1|Die Strophen eines Liedes haben meistens alle denselben Text.|F|Die Melodie bleibt gleich, aber der Text erzählt die Geschichte weiter.
+Popmusik|1|Welche Dinge gehören zu einem Popkonzert?|+Bühne;;+Scheinwerfer;;+Publikum;;-Schiedsrichter;;-Tafelkreide|Große Shows brauchen oft mehrere Tage für den Aufbau.
+Popmusik|1|Wie nennt man die Worte, die man in einem Lied singt?|=Text;;Liedtext;;Songtext;;Lyrics;;Songtexte;;Liedtexte|Oft entsteht zuerst die Melodie, und die Worte kommen später dazu.
+Rockmusik|1|Eine E-Gitarre spielt man mit einem Bogen wie eine Geige.|F|Man zupft oder schlägt sie. Nur wenige Rockstars probierten es zum Spaß mit Bogen.
+Rockmusik|1|Welche Kleidung sieht man oft bei Rockfans?|+Lederjacke;;+Band-T-Shirt;;-Ritterrüstung;;-Taucheranzug|Auf viele Jacken nähen Fans bunte Aufnäher ihrer Lieblingsbands.
+Schlager|1|Wie heißt der faule Freund der Biene Maja, der auch im Lied von Karel Gott vorkommt?|=Willi;;Willy;;Willie|Er ist fast immer müde und meistens hungrig.
+Musicals|1|Wie viele Leben haben Katzen nach einem deutschen Sprichwort, das gut zum Musical „Cats“ passt?|~7;;1;;20;;1;;Leben|Im englischen Original dürfen sich die Tiere über neun Leben freuen.
+Musicals|1|Wer lebt im Musical „Tarzan“ mit dem Helden im Dschungel?|Gorillas;;Pinguine;;Eisbären;;Kängurus|Die Darsteller schwingen an Seilen über die Köpfe der Zuschauer.
+Filmmusik|1|Viele Zeichentrickfilme von Disney enthalten Lieder.|W|Schon „Schneewittchen“ von 1937 war voller Musik.
+Filmmusik|1|In der „Eiskönigin“ singt Anna, ob ihre Schwester mit ihr einen … bauen will.|Schneemann;;Turm;;Schlitten;;Drachen|Elsa bleibt aber lange hinter ihrer Zimmertür.
+Hits der 60er bis 80er|1|Die Beatles sangen „All You Need Is Love“. Wovon handelt das Lied?|Von der Liebe;;Vom Schlafen;;Von Autos;;Vom Essen|1967 wurde es in einer Fernsehsendung um die ganze Welt übertragen.
+Hits der 60er bis 80er|1|In den 1960er-Jahren luden viele Menschen Musik aus dem Internet herunter.|F|Das gab es noch nicht, man hörte Radio und Schallplatten.
+Hits der 90er bis heute|1|Was soll man bei Pharrell Williams’ Hit „Happy“ tun, wenn man glücklich ist?|Mitklatschen;;Weinen;;Schweigen;;Weglaufen|Es war 2014 in Deutschland eines der erfolgreichsten Lieder.
+Hits der 90er bis heute|1|Heute kann man fast jedes Lied mit dem Handy hören.|W|Früher musste man dafür Platten kaufen oder auf das Radio warten.
+Musikrichtungen|1|Country-Musiker spielen oft Gitarre.|W|Auch das Banjo gehört dazu, seine Vorläufer kamen aus Afrika.
+Musikrichtungen|1|Welche dieser Wörter sind Musikrichtungen?|+Rock;;+Pop;;+Reggae;;-Karate;;-Lasagne|Viele Bands lassen sich gar nicht genau einer Richtung zuordnen.
+Eurovision Song Contest|1|Beim ESC gewinnt das Lied mit den wenigsten Punkten.|F|Null Punkte zu bekommen ist dort für alle der größte Schreck.
+Eurovision Song Contest|1|Zu welchem Erdteil gehören die meisten Teilnehmerländer des ESC?|Europa;;Asien;;Afrika;;Südamerika|Bei der ersten Ausgabe 1956 waren es nur sieben Länder.
+Jazz und Blues|1|Ein Saxofon wird mit dem Mund geblasen.|W|Es hat ein Mundstück mit einem dünnen Blatt aus Schilfrohr.
+Jazz und Blues|1|Welche Dinge braucht ein Jazztrio mit Klavier meistens?|+Klavier;;+Kontrabass;;+Schlagzeug;;-Kirchenorgel;;-Alphorn|Den großen Bass zupft man im Jazz meist mit den Fingern.
+Musiktechnik und Tonträger|1|Ordne nach der Lautstärke. Beginne mit dem leisesten.|>Flüstern;;Normales Sprechen;;Staubsauger;;Rockkonzert|Je lauter es ist, desto kürzer sollte man zuhören.
+Musiktechnik und Tonträger|1|Ordne, wie ein Lied entsteht. Beginne mit dem ersten Schritt.|>Lied schreiben;;Im Studio aufnehmen;;Aufnahme abmischen;;Lied veröffentlichen|Bei großen Stars können zwischen Anfang und Ende Jahre liegen.
+Musiktechnik und Tonträger|2|Wie viel Zentimeter Durchmesser hat eine kleine Single-Schallplatte ungefähr?|~18;;5;;45;;2;;Zentimeter|In der Mitte hat sie oft ein großes Loch, passend für Musikautomaten.
