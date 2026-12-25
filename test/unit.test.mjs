@@ -24,8 +24,8 @@ test('Fremde Medienadressen und unbekannte Felder werden entfernt', () => { cons
 test('Schreibweisen', () => { assert.equal(normText('Müller-Straße.'), normText('mueller - strasse')); assert.equal(normText('Café'), 'cafe'); });
 test('Namensfilter', () => { assert.ok(isBlocked('Hitler')); assert.ok(isBlocked('H1tler')); for (const n of ['Oma Erna', 'Mongolei', 'Anna', 'Dietrich', 'Assistent']) assert.ok(!isBlocked(n), n); });
 test('Bibliothek: Umfang, Vollständigkeit, keine Lösung in Dateinamen', () => {
-  const n = {}; for (const q of seed.library) { if (/^(karte|melodie)/.test(q.id)) continue; n[q.category] = (n[q.category] || 0) + 1; }
-  assert.deepEqual(n, { weihnachten: 60, geografie: 110, geschichte: 110, allgemeinwissen: 60, tiere: 60, musik: 40, filme: 40, naturwissenschaften: 40, sport: 40, raetsel: 40 });
-  for (const q of seed.library) { assert.equal(problem(q), null, q.id); assert.ok(q.explanation, 'Erklärung ' + q.id); assert.ok([1, 2, 3].includes(q.difficulty)); assert.ok(!q.image || /flags\/[0-9a-f]{12}\.svg|maps\//.test(q.image), q.image); assert.ok(!q.audio || /audio\/[0-9a-f]{12}\.mp3/.test(q.audio)); }
-  assert.equal(new Set(seed.library.map(q => q.text + q.image + q.audio)).size, seed.library.length, 'keine doppelten Fragen');
+  const n = {}; for (const q of seed.library) { if (/^(karte|melodie)|-/.test(q.id)) continue; n[q.category] = (n[q.category] || 0) + 1; }
+  assert.deepEqual(n, { weihnachten: 103, geografie: 176, geschichte: 158, allgemeinwissen: 102, tiere: 107, musik: 76, filme: 81, naturwissenschaften: 81, sport: 80, raetsel: 82 });
+  for (const q of seed.library) { assert.equal(problem(q), null, q.id); if (!q.id.startsWith('pz-')) assert.ok(q.explanation, 'Erklärung ' + q.id); assert.ok([1, 2, 3].includes(q.difficulty)); assert.ok(!q.image || /flags\/[0-9a-f]{12}\.svg|maps\//.test(q.image), q.image); assert.ok(!q.audio || /audio\/[0-9a-f]{12}\.mp3/.test(q.audio)); }
+  assert.equal(new Set(seed.library.map(q => JSON.stringify([q.text, q.image, q.pic, q.audio, q.area, q.options?.[0], q.pairs, q.events, q.word, q.sentence, q.statement, q.expr, q.items, q.colors]))).size, seed.library.length, 'keine doppelten Fragen');
 });

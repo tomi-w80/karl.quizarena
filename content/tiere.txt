@@ -58,3 +58,50 @@ Meerestiere|2|Wie viele Arme hat ein Oktopus?|Acht;;Sechs;;Zehn;;Zwölf|„Okto�
 Wildtiere|2|Welches Säugetier kann aktiv fliegen?|Fledermaus;;Flughörnchen;;Igel;;Koala|Flughörnchen können nur gleiten, Fledermäuse schlagen wirklich mit den Flügeln.
 Wildtiere|1|Was sammelt die Honigbiene aus den Blüten, um daraus Honig zu machen?|=Nektar|Im Stock wird der Nektar eingedickt und in Waben gelagert.
 Wildtiere|2|Sortiere die Entwicklung eines Schmetterlings vom Anfang bis zum Ende.|>Ei;;Raupe;;Puppe;;Schmetterling|Diese Verwandlung heißt Metamorphose.
+Wildtiere|1|Welches Tier hat schwarze und weiße Streifen?|Zebra;;Giraffe;;Löwe;;Nilpferd|Jedes Zebra hat ein eigenes Streifenmuster, ähnlich wie ein Fingerabdruck.||
+Wildtiere|1|Welches Tier wird „König der Tiere“ genannt?|Löwe;;Tiger;;Elefant;;Bär|Die Mähne des Männchens lässt den Löwen besonders mächtig wirken.||
+Wildtiere|1|Wie nennt man das Junge vom Reh?|Kitz;;Kalb;;Welpe;;Frischling|Rehkitze haben in den ersten Wochen weiße Flecken zur Tarnung.||
+Wildtiere|2|Wie heißt das Geweih tragende männliche Tier der Rothirsche?|Hirsch;;Bock;;Keiler;;Eber|Das Geweih wird jedes Jahr abgeworfen und wächst neu.||
+Wildtiere|2|Was baut der Biber in Flüsse und Bäche?|Dämme;;Netze;;Brücken;;Nester aus Lehm|Durch den Damm steigt das Wasser, und der Eingang zur Biberburg liegt geschützt darunter.||
+Wildtiere|2|Welches Tier ist das größte an Land?|Afrikanischer Elefant;;Giraffe;;Nashorn;;Nilpferd|Ein Bulle kann über sechs Tonnen wiegen.||
+Wildtiere|1|Welches Tier ist das höchste an Land?|Giraffe;;Elefant;;Strauß;;Kamel|Giraffen werden bis zu etwa 5,5 Meter hoch.||
+Wildtiere|2|Was speichert ein Kamel in seinen Höckern?|Fett;;Wasser;;Luft;;Milch|Aus dem Fett gewinnt das Tier Energie, wenn es nichts zu fressen gibt.||
+Wildtiere|1|Wie viele Höcker hat ein Dromedar?|Einen;;Zwei;;Drei;;Keinen|Zwei Höcker hat das Trampeltier.||
+Wildtiere|2|Welches Tier rollt sich bei Gefahr zu einer Stachelkugel zusammen?|Igel;;Dachs;;Marder;;Maulwurf|Ein Igel hat mehrere Tausend Stacheln.||
+Wildtiere|2|Fledermäuse finden sich nachts mit Ultraschall zurecht.|W|Sie stoßen hohe Rufe aus und hören am Echo, wo etwas ist.||
+Wildtiere|2|Wie heißt der Bau, in dem ein Fuchs lebt?|Fuchsbau;;Kobel;;Horst;;Burg|Füchse nutzen auch gern Teile von Dachsbauten.||
+Wildtiere|3|Welches dieser Säugetiere legt Eier?|Schnabeltier;;Igel;;Faultier;;Ameisenbär|Nur Schnabeltiere und Ameisenigel sind eierlegende Säugetiere.||
+Wildtiere|2|Welcher Vogel kann nicht fliegen?|Strauß;;Adler;;Schwan;;Storch|Dafür rennt der Strauß bis zu 70 Kilometer pro Stunde.||
+Wildtiere|2|Welcher Vogel legt seine Eier in fremde Nester?|Kuckuck;;Amsel;;Specht;;Meise|Die fremden Vogeleltern ziehen das Kuckucksküken groß.||
+Wildtiere|1|Welcher Vogel hämmert mit dem Schnabel an Bäume?|Specht;;Eule;;Spatz;;Taube|Der Specht sucht so Insekten und baut Höhlen.||
+Wildtiere|1|Welcher Vogel kommt dem Märchen nach mit den Babys geflogen?|Storch;;Schwan;;Gans;;Rabe|Weißstörche ziehen im Winter bis nach Afrika.||
+Wildtiere|1|Schlangen haben keine Beine.|W|Schlangen bewegen sich mit Muskeln und Bauchschuppen vorwärts.||
+Wildtiere|2|Wie viele Beine hat ein Insekt?|Sechs;;Acht;;Vier;;Zehn|Daran unterscheidet man Insekten von Spinnen, die acht Beine haben.||
+Wildtiere|2|Was kann ein Chamäleon mit seiner Haut tun?|Die Farbe wechseln;;Leuchten;;Wasser speichern;;Stacheln ausfahren|Die Farbe zeigt oft Stimmung und Temperatur an.||
+Haustiere|1|Wie nennt man ein junges Pferd?|Fohlen;;Kalb;;Lamm;;Ferkel|Fohlen können schon kurz nach der Geburt stehen.||
+Haustiere|1|Wie nennt man ein junges Schwein?|Ferkel;;Fohlen;;Kitz;;Küken|Eine Sau bekommt oft zehn oder mehr Ferkel auf einmal.||
+Haustiere|1|Von welchem Tier kommt Wolle für Pullover?|Schaf;;Kuh;;Schwein;;Huhn|Schafe werden meist einmal im Jahr geschoren.||
+Haustiere|2|Wie heißt das weibliche Pferd?|Stute;;Hengst;;Wallach;;Fohlen|Das männliche Pferd heißt Hengst.||
+Haustiere|2|Wie viele Mägen hat eine Kuh, wenn man alle Kammern zählt?|Vier;;Einen;;Zwei;;Sechs|Pansen, Netzmagen, Blättermagen und Labmagen helfen beim Verdauen von Gras.||
+Hunde|1|Wie nennt man einen jungen Hund?|Welpe;;Kitten;;Fohlen;;Kitz|Welpen öffnen ihre Augen erst nach etwa zwei Wochen.||
+Hunde|2|Welche Hunderasse ist für kurze Beine und einen langen Körper bekannt?|Dackel;;Pudel;;Boxer;;Schäferhund|Dackel wurden für die Jagd in Dachsbauten gezüchtet.||
+Hunde|3|Welche Hunde wurden als Lawinenretter in den Alpen berühmt?|Bernhardiner;;Huskys;;Dalmatiner;;Möpse|Der berühmteste hieß Barry und lebte am Großen Sankt Bernhard.||
+Katzen|1|Welches Geräusch machen zufriedene Katzen?|Schnurren;;Bellen;;Zwitschern;;Grunzen|Katzen schnurren manchmal auch, wenn sie krank sind und sich beruhigen wollen.||
+Katzen|2|Welches dieser Tiere ist eine Großkatze?|Leopard;;Hyäne;;Wolf;;Waschbär|Zu den Großkatzen gehören auch Löwe, Tiger und Jaguar.||
+Kaninchen|2|Womit warnen Kaninchen ihre Gruppe vor Gefahr?|Sie klopfen mit den Hinterläufen;;Sie bellen;;Sie pfeifen;;Sie wedeln mit den Ohren|Das Klopfen ist im Boden weit zu spüren.||
+Meerestiere|1|Welches Tier trägt sein Haus auf dem Rücken und lebt im Meer?|Meeresschildkröte;;Hai;;Qualle;;Delfin|Meeresschildkröten kommen nur zur Eiablage an Land.||
+Meerestiere|2|Wale atmen mit Lungen.|W|Wale sind Säugetiere und müssen zum Atmen auftauchen.||
+Meerestiere|2|Welches Meerestier hat fünf Arme und kann verlorene Arme nachwachsen lassen?|Seestern;;Krebs;;Qualle;;Seepferdchen|Seesterne laufen auf vielen winzigen Saugfüßchen.||
+Meerestiere|2|Woraus besteht eine Qualle fast vollständig?|Wasser;;Fett;;Knochen;;Sand|Quallen bestehen zu weit über 90 Prozent aus Wasser.||
+Meerestiere|3|Wie bewegt sich ein Krebs meistens fort?|Seitwärts;;Hüpfend;;Kopfüber;;Rollend|Die Gelenke vieler Krabben erlauben das Seitwärtslaufen am besten.||
+Pflanzen|1|Welche Pflanze sticht mit Stacheln und wächst in der Wüste?|Kaktus;;Tulpe;;Farn;;Efeu|Botanisch sind es beim Kaktus Dornen. Sie sind umgewandelte Blätter.||
+Pflanzen|1|Welche Blume dreht ihre Knospen zur Sonne?|Sonnenblume;;Rose;;Nelke;;Veilchen|Junge Sonnenblumen folgen dem Lauf der Sonne.||
+Pflanzen|2|Aus welcher Pflanze macht man Pommes?|Kartoffel;;Mais;;Rübe;;Weizen|Die Kartoffel kam aus Südamerika nach Europa.||
+Pflanzen|2|Woran wächst die Traube?|Weinrebe;;Apfelbaum;;Brombeerstrauch;;Palme|Aus Trauben macht man Saft, Wein und Rosinen.||
+Pflanzen|2|Welche dieser Früchte wachsen auf Bäumen?|+Kirsche;;+Birne;;-Erdbeere;;-Melone|Erdbeeren und Melonen wachsen am Boden.||
+Wälder|1|Von welchem Baum kommt die Eichel?|Eiche;;Buche;;Ahorn;;Tanne|Eichelhäher und Eichhörnchen verstecken Eicheln und pflanzen so neue Bäume.||
+Wälder|2|Welcher Pilz ist rot mit weißen Punkten und giftig?|Fliegenpilz;;Steinpilz;;Pfifferling;;Champignon|Er gilt trotz seines Gifts als Glückssymbol.||
+Wälder|2|Welcher Baum hat eine weiße Rinde?|Birke;;Eiche;;Fichte;;Kastanie|Die helle Rinde schützt den Baum vor zu viel Sonne.||
+Umwelt|1|In welche Tonne gehört eine Bananenschale?|Biotonne;;Papiertonne;;Gelbe Tonne;;Glascontainer|Aus Bioabfall wird Kompost oder Biogas.||
+Umwelt|2|Regenwürmer sind gut für den Gartenboden.|W|Sie lockern die Erde und machen aus Pflanzenresten Humus.||
+Ökosysteme|2|In welchem Lebensraum gibt es die meisten Tier- und Pflanzenarten?|Tropischer Regenwald;;Wüste;;Tundra;;Hochgebirge|Mehr als die Hälfte aller Arten an Land lebt dort.||

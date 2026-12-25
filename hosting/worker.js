@@ -29,7 +29,7 @@ export class QuizHub {
   tidy() { this.tidied = Date.now(); this.state.waitUntil(cleanup(this.db, this.media).catch(e => log('Aufräumen', e))); }
   async fetch(req) {
     if (new URL(req.url).pathname === '/rpc') {
-      const { m, a } = await req.json(); if (!['create', 'reload', 'listPublic', 'listAll', 'mine', 'end', 'info', 'stats'].includes(m)) return new Response(null, { status: 404 });
+      const { m, a } = await req.json(); if (!['create', 'source', 'reload', 'listPublic', 'listAll', 'mine', 'end', 'info', 'stats'].includes(m)) return new Response(null, { status: 404 });
       return Response.json(await this.hub[m](...a) ?? null);
     }
     const ip = req.headers.get('x-qa-ip'), n = this.perIp.get(ip) || 0; if (n >= 300) return new Response('Zu viele Verbindungen', { status: 429 });

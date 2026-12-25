@@ -108,3 +108,51 @@ Historische Erfindungen|2|Nach wem ist das Alphabet aus Punkten und Strichen ben
 Bedeutende Persönlichkeiten|2|Welcher Seefahrer fand 1498 den Seeweg von Europa um Afrika herum nach Indien?|Vasco da Gama;;James Cook;;Ferdinand Magellan;;Francis Drake|Der Portugiese erreichte 1498 die indische Stadt Calicut.
 Deutsche Geschichte|2|In welchem Jahr begann der Bau der Berliner Mauer?|1961;;1949;;1953;;1970|In der Nacht zum 13. August 1961 riegelte die DDR die Grenze in Berlin ab.
 Antike|1|Womit überlisteten die Griechen der Sage nach die Stadt Troja?|Mit einem hölzernen Pferd;;Mit einem goldenen Schiff;;Mit einem Tunnel;;Mit einem falschen König|In dem Pferd hatten sich griechische Krieger versteckt.
+Antike|2|Wer war in der griechischen Sage der oberste Gott?|Zeus;;Poseidon;;Hades;;Apollon|Bei den Römern hieß er Jupiter.||
+Antike|2|Welcher Held brauchte in der Sage zehn Jahre für die Heimreise von Troja?|Odysseus;;Achilles;;Herakles;;Theseus|Davon erzählt Homers „Odyssee“.||
+Antike|3|Welcher Herrscher eroberte im 4. Jahrhundert v. Chr. das Perserreich?|Alexander der Große;;Julius Caesar;;Perikles;;Xerxes|Sein Reich reichte von Griechenland bis nach Indien.||
+Römisches Reich|1|Wer kämpfte im alten Rom in der Arena?|Gladiatoren;;Ritter;;Samurai;;Wikinger|Viele Gladiatoren waren Sklaven oder Gefangene.||
+Römisches Reich|1|Wie schreibt man die Zahl 10 mit römischen Ziffern?|X;;V;;C;;L|V steht für 5, L für 50 und C für 100.||
+Römisches Reich|2|Welche Zahl ist MMXXVI?|2026;;2021;;1926;;2016|MM ist 2000, XX ist 20 und VI ist 6.||
+Römisches Reich|2|Wer gründete Rom der Sage nach?|Romulus;;Nero;;Augustus;;Hannibal|Romulus und sein Bruder Remus wurden der Sage nach von einer Wölfin gesäugt.||
+Römisches Reich|2|Welche deutsche Stadt hat mit der Porta Nigra ein berühmtes römisches Stadttor?|Trier;;Köln;;Mainz;;Augsburg|Das Tor entstand um 170 n. Chr.||
+Römisches Reich|3|In welchem Jahr endete das Weströmische Reich?|476;;395;;800;;1453|Damals wurde der letzte weströmische Kaiser Romulus Augustulus abgesetzt.||
+Altes Ägypten|1|Wie heißen die mit Binden umwickelten Toten im Alten Ägypten?|Mumien;;Pharaonen;;Sphinxe;;Skarabäen|Der Körper sollte für das Leben nach dem Tod erhalten bleiben.||
+Altes Ägypten|2|Welchen Körper hat die große Sphinx von Gizeh?|Löwe;;Katze;;Stier;;Adler|Auf dem Löwenkörper sitzt ein Menschenkopf.||
+Altes Ägypten|2|Wie heißt die Bilderschrift der alten Ägypter?|Hieroglyphen;;Runen;;Keilschrift;;Kyrillisch|Die Schrift hatte mehrere Hundert Zeichen.||
+Altes Ägypten|3|Für welchen Pharao wurde die größte Pyramide von Gizeh gebaut?|Cheops;;Tutanchamun;;Ramses II.;;Echnaton|Sie war ursprünglich rund 147 Meter hoch.||
+Mittelalter|1|Wer trug im Mittelalter eine Rüstung und ritt in Turnieren?|Ritter;;Mönch;;Bauer;;Müller|Eine volle Rüstung wog etwa 20 bis 25 Kilogramm.||
+Mittelalter|1|Womit war eine Burg oft zum Schutz umgeben?|Burggraben;;Autobahn;;Weinberg;;Marktplatz|Manche Gräben waren mit Wasser gefüllt.||
+Mittelalter|2|Aus welcher Gegend kamen die Wikinger?|Skandinavien;;Italien;;Spanien;;Griechenland|Sie lebten im heutigen Norwegen, Schweden und Dänemark.||
+Mittelalter|2|Wikinger trugen im Kampf Helme mit Hörnern.|F|Dafür gibt es keine Funde. Das Bild stammt vor allem aus Opern des 19. Jahrhunderts.||
+Mittelalter|3|Welcher Wikinger erreichte um das Jahr 1000 Nordamerika?|Leif Eriksson;;Erik der Rote;;Harald Blauzahn;;Rollo|In Neufundland fand man Reste einer Wikingersiedlung.||
+Mittelalter|3|Nach welchem Wikingerkönig ist die Funktechnik Bluetooth benannt?|Harald Blauzahn;;Leif Eriksson;;Erik der Rote;;Knut der Große|Das Logo verbindet die Runen seiner Anfangsbuchstaben.||
+Mittelalter|2|Welcher venezianische Händler wurde durch seine Reise nach China berühmt?|Marco Polo;;Vasco da Gama;;Kolumbus;;Magellan|Er war rund 24 Jahre unterwegs.||
+Könige und Kaiser|2|In welchem Schloss lebte der Sonnenkönig Ludwig XIV.?|Versailles;;Sanssouci;;Neuschwanstein;;Schönbrunn|Im Spiegelsaal hängen über 350 Spiegel.||
+Könige und Kaiser|2|Welcher König ließ Schloss Sanssouci bauen?|Friedrich der Große;;Ludwig II.;;Ludwig XIV.;;August der Starke|Der Name bedeutet auf Französisch „ohne Sorge“.||
+Könige und Kaiser|2|Welcher König förderte in Preußen den Anbau der Kartoffel?|Friedrich der Große;;Wilhelm II.;;Karl der Große;;Heinrich I.|Noch heute legen Besucher Kartoffeln auf sein Grab.||
+Könige und Kaiser|2|Unter welchem Spitznamen wurde Kaiserin Elisabeth von Österreich berühmt?|Sisi;;Resi;;Lilli;;Mimi|Die Filme mit Romy Schneider schreiben sie „Sissi“.||
+Könige und Kaiser|2|Welche britische Königin regierte 70 Jahre lang?|Elisabeth II.;;Victoria;;Elisabeth I.;;Anne|Sie regierte von 1952 bis 2022.||
+Könige und Kaiser|3|Welcher Herrscher wurde 936 in Aachen gekrönt und liegt in Magdeburg begraben?|Otto der Große;;Heinrich I.;;Karl der Große;;Friedrich Barbarossa|Er war der Sohn Heinrichs I. und wurde 962 Kaiser.||
+Dreißigjähriger Krieg|2|Wie lange dauerte der Dreißigjährige Krieg?|30 Jahre;;3 Jahre;;13 Jahre;;100 Jahre|Er dauerte von 1618 bis 1648.||
+Dreißigjähriger Krieg|3|Welche Stadt wurde 1631 im Dreißigjährigen Krieg fast völlig zerstört?|Magdeburg;;Hamburg;;München;;Köln|Rund 20.000 Menschen starben.||
+Französische Revolution|2|Mit welchem Gerät wurde König Ludwig XVI. hingerichtet?|Guillotine;;Galgen;;Schwert;;Kanone|Das Fallbeil ist nach dem Arzt Joseph-Ignace Guillotin benannt.||
+Napoleon|3|Auf welcher Insel starb Napoleon 1821?|St. Helena;;Elba;;Korsika;;Sizilien|Die Insel liegt weit draußen im Südatlantik.||
+Deutsches Kaiserreich|2|In welchem Schloss wurde 1871 das Deutsche Kaiserreich ausgerufen?|Versailles;;Sanssouci;;Charlottenburg;;Neuschwanstein|Die Feier fand im Spiegelsaal statt.||
+Deutsche Geschichte|2|Welche Farben hat die deutsche Flagge von oben nach unten?|Schwarz, Rot, Gold;;Gold, Rot, Schwarz;;Rot, Schwarz, Gold;;Schwarz, Weiß, Rot|Die Farben waren schon 1832 beim Hambacher Fest zu sehen.||
+Deutsche Geschichte|2|Wie hieß die Währung in Deutschland vor dem Euro?|Deutsche Mark;;Taler;;Schilling;;Gulden|Euro-Bargeld gibt es seit dem 1. Januar 2002.||
+Deutsche Geschichte|2|In welchem Jahr endete der Zweite Weltkrieg?|1945;;1939;;1918;;1949|In Europa endete er am 8. Mai 1945.||
+Deutsche Geschichte|2|In welchem Jahr begann der Erste Weltkrieg?|1914;;1918;;1939;;1900|Er endete im November 1918.||
+Deutsche Geschichte|2|Wer war die erste Bundeskanzlerin Deutschlands?|Angela Merkel;;Annegret Kramp-Karrenbauer;;Rita Süssmuth;;Ursula von der Leyen|Sie regierte von 2005 bis 2021.||
+Deutsche Geschichte|3|Welcher Bundeskanzler kniete 1970 in Warschau nieder?|Willy Brandt;;Helmut Schmidt;;Konrad Adenauer;;Ludwig Erhard|1971 erhielt er den Friedensnobelpreis.||
+Wiedervereinigung|2|An welchem Tag fiel die Berliner Mauer?|9. November 1989;;3. Oktober 1990;;17. Juni 1953;;13. August 1961|Tausende Menschen feierten in der Nacht an den Grenzübergängen.||
+Wiedervereinigung|2|Wofür stand die Abkürzung DDR?|Deutsche Demokratische Republik;;Deutsche Direkte Regierung;;Dritte Deutsche Republik;;Deutscher Demokratischer Rat|Die DDR bestand von 1949 bis 1990.||
+Wiedervereinigung|2|Wie hieß das bekannteste Auto aus der DDR?|Trabant;;Käfer;;Golf;;Ente|Der „Trabi“ wurde in Zwickau gebaut.||
+Historische Erfindungen|1|Was machte Thomas Edison ab 1879 bekannt?|Eine brauchbare Glühlampe;;Das Auto;;Den Fernseher;;Das Flugzeug|Schon vor ihm gab es Versuche mit elektrischem Licht.||
+Historische Erfindungen|2|Was entdeckte Wilhelm Conrad Röntgen 1895?|Röntgenstrahlen;;Radioaktivität;;Penicillin;;Elektrizität|Er selbst nannte sie X-Strahlen und bekam 1901 den ersten Physik-Nobelpreis.||
+Historische Erfindungen|3|Wer entdeckte 1928 das Penicillin?|Alexander Fleming;;Robert Koch;;Louis Pasteur;;Marie Curie|Ein Schimmelpilz hatte in seinem Labor Bakterien getötet.||
+Historische Erfindungen|2|Welche Maschine verbesserte James Watt im 18. Jahrhundert entscheidend?|Dampfmaschine;;Druckerpresse;;Nähmaschine;;Webstuhl|Sie trieb die Industrialisierung an.||
+Bedeutende Persönlichkeiten|2|Wessen Tagebuch aus einem Versteck in Amsterdam wurde weltberühmt?|Anne Frank;;Sophie Scholl;;Edith Stein;;Astrid Lindgren|Ihr Vater veröffentlichte es 1947.||
+Bedeutende Persönlichkeiten|2|Welches Schiff sank 1912 nach dem Zusammenstoß mit einem Eisberg?|Titanic;;Santa Maria;;Mayflower;;Gorch Fock|Über 1.500 Menschen starben.||
+Bedeutende Persönlichkeiten|2|Wer war der erste Präsident der USA?|George Washington;;Abraham Lincoln;;Thomas Jefferson;;Benjamin Franklin|Nach ihm ist die Hauptstadt benannt.||
+Bedeutende Persönlichkeiten|3|Wessen Expedition umsegelte ab 1519 als erste die Erde?|Ferdinand Magellan;;Christoph Kolumbus;;James Cook;;Vasco da Gama|Magellan starb unterwegs, nur eines von fünf Schiffen kam 1522 zurück.||

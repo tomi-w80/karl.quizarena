@@ -3,6 +3,7 @@ import { TYPES, PUZZLES, isScored, isPuzzle, parseAnswer, grade, points, shuffle
 import { round } from './base.js';
 import { clean, isBlocked } from './moderation.js';
 import { AVATARS, cleanAvatar, sanitizeSettings } from './settings.js';
+import { areaFor } from './area-hit.js';
 import { OWN_MAX, ownKind, ownEntry, ownQuestions } from './own.js';
 
 const TEAM_NAMES = ['Team Rot', 'Team Blau', 'Team Gold', 'Team Grün', 'Team Violett', 'Team Türkis', 'Team Orange', 'Team Rosa'];
@@ -417,11 +418,11 @@ export class Room {
       v.i = d.qi; v.round = d.rounds.length > 1 ? d.rounds.find(r => d.qi <= r.end)?.title : undefined; v.roundEnd = d.phase === 'board' && this.roundEnd() || undefined;
       if (d.phase !== 'board') {
         const bare = kind === 'bare' && !rev;
-        v.q = { type: q.type, text: bare ? '' : q.text, image: bare && q.type !== 'map' || q.type === 'jigsaw' && !rev ? '' : q.image, audio: bare ? '' : q.audio, video: bare ? '' : q.video, bonus: q.bonus, scored: isScored(q), time: this.limit(q), bare: bare || undefined, body: q.body };
+        v.q = { type: q.type, text: bare ? '' : q.text, image: bare && q.type !== 'map' || q.type === 'jigsaw' && !rev ? '' : q.image, audio: bare ? '' : q.audio, video: bare ? '' : q.video, bonus: q.bonus, cat: q.category || undefined, scored: isScored(q), time: this.limit(q), bare: bare || undefined, body: q.body };
         if (q.options) v.q.options = d.perm ? d.perm.map(i => bare && q.type !== 'order' ? { text: '', image: '' } : q.options[i]) : q.options;
         for (const k of ['min', 'max', 'step', 'unit', 'slider', 'minLabel', 'maxLabel', 'decimals', 'year', 'effect', 'maxPick']) if (q[k] != null && q[k] !== '') v.q[k] = q[k];
         if (d.deal) { v.q.board = d.deal.pub; const b = d.openAt > now && PUZZLES[q.type].before?.(q); if (b) v.q.show = b; }
-        if (q.type === 'multi' && !bare) v.q.partial = q.partial; if (q.type === 'map') v.q.distance = q.distance;
+        if (q.type === 'multi' && !bare) v.q.partial = q.partial; if (q.type === 'map') { v.q.distance = q.distance; if (q.pic && !bare) v.q.pic = q.pic; if (q.area) v.q.line = q.area.startsWith('fluss:') || undefined; }
         if (d.openAt) v.el = Math.max(0, now - d.openAt);
         if (d.openAt) v.opens = Math.max(0, d.openAt - now);
         v.count = Object.keys(d.answers).length; v.of = this.expected();
@@ -452,7 +453,7 @@ export class Room {
       for (const v of vals) { const k = normText(v, q.ignoreCase), e = m.get(k) || { text: v, n: 0, ok: grade(q, v).correct }; e.n++; m.set(k, e); }
       o.given = [...m.values()].filter(e => !isBlocked(e.text)).sort((a, b) => b.n - a.n).slice(0, 8);
     }
-    if (q.type === 'map') { o.target = q.target; o.distance = q.distance; o.maxKm = q.maxKm; o.points = vals; }
+    if (q.type === 'map') { o.target = q.target; o.distance = q.distance; o.maxKm = q.maxKm; o.points = vals; const a = areaFor(q.area, q.image); if (a) o.area = { d: a.d, line: a.line, name: a.name }; }
     if (q.type === 'scale') { o.counts = Array.from({ length: q.max }, (_, i) => vals.filter(v => v === i + 1).length); o.avg = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null; }
     if (q.type === 'open') o.open = this.openList(host);
     if (q.type === 'wordcloud') {

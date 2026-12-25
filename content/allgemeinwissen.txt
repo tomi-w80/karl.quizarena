@@ -58,3 +58,45 @@ Kultur|2|Welche Schachfigur darf als einzige über andere Figuren springen?|Spri
 Politik|2|In welcher Stadt hat das Hauptquartier der Vereinten Nationen seinen Sitz?|New York;;Genf;;Washington;;Brüssel|Weitere Sitze der Vereinten Nationen sind in Genf, Wien und Nairobi.
 Kultur|2|Wer malte die berühmte „Sternennacht“ mit den wirbelnden Lichtern am Himmel?|Vincent van Gogh;;Claude Monet;;Pablo Picasso;;Paul Klee|Das Bild entstand 1889 in Südfrankreich.
 Alltag|1|Welche dieser Zahlen sind gerade?|+12;;+48;;+100;;-37;;-51|Gerade Zahlen lassen sich ohne Rest durch 2 teilen.
+Alltag|1|Wie viele Tage hat eine Woche?|Sieben;;Fünf;;Sechs;;Zehn|In Deutschland beginnt die Woche mit dem Montag.||
+Alltag|1|Wie viele Monate hat ein Jahr?|Zwölf;;Zehn;;Elf;;Dreizehn|Der kürzeste Monat ist der Februar.||
+Alltag|1|In welcher Jahreszeit fallen die Blätter von den Bäumen?|Herbst;;Frühling;;Sommer;;Winter|Die Bäume sparen so im Winter Wasser.||
+Alltag|1|Wie viele Zentimeter hat ein Meter?|100;;10;;1.000;;60|„Zenti“ bedeutet ein Hundertstel.||
+Alltag|1|Wie viele Gramm hat ein Kilogramm?|1.000;;100;;500;;10.000|„Kilo“ kommt aus dem Griechischen und bedeutet tausend.||
+Alltag|2|Wie viele Eier sind ein Dutzend?|12;;10;;6;;24|Ein halbes Dutzend sind also sechs.||
+Alltag|2|Welche Form hat das Stoppschild?|Achteck;;Dreieck;;Kreis;;Quadrat|Die Form ist einmalig, damit man es auch verschneit und von hinten erkennt.||
+Alltag|1|Unter welcher Nummer erreicht man in Deutschland die Polizei?|110;;112;;115;;911|Die 112 ist für Feuerwehr und Rettungsdienst.||
+Alltag|2|Welche Zutat lässt einen Hefeteig aufgehen?|Hefe;;Salz;;Zucker;;Butter|Hefepilze bilden Gas, das den Teig lockert.||
+Alltag|2|Woraus wird Schokolade gemacht?|Kakaobohnen;;Kaffeebohnen;;Haselnüsse;;Zuckerrüben|Kakaobäume wachsen in den Tropen.||
+Alltag|2|Woraus macht man Käse?|Milch;;Mehl;;Eier;;Sahnepulver|Meist nimmt man Milch von Kuh, Ziege oder Schaf.||
+Alltag|2|Welches Papierformat ist genau halb so groß wie A4?|A5;;A3;;A6;;B4|Jedes Format entsteht durch Falten des nächstgrößeren.||
+Alltag|3|Welcher ist der größte Euroschein, der noch neu ausgegeben wird?|200 Euro;;500 Euro;;100 Euro;;1.000 Euro|Der 500-Euro-Schein wird seit 2019 nicht mehr gedruckt, bleibt aber gültig.|2026|
+Gesellschaft|1|Wann feiert man Silvester?|31. Dezember;;1. Januar;;24. Dezember;;6. Januar|Der Name kommt von Papst Silvester I.||
+Gesellschaft|2|Welches Fest feiert man in vielen Ländern am 31. Oktober mit Kürbissen?|Halloween;;Fasching;;Erntedank;;Pfingsten|Der Brauch kam aus Irland in die USA.||
+Gesellschaft|2|Welches ist das heilige Buch des Islam?|Koran;;Bibel;;Tora;;Veden|Die Bibel ist das heilige Buch der Christen, die Tora das der Juden.||
+Gesellschaft|2|Ab welchem Alter darf man bei der Bundestagswahl wählen?|18 Jahre;;16 Jahre;;21 Jahre;;14 Jahre|Bei der Europawahl darf man in Deutschland seit 2024 schon ab 16 wählen.|2026|
+Kultur|1|Welches Mädchen trägt im Märchen eine rote Kappe?|Rotkäppchen;;Gretel;;Schneewittchen;;Rapunzel|Es besucht im Wald die kranke Großmutter.||
+Kultur|1|Wer lebt bei den sieben Zwergen?|Schneewittchen;;Dornröschen;;Aschenputtel;;Rapunzel|Die Zwerge arbeiten im Bergwerk.||
+Kultur|1|Was verliert Aschenputtel auf der Treppe?|Einen Schuh;;Eine Krone;;Einen Ring;;Eine Kette|Der Prinz sucht damit die richtige Tänzerin.||
+Kultur|1|Woraus besteht das Haus der Hexe bei „Hänsel und Gretel“?|Lebkuchen;;Stein;;Stroh;;Eis|In der Fassung der Brüder Grimm ist es aus Brot, Kuchen und Zucker.||
+Kultur|2|Welche Tiere sind die Bremer Stadtmusikanten?|Esel, Hund, Katze, Hahn;;Pferd, Hund, Maus, Huhn;;Esel, Wolf, Katze, Gans;;Kuh, Schaf, Katze, Hahn|In Bremen steht neben dem Rathaus eine Statue von ihnen.||
+Kultur|2|Wer schrieb „Faust“?|Johann Wolfgang von Goethe;;Friedrich Schiller;;Thomas Mann;;Heinrich Heine|Goethe arbeitete fast sein ganzes Leben daran.||
+Kultur|2|Wer schrieb „Die unendliche Geschichte“?|Michael Ende;;Otfried Preußler;;Erich Kästner;;Cornelia Funke|Von ihm stammen auch „Momo“ und „Jim Knopf“.||
+Kultur|2|Wer schrieb „Räuber Hotzenplotz“?|Otfried Preußler;;Michael Ende;;Astrid Lindgren;;Janosch|Er schrieb auch „Die kleine Hexe“ und „Krabat“.||
+Kultur|2|Wer schrieb die Harry-Potter-Bücher?|J. K. Rowling;;J. R. R. Tolkien;;Roald Dahl;;Enid Blyton|Der erste Band erschien 1997 auf Englisch.||
+Kultur|2|Welcher Dichter schrieb „Max und Moritz“?|Wilhelm Busch;;Heinrich Hoffmann;;Erich Kästner;;Joachim Ringelnatz|Die sieben Streiche erschienen 1865.||
+Kultur|3|Welcher spanische Künstler malte das Bild „Guernica“?|Pablo Picasso;;Salvador Dalí;;Francisco de Goya;;Joan Miró|Es zeigt das Leid nach einem Luftangriff im Jahr 1937.||
+Politik|1|In welchem Gebäude tagt der Bundestag?|Reichstagsgebäude;;Brandenburger Tor;;Schloss Bellevue;;Rotes Rathaus|Die Glaskuppel kann man besuchen.||
+Politik|2|Wie heißt der Amtssitz des Bundespräsidenten in Berlin?|Schloss Bellevue;;Kanzleramt;;Reichstag;;Schloss Charlottenburg|Bellevue ist Französisch und bedeutet „schöne Aussicht“.||
+Politik|2|Wie heißt das Haus, in dem der Präsident der USA wohnt?|Weißes Haus;;Capitol;;Pentagon;;Oval Office|Das Oval Office ist sein Büro darin.||
+Politik|2|Wer vertritt im Bundesrat die Interessen?|Die Bundesländer;;Die Städte;;Die Parteien;;Die Gewerkschaften|Jedes Land hat dort mindestens drei Stimmen.||
+Erfindungen|1|Womit kann man winzige Dinge stark vergrößert sehen?|Mikroskop;;Fernglas;;Kompass;;Stethoskop|Ein Teleskop zeigt dagegen weit entfernte Dinge.||
+Erfindungen|2|Welche Firma stellte 2007 das erste iPhone vor?|Apple;;Nokia;;Samsung;;Sony|Vorgestellt wurde es von Steve Jobs.||
+Erfindungen|2|Welches Spielzeug aus Plastiksteinen kommt aus Dänemark?|Lego;;Playmobil;;Barbie;;Jenga|Der Name kommt vom dänischen „leg godt“ und bedeutet „spiel gut“.||
+Erfindungen|3|Aus welchem Land kommt das Papier ursprünglich?|China;;Ägypten;;Italien;;Deutschland|Papyrus aus Ägypten ist etwas anderes: Er besteht aus Pflanzenstreifen.||
+Berühmte Persönlichkeiten|2|Welcher Künstler malte die Decke der Sixtinischen Kapelle?|Michelangelo;;Raffael;;Leonardo da Vinci;;Botticelli|Er brauchte dafür rund vier Jahre.||
+Berühmte Persönlichkeiten|2|Welche Malerin aus Mexiko ist für ihre Selbstporträts berühmt?|Frida Kahlo;;Paula Modersohn-Becker;;Gabriele Münter;;Georgia O’Keeffe|Auf vielen Bildern trägt sie Blumen im Haar.||
+Berühmte Persönlichkeiten|2|Für welches Spielzeug ist die Firma von Margarete Steiff bekannt?|Teddybär;;Modelleisenbahn;;Murmeln;;Bauklötze|Das Kennzeichen ist der Knopf im Ohr.||
+Berühmte Persönlichkeiten|3|Mit welcher Ballonart wurde Ferdinand Graf von Zeppelin berühmt?|Starres Luftschiff;;Heißluftballon;;Wetterballon;;Gleitschirm|Das erste flog 1900 über dem Bodensee.||
+Weltrekorde|2|Welches Tier ist das langsamste Säugetier?|Faultier;;Koala;;Igel;;Schnecke|Eine Schnecke ist noch langsamer, aber kein Säugetier.||
+Weltrekorde|2|Welches ist das höchste Bauwerk Deutschlands?|Berliner Fernsehturm;;Kölner Dom;;Ulmer Münster;;Commerzbank-Tower|Er ist 368 Meter hoch.||

@@ -29,6 +29,8 @@ export class Hub {
     this.rooms.set(code, room); room.saveSoon();
     return { code, hostToken: room.d.hostToken };
   }
+  // Woher kamen die Fragen der letzten Runde? Für „Noch einmal“ mit frischen Fragen
+  source(code, token) { const r = this.rooms.get(code); return r && same(token || '', r.d.hostToken) ? { src: r.d.src || null, mode: r.d.settings.mode } : { error: 'Dieser Raum gehört nicht zu dir oder existiert nicht mehr.' }; }
   reload(code, token, game) { const r = this.rooms.get(code); if (!r || !same(token || '', r.d.hostToken)) return { error: 'Dieser Raum gehört nicht zu dir oder existiert nicht mehr.' }; if (!['lobby', 'podium'].includes(r.d.phase)) return { error: 'Das Spiel läuft noch.' }; r.load(game); return { ok: true }; }
   row(r) { const d = r.d; return { code: d.code, name: d.settings.name, title: d.title, category: d.category, difficulty: d.difficulty, mode: d.settings.mode, players: r.players.length, max: d.settings.maxPlayers, status: d.phase === 'lobby' ? 'lobby' : d.phase === 'podium' ? 'ende' : 'läuft', locked: d.locked, pass: !!d.passHash, public: d.settings.public, created: d.created }; }
   listPublic() { return [...this.rooms.values()].filter(r => r.d.settings.public && !r.d.locked && !r.d.test && r.conns.size).map(r => this.row(r)); }

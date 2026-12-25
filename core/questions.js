@@ -3,6 +3,7 @@ import { clean } from './moderation.js';
 import { newId, mediaUrl, num, shuffle, normText, round } from './base.js';
 import { PUZZLES } from './puzzles.js';
 import { distanceKm, mapOf } from './geo.js';
+import { areaFor, areaCenter, areaDistance } from './area-hit.js';
 export { newId, mediaUrl, shuffle, normText, PUZZLES };
 
 export const TYPES = {
@@ -82,6 +83,8 @@ export function sanitizeQuestion(raw) {
     const t = r.target;
     q.target = t && typeof t === 'object' ? { x: num(t.x, .5, 0, 1), y: num(t.y, .5, 0, 1), r: num(t.r, .05, .005, .5), ar: num(t.ar, 1, .1, 10) } : null;
     q.distance = r.distance === true; q.maxKm = num(r.maxKm, 500, 1, 20000); q.mapKm = num(r.mapKm, 0, 0, 50000); q.speed = r.speed === true;
+    q.pic = mediaUrl(r.pic); // Zusatzbild neben der Karte, zum Beispiel eine Flagge
+    const a = areaFor(r.area, q.image); if (a) { q.area = r.area; q.target = areaCenter(a); q.distance = true; }
   }
   if (type === 'scale') { q.max = Math.round(num(r.max, 10, 2, 10)); q.minLabel = clean(r.minLabel, 40); q.maxLabel = clean(r.maxLabel, 40); }
   if (type === 'slide') { q.body = clean(r.body, 1200); }
@@ -128,7 +131,7 @@ export function parseAnswer(q, v, key) {
   return null;
 }
 // Abweichung einer Schätzung bzw. Entfernung in km; auf 9 Stellen gerundet, damit gleiche Abweichungen wirklich gleich sind
-export const deviation = (q, v) => q.type === 'estimate' ? round(Math.abs(v - q.answer), 9) : q.type === 'map' && q.distance ? round(distanceKm(q, v, q.target), 3) : null;
+export const deviation = (q, v) => q.type === 'estimate' ? round(Math.abs(v - q.answer), 9) : q.type === 'map' && q.area ? round(areaDistance(q.area, v), 3) : q.type === 'map' && q.distance ? round(distanceKm(q, v, q.target), 3) : null;
 // share: Anteil der Punkte 0..1, correct: gilt als richtige Antwort
 export function grade(q, v) {
   if (!isScored(q)) return { correct: null, share: 0 };
@@ -146,6 +149,7 @@ export function grade(q, v) {
   } else if (q.type === 'estimate') {
     share = Math.max(0, 1 - deviation(q, v) / q.tolerance); correct = share >= .5; // ab der Hälfte der Punkte zählt es als Treffer
   } else if (q.type === 'text') { correct = q.accepted.some(a => normText(a, q.ignoreCase) === normText(v, q.ignoreCase)); share = +correct; }
+  else if (q.type === 'map' && q.area) { const d = deviation(q, v); correct = d === 0; share = correct ? 1 : Math.max(0, 1 - d / q.maxKm) * .7; } // daneben: höchstens 70 Prozent
   else if (q.type === 'map' && q.distance) { share = Math.max(0, 1 - deviation(q, v) / q.maxKm); correct = share >= .5; }
   else if (q.type === 'map') { correct = Math.hypot(v.x - q.target.x, (v.y - q.target.y) / q.target.ar) <= q.target.r; share = +correct; }
   else { correct = q.correct[0] === v; share = +correct; }

@@ -108,3 +108,69 @@ Gebirge|2|Wie heißt der höchste Berg Afrikas?|Kilimandscharo;;Mount Kenya;;Taf
 Flüsse|2|Durch welche Stadt fließt die Themse?|London;;Dublin;;Edinburgh;;Paris|Die Themse fließt mitten durch London und mündet in die Nordsee.
 Bundesländer|2|Wie heißt die Landeshauptstadt von Sachsen-Anhalt?|Magdeburg;;Halle (Saale);;Erfurt;;Dessau-Roßlau|Halle hat etwa gleich viele Einwohner, Landeshauptstadt ist aber Magdeburg.
 Sehenswürdigkeiten|1|In welcher Stadt steht das Kolosseum?|Rom;;Athen;;Neapel;;Mailand|Das große Amphitheater wurde um das Jahr 80 eröffnet.
+Flüsse|1|Welcher Fluss fließt durch Paris?|Seine;;Loire;;Rhône;;Garonne|Die Seine teilt Paris in ein linkes und ein rechtes Ufer.||
+Flüsse|1|Welcher Fluss fließt durch Hamburg?|Elbe;;Weser;;Oder;;Main|Über die Elbe erreichen große Schiffe den Hamburger Hafen.||
+Flüsse|1|Welcher Fluss fließt durch München?|Isar;;Donau;;Neckar;;Spree|Die Isar entspringt in den Alpen und mündet in die Donau.||
+Flüsse|1|Welcher Fluss fließt durch Frankfurt mit dem Zusatz „am …“?|Main;;Rhein;;Neckar;;Lahn|Frankfurt am Main unterscheidet sich so von Frankfurt an der Oder.||
+Flüsse|2|Welcher Fluss fließt durch Rom?|Tiber;;Po;;Arno;;Etsch|Der Tiber mündet bei Ostia ins Mittelmeer.||
+Flüsse|2|Welcher Fluss fließt durch Prag?|Moldau;;Donau;;Elbe;;Weichsel|Die Moldau mündet nördlich von Prag in die Elbe.||
+Flüsse|2|Welcher Fluss ist der längste Europas?|Wolga;;Donau;;Rhein;;Dnepr|Die Wolga ist rund 3.500 Kilometer lang und mündet ins Kaspische Meer.||
+Flüsse|2|In welches Meer mündet die Donau?|Schwarzes Meer;;Mittelmeer;;Nordsee;;Ostsee|Die Donau bildet an der Mündung ein großes Delta in Rumänien und der Ukraine.||
+Flüsse|1|In welches Meer mündet der Rhein?|Nordsee;;Ostsee;;Mittelmeer;;Schwarzes Meer|Der Rhein mündet in den Niederlanden in die Nordsee.||
+Flüsse|2|Durch welche dieser Städte fließt der Rhein?|+Köln;;+Basel;;+Düsseldorf;;-Hamburg;;-Berlin|Hamburg liegt an der Elbe, Berlin an der Spree.||
+Flüsse|3|Welcher Fluss hat den Grand Canyon geformt?|Colorado;;Mississippi;;Missouri;;Rio Grande|Der Colorado hat sich über Millionen Jahre tief in das Gestein gegraben.||
+Meere|2|Welche Meerenge trennt Spanien und Marokko?|Straße von Gibraltar;;Ärmelkanal;;Bosporus;;Beringstraße|An der schmalsten Stelle sind es nur rund 14 Kilometer.||
+Meere|1|Welches Meer liegt zwischen Deutschland und Schweden?|Ostsee;;Nordsee;;Schwarzes Meer;;Irische See|Die Ostsee ist ein Binnenmeer mit schmalen Verbindungen zur Nordsee.||
+Meere|1|Welcher Ozean liegt zwischen Europa und Nordamerika?|Atlantischer Ozean;;Pazifischer Ozean;;Indischer Ozean;;Arktischer Ozean|Kolumbus überquerte den Atlantik 1492.||
+Meere|2|Das Tote Meer ist in Wirklichkeit ein See.|W|Es hat keine Verbindung zum Ozean. Sein Salzgehalt ist so hoch, dass man darin leicht oben bleibt.||
+Meere|2|Welche zwei Länder verbindet der Eurotunnel?|Frankreich und Großbritannien;;Spanien und Marokko;;Dänemark und Schweden;;Italien und Kroatien|Die Züge fahren seit 1994 unter dem Ärmelkanal hindurch.||
+Meere|3|Welcher Kanal verbindet den Atlantik mit dem Pazifik?|Panamakanal;;Suezkanal;;Nord-Ostsee-Kanal;;Kanal von Korinth|Der Panamakanal wurde 1914 eröffnet und erspart die Fahrt um Südamerika.||
+Gebirge|1|In welchem Gebirge liegt das Matterhorn?|Alpen;;Pyrenäen;;Karpaten;;Anden|Der 4.478 Meter hohe Berg steht auf der Grenze zwischen der Schweiz und Italien.||
+Gebirge|2|Wie heißt der höchste Berg der Alpen?|Mont Blanc;;Matterhorn;;Zugspitze;;Großglockner|Der Mont Blanc ist gut 4.800 Meter hoch.||
+Gebirge|2|Welches Gebirge gilt als Grenze zwischen Europa und Asien?|Ural;;Himalaya;;Alpen;;Atlas|Der Ural zieht sich in Russland rund 2.000 Kilometer von Nord nach Süd.||
+Gebirge|2|Welcher ist der höchste Berg Österreichs?|Großglockner;;Zugspitze;;Dachstein;;Wildspitze|Der Großglockner ist 3.798 Meter hoch.||
+Gebirge|3|Welcher ist der höchste Berg im Schwarzwald?|Feldberg;;Belchen;;Schauinsland;;Brocken|Der Feldberg ist 1.493 Meter hoch.||
+Inseln|1|Welche Insel ist bei Urlaubern als „Malle“ bekannt?|Mallorca;;Malta;;Madeira;;Menorca|Mallorca gehört zu Spanien und ist die größte Insel der Balearen.||
+Inseln|2|Zu welchem Land gehört die Insel Sardinien?|Italien;;Spanien;;Frankreich;;Griechenland|Sardinien ist nach Sizilien die zweitgrößte Insel im Mittelmeer.||
+Inseln|2|Zu welchem Land gehört die Insel Korsika?|Frankreich;;Italien;;Spanien;;Griechenland|Auf Korsika wurde 1769 Napoleon geboren.||
+Inseln|2|Auf welcher Insel liegt der Vulkan Ätna?|Sizilien;;Sardinien;;Island;;Kreta|Der Ätna ist der höchste aktive Vulkan Europas.||
+Inseln|3|Welche dieser Inseln liegen in der Ostsee?|+Fehmarn;;+Usedom;;+Hiddensee;;-Sylt;;-Borkum|Sylt und Borkum liegen in der Nordsee.||
+Bundesländer|1|Wie heißt die Landeshauptstadt von Hessen?|Wiesbaden;;Frankfurt am Main;;Kassel;;Darmstadt|Frankfurt ist zwar größer, regiert wird aber in Wiesbaden.||
+Bundesländer|1|Wie heißt die Landeshauptstadt von Baden-Württemberg?|Stuttgart;;Karlsruhe;;Mannheim;;Freiburg|Stuttgart liegt in einem Talkessel am Neckar.||
+Bundesländer|1|Wie heißt die Landeshauptstadt von Sachsen?|Dresden;;Leipzig;;Chemnitz;;Görlitz|Leipzig hat mehr Einwohner, Landeshauptstadt ist aber Dresden.||
+Bundesländer|2|Wie heißt die Landeshauptstadt von Thüringen?|Erfurt;;Weimar;;Jena;;Gera|In Erfurt steht die bebaute Krämerbrücke.||
+Bundesländer|2|Wie heißt die Landeshauptstadt von Brandenburg?|Potsdam;;Cottbus;;Berlin;;Frankfurt (Oder)|In Potsdam steht das Schloss Sanssouci.||
+Bundesländer|2|Wie heißt die Landeshauptstadt von Schleswig-Holstein?|Kiel;;Lübeck;;Flensburg;;Husum|Kiel ist für die Segelwettbewerbe der Kieler Woche bekannt.||
+Bundesländer|1|Wie heißt die Landeshauptstadt von Niedersachsen?|Hannover;;Braunschweig;;Göttingen;;Oldenburg|Hannover liegt an der Leine.||
+Bundesländer|1|Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?|Düsseldorf;;Köln;;Dortmund;;Essen|Köln ist größer, Landeshauptstadt ist aber Düsseldorf.||
+Bundesländer|2|Wie heißt die Landeshauptstadt des Saarlandes?|Saarbrücken;;Trier;;Saarlouis;;Mainz|Saarbrücken liegt an der Saar nahe der Grenze zu Frankreich.||
+Bundesländer|2|Welches Flächenland hat die kleinste Fläche?|Saarland;;Thüringen;;Hessen;;Schleswig-Holstein|Nur die Stadtstaaten Berlin, Hamburg und Bremen sind noch kleiner.||
+Bundesländer|3|Welches Bundesland besteht aus zwei getrennten Städten?|Bremen;;Hamburg;;Berlin;;Saarland|Zum Land gehören Bremen und das rund 60 Kilometer entfernte Bremerhaven.||
+Bundesländer|2|Welche Bundesländer grenzen an die Nordsee?|+Niedersachsen;;+Schleswig-Holstein;;-Mecklenburg-Vorpommern;;-Brandenburg|Mecklenburg-Vorpommern liegt an der Ostsee.||
+Städte|1|In welcher Stadt steht der Kölner Dom?|Köln;;Bonn;;Aachen;;Düsseldorf|Der Dom ist rund 157 Meter hoch.||
+Städte|2|Welche Stadt ist die größte Italiens?|Rom;;Mailand;;Neapel;;Turin|In Rom leben rund 2,7 Millionen Menschen.||
+Städte|2|Welche Stadt in den USA wird „Big Apple“ genannt?|New York;;Los Angeles;;Chicago;;Boston|Den Spitznamen machte in den 1920er-Jahren ein Sportreporter bekannt.||
+Städte|3|In welcher Stadt liegt der Stadtteil Hollywood?|Los Angeles;;San Francisco;;Las Vegas;;New York|Der berühmte Schriftzug steht in den Hügeln über der Stadt.||
+Sehenswürdigkeiten|1|In welcher Stadt steht die Freiheitsstatue?|New York;;Washington;;Boston;;Chicago|Sie war ein Geschenk Frankreichs und wurde 1886 eingeweiht.||
+Sehenswürdigkeiten|1|In welchem Land stehen die Pyramiden von Gizeh?|Ägypten;;Mexiko;;Marokko;;Irak|Die Cheops-Pyramide ist rund 4.500 Jahre alt.||
+Sehenswürdigkeiten|1|In welcher Stadt steht der berühmte Schiefe Turm?|Pisa;;Rom;;Florenz;;Venedig|Der Turm neigte sich schon während des Baus, weil der Boden nachgab.||
+Sehenswürdigkeiten|1|In welcher Stadt steht der Big Ben?|London;;Edinburgh;;Dublin;;Manchester|Big Ben heißt eigentlich nur die große Glocke im Turm.||
+Sehenswürdigkeiten|2|In welcher Stadt steht die Oper mit den weißen Segeldächern?|Sydney;;Melbourne;;Auckland;;Kapstadt|Das Opernhaus von Sydney entwarf der Däne Jørn Utzon.||
+Sehenswürdigkeiten|2|Welche Statue überragt Rio de Janeiro?|Christusstatue;;Freiheitsstatue;;Kleine Meerjungfrau;;Koloss von Rhodos|Die Statue auf dem Corcovado wurde 1931 eingeweiht.||
+Sehenswürdigkeiten|2|In welcher Stadt sitzt die Kleine Meerjungfrau?|Kopenhagen;;Oslo;;Stockholm;;Helsinki|Die Bronzefigur erinnert an das Märchen von Hans Christian Andersen.||
+Sehenswürdigkeiten|3|In welchem Land liegt die Tempelanlage Angkor Wat?|Kambodscha;;Thailand;;Indien;;Vietnam|Der Tempel ist sogar auf der Flagge Kambodschas zu sehen.||
+Geografische Rekorde|2|Welches ist das längste Bauwerk, das Menschen errichtet haben?|Chinesische Mauer;;Hadrianswall;;Berliner Mauer;;Limes|Alle Abschnitte zusammen messen laut chinesischer Vermessung über 21.000 Kilometer.||
+Geografische Rekorde|2|Welcher ist der größte See der Erde?|Kaspisches Meer;;Oberer See;;Viktoriasee;;Bodensee|Obwohl es Meer heißt, gilt es als See, weil es keine Verbindung zum Ozean hat.||
+Geografische Rekorde|2|Welcher ist der größte See in Deutschland?|Bodensee;;Müritz;;Chiemsee;;Starnberger See|Der Bodensee grenzt auch an Österreich und die Schweiz. Die Müritz ist der größte See, der ganz in Deutschland liegt.||
+Geografische Rekorde|3|Welche Hauptstadt liegt am nördlichsten?|Reykjavík;;Helsinki;;Oslo;;Stockholm|Reykjavík liegt bei gut 64 Grad nördlicher Breite.||
+Länder der Erde|1|In welchem Land spricht man neben Deutsch auch Französisch, Italienisch und Rätoromanisch?|Schweiz;;Österreich;;Belgien;;Luxemburg|Die Schweiz hat vier Landessprachen.||
+Länder der Erde|1|Aus welchem Land kommt die Pizza?|Italien;;Griechenland;;Spanien;;Türkei|Als Heimat der Pizza gilt Neapel.||
+Länder der Erde|2|Welches dieser Länder grenzt nicht an Deutschland?|Italien;;Dänemark;;Belgien;;Tschechien|Zwischen Deutschland und Italien liegen Österreich und die Schweiz.||
+Länder der Erde|2|Welches Land liegt gleichzeitig in Europa und Asien?|Türkei;;Griechenland;;Bulgarien;;Iran|Der kleinere Teil der Türkei liegt in Europa, der größere in Asien.||
+Länder der Erde|2|Mit welchem Geld bezahlt man in Japan?|Yen;;Won;;Yuan;;Dollar|Für einen Euro bekommt man weit über 100 Yen.||
+Länder der Erde|2|Mit welchem Geld bezahlt man in Polen?|Złoty;;Euro;;Krone;;Forint|Złoty bedeutet „golden“. Polen gehört zur EU, hat aber nicht den Euro.|2026|
+Länder der Erde|3|Welches Land hat die meisten Zeitzonen, wenn man alle Überseegebiete mitzählt?|Frankreich;;Russland;;USA;;China|Durch seine Überseegebiete kommt Frankreich auf zwölf Zeitzonen.||
+Europäische Union|2|In welcher Stadt hat die Europäische Zentralbank ihren Sitz?|Frankfurt am Main;;Brüssel;;Paris;;Luxemburg|Die EZB ist für den Euro zuständig.||
+Europäische Union|2|Welches Land trat 2020 aus der Europäischen Union aus?|Großbritannien;;Norwegen;;Schweiz;;Dänemark|Der Austritt wird „Brexit“ genannt.||
+Kontinente|1|Auf welchem Kontinent liegt Brasilien?|Südamerika;;Afrika;;Nordamerika;;Asien|Brasilien nimmt fast die Hälfte der Fläche Südamerikas ein.||
+Kontinente|1|Auf welchem Kontinent liegt Indien?|Asien;;Afrika;;Europa;;Südamerika|Indien liegt in Südasien am Indischen Ozean.||

@@ -38,3 +38,45 @@ Logikrätsel|2|Heute ist Mittwoch. Welcher Wochentag ist in 10 Tagen?|Samstag;;F
 Denkaufgaben|2|Du überholst in einem Rennen den Zweiten. Auf welchem Platz bist du dann?|Auf Platz 2;;Auf Platz 1;;Auf Platz 3;;Auf dem letzten Platz|Du nimmst seinen Platz ein, der Erste ist noch vor dir.
 Wortspiele|1|Welches Tier entsteht, wenn du bei „HAUS“ den ersten Buchstaben durch ein M ersetzt?|=Maus|Aus H-A-U-S wird M-A-U-S.
 Wortspiele|2|Welches Wort passt zu beiden: Haus… und …schloss?|Tür;;Dach;;Boot;;Nummer|Haustür und Türschloss.
+Scherzfragen|1|Was hat Blätter, ist aber kein Baum?|Buch;;Stein;;Schuh;;Lampe|Auch ein Buch hat Blätter, nämlich aus Papier.||
+Scherzfragen|1|Was hat einen Hals, aber keinen Kopf?|Flasche;;Giraffe;;Schwan;;Hut|Die Flasche hat einen Flaschenhals.||
+Scherzfragen|1|Was wird kürzer, je länger es brennt?|Kerze;;Lampe;;Sonne;;Ofen|Das Wachs verbrennt nach und nach.||
+Scherzfragen|1|Welcher Bär kann fliegen?|Hubschrau-Bär;;Eisbär;;Waschbär;;Braunbär|Hubschrauber klingt am Ende wie Bär.||
+Scherzfragen|1|Welcher Stuhl hat keine Beine?|Fahrstuhl;;Gartenstuhl;;Schaukelstuhl;;Hochstuhl|Der Fahrstuhl bringt dich nach oben oder unten.||
+Scherzfragen|1|Welcher Baum hat keine Wurzeln?|Purzelbaum;;Apfelbaum;;Tannenbaum;;Kirschbaum|Einen Purzelbaum schlägt man auf der Wiese.||
+Scherzfragen|1|Welche Schlange ist nicht gefährlich?|Warteschlange;;Kobra;;Klapperschlange;;Python|An der Kasse ist sie höchstens nervig.||
+Scherzfragen|1|Welcher Zahn beißt nicht?|Löwenzahn;;Backenzahn;;Milchzahn;;Eckzahn|Löwenzahn ist eine Blume.||
+Scherzfragen|1|In welche Tasche kann man nichts hineinstecken?|Maultasche;;Hosentasche;;Handtasche;;Jackentasche|Maultaschen sind gefüllte Nudeln aus Schwaben. Sie sind schon voll.||
+Scherzfragen|1|Welcher Ring ist nicht rund?|Hering;;Ehering;;Schwimmring;;Zwiebelring|Der Hering ist ein Fisch.||
+Scherzfragen|2|Welcher König hat kein Land?|Zaunkönig;;Löwenkönig;;Märchenkönig;;Sonnenkönig|Der Zaunkönig ist ein kleiner Vogel.||
+Scherzfragen|2|Was läuft, ohne Beine zu haben?|Nase;;Tisch;;Stein;;Bett|Bei Schnupfen läuft die Nase. Auch Wasser läuft.||
+Scherzfragen|2|Was steht mitten in Paris?|Der Buchstabe R;;Der Buchstabe P;;Der Buchstabe S;;Der Buchstabe E|P-A-R-I-S: Das R ist genau der mittlere Buchstabe.||
+Scherzfragen|2|Was ist schwerer: ein Kilo Schnee oder ein Kilo Wasser?|Beides ist gleich schwer;;Schnee;;Wasser;;Das kommt aufs Wetter an|Ein Kilo ist ein Kilo. Schnee braucht nur viel mehr Platz.||
+Scherzfragen|2|Was kann man brechen, ohne es anzufassen?|Ein Versprechen;;Ein Glas;;Einen Ast;;Ein Ei|Auch sein Schweigen kann man brechen.||
+Logikrätsel|1|Welche Zahl fehlt: 5, 10, 15, …, 25?|20;;18;;16;;22|Es kommen immer 5 dazu.||
+Logikrätsel|2|Welche Zahl fehlt: 1, 4, 9, 16, …?|25;;20;;24;;32|Das sind die Quadratzahlen: 5 mal 5 ist 25.||
+Logikrätsel|2|Welche Zahl fehlt: 100, 90, 81, 73, …?|66;;65;;64;;70|Es werden erst 10, dann 9, dann 8 und dann 7 abgezogen.||
+Logikrätsel|2|Welcher Buchstabe folgt: M, D, M, D, F, S, …?|S;;M;;A;;F|Es sind die Wochentage: Montag bis Samstag, dann Sonntag.||
+Logikrätsel|2|Welcher Buchstabe folgt: J, F, M, A, M, …?|J;;A;;S;;M|Das sind die Monate. Nach dem Mai kommt der Juni.||
+Logikrätsel|2|Anna ist 8, ihr Bruder ist halb so alt. Wie alt ist er, wenn Anna 20 ist?|16;;10;;12;;14|Er ist vier Jahre jünger, und das bleibt immer so.||
+Logikrätsel|3|Ein Bauer hat 17 Schafe. Alle bis auf 9 laufen weg. Wie viele bleiben?|9;;8;;17;;0|„Alle bis auf neun“ heißt: Neun bleiben da.||
+Logikrätsel|3|Eine Seerose verdoppelt sich jeden Tag. Nach 30 Tagen ist der Teich voll. Wann war er halb voll?|Nach 29 Tagen;;Nach 15 Tagen;;Nach 20 Tagen;;Nach 25 Tagen|Einen Tag vor dem Ende war es genau die Hälfte.||
+Logikrätsel|3|Wie viele Schnitte brauchst du, um ein Brot in 10 Scheiben zu teilen?|9;;10;;11;;5|Der letzte Schnitt ergibt gleich zwei Scheiben.||
+Denkaufgaben|1|Wie viele Ecken hat ein Dreieck und ein Viereck zusammen?|7;;6;;8;;12|3 plus 4 sind 7.||
+Denkaufgaben|2|Wie viele Ecken hat ein Würfel?|8;;6;;12;;4|Er hat 8 Ecken, 6 Flächen und 12 Kanten.||
+Denkaufgaben|2|Wie viele Beine haben drei Hunde und zwei Hühner zusammen?|16;;14;;20;;10|Drei mal vier plus zwei mal zwei sind 16.||
+Denkaufgaben|2|Es ist 9:45 Uhr. Wie spät ist es in 50 Minuten?|10:35 Uhr;;10:25 Uhr;;10:45 Uhr;;11:35 Uhr|15 Minuten bis 10 Uhr, dann noch 35.||
+Denkaufgaben|2|Ein Buch hat 200 Seiten. Du liest jeden Tag 25. Wie viele Tage brauchst du?|8;;6;;10;;7|25 mal 8 ist 200.||
+Denkaufgaben|2|Zwei Züge fahren gleichzeitig los, einer mit 100, einer mit 80 km/h, in dieselbe Richtung. Wie weit sind sie nach einer Stunde auseinander?|20 km;;180 km;;80 km;;10 km|Der schnellere ist pro Stunde 20 Kilometer weiter.||
+Denkaufgaben|3|Wie viele Quadrate siehst du in einem 2-mal-2-Kästchen-Feld insgesamt?|5;;4;;6;;9|Vier kleine und das große außen herum.||
+Denkaufgaben|3|Wie oft kommt die Ziffer 9 in den Zahlen von 1 bis 100 vor?|20;;10;;11;;19|Zehnmal hinten (9, 19 …) und zehnmal vorn (90 bis 99).||
+Wortspiele|1|Welches Wort entsteht aus „Hand“ und „Schuh“?|Handschuh;;Schuhhand;;Stiefel;;Socke|Ein Schuh für die Hand.||
+Wortspiele|1|Was reimt sich auf „Haus“?|Maus;;Hund;;Baum;;Tür|Auch „Laus“ und „raus“ passen.||
+Wortspiele|2|Welches Wort ergibt sich, wenn du „REGAL“ rückwärts liest?|LAGER;;GERAL;;LARGE;;GELAR|Beides hat mit Aufbewahren zu tun.||
+Wortspiele|2|Welches Tier entsteht, wenn du bei „HAND“ das A durch U ersetzt?|Hund;;Huhn;;Hahn;;Hase|Aus HAND wird HUND.||
+Wortspiele|2|Vollende: Wer andern eine Grube gräbt, …|fällt selbst hinein;;hat Gold gefunden;;braucht eine Schaufel;;wird schmutzig|Das Sprichwort warnt davor, anderen zu schaden.||
+Wortspiele|2|Vollende: Der frühe Vogel …|fängt den Wurm;;legt ein Ei;;singt am schönsten;;schläft im Nest|Wer früh anfängt, hat die besten Chancen.||
+Wortspiele|2|Vollende: Viele Köche …|verderben den Brei;;kochen schneller;;essen viel;;schälen Kartoffeln|Wenn zu viele mitreden, geht es oft schief.||
+Überraschungsfragen|2|Wie oft kann man ein normales Blatt Papier von Hand etwa falten?|Etwa siebenmal;;Etwa zwanzigmal;;Etwa zweimal;;Etwa fünfzigmal|Mit jedem Falten verdoppelt sich die Dicke.||
+Überraschungsfragen|2|Flamingos sind rosa, weil sie …|Krebschen und Algen fressen;;in der Sonne liegen;;rosa geboren werden;;Rosen fressen|Farbstoffe aus der Nahrung färben die Federn. Küken sind grau.||
+Überraschungsfragen|2|Womit schmecken Schmetterlinge?|Mit den Füßen;;Mit den Flügeln;;Mit den Augen;;Mit dem Rücken|So merken sie beim Landen, ob eine Pflanze passt.||

@@ -38,3 +38,44 @@ Filmfiguren|2|Von welcher Farbe ist das Lichtschwert von Darth Vader?|Rot;;Grün
 Bekannte Serien|1|Wie heißt der gelbe Pokémon-Begleiter von Ash?|=Pikachu|Pikachu ist ein Elektro-Pokémon.
 Bekannte Serien|2|Wie heißt die Katze, die in der Zeichentrickserie die Maus Jerry jagt?|Tom;;Garfield;;Sylvester;;Felix|„Tom und Jerry“ gibt es seit 1940.
 Disney|2|In „Der König der Löwen“ sind Timon und Pumbaa ein Erdmännchen und ein Warzenschwein.|W|Ihr Motto lautet „Hakuna Matata“.
+Disney|1|Welches Tier ist Micky?|Maus;;Ente;;Hund;;Katze|Sein erster großer Film „Steamboat Willie“ erschien 1928.||
+Disney|1|Wie heißt die Freundin von Micky Maus?|Minnie;;Daisy;;Klarabella;;Gundel|Daisy ist die Freundin von Donald Duck.||
+Disney|1|Was für ein Tier ist Dumbo?|Elefant;;Hund;;Hirsch;;Löwe|Er kann mit seinen großen Ohren fliegen.||
+Disney|1|Was für ein Tier ist Bambi?|Hirsch;;Hase;;Bär;;Fuchs|Der Film erschien 1942.||
+Disney|2|Wie heißen die drei Neffen von Donald Duck?|Tick, Trick und Track;;Tim, Tom und Tina;;Dick, Dünn und Klein;;Max, Moritz und Paul|Im englischen Original heißen sie Huey, Dewey und Louie.||
+Disney|2|Wie heißt der reiche Onkel von Donald Duck?|Dagobert;;Gustav;;Daniel;;Primus|In seinem Geldspeicher badet er in Münzen.||
+Disney|1|Woraus kommt der Dschinni bei „Aladdin“?|Aus einer Lampe;;Aus einer Flasche Milch;;Aus einem Schrank;;Aus einem Ei|Er erfüllt drei Wünsche.||
+Disney|2|Wie heißt das Mädchen vom Pazifik, das mit Halbgott Maui segelt?|Vaiana;;Merida;;Mulan;;Mirabel|Im Original heißt der Film „Moana“.||
+Disney|2|Welche Heldin zieht als Mann verkleidet in den Krieg für China?|Mulan;;Vaiana;;Jasmin;;Pocahontas|Ihr Begleiter ist der kleine Drache Mushu.||
+Disney|2|In welchem Film lebt die Familie Madrigal in einem Zauberhaus?|Encanto;;Coco;;Rapunzel;;Vaiana|Mirabel ist die Einzige ohne besondere Gabe.||
+Disney|2|Welches Tier bringt in „Rapunzel – Neu verföhnt“ alles durcheinander und jagt Flynn?|Ein Pferd;;Ein Bär;;Eine Ente;;Ein Hund|Das Pferd heißt Maximus.||
+Animationsfilme|1|Was für Tiere sind die Hauptfiguren in „Findet Nemo“?|Fische;;Vögel;;Hunde;;Ameisen|Nemo und sein Vater Marlin sind Clownfische.||
+Animationsfilme|1|Welche Farbe haben die Schlümpfe?|Blau;;Grün;;Rot;;Gelb|Erfunden hat sie der belgische Zeichner Peyo.||
+Animationsfilme|2|Wie heißt der böse Zauberer bei den Schlümpfen?|Gargamel;;Gandalf;;Catweazle;;Merlin|Seine Katze heißt Azrael.||
+Animationsfilme|2|Wie heißt der Drache in „Drachenzähmen leicht gemacht“?|Ohnezahn;;Fuchur;;Smaug;;Mushu|Er ist ein Nachtschatten und gehört zu Hicks.||
+Animationsfilme|2|Was ist in „Ice Age“ das Mammut?|Manni;;Sid;;Diego;;Scrat|Sid ist das Faultier und Diego der Säbelzahntiger.||
+Animationsfilme|2|Was jagt das Hörnchen Scrat in „Ice Age“?|Eine Eichel;;Eine Banane;;Einen Fisch;;Einen Schmetterling|Er bekommt sie fast nie zu fassen.||
+Animationsfilme|2|Wie heißt das rote Rennauto in „Cars“?|Lightning McQueen;;Hook;;Doc Hudson;;Herbie|Hook ist der verrostete Abschleppwagen.||
+Animationsfilme|2|Woran hängen in „Oben“ die vielen Luftballons?|An einem Haus;;An einem Auto;;An einem Schiff;;An einem Fahrrad|Der alte Carl fliegt damit nach Südamerika.||
+Animationsfilme|2|Welche Tierart lernt in „Kung Fu Panda“ Kung-Fu als Hauptfigur?|Panda;;Tiger;;Affe;;Kranich|Er heißt Po und liebt Nudelsuppe.||
+Bekannte Serien|1|Welche Farbe hat SpongeBob?|Gelb;;Rosa;;Blau;;Grün|Er ist ein Schwamm und arbeitet in der „Krossen Krabbe“.||
+Bekannte Serien|1|Was für ein Tier ist SpongeBobs Freund Patrick?|Seestern;;Krebs;;Tintenfisch;;Schnecke|Er wohnt unter einem Stein.||
+Bekannte Serien|1|Welche Hunde retten in der Serie von Ryder die Abenteuerbucht?|Paw Patrol;;101 Dalmatiner;;Bluey und Bingo;;Fünf Freunde|Chase ist dort der Polizeihund.||
+Bekannte Serien|1|Welche Farbe hat die Maus aus „Die Sendung mit der Maus“?|Orange;;Blau;;Grau;;Grün|Der kleine Elefant ist blau.||
+Bekannte Serien|2|Welche drei Detektive aus Rocky Beach lösen Fälle?|Die drei ???;;TKKG;;Die Pfefferkörner;;Fünf Freunde|Sie heißen Justus, Peter und Bob.||
+Bekannte Serien|2|In welcher Stadt ermitteln „Die Pfefferkörner“?|Hamburg;;Berlin;;Köln;;München|Ihr Versteck liegt in der Speicherstadt.||
+Bekannte Serien|2|An welchem Wochentag läuft im Ersten normalerweise der „Tatort“?|Sonntag;;Freitag;;Montag;;Mittwoch|Die Krimireihe gibt es seit 1970.||
+Bekannte Serien|2|Wer moderierte viele Jahre „Wetten, dass..?“ mit bunten Anzügen?|Thomas Gottschalk;;Günther Jauch;;Hape Kerkeling;;Stefan Raab|Seine letzte Ausgabe lief im November 2023.||
+Bekannte Serien|2|In welcher Quizshow stellt Günther Jauch die Fragen?|Wer wird Millionär?;;Gefragt – Gejagt;;Glücksrad;;Der Quiz-Champion|Die Sendung läuft seit 1999.||
+Filmfiguren|1|Welche Fledermaus-Figur beschützt Gotham City?|Batman;;Superman;;Spider-Man;;Hulk|Batman heißt in Wirklichkeit Bruce Wayne.||
+Filmfiguren|1|Welcher Superheld schwingt sich an Spinnenfäden durch New York?|Spider-Man;;Batman;;Thor;;Aquaman|Er heißt eigentlich Peter Parker.||
+Filmfiguren|2|Welcher Superheld kommt vom Planeten Krypton?|Superman;;Iron Man;;Thor;;Captain America|Auf der Erde lebt er als Reporter Clark Kent.||
+Filmfiguren|2|Wie heißt der kleine grüne Jedi-Meister in „Star Wars“?|Yoda;;Obi-Wan;;Luke;;Chewbacca|Er stellt die Wörter im Satz gern um.||
+Filmfiguren|2|Was muss Frodo in „Der Herr der Ringe“ vernichten?|Einen Ring;;Ein Schwert;;Eine Krone;;Ein Buch|Der Ring kann nur im Schicksalsberg zerstört werden.||
+Filmfiguren|2|Wie heißt der Geheimagent mit der Nummer 007?|James Bond;;Jason Bourne;;Ethan Hunt;;Johnny English|Er trinkt seinen Martini geschüttelt, nicht gerührt.||
+Filmfiguren|2|Welcher Archäologe trägt im Film Hut und Peitsche?|Indiana Jones;;Robin Hood;;Zorro;;Sherlock Holmes|Gespielt wird er von Harrison Ford.||
+Filmfiguren|2|In welches Haus von Hogwarts kommt Harry Potter?|Gryffindor;;Slytherin;;Hufflepuff;;Ravenclaw|Der Sprechende Hut wollte ihn fast nach Slytherin schicken.||
+Schauspieler|2|Welcher Schauspieler spielte Bud Spencers Partner in vielen Filmen?|Terence Hill;;Clint Eastwood;;Henry Fonda;;Franco Nero|Terence Hill heißt eigentlich Mario Girotti.||
+Schauspieler|2|Welcher Schauspieler spielte im Film „Titanic“ den Jack?|Leonardo DiCaprio;;Brad Pitt;;Tom Cruise;;Johnny Depp|An seiner Seite spielte Kate Winslet die Rose.||
+Schauspieler|2|Wer spielte Hermine in den Harry-Potter-Filmen?|Emma Watson;;Emma Stone;;Bonnie Wright;;Kristen Stewart|2017 spielte sie Belle in „Die Schöne und das Biest“.||
+Schauspieler|3|Welche Schauspielerin wurde als „Sissi“ berühmt?|Romy Schneider;;Marlene Dietrich;;Liselotte Pulver;;Hildegard Knef|Der erste Film kam 1955 in die Kinos.||

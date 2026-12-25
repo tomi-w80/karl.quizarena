@@ -38,3 +38,43 @@ Olympische Spiele|2|Welche Farbe hat bei Olympia die Medaille für den zweiten P
 Wintersport|1|Womit wird beim Eishockey gespielt?|=Puck;;Scheibe;;einem Puck;;mit einem Puck|Der Puck ist eine flache Scheibe aus hartem Gummi.
 Radsport|2|Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?|Gelb;;Rot;;Blau;;Orange|Das Grüne Trikot gibt es für die Punktewertung.
 Kampfsport|2|Aus welchem Land kommt die Sportart Judo?|Japan;;China;;Thailand;;Brasilien|Kanō Jigorō entwickelte Judo Ende des 19. Jahrhunderts.
+Fußball|1|Was zeigt der Schiedsrichter bei einer Verwarnung?|Gelbe Karte;;Rote Karte;;Blaue Karte;;Grüne Fahne|Nach zwei Gelben Karten im selben Spiel folgt Gelb-Rot.||
+Fußball|1|Welcher Spieler darf den Ball im Strafraum mit der Hand spielen?|Torwart;;Stürmer;;Kapitän;;Verteidiger|Das gilt nur im eigenen Strafraum.||
+Fußball|1|Aus wie vielen Metern wird ein Elfmeter geschossen?|11;;9;;15;;7|Der Punkt ist genau 10,97 Meter vom Tor entfernt, denn gemessen wurde in Yards.||
+Fußball|2|Wie nennt man drei Tore desselben Spielers in einem Spiel?|Hattrick;;Doppelpack;;Eigentor;;Volley|Beim lupenreinen Hattrick fallen sie in einer Halbzeit ohne Tor eines anderen dazwischen.||
+Fußball|2|Welcher Verein ist deutscher Rekordmeister der Männer?|FC Bayern München;;Borussia Dortmund;;1. FC Nürnberg;;Hamburger SV|Die Bayern haben weit über 30 Meisterschaften gewonnen.|2026|
+Fußball|2|In welcher Stadt spielt der FC Schalke 04?|Gelsenkirchen;;Dortmund;;Bochum;;Essen|Schalke ist ein Stadtteil von Gelsenkirchen.||
+Fußball|2|Wo fand die Fußball-Europameisterschaft der Männer 2024 statt?|Deutschland;;England;;Italien;;Spanien|Im Finale in Berlin gewann Spanien gegen England.||
+Fußball|2|Wie oft wurden die deutschen Fußballerinnen Weltmeister (Stand 2026)?|Zweimal;;Einmal;;Viermal;;Noch nie|Sie gewannen die Titel 2003 und 2007.||
+Fußball|3|In welchem Jahr gewann Deutschland das „Wunder von Bern“?|1954;;1966;;1974;;1990|Deutschland besiegte Ungarn im WM-Finale mit 3:2.||
+Fußball|2|Aus welchem Land kommt Lionel Messi?|Argentinien;;Brasilien;;Portugal;;Spanien|2022 wurde er mit Argentinien Weltmeister.||
+Fußball|2|Aus welchem Land kommt Cristiano Ronaldo?|Portugal;;Spanien;;Brasilien;;Italien|Er wurde auf der Insel Madeira geboren.||
+Olympische Spiele|1|Alle wie viele Jahre finden Olympische Sommerspiele statt?|Vier;;Zwei;;Drei;;Fünf|Die Winterspiele liegen jeweils zwei Jahre dazwischen.||
+Olympische Spiele|1|Welche Medaille bekommt der erste Platz?|Gold;;Silber;;Bronze;;Platin|Goldmedaillen bestehen heute hauptsächlich aus Silber und sind vergoldet.||
+Olympische Spiele|2|In welcher Stadt fanden die Olympischen Sommerspiele 2024 statt?|Paris;;Tokio;;Los Angeles;;London|Die Eröffnungsfeier fand auf der Seine statt.||
+Olympische Spiele|2|In welcher Stadt sollen die Olympischen Sommerspiele 2028 stattfinden?|Los Angeles;;Brisbane;;Paris;;Rom|Los Angeles war schon 1932 und 1984 Gastgeber.|2026|
+Olympische Spiele|2|Wo wird das olympische Feuer entzündet?|Olympia in Griechenland;;Rom;;Lausanne;;Paris|Ein Hohlspiegel bündelt dafür das Sonnenlicht.||
+Olympische Spiele|3|In welchem Jahr fanden die Olympischen Sommerspiele in München statt?|1972;;1968;;1976;;1984|Das Olympiastadion mit dem Zeltdach steht noch heute.||
+Leichtathletik|1|Wie viele Kilometer hat ein Marathon ungefähr?|42;;21;;50;;10|Genau sind es 42,195 Kilometer.||
+Leichtathletik|2|Aus wie vielen Disziplinen besteht der Siebenkampf?|Sieben;;Fünf;;Zehn;;Zwölf|Er wird bei den großen Meisterschaften von Frauen bestritten.||
+Leichtathletik|2|Was übergeben sich Läufer beim Staffellauf?|Staffelstab;;Fahne;;Ball;;Trikot|Fällt der Stab herunter, muss ihn der letzte Träger selbst aufheben.||
+Leichtathletik|2|Welche drei Sportarten gehören zum Triathlon?|Schwimmen, Radfahren, Laufen;;Laufen, Springen, Werfen;;Rudern, Laufen, Reiten;;Schwimmen, Klettern, Radfahren|Geschwommen wird zuerst.||
+Wintersport|1|Worauf steht man beim Snowboarden?|Auf einem Brett;;Auf zwei Skiern;;Auf Kufen;;Auf Rollen|Man steht seitlich zur Fahrtrichtung.||
+Wintersport|1|Worauf sitzt man beim Rodeln?|Schlitten;;Ski;;Brett;;Ball|Beim Rennrodeln liegt man auf dem Rücken mit den Füßen voran.||
+Wintersport|2|Wie viele Personen sitzen im größten olympischen Bob?|Vier;;Zwei;;Sechs;;Acht|Es gibt außerdem den Zweierbob und den Monobob der Frauen.||
+Wintersport|2|Wie nennt man den Abfahrtslauf um eng gesteckte Stangen?|Slalom;;Langlauf;;Biathlon;;Skisprung|Wer ein Tor auslässt, scheidet aus.||
+Wintersport|2|Welches Sportgerät hat Kufen aus Stahl?|Schlittschuh;;Rollschuh;;Snowboard;;Skateboard|Unter den Kufen gleitet man auf einem dünnen Wasserfilm.||
+Tennis|2|Wie nennt man einen Aufschlag, den der Gegner nicht berührt?|Ass;;Break;;Lob;;Matchball|Ein Ass bringt sofort den Punkt.||
+Tennis|2|Welche dieser Turniere sind Grand Slams?|+Wimbledon;;+US Open;;+Australian Open;;-Davis Cup;;-Laver Cup|Das vierte Turnier sind die French Open in Paris.||
+Ballsport|1|In welchem Sport wirft man den Ball in einen Korb?|Basketball;;Handball;;Volleyball;;Hockey|Der Korb hängt 3,05 Meter hoch.||
+Ballsport|2|Wie viele Spieler einer Mannschaft stehen beim Hallenvolleyball auf dem Feld?|Sechs;;Fünf;;Sieben;;Elf|Beim Beachvolleyball sind es nur zwei.||
+Ballsport|2|Mit welchem Ball spielt man Badminton?|Federball;;Tennisball;;Golfball;;Tischtennisball|Der Federball kann bei Schmetterbällen über 400 Kilometer pro Stunde schnell sein.||
+Ballsport|2|Wohin muss der Ball beim Golf?|In ein Loch;;In ein Netz;;Über eine Latte;;An eine Wand|Eine volle Golfrunde hat 18 Löcher.||
+Ballsport|2|Bis zu wie vielen Punkten geht ein Satz im Tischtennis mindestens?|11;;21;;15;;25|Bis 2001 spielte man bis 21.||
+Ballsport|3|Welcher Basketballer aus Würzburg wurde in Dallas zum Star?|Dirk Nowitzki;;Dennis Schröder;;Detlef Schrempf;;Franz Wagner|2011 gewann er mit den Dallas Mavericks die Meisterschaft.||
+Kampfsport|2|Welche Farbe hat der Gürtel der Anfänger im Judo?|Weiß;;Schwarz;;Gelb;;Rot|Danach folgen zum Beispiel Gelb, Orange und Grün.||
+Kampfsport|1|Womit schützt man beim Boxen die Hände?|Boxhandschuhe;;Fäustlinge;;Armbänder;;Kettenhandschuhe|Darunter tragen Boxer noch Bandagen.||
+Radsport|2|Wie heißt das berühmteste Radrennen in Italien?|Giro d’Italia;;Vuelta;;Tour de France;;Paris–Roubaix|Der Führende trägt dort ein rosa Trikot.||
+Schwimmen|1|Welcher Schwimmstil ist der schnellste?|Kraul;;Brust;;Rücken;;Schmetterling|Beim Freistil schwimmen deshalb fast alle Kraul.||
+Sportrekorde|3|Welcher Formel-1-Fahrer aus Deutschland wurde siebenmal Weltmeister?|Michael Schumacher;;Sebastian Vettel;;Nico Rosberg;;Ralf Schumacher|Sebastian Vettel gewann viermal, Nico Rosberg einmal.||
+Sportrekorde|2|Wie viele Felder hat ein Schachbrett?|64;;100;;32;;81|Es sind acht mal acht Felder.||

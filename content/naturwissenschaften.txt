@@ -38,3 +38,44 @@ Menschlicher Körper|1|Mit welchem Organ atmen wir?|=Lunge;;Lungen;;die Lunge|In
 Menschlicher Körper|2|Wie viele Zähne hat ein vollständiges Milchgebiss?|20;;28;;32;;24|Das bleibende Gebiss hat mit Weisheitszähnen 32 Zähne.
 Menschlicher Körper|2|Welches ist das größte Organ des Menschen?|Haut;;Leber;;Gehirn;;Magen|Die Haut eines Erwachsenen misst knapp zwei Quadratmeter.
 Chemie|2|Welches Gas brauchen Flammen in der Luft zum Brennen?|Sauerstoff;;Stickstoff;;Helium;;Kohlenstoffdioxid|Ohne Sauerstoff geht eine Kerze aus, zum Beispiel unter einem Glas.
+Biologie|1|Welches Sinnesorgan brauchst du zum Riechen?|Nase;;Ohr;;Auge;;Haut|Beim Essen hilft die Nase auch beim Schmecken.||
+Biologie|2|In welchem Teil der Zelle liegt der größte Teil des Erbguts?|Zellkern;;Zellwand;;Chloroplast;;Vakuole|Das Erbgut heißt DNA oder auf Deutsch DNS.||
+Biologie|2|Welche Form hat die DNA?|Doppelhelix;;Kugel;;Würfel;;Ring aus Sternen|Sie sieht aus wie eine verdrehte Strickleiter.||
+Biologie|2|Bakterien sind so klein, dass man sie nur mit dem Mikroskop sieht.|W|Bis auf seltene Riesen sind sie viel kleiner als ein Haar breit ist.||
+Biologie|3|Welcher Forscher erklärte die Entstehung der Arten durch natürliche Auslese?|Charles Darwin;;Gregor Mendel;;Isaac Newton;;Louis Pasteur|Sein Buch „Über die Entstehung der Arten“ erschien 1859.||
+Biologie|3|Mit welchen Pflanzen entdeckte Gregor Mendel die Regeln der Vererbung?|Erbsen;;Rosen;;Bohnen;;Mais|Er zählte über Jahre Tausende Erbsenpflanzen im Klostergarten.||
+Chemie|1|Was entsteht, wenn Wasser kocht?|Wasserdampf;;Eis;;Salz;;Sauerstoff|Beim Verdampfen wird flüssiges Wasser zu Gas.||
+Chemie|2|Welches Element hat das Symbol O?|Sauerstoff;;Gold;;Eisen;;Osmium|Das O kommt von „Oxygenium“.||
+Chemie|2|Welches Element hat das Symbol Fe?|Eisen;;Fluor;;Blei;;Kupfer|Fe steht für „Ferrum“, das lateinische Wort für Eisen.||
+Chemie|2|Welches ist das leichteste chemische Element?|Wasserstoff;;Helium;;Sauerstoff;;Kohlenstoff|Wasserstoff ist auch das häufigste Element im Weltall.||
+Chemie|1|Womit füllt man Luftballons, damit sie nach oben steigen?|Helium;;Sauerstoff;;Kohlendioxid;;Stickstoff|Helium ist leichter als Luft.||
+Chemie|2|Was ist Kochsalz chemisch?|Natriumchlorid;;Kaliumnitrat;;Kohlenstoff;;Calciumcarbonat|Die Formel lautet NaCl.||
+Chemie|3|Aus welchem Element bestehen Diamanten?|Kohlenstoff;;Silizium;;Aluminium;;Schwefel|Auch Graphit im Bleistift besteht aus Kohlenstoff.||
+Chemie|2|Was entsteht, wenn Eisen lange feucht an der Luft liegt?|Rost;;Gold;;Kalk;;Schimmel|Eisen verbindet sich dabei mit Sauerstoff und Wasser.||
+Physik|1|Was zieht alle Dinge nach unten auf die Erde?|Schwerkraft;;Magnetismus;;Reibung;;Wind|Auf dem Mond ist sie nur etwa ein Sechstel so stark.||
+Physik|1|Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?|100;;90;;120;;80|Auf hohen Bergen kocht Wasser schon früher.||
+Physik|2|Wie viele Grad Celsius sind 0 Kelvin ungefähr?|−273;;0;;−100;;−32|Kälter geht es nicht: Das ist der absolute Nullpunkt.||
+Physik|2|Warum schwimmt Eis auf Wasser?|Es hat eine geringere Dichte;;Es ist wärmer;;Es enthält Öl;;Es ist schwerer|Wasser dehnt sich beim Gefrieren aus.||
+Physik|2|In welcher Einheit misst man elektrische Leistung?|Watt;;Liter;;Newton;;Meter|Benannt ist sie nach dem Ingenieur James Watt.||
+Physik|3|Wer stellte die Relativitätstheorie auf?|Albert Einstein;;Isaac Newton;;Max Planck;;Galileo Galilei|Bekannt ist daraus die Formel E = mc².||
+Physik|3|Wie schnell ist Licht im Vakuum ungefähr?|300.000 km pro Sekunde;;300.000 km pro Stunde;;3.000 km pro Sekunde;;30 Millionen km pro Sekunde|In einer Sekunde könnte Licht mehr als siebenmal um die Erde laufen.||
+Physik|2|Welche Farben hat ein Regenbogen?|+Rot;;+Grün;;+Violett;;-Braun;;-Schwarz|Er entsteht, wenn Regentropfen das Sonnenlicht zerlegen.||
+Astronomie|1|Wie lange braucht die Erde für eine Runde um die Sonne?|Ein Jahr;;Einen Tag;;Einen Monat;;Zehn Jahre|Genau sind es rund 365 und ein Vierteltag.||
+Astronomie|1|Wie viele Planeten hat unser Sonnensystem?|Acht;;Neun;;Sieben;;Zwölf|Pluto gilt seit 2006 als Zwergplanet.||
+Astronomie|1|Welcher Planet ist für seine großen Ringe bekannt?|Saturn;;Mars;;Venus;;Merkur|Die Ringe bestehen vor allem aus Eis und Gestein.||
+Astronomie|2|Wie viele Monde hat die Erde?|Einen;;Zwei;;Keinen;;Vier|Der Mars hat zwei Monde, der Jupiter fast 100.||
+Astronomie|2|Welcher Planet ist im Durchschnitt der heißeste?|Venus;;Merkur;;Mars;;Jupiter|Ihre dichte Lufthülle hält die Wärme fest. Dort sind es über 450 Grad.||
+Astronomie|2|Wie heißt unsere Galaxie?|Milchstraße;;Andromeda;;Orion;;Großer Wagen|Sie enthält mindestens 100 Milliarden Sterne.||
+Astronomie|2|Was passiert bei einer Sonnenfinsternis?|Der Mond schiebt sich vor die Sonne;;Die Sonne geht aus;;Die Erde dreht sich nicht;;Wolken verdecken die Sonne|Dabei ist es wichtig, eine Schutzbrille zu tragen.||
+Astronomie|3|Wer war 1961 der erste Mensch im Weltraum?|Juri Gagarin;;Neil Armstrong;;Buzz Aldrin;;Sigmund Jähn|Sein Flug um die Erde dauerte 108 Minuten.||
+Astronomie|3|Wer war 1978 der erste Deutsche im Weltraum?|Sigmund Jähn;;Ulf Merbold;;Alexander Gerst;;Thomas Reiter|Jähn flog zur sowjetischen Raumstation Saljut 6.||
+Menschlicher Körper|1|Wie viele Finger hat ein Mensch normalerweise an beiden Händen?|Zehn;;Acht;;Zwölf;;Fünf|Die Daumen sind mitgezählt.||
+Menschlicher Körper|2|Wie viele bleibende Zähne hat ein Erwachsener mit allen Weisheitszähnen?|32;;28;;20;;36|Ohne Weisheitszähne sind es 28.||
+Menschlicher Körper|2|Welche Flüssigkeit transportiert Sauerstoff im Körper?|Blut;;Speichel;;Schweiß;;Magensaft|Die roten Blutkörperchen tragen den Sauerstoff.||
+Menschlicher Körper|2|Wie heißt der längste Knochen des Menschen?|Oberschenkelknochen;;Schienbein;;Oberarmknochen;;Elle|Er ist auch der stärkste Knochen.||
+Menschlicher Körper|2|Welches Organ reinigt das Blut und bildet den Urin?|Niere;;Lunge;;Magen;;Milz|Die meisten Menschen haben zwei Nieren.||
+Menschlicher Körper|2|Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?|Vitamin D;;Vitamin C;;Vitamin A;;Vitamin K|Es ist wichtig für starke Knochen.||
+Technik|1|Was misst ein Thermometer?|Temperatur;;Gewicht;;Zeit;;Länge|In Deutschland misst man in Grad Celsius.||
+Technik|2|Womit wird ein Elektroauto angetrieben?|Mit Strom aus einem Akku;;Mit Diesel;;Mit Dampf;;Mit Benzin|Beim Bremsen kann es einen Teil der Energie zurückgewinnen.||
+Technik|2|Wofür steht die Abkürzung GPS?|Ein System zur Ortsbestimmung;;Ein Computerspiel;;Eine Stromart;;Ein Bildformat|Das Handy misst dafür die Signale mehrerer Satelliten.||
+Technik|3|Wie viele Bit hat ein Byte?|Acht;;Zehn;;Vier;;Sechzehn|Damit lassen sich 256 verschiedene Werte speichern.||

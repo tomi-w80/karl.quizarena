@@ -2,6 +2,8 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
+import { promisify } from 'node:util';
 import { Readable } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
@@ -45,12 +47,17 @@ const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=u
 const ipOf = r => TRUST ? (env.TRUST_PROXY === 'cloudflare' && r.headers['cf-connecting-ip'] || String(r.headers['x-forwarded-for'] || '').split(',').pop().trim() || r.socket.remoteAddress) : r.socket.remoteAddress;
 const proto = r => TRUST && r.headers['x-forwarded-proto'] ? String(r.headers['x-forwarded-proto']).split(',')[0].trim() : PUBLIC_HOST ? PUBLIC_HOST.protocol.slice(0, -1) : 'http';
 
+const zip = new Map(), gzip = promisify(zlib.gzip); // gepackte Texte, je Datei und Stand einmal berechnet
 async function serveStatic(req, res, pathname) {
   let f = path.normalize(path.join(PUB, decodeURIComponent(pathname))); if (f !== PUB && !f.startsWith(PUB + path.sep)) { res.writeHead(404); return res.end(); }
   let s; try { s = await fs.promises.stat(f); } catch { /* unten */ }
   if (!s?.isFile()) { if (/^\/(assets|js|fonts)\/|\.\w{2,5}$/.test(pathname)) { res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' }); return res.end('Nicht gefunden'); } f = path.join(PUB, 'index.html'); s = await fs.promises.stat(f); }
   const etag = `"${s.size.toString(36)}-${Math.floor(s.mtimeMs).toString(36)}"`, h = { ...HEAD, etag, 'content-type': MIME[path.extname(f).slice(1)] || 'application/octet-stream', 'cache-control': /\/(fonts|assets)\//.test(f) ? 'public, max-age=604800' : 'no-cache' };
   if (req.headers['if-none-match'] === etag) { res.writeHead(304, h); return res.end(); }
+  if (/\.(js|css|svg|html|webmanifest)$/.test(f) && s.size > 1000) {
+    h.vary = 'accept-encoding';
+    if (!req.headers.range && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) { let z = zip.get(f); if (z?.etag !== etag) zip.set(f, z = { etag, body: await gzip(await fs.promises.readFile(f)) }); res.writeHead(200, { ...h, 'content-encoding': 'gzip', 'content-length': z.body.length }); return res.end(req.method === 'HEAD' ? undefined : z.body); }
+  }
   const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || ''); let r = null;
   if (m && +m[1] < s.size) { r = { start: +m[1], end: m[2] ? Math.min(+m[2], s.size - 1) : s.size - 1 }; h['content-range'] = `bytes ${r.start}-${r.end}/${s.size}`; }
   h['accept-ranges'] = 'bytes'; h['content-length'] = r ? r.end - r.start + 1 : s.size; res.writeHead(r ? 206 : 200, h);

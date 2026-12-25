@@ -38,3 +38,39 @@ Musikgeschichte|1|Was zeigt der Dirigent einem Orchester vor allem an?|Tempo und
 Komponisten|2|Welcher Komponist schrieb den Walzer „An der schönen blauen Donau“?|Johann Strauss (Sohn);;Franz Schubert;;Joseph Haydn;;Richard Wagner|Johann Strauss wurde auch „Walzerkönig“ genannt.
 Musikrichtungen|2|In welchem Land entstand der Flamenco?|Spanien;;Mexiko;;Italien;;Kuba|Er kommt aus Andalusien im Süden Spaniens.
 Musikgeschichte|1|Was bedeutet die Anweisung „forte“ in Noten?|Laut;;Leise;;Schnell;;Langsam|Das Gegenteil ist „piano“, also leise.
+Instrumente|1|Welches Instrument hat schwarze und weiße Tasten?|Klavier;;Geige;;Trompete;;Trommel|Die schwarzen Tasten spielen die Halbtöne dazwischen.||
+Instrumente|1|Womit streicht man über die Saiten einer Geige?|Bogen;;Feder;;Schlägel;;Plektrum|Der Bogen ist meist mit Rosshaar bespannt.||
+Instrumente|1|Welches Instrument schlägt man mit zwei Stöcken?|Trommel;;Harfe;;Flöte;;Orgel|Die Stöcke heißen Schlägel oder Sticks.||
+Instrumente|2|Welches Instrument stammt aus Schottland und hat einen Luftsack?|Dudelsack;;Akkordeon;;Oboe;;Tuba|Der Luftsack sorgt dafür, dass der Ton nicht abreißt.||
+Instrumente|2|Welches Instrument nennt man auch „Schifferklavier“?|Akkordeon;;Orgel;;Mundharmonika;;Cembalo|Es war bei Seeleuten beliebt, weil man es gut mitnehmen konnte.||
+Instrumente|2|Welches Holzblasinstrument gehört zu den höchsten im Orchester?|Piccoloflöte;;Fagott;;Klarinette;;Englischhorn|Die Piccoloflöte klingt eine Oktave höher als die Querflöte.||
+Instrumente|2|Welche dieser Instrumente haben Saiten?|+Harfe;;+Cello;;+Banjo;;-Posaune;;-Klarinette|Posaune und Klarinette sind Blasinstrumente.||
+Instrumente|2|Wie viele Saiten hat ein normaler E-Bass?|Vier;;Sechs;;Acht;;Zwei|Es gibt auch Bässe mit fünf oder sechs Saiten.||
+Instrumente|3|Welches Instrument aus Australien spielt man auf einem ausgehöhlten Baumstamm?|Didgeridoo;;Alphorn;;Panflöte;;Sitar|Die Stämme werden oft von Termiten ausgehöhlt.||
+Instrumente|2|Aus welchem Gebirge kommt das Alphorn?|Alpen;;Anden;;Harz;;Pyrenäen|Hirten verständigten sich damit über weite Strecken.||
+Sänger|1|Welche Gruppe sang „Dancing Queen“?|ABBA;;Queen;;Boney M.;;Roxette|Der Hit der Schweden erschien 1976.||
+Sänger|2|Wer sang „Atemlos durch die Nacht“?|Helene Fischer;;Nena;;Sarah Connor;;Andrea Berg|Geschrieben hat das Lied Kristina Bach.||
+Sänger|2|Welcher Sänger wurde „The King“ des Rock ’n’ Roll genannt?|Elvis Presley;;Michael Jackson;;Chuck Berry;;Johnny Cash|Elvis wohnte in Memphis auf seinem Anwesen Graceland.||
+Sänger|2|Welcher Musiker sang „Über den Wolken“?|Reinhard Mey;;Udo Jürgens;;Herbert Grönemeyer;;Peter Maffay|Das Lied über die Freiheit beim Fliegen erschien 1974.||
+Sänger|2|Welche Band sang „Yellow Submarine“?|The Beatles;;The Rolling Stones;;Queen;;The Beach Boys|Gesungen wurde das Lied vom Schlagzeuger Ringo Starr.||
+Sänger|3|Welche deutsche Band sang „Wind of Change“?|Scorpions;;Rammstein;;Die Toten Hosen;;Kraftwerk|Das Lied mit dem gepfiffenen Anfang gilt als Hymne der Wendezeit.||
+Sänger|2|Aus welchem Land kommt die Sängerin Shakira?|Kolumbien;;Spanien;;Mexiko;;Brasilien|Sie sang 2010 das WM-Lied „Waka Waka“.||
+Komponisten|1|Welcher Komponist war schon als Kind ein berühmtes Wunderkind?|Wolfgang Amadeus Mozart;;Richard Wagner;;Johannes Brahms;;Joseph Haydn|Mozart komponierte schon mit fünf Jahren kleine Stücke.||
+Komponisten|2|Wer komponierte das Musikmärchen „Peter und der Wolf“?|Sergei Prokofjew;;Peter Tschaikowski;;Johann Strauss;;Franz Schubert|Jede Figur wird darin von einem eigenen Instrument gespielt.||
+Komponisten|2|Welches Tier wird in „Peter und der Wolf“ von der Klarinette gespielt?|Katze;;Ente;;Vogel;;Wolf|Die Ente ist die Oboe, der Vogel die Flöte, der Wolf spielt auf drei Hörnern.||
+Komponisten|3|Wer schrieb „Der Karneval der Tiere“?|Camille Saint-Saëns;;Claude Debussy;;Georges Bizet;;Maurice Ravel|Am bekanntesten ist daraus „Der Schwan“ für Cello.||
+Komponisten|2|Welches Ballett von Tschaikowski handelt von verzauberten Vögeln?|Schwanensee;;Der Nussknacker;;Dornröschen;;Der Feuervogel|Die Prinzessin Odette ist darin in einen Schwan verwandelt.||
+Komponisten|3|In welcher Stadt war Johann Sebastian Bach Thomaskantor?|Leipzig;;Dresden;;Weimar;;Halle|Er hatte das Amt von 1723 bis zu seinem Tod 1750.||
+Komponisten|3|Aus welcher deutschen Stadt stammt Georg Friedrich Händel?|Halle (Saale);;Leipzig;;Hamburg;;Eisenach|Händel wurde 1685 geboren und in London berühmt.||
+Musikgeschichte|2|Wer schrieb den Text der deutschen Nationalhymne?|Hoffmann von Fallersleben;;Friedrich Schiller;;Johann Wolfgang von Goethe;;Heinrich Heine|Er dichtete das „Lied der Deutschen“ 1841 auf Helgoland. Die Melodie ist von Joseph Haydn.||
+Musikgeschichte|2|Welche Strophe des „Liedes der Deutschen“ ist die Nationalhymne?|Die dritte;;Die erste;;Die zweite;;Alle drei|Sie beginnt mit „Einigkeit und Recht und Freiheit“.||
+Musikgeschichte|1|Worauf wurde Musik vor der CD vor allem verkauft?|Schallplatte;;USB-Stick;;DVD;;Speicherkarte|Heute werden wieder viele Schallplatten gekauft.||
+Musikgeschichte|3|Wie nannte man die umherziehenden Sänger des Mittelalters, die von der Liebe sangen?|Minnesänger;;Kapellmeister;;Kantoren;;Tenöre|Einer der bekanntesten war Walther von der Vogelweide.||
+Chormusik|1|Wie heißt die tiefste Männerstimme im Chor?|Bass;;Tenor;;Alt;;Sopran|Der Tenor ist die höhere Männerstimme.||
+Chormusik|2|Welche vier Stimmen hat ein gemischter Chor?|Sopran, Alt, Tenor, Bass;;Geige, Bratsche, Cello, Bass;;Hoch, Mittel, Tief, Solo;;Dur, Moll, Forte, Piano|Abgekürzt schreibt man SATB.||
+Musikrichtungen|2|Welche Musikrichtung wurde in den 1970er-Jahren im New Yorker Stadtteil Bronx geboren?|Hip-Hop;;Techno;;Punk;;Swing|DJs verlängerten dort die Rhythmusteile von Platten zum Tanzen.||
+Musikrichtungen|2|Welcher Tanz kommt aus Brasilien und gehört zum Karneval in Rio?|Samba;;Walzer;;Polka;;Tango|Die Sambaschulen proben oft das ganze Jahr.||
+Musikrichtungen|2|Was bedeutet „piano“ in den Noten?|Leise;;Laut;;Schnell;;Langsam|Das Klavier heißt eigentlich Pianoforte, weil es leise und laut spielen kann.||
+Musikrichtungen|2|Was bedeutet „allegro“ in den Noten?|Schnell und lebhaft;;Langsam;;Leise;;Traurig|Das Wort kommt aus dem Italienischen und bedeutet „fröhlich“.||
+Musikrichtungen|1|Wie viele Linien hat ein Notensystem?|Fünf;;Vier;;Sechs;;Drei|Die Noten stehen auf den Linien oder dazwischen.||
+Musikrichtungen|2|Wie nennt man die acht Töne von C bis zum nächsten C?|Oktave;;Quinte;;Terz;;Akkord|Das Wort kommt von „octavus“, lateinisch für „der achte“.||

@@ -58,3 +58,46 @@ Weihnachtsessen|2|Aus welchem Land stammt der Panettone?|Italien;;Portugal;;Grie
 Advent|1|Wie viele Türchen hat ein klassischer Adventskalender?|24;;31;;12;;20|Er zählt die Tage vom 1. bis zum 24. Dezember.
 Weihnachtsbräuche|2|Was schreiben Sternsinger mit Kreide an die Haustür, zum Beispiel für das Jahr 2026?|20*C+M+B*26;;26*A+B+C*20;;20*K+L+M*26;;26*X+M+S*20|C+M+B steht für „Christus mansionem benedicat“: Christus segne dieses Haus.
 Weihnachtsbräuche|1|Der 26. Dezember ist in Deutschland ein gesetzlicher Feiertag.|W|Er heißt Zweiter Weihnachtsfeiertag, der 25. Dezember ist der Erste.
+Weihnachtsgeschichte|1|Worin lag das Jesuskind nach der Geburt?|Krippe;;Bett;;Korb;;Boot|Eine Krippe ist eigentlich ein Futtertrog für Tiere.||
+Weihnachtsgeschichte|1|Wie heißen die Eltern des Jesuskindes?|Maria und Josef;;Adam und Eva;;Anna und Joachim;;Martha und Lukas|Josef war Zimmermann.||
+Weihnachtsgeschichte|1|Was zeigte den Weisen den Weg?|Ein Stern;;Ein Fluss;;Ein Vogel;;Eine Karte|Deshalb steckt auf vielen Weihnachtsbäumen ein Stern.||
+Weihnachtsgeschichte|2|Welche Tiere stehen in vielen Krippen neben Maria und Josef?|Ochse und Esel;;Hund und Katze;;Löwe und Lamm;;Pferd und Huhn|In der Weihnachtsgeschichte der Bibel werden sie gar nicht erwähnt.||
+Weihnachtsgeschichte|2|Wem erschien laut Bibel zuerst der Engel mit der Weihnachtsbotschaft auf dem Feld?|Hirten;;Soldaten;;Fischern;;Königen|Die Hirten hüteten nachts ihre Herde.||
+Weihnachtsgeschichte|2|Wie heißen die Heiligen Drei Könige nach der Überlieferung?|Caspar, Melchior, Balthasar;;Petrus, Paulus, Johannes;;Matthäus, Markus, Lukas;;David, Salomo, Saul|Ihre Gebeine sollen im Kölner Dom liegen.||
+Weihnachtslieder|1|Welches Lied beginnt mit „Schneeflöckchen, …“?|Weißröckchen;;Goldglöckchen;;Tannenzweiglein;;Sternenlicht|„Wann kommst du geschneit?“, geht es weiter.||
+Weihnachtslieder|1|Was sollen die Kinder im Lied „Lasst uns froh und munter sein“ aufstellen?|Teller;;Schuhe;;Baum;;Krippe|„Dann stell ich den Teller auf, Niklaus legt gewiss was drauf.“||
+Weihnachtslieder|2|Was tut der Schnee im Lied „Leise …“?|Er rieselt;;Er fällt;;Er schmilzt;;Er tanzt|Der Text stammt von Eduard Ebel.||
+Weihnachtslieder|2|Was geschieht im Lied „Morgen, Kinder, wird’s was geben“?|Die Kinder freuen sich auf Heiligabend;;Es schneit;;Der Nikolaus schläft;;Ein Schiff kommt|„Einmal werden wir noch wach, heißa, dann ist Weihnachtstag!“||
+Weihnachtslieder|2|Was für ein Fahrzeug kommt „geladen bis an sein höchsten Bord“?|Ein Schiff;;Ein Schlitten;;Ein Wagen;;Ein Zug|„Es kommt ein Schiff, geladen“ ist eines der ältesten Adventslieder.||
+Weihnachtslieder|3|Welcher Reformator schrieb „Vom Himmel hoch, da komm ich her“?|Martin Luther;;Philipp Melanchthon;;Johannes Calvin;;Jan Hus|Er schrieb es für die Bescherung seiner eigenen Kinder.||
+Weihnachtsfilme|1|Welche Farbe hat das Fell vom Grinch?|Grün;;Blau;;Rot;;Gelb|Er wohnt oberhalb des Dorfes Whoville.||
+Weihnachtsfilme|1|Womit wehrt sich Kevin gegen die Einbrecher?|Mit Fallen im Haus;;Mit einem Hund;;Mit der Polizei;;Mit Zauberei|Die beiden Einbrecher heißen Harry und Marv.||
+Weihnachtsfilme|2|Aus wie vielen Nüssen kommen Aschenbrödels Kleider?|Drei;;Zwei;;Fünf;;Sieben|Der Film entstand 1973 in der Tschechoslowakei und der DDR.||
+Weihnachtsfilme|2|Wer schrieb die Geschichte vom Geizhals Scrooge, „A Christmas Carol“?|Charles Dickens;;Mark Twain;;Hans Christian Andersen;;Oscar Wilde|Sie erschien 1843.||
+Weihnachtsfilme|2|Wie viele Geister besuchen Scrooge insgesamt, wenn man Marley mitzählt?|Vier;;Drei;;Zwei;;Sieben|Nach Marley kommen die Geister der vergangenen, gegenwärtigen und künftigen Weihnacht.||
+Weihnachtsessen|1|Womit sticht man Plätzchen aus?|Ausstechform;;Gabel;;Schere;;Löffel|Beliebt sind Sterne, Herzen und Tannenbäume.||
+Weihnachtsessen|2|Welches Essen kommt in Deutschland an Heiligabend am häufigsten auf den Tisch?|Kartoffelsalat mit Würstchen;;Pizza;;Gänsebraten;;Fischstäbchen|In Umfragen liegt das einfache Essen jedes Jahr vorn.||
+Weihnachtsessen|2|Welches Gewürz ist sternförmig?|Sternanis;;Zimt;;Nelke;;Vanille|Es schmeckt nach Lakritz und kommt in Tee und Lebkuchen.||
+Weihnachtsessen|2|Aus welcher Stadt kommen die berühmten Printen?|Aachen;;Nürnberg;;Dresden;;Lübeck|Aachener Printen sind ein besonders kräftiger Lebkuchen.||
+Weihnachtsessen|2|Aus welcher Stadt kommt berühmtes Marzipan?|Lübeck;;Aachen;;Nürnberg;;Leipzig|Der Name „Lübecker Marzipan“ ist in der EU geschützt.||
+Weihnachtsessen|3|Welcher Kuchen in Form eines Baumstamms ist in Frankreich zu Weihnachten beliebt?|Bûche de Noël;;Panettone;;Plumpudding;;Croissant|Er erinnert an das Holzscheit, das früher im Kamin brannte.||
+Weihnachtsmärkte|1|Was trinken Erwachsene auf dem Weihnachtsmarkt oft heiß aus Tassen?|Glühwein;;Limonade;;Eistee;;Bier|Er wird mit Zimt, Nelken und Orange gewürzt.||
+Weihnachtsmärkte|2|Aus welcher Gegend kommen berühmte Schwibbögen und Räuchermännchen?|Erzgebirge;;Schwarzwald;;Allgäu;;Lüneburger Heide|Als es weniger Bergbau gab, lebten dort viele Familien vom Schnitzen.||
+Weihnachtsmärkte|2|Was treibt die Flügel einer Weihnachtspyramide an?|Warme Luft von Kerzen;;Ein Motor;;Wasser;;Wind von draußen|Warme Luft steigt nach oben und dreht das Flügelrad.||
+Weihnachtsbräuche|1|Was hängt man traditionell an den Weihnachtsbaum?|Kugeln;;Schuhe;;Teller;;Bücher|Früher hingen dort Äpfel und Nüsse.||
+Weihnachtsbräuche|1|Wer bringt in vielen Familien Süddeutschlands die Geschenke?|Christkind;;Osterhase;;Zahnfee;;Sandmann|Im Norden kommt meistens der Weihnachtsmann.||
+Weihnachtsbräuche|2|Wann feiert man in Deutschland meistens die Bescherung?|Am 24. Dezember abends;;Am 25. Dezember morgens;;Am 6. Januar;;Am 31. Dezember|In den USA und Großbritannien gibt es Geschenke am Morgen des 25. Dezember.||
+Weihnachtsbräuche|2|Welche Pflanze mit roten Blättern nennt man „Weihnachtsstern“?|Poinsettie;;Rose;;Tulpe;;Mohn|Sie stammt aus Mexiko.||
+Advent|1|Wie viele Adventssonntage gibt es?|Vier;;Drei;;Fünf;;Sechs|Der vierte Advent kann auch auf Heiligabend fallen.||
+Advent|2|Wann ist frühestens der erste Advent?|27. November;;1. Dezember;;20. November;;3. Dezember|Spätestens ist er am 3. Dezember.||
+Advent|1|Was versteckt sich in vielen Adventskalendern?|Schokolade;;Schnee;;Kerzen;;Tannennadeln|Früher waren hinter den Türchen nur kleine Bilder.||
+Nikolaus|1|Welche Farbe hat der Mantel des Nikolaus meistens?|Rot;;Blau;;Grün;;Gelb|Als Bischof trägt er dazu Mitra und Stab.||
+Nikolaus|2|Was hält der Nikolaus als Bischof in der Hand?|Bischofsstab;;Schwert;;Zauberstab;;Angel|Der Stab erinnert an einen Hirtenstab.||
+Weihnachtsmann|1|Womit reist der Weihnachtsmann?|Mit einem Schlitten;;Mit dem Fahrrad;;Mit einem Boot;;Mit einem Ballon|Gezogen wird er von Rentieren.||
+Weihnachtsmann|1|Was ruft der Weihnachtsmann gern?|Ho, ho, ho!;;Hokuspokus!;;Ahoi!;;Kikeriki!|Der Ruf kommt aus den USA.||
+Weihnachtsmann|2|Wer hilft dem Weihnachtsmann beim Basteln der Geschenke?|Wichtel oder Elfen;;Zwerge und Riesen;;Feen und Drachen;;Schneemänner|Die Werkstatt soll am Nordpol stehen.||
+Internationale Weihnachtstraditionen|2|Wie heißt „Frohe Weihnachten“ auf Spanisch?|Feliz Navidad;;Joyeux Noël;;Buon Natale;;God Jul|José Feliciano machte daraus einen Welthit.||
+Internationale Weihnachtstraditionen|2|Wie heißt „Frohe Weihnachten“ auf Französisch?|Joyeux Noël;;Feliz Navidad;;Buon Natale;;Merry Christmas|„Noël“ kommt vom lateinischen Wort für Geburt.||
+Internationale Weihnachtstraditionen|2|Wie heißt „Frohe Weihnachten“ auf Italienisch?|Buon Natale;;Feliz Navidad;;God Jul;;Joyeux Noël|„Natale“ bedeutet Geburt.||
+Internationale Weihnachtstraditionen|2|An welchem Datum feiern viele orthodoxe Christen, zum Beispiel in Serbien, Weihnachten?|7. Januar;;25. Dezember;;6. Dezember;;1. Januar|Ihre Kirche rechnet noch nach dem alten julianischen Kalender.||
+Internationale Weihnachtstraditionen|2|Was ziehen Briten beim Weihnachtsessen gern auseinander, bis es knallt?|Christmas Cracker;;Luftballons;;Feuerwerk;;Papiertüten|Darin stecken eine Papierkrone, ein Witz und ein kleines Geschenk.||

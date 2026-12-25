@@ -14,6 +14,8 @@ export const MODES = {
   survival: { name: 'Überlebensmodus' },
   tournament: { name: 'Turniermodus' },
   race: { name: 'Tierrennen' },
+  maps: { name: 'Landkarten-Jagd', gen: 'maps' },
+  melody: { name: 'Melodien raten', gen: 'melody', preset: { music: 'aus' } },
   sounds: { name: 'Geräusche raten', own: 'audio', force: { public: false } },
   whoami: { name: 'Wer bin ich?', own: 'image', force: { public: false } },
   duel: { name: 'Duellmodus', force: { maxPlayers: 2 } },

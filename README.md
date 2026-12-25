@@ -18,16 +18,18 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 - **Tierrennen:** Die Figuren laufen nach jeder Frage auf einer Rennbahn weiter, am Ende gibt es einen Zieleinlauf
 - **Geräusche raten:** Jeder nimmt in der Lobby Geräusche mit dem Handy auf, die anderen raten
 - **Wer bin ich?:** Jeder zeigt Fotos, die anderen tippen den Namen ein
+- **Landkarten-Jagd:** Flaggen, 294 Landkreise, Flüsse, Meere, Städte und Länder auf der Karte antippen; ein Treffer in der Fläche bringt die volle Punktzahl
+- **Melodien raten:** Lieder in fünf Gruppen, abgespielt auf einem Plattenspieler
 - **Auflösung:** Haben alle geantwortet, erscheint sofort ein Diagramm mit der Anzahl je Antwort und danach die Punkteliste, die Schnellsten zuerst
 - **Spielmodi:** Klassisch, Team, Einzelspieler, Weihnachten, König, Überleben, Turnier, Duell, Lernen, Zufall, Umfrage,
-  Familie, Blitz, Experten
+  Familie, Blitz, Experten, Tierrennen, Geräusche raten, Wer bin ich?, Landkarten-Jagd, Melodien raten
 - **Fragetypen:** Multiple Choice, Richtig/Falsch, Mehrfachauswahl (bis zwölf Antworten), Schätzen mit Zahlenstrahl,
   Rechnen, Fehler finden, Texteingabe, Bild, Bild erkennen, Karte mit Entfernung, Audio, Video, Umfrage, Wortwolke, offene
   Frage, Skala, Folie, Entscheidung; jede wertbare Frage auch als Bonusfrage
 - **Puzzles:** Buchstabenpuzzle, Buchstabieren, Satz bauen, Lückentext, Kreuzworträtsel, Bilderpuzzle, Memory, Gedächtnis,
   Zeitstrahl, Sortieren, Zahlen sortieren, Verbinden, Flaggenpuzzle
 - **Quiz-Editor** mit automatischer Speicherung, Vorschau, Vorlagen, Import und Export (JSON, CSV)
-- **622 Fragen** in 10 Kategorien und 19 fertige Quizze, dazu Zufallsquizze
+- **2.272 Fragen** in 10 Kategorien: 1.046 geschriebene Wissensfragen, dazu Karten-, Flaggen-, Lieder- und Puzzlefragen; 23 fertige Quizze, die bei jedem Spiel neue Fragen ziehen
 - 17 bewegte Spielwelten, Grafikstufen von Niedrig bis Ultra, reduzierte Bewegung, größere Schrift, stärkerer Kontrast
 - eigene Musik und Klänge, Siegerehrung, Auszeichnungen, Statistik, Verlauf mit CSV-Export
 - Freiwillige Konten und ein Administrationsbereich

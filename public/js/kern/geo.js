@@ -4,6 +4,10 @@ export const MAPS = {
   welt: { file: 'countries-110m', box: [-170, -56, 190, 80], w: 1600, merc: false },
   europa: { file: 'countries-50m', box: [-25, 34, 45, 71.5], w: 1400, merc: true },
   deutschland: { file: 'countries-10m', box: [4.8, 47, 16.2, 55.3], w: 1100, merc: true },
+  kreise: { box: [5.6, 47.2, 15.3, 55.1], w: 1100, merc: true },
+  flussde: { box: [4.8, 47, 16.2, 55.3], w: 1100, merc: true },
+  flusseu: { box: [-25, 34, 45, 71.5], w: 1400, merc: true },
+  flusswelt: { box: [-170, -56, 190, 80], w: 1600, merc: false },
 };
 for (const m of Object.values(MAPS)) {
   const [x0, y0, x1, y1] = m.box; m.y = m.merc ? merc : l => l; m.k = m.w / (x1 - x0); m.ky = m.merc ? m.k * 180 / Math.PI : m.k * 1.15;

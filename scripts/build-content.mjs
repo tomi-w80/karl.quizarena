@@ -5,6 +5,11 @@ import { feature } from 'topojson-client';
 import { parseFile } from '../content/parse.mjs';
 import { MAPS } from '../core/geo.js';
 import { schaetzen, puzzle, orte } from '../content/puzzles.mjs';
+import { raetselkiste, schaetzfragen } from '../content/puzzles2.mjs';
+import { laender, zwillinge } from '../content/laender.mjs';
+import { fluesse, meere, staedte } from '../content/erdkunde.mjs';
+import { lieder } from '../content/melodien.mjs';
+import AREAS from '../core/areas.js';
 import { sanitizeQuestion, sanitizeQuiz, problem } from '../core/questions.js';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), P = (...a) => path.join(root, ...a), out = P('public/assets');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'qa-')); process.on('exit', () => fs.rmSync(tmp, { recursive: true, force: true }));
@@ -13,6 +18,7 @@ for (const f of ['unbounded', 'figtree']) fs.copyFileSync(P(`node_modules/@fonts
 
 // ---- Karten (Natural Earth, gemeinfrei) in Mercator- bzw. Plattkartenprojektion ----
 for (const [name, m] of Object.entries(MAPS)) {
+  if (!m.file) continue; // Landkreise und Flüsse: scripts/build-maps.mjs
   const [x0, y0, x1, y1] = m.box, { k, ky, Y1 } = m;
   const topo = JSON.parse(fs.readFileSync(P(`node_modules/world-atlas/${m.file}.json`))), fc = feature(topo, topo.objects.countries); let d = '', de = '';
   for (const f of fc.features) for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) {
@@ -29,17 +35,18 @@ for (const [name, m] of Object.entries(MAPS)) {
 // Vereinfachte Landflächen für den drehenden Globus der Geografiewelt
 { const topo = JSON.parse(fs.readFileSync(P('node_modules/world-atlas/land-110m.json'))), rings = []; for (const f of feature(topo, topo.objects.land).features) for (const poly of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) { const r = [], src = poly[0]; for (const p of src) { const l = r.at(-1); if (!l || Math.hypot((p[0] - l[0]) * Math.cos(p[1] * Math.PI / 180), p[1] - l[1]) > 2.2) r.push(p.map(Math.round)); } if (r.length > 4) rings.push(r.flat()); }
   fs.writeFileSync(P('public/js/land.js'), `// Erzeugt durch scripts/build-content.mjs aus Natural Earth (gemeinfrei)\nexport default ${JSON.stringify(rings)};\n`); }
-const loc = (map, text, lon, lat, r, difficulty, explanation, sub = 'Karte') => { const m = MAPS[map], [x, y] = m.at(lon, lat); return { type: 'map', category: 'geografie', sub, difficulty, time: 30, text, image: `/assets/maps/${map}.svg`, target: { x: x / m.w, y: y / m.h, r, ar: m.w / m.h }, explanation }; };
+const KM = { welt: 4000, europa: 1200, deutschland: 300, kreise: 300, flussde: 300, flusseu: 1000, flusswelt: 3000 };
+const loc = (map, text, lon, lat, r, difficulty, explanation, sub = /^Wo liegt /.test(text) ? 'Städte auf der Karte' : 'Karte', area) => { const m = MAPS[map], [x, y] = m.at(lon, lat); return { type: 'map', category: 'geografie', sub, difficulty, time: 30, text, image: `/assets/maps/${map}.svg`, target: { x: x / m.w, y: y / m.h, r, ar: m.w / m.h }, explanation, ...(area ? { area, maxKm: KM[map] } : {}) }; };
 const maps = [
   loc('welt', 'Wo befindet sich der Mount Everest?', 86.9, 28, .045, 2, 'Der Mount Everest liegt im Himalaya an der Grenze zwischen Nepal und China (Tibet).'),
-  loc('welt', 'Markiere Madagaskar.', 46.8, -19, .035, 1, 'Madagaskar liegt vor der Südostküste Afrikas und ist die viertgrößte Insel der Welt.'),
-  loc('welt', 'Markiere Neuseeland.', 172.5, -41.5, .04, 1, 'Neuseeland liegt rund 2.000 Kilometer südöstlich von Australien.'),
-  loc('welt', 'Markiere Japan.', 138, 37, .04, 1, 'Japan besteht aus vier großen und Tausenden kleinen Inseln.'),
+  loc('welt', 'Markiere Madagaskar.', 46.8, -19, .035, 1, 'Madagaskar liegt vor der Südostküste Afrikas und ist die viertgrößte Insel der Welt.', 'Länder auf der Karte', 'land:mg'),
+  loc('welt', 'Markiere Neuseeland.', 172.5, -41.5, .04, 1, 'Neuseeland liegt rund 2.000 Kilometer südöstlich von Australien.', 'Länder auf der Karte', 'land:nz'),
+  loc('welt', 'Markiere Japan.', 138, 37, .04, 1, 'Japan besteht aus vier großen und Tausenden kleinen Inseln.', 'Länder auf der Karte', 'land:jp'),
   loc('welt', 'Wo mündet der Amazonas ins Meer?', -50, 0, .045, 2, 'Der Amazonas mündet im Norden Brasiliens nahe dem Äquator in den Atlantik.'),
   loc('welt', 'Wo liegt Kapstadt?', 18.4, -33.9, .035, 2, 'Kapstadt liegt am südwestlichen Ende Afrikas.'),
-  loc('europa', 'Markiere Frankreich.', 2.5, 46.6, .085, 1, 'Frankreich reicht vom Ärmelkanal bis zum Mittelmeer.'),
+  loc('europa', 'Markiere Frankreich.', 2.5, 46.6, .085, 1, 'Frankreich reicht vom Ärmelkanal bis zum Mittelmeer.', 'Länder auf der Karte', 'land:fr'),
   loc('europa', 'Wo lag das historische Königreich Böhmen?', 14.6, 49.9, .05, 3, 'Das Königreich Böhmen lag im westlichen Teil des heutigen Tschechien; sein Zentrum war Prag.', 'Historische Karten'),
-  loc('europa', 'Markiere Island.', -18.8, 65, .06, 1, 'Island liegt knapp südlich des Polarkreises im Nordatlantik.'),
+  loc('europa', 'Markiere Island.', -18.8, 65, .06, 1, 'Island liegt knapp südlich des Polarkreises im Nordatlantik.', 'Länder auf der Karte', 'land:is'),
   loc('europa', 'Wo liegt Rom?', 12.5, 41.9, .035, 1, 'Rom liegt in Mittelitalien, nahe der Westküste am Fluss Tiber.'),
   loc('europa', 'Wo liegt Athen?', 23.7, 38, .035, 2, 'Athen liegt auf der Halbinsel Attika im Südosten Griechenlands.'),
   loc('europa', 'Wo liegt Lissabon?', -9.1, 38.7, .035, 2, 'Lissabon liegt an der Mündung des Tejo in den Atlantik.'),
@@ -58,15 +65,22 @@ const TUNES = {
   'fuer-elise': [150, 'E5 .5 D#5 .5 E5 .5 D#5 .5 E5 .5 B4 .5 D5 .5 C5 .5 A4 1.5 C4 .5 E4 .5 A4 .5 B4 1.5 E4 .5 G#4 .5 B4 .5 C5 1.5 E4 .5 E5 .5 D#5 .5 E5 .5 D#5 .5 E5 .5 B4 .5 D5 .5 C5 .5 A4 2'],
   'bruder-jakob': [130, 'C4 1 D4 1 E4 1 C4 1 C4 1 D4 1 E4 1 C4 1 E4 1 F4 1 G4 2 E4 1 F4 1 G4 2 G4 .5 A4 .5 G4 .5 F4 .5 E4 1 C4 1 G4 .5 A4 .5 G4 .5 F4 .5 E4 1 C4 1 C4 1 G3 1 C4 2 C4 1 G3 1 C4 2'],
 };
-for (const [name, [bpm, s]] of Object.entries(TUNES)) {
-  const f = path.join(tmp, name + '.mp3');
-  const t = s.split(' '), R = 44100, notes = []; let at = .1; for (let i = 0; i < t.length; i += 2) { const d = +t[i + 1] * 60 / bpm; notes.push([at, d, freq(t[i])]); at += d; }
-  const buf = new Float32Array(Math.ceil((at + 1) * R));
-  for (const [a, d, fr] of notes) for (let i = 0, n = (d + .6) * R; i < n; i++) { const x = i / R, e = Math.min(1, x / .005) * Math.exp(-2.6 * x) * (x > d ? Math.exp(-9 * (x - d)) : 1); buf[Math.floor(a * R) + i] += e * .28 * (Math.sin(2 * Math.PI * fr * x) + .4 * Math.sin(4 * Math.PI * fr * x) * Math.exp(-3 * x) + .25 * Math.sin(8 * Math.PI * fr * x) * Math.exp(-7 * x)); }
+// Drei Klangfarben: Spieluhr für Kinderlieder, Orgelpfeifen für Volkslieder, Klavier für alles andere, Glocken zu Weihnachten
+const VOICE = { klavier: [[1, 1, 2.6], [2, .4, 5.6], [4, .25, 9.6]], spieluhr: [[1, 1, 3], [3, .3, 7], [6.27, .12, 14]], pfeife: [[1, 1, .5], [2, .28, .6], [3, .16, .7], [4, .06, 1]], glocken: [[1, 1, 2], [2, .5, 3], [2.76, .22, 5], [5.4, .1, 9]] };
+function render(name, notes, voice) {
+  const R = 44100, end = Math.max(...notes.map(([a, d]) => a + d)), buf = new Float32Array(Math.ceil((end + 1) * R)), f = path.join(tmp, name + '.mp3');
+  for (const [a, d, fr] of notes) for (let i = 0, n = (d + .6) * R; i < n; i++) { const x = i / R, e = Math.min(1, x / (voice === 'pfeife' ? .025 : .005)) * (x > d ? Math.exp(-(voice === 'pfeife' ? 22 : 9) * (x - d)) : 1); let v = 0; for (const [h, g, k] of VOICE[voice]) v += g * Math.exp(-k * x) * Math.sin(2 * Math.PI * fr * h * x); buf[Math.floor(a * R) + i] += e * (voice === 'pfeife' ? .22 : .28) * v; }
   const pcm = Buffer.alloc(buf.length * 2); buf.forEach((v, i) => pcm.writeInt16LE(Math.max(-1, Math.min(1, v)) * 32000, i * 2));
-  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 's16le', '-ar', String(R), '-ac', '1', '-i', '-', '-b:a', '96k', f], { input: pcm });
+  execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-f', 's16le', '-ar', String(R), '-ac', '1', '-i', '-', '-map_metadata', '-1', '-b:a', '64k', f], { input: pcm }); return end;
 }
-const tune = (file, options, difficulty, explanation, category = 'musik', sub = 'Melodien erkennen') => ({ type: 'audio', category, sub, difficulty, time: 30, text: category === 'weihnachten' ? 'Welches Weihnachtslied ist das?' : 'Welche Melodie ist das?', audio: `/assets/audio/${file}.mp3`, options, correct: [0], explanation });
+for (const [name, [bpm, s]] of Object.entries(TUNES)) { const t = s.split(' '), notes = []; let at = .1; for (let i = 0; i < t.length; i += 2) { const d = +t[i + 1] * 60 / bpm; notes.push([at, d, freq(t[i])]); at += d; } render(name, notes, 'klavier'); }
+const FARBE = { kinder: 'spieluhr', volk: 'pfeife', xmas: 'glocken', klassik: 'klavier', welt: 'klavier' }, laengen = [];
+for (const [name, , tempo, gruppe, , tr, noten] of lieder) {
+  const notes = []; let at = .1; for (const n of noten.split(' ')) { const m = /^([\^_]?)([A-Ga-gz])(,?)(\d*)$/.exec(n); if (!m) throw new Error(`${name}: Note ${n}`); const d = +(m[4] || 1) * 60 / tempo; if (m[2] !== 'z') notes.push([at, d, 440 * 2 ** ((N[m[2].toUpperCase()] + 60 - 69 + (/[a-g]/.test(m[2]) ? 12 : 0) - (m[3] ? 12 : 0) + (m[1] === '^' ? 1 : m[1] === '_' ? -1 : 0) + tr) / 12)]); at += d; }
+  laengen.push([name, Math.round(render(name, notes, FARBE[gruppe]) * 10) / 10]);
+}
+console.log('Lieder:', laengen.map(l => l.join(' ')).join(', '));
+const tune = (file, options, difficulty, explanation, category = 'musik', sub = category === 'weihnachten' ? 'Weihnachtslieder erkennen' : /ode|elise/.test(file) ? 'Klassik erkennen' : 'Kinderlieder erkennen') => ({ type: 'audio', category, sub, difficulty, time: 30, text: category === 'weihnachten' ? 'Welches Weihnachtslied ist das?' : 'Welche Melodie ist das?', audio: `/assets/audio/${file}.mp3`, options, correct: [0], explanation });
 const tunes = [
   tune('jingle-bells', ['Jingle Bells', 'O du fröhliche', 'Kling, Glöckchen, klingelingeling', 'Süßer die Glocken nie klingen'], 1, '„Jingle Bells“ schrieb James Lord Pierpont; das Lied erschien 1857.', 'weihnachten'),
   tune('stille-nacht', ['Stille Nacht, heilige Nacht', 'Leise rieselt der Schnee', 'Es ist ein Ros entsprungen', 'Ihr Kinderlein, kommet'], 1, 'Das Lied erklang erstmals an Heiligabend 1818 in Oberndorf bei Salzburg.', 'weihnachten'),
@@ -75,45 +89,89 @@ const tunes = [
   tune('fuer-elise', ['Für Elise', 'Mondscheinsonate', 'Türkischer Marsch', 'Träumerei'], 2, 'Beethoven schrieb das Klavierstück um 1810; veröffentlicht wurde es erst 1867.'),
   tune('bruder-jakob', ['Bruder Jakob', 'Alle meine Entchen', 'Hänschen klein', 'Fuchs, du hast die Gans gestohlen'], 1, 'Das französische Original heißt „Frère Jacques“ und wird gern als Kanon gesungen.'),
 ];
+const GRUPPE = { kinder: ['musik', 'Kinderlieder erkennen'], volk: ['musik', 'Volkslieder erkennen'], xmas: ['weihnachten', 'Weihnachtslieder erkennen'], klassik: ['musik', 'Klassik erkennen'], welt: ['musik', 'Lieder der Welt erkennen'] };
+// Falsche Antworten: immer dieselbe Auswahl für dieselbe Frage, damit sich der Fragenstand nicht bei jedem Bau ändert
+const misch = (key, list) => list.map(x => [createHash('md5').update(key + JSON.stringify(x)).digest('hex'), x]).sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1]);
+const titel = g => [...lieder.filter(l => l[3] === g).map(l => l[1]), ...tunes.filter(t => t.sub === GRUPPE[g][1]).map(t => t.options[0])];
+const lied = lieder.map(([file, name, , g, d, , , expl]) => ({ ...tune(file, [name, ...misch(file, titel(g).filter(t => t !== name)).slice(0, 3)], d, expl, ...GRUPPE[g]), id: 'lied-' + file }));
+// ---- Erdkunde aus Listen: Hauptstädte, Flaggen und alles, was man auf der Karte antippt ----
+const nah = (l, n, tabu = () => false) => misch(l.iso + n, laender.filter(x => x !== l && x.teil === l.teil && !tabu(x))).sort((a, b) => Math.abs(a.d - l.d) - Math.abs(b.d - l.d)).slice(0, 7), drei = (l, n, tabu) => misch(n + l.iso, nah(l, n, tabu)).slice(0, 3);
+const geo = (id, sub, difficulty, q) => ({ id, category: 'geografie', sub, difficulty, ...(q.options ? { correct: [0] } : {}), ...q }), tipp = (id, sub, d, area, text, explanation, x = {}) => geo(id, sub, d, { type: 'map', time: 30, text, image: `/assets/maps/${AREAS[area].map}.svg`, area, maxKm: KM[AREAS[area].map], explanation, ...x });
+const erde = [];
+for (const l of laender) {
+  const zw = x => zwillinge.some(p => p.includes(l.iso) && p.includes(x.iso)), flag = `/assets/flags/${l.iso}.svg`, stadt = l.hauptstadt, eigen = stadt.includes(l.name.slice(0, 5));
+  if (!eigen) erde.push(geo('hs-' + l.iso, 'Hauptstädte', l.d, { type: 'choice', text: `Wie heißt die Hauptstadt ${l.von}?`, options: [stadt, ...drei(l, 'hs').map(x => x.hauptstadt)], explanation: `${stadt} ist die Hauptstadt ${l.von}.` }), geo('hl-' + l.iso, 'Hauptstädte', l.d, { type: 'choice', text: `Zu welchem Land gehört die Hauptstadt ${stadt}?`, options: [l.name, ...drei(l, 'hl').map(x => x.name)], explanation: `${stadt} ist die Hauptstadt ${l.von}.` }));
+  erde.push(geo('fl-' + l.iso, 'Flaggen', l.d, { type: 'choice', image: flag, text: 'Zu welchem Land gehört diese Flagge?', options: [l.name, ...drei(l, 'fl', zw).map(x => x.name)], explanation: `Das ist die Flagge ${l.von}.` }));
+  if (AREAS['land:' + l.iso]) erde.push(tipp('fk-' + l.iso, 'Flagge und Karte', l.d, 'land:' + l.iso, 'Zu welchem Land gehört diese Flagge? Tippe auf das Land.', `Das ist die Flagge ${l.von}. Die Hauptstadt heißt ${stadt}.`, { pic: flag }), tipp('lk-' + l.iso, 'Länder auf der Karte', l.d, 'land:' + l.iso, `Finde das Land: ${l.name}`, `Die Hauptstadt ${l.von} heißt ${stadt}.`));
+}
+for (const [key, a] of Object.entries(AREAS)) {
+  const [art, slug] = [key.slice(0, key.indexOf(':')), key.slice(key.indexOf(':') + 1)];
+  if (art === 'kreis') {
+    const der = /kreis$|Kreis( |$)|^(Rhein-Kreis|Eifelkreis|Altmarkkreis)/.test(a.name), n = /^(Region|Städteregion) /.test(a.name) ? 'die ' + a.name : /^Regionalverband/.test(a.name) ? 'der ' + a.name : der ? 'der ' + a.name : ['Nordrhein-Westfalen', 'Schleswig-Holstein'].includes(a.in) ? 'der Kreis ' + a.name : 'der Landkreis ' + a.name;
+    const xs = [...a.d.matchAll(/[ML]([-\d.]+) ([-\d.]+)/g)].map(m => [+m[1], +m[2]]), g = (Math.max(...xs.map(p => p[0])) - Math.min(...xs.map(p => p[0]))) * (Math.max(...xs.map(p => p[1])) - Math.min(...xs.map(p => p[1])));
+    erde.push(tipp('kr-' + slug, 'Landkreise auf der Karte', g > 9000 ? 2 : 3, key, `Wo liegt ${n}?`, `${n[0].toUpperCase() + n.slice(1)} liegt ${a.in === 'Saarland' ? 'im Saarland' : 'in ' + a.in}.`));
+  } else if (art === 'fluss') { const f = fluesse[a.name]; if (a.name === 'Sankt-Lorenz-Strom') continue; if (!f) { console.error('Fluss ohne Text', a.name); process.exitCode = 1; continue; } erde.push(tipp(`fs-${slug}`, 'Flüsse auf der Karte', +f[1], key, `Wo fließt ${f[0]}? Tippe auf den Fluss.`, f[2])); }
+  else if (art === 'meer') { const f = meere[a.name]; if (!f) { console.error('Meer ohne Text', a.name); process.exitCode = 1; continue; } erde.push(tipp(`me-${slug}`, 'Meere auf der Karte', +f[1], key, `Zeige ${f[0]}.`, f[2])); }
+}
+staedte.forEach(([map, name, lon, lat, d, expl], i) => erde.push({ ...loc(map, `Wo liegt ${name}?`, +lon, +lat, .03, +d, expl), distance: true, maxKm: KM[map], id: 'st-' + map + i }));
 // ---- Bibliothek ----
 const categories = [['weihnachten', 'Weihnachten', '🎄'], ['geografie', 'Geografie', '🌍'], ['geschichte', 'Geschichte', '🏛️'], ['allgemeinwissen', 'Allgemeinwissen', '💡'], ['tiere', 'Tiere und Natur', '🐾'], ['musik', 'Musik', '🎵'], ['filme', 'Filme und Serien', '🎬'], ['naturwissenschaften', 'Naturwissenschaften', '🔬'], ['sport', 'Sport', '⚽'], ['raetsel', 'Rätsel und Spaß', '🧩']].map(([id, name, icon]) => ({ id, name, icon }));
 const library = []; let bad = 0;
 const push = (q, id) => { const time = q.time || ({ order: 45, text: 40, multi: 30, estimate: 30 }[q.type] || 20) + (q.text.length > 110 ? 10 : 0); const z = { ...sanitizeQuestion({ partial: q.type === 'order' || q.type === 'multi', ...q, time }), id }, p = problem(z); if (p) { bad++; console.error('FEHLER', id, p, q.text); } library.push(z); if (z.image && !fs.existsSync(P('public' + z.image)) && !z.image.includes('/flags/')) { bad++; console.error('Bild fehlt', z.image); } return z; };
 for (const { id } of categories) { const { out: qs, errors } = parseFile(P(`content/${id}.txt`)); errors.forEach(e => { bad++; console.error(id, e); }); qs.forEach((q, i) => push(q, id.slice(0, 6) + String(i + 1).padStart(3, '0'))); console.log(id, qs.length); }
 const base = library.length; maps.forEach((q, i) => push(q, 'karte' + String(i + 1).padStart(3, '0'))); tunes.forEach((q, i) => push(q, 'melodie' + String(i + 1).padStart(3, '0')));
+// Doppelte auslassen: gleicher Fragetext mit gleicher Lösung
+const kern = q => JSON.stringify([q.type === 'map' && !q.area ? 'ort' : q.type, q.text.replace(/^Markiere |^Finde das Land: |\.$/g, ''), q.image && q.image.includes('/flags/') ? q.image : '', q.pic || '', q.type === 'memory' || q.type === 'connect' ? q.pairs : q.type === 'timeline' ? q.events : q.options?.[0]?.text || q.sentence || q.statement || q.expr || q.items || q.colors || q.word || '']), da = new Set(library.map(kern));
+const flaggen = new Set(library.filter(q => q.type !== 'map' && q.image?.includes('/flags/')).map(q => q.image));
+const dazu = ({ id, ...q }) => { const p = sanitizeQuestion(q), k = kern(p); if (da.has(k) || id.startsWith('fl-') && flaggen.has(q.image)) return; da.add(k); push(q, id); };
+lied.forEach(dazu); erde.forEach(dazu);
+orte.forEach((q, i) => q.type === 'map' && dazu({ ...q, category: 'geografie', sub: /Everest/.test(q.text) ? 'Karte' : 'Städte auf der Karte', difficulty: 2, id: 'or-' + i }));
+[...schaetzen.filter(q => q.type === 'estimate').map(q => ({ sub: 'Schätzfragen', difficulty: 2, ...q })), ...schaetzfragen].forEach((q, i) => dazu({ ...q, bonus: false, id: 'sf-' + i }));
+const FEST = ['jigsaw', 'cloze', 'crossword', 'numsort', 'map']; [...puzzle.filter(q => !FEST.includes(q.type) && !q.place).map(q => ({ category: { timeline: 'geschichte', memory: 'geografie', letters: 'geografie', error: 'geografie', connect: 'allgemeinwissen', spell: 'musik' }[q.type] || 'raetsel', sub: 'Puzzles', difficulty: 2, ...q })), ...raetselkiste].forEach((q, i) => dazu({ ...q, id: 'pz-' + i }));
 // Neutrale Dateinamen: Die Adresse eines Bildes oder Klangs darf die Lösung nicht verraten.
 const hide = n => createHash('sha256').update('quizarena:' + n).digest('hex').slice(0, 12);
 for (const d of ['flags', 'audio']) for (const f of fs.readdirSync(path.join(out, d))) fs.rmSync(path.join(out, d, f));
 for (const q of library) {
-  const m = q.image?.match(/flags\/(.+)\.svg/), a = q.audio?.match(/audio\/(.+)\.mp3/);
-  if (m) { q.image = `/assets/flags/${hide(m[1])}.svg`; fs.writeFileSync(P('public' + q.image), fs.readFileSync(P(`node_modules/flag-icons/flags/4x3/${m[1]}.svg`), 'utf8').replace(/ id="flag-icons-[a-z-]+"/, '')); }
+  const m = (q.pic || q.image)?.match(/flags\/(.+)\.svg/), a = q.audio?.match(/audio\/(.+)\.mp3/);
+  if (m) { const u = `/assets/flags/${hide(m[1])}.svg`; if (q.pic) q.pic = u; else q.image = u; fs.writeFileSync(P('public' + u), fs.readFileSync(P(`node_modules/flag-icons/flags/4x3/${m[1]}.svg`), 'utf8').replace(/ id="flag-icons-[a-z-]+"/, '')); }
   if (a) { q.audio = `/assets/audio/${hide(a[1])}.mp3`; fs.copyFileSync(path.join(tmp, a[1] + '.mp3'), P('public' + q.audio)); }
 }
 // ---- Vorgefertigte Quizze ----
-const by = (cat, f = () => true) => library.filter(q => q.category === cat && f(q)), spread = (l, n) => l.filter((_, i) => Math.floor(i * n / l.length) !== Math.floor((i - 1) * n / l.length)).slice(0, n), std = q => !['map', 'audio'].includes(q.type);
+// pool beschreibt, woraus der Server bei jedem Spiel neu zieht; die mitgelieferten Fragen sind nur ein Beispiel für die Vorschau.
+const flagge = q => (q.image || '').includes('/flags/'), ART = { std: q => !['map', 'audio'].includes(q.type) && !flagge(q), flag: q => q.type !== 'map' && flagge(q), map: q => q.type === 'map', audio: q => q.type === 'audio' };
+const passt = p => q => (!p.cat || p.cat.includes(q.category)) && (!p.sub || p.sub.includes(q.sub)) && !(p.not || []).includes(q.sub) && (!p.types || p.types.includes(q.type)) && (!p.kind || ART[p.kind](q)) && (!p.diff || q.difficulty === p.diff);
 const quizzes = [], quiz = (id, title, description, category, theme, questions, x = {}) => quizzes.push({ id, ...sanitizeQuiz({ title, description, category, theme, language: 'de', difficulty: 2, audience: 'Alle', ...x, questions }) });
-const xm = by('weihnachten', std);
-quiz('start-familienweihnacht', 'Das große Familien-Weihnachtsquiz', 'Wissen, Melodien, Umfragen und eine Wortwolke: der fertige Quizabend für die ganze Familie.', 'weihnachten', 'weihnachten', [
+const frisch = (id, title, description, category, theme, picks, { plan, time, keep, ...x } = {}) => {
+  const got = picks.map(p => { const l = library.filter(passt(p)); if (l.length < p.n * 2) { bad++; console.error('Vorrat zu klein', id, l.length, p); } return misch(id, l.map(q => q.id)).slice(0, p.n).map(i => library.find(q => q.id === i)); });
+  const fest = plan ? plan.map(x => typeof x === 'number' ? got[x].shift() : x) : got.flat(); quiz(id, title, description, category, theme, time ? fest.map(q => ({ ...q, time })) : fest, x); quizzes.at(-1).pool = { picks, ...(plan ? { plan: plan.map(x => typeof x === 'number' ? x : sanitizeQuestion(x)) } : {}), ...(time ? { time } : {}), ...(keep ? { keep } : {}) };
+};
+const XL = 'Weihnachtslieder erkennen', LIED = ['Kinderlieder erkennen', 'Volkslieder erkennen', 'Klassik erkennen', 'Lieder der Welt erkennen', XL];
+frisch('start-familienweihnacht', 'Das große Familien-Weihnachtsquiz', 'Wissen, Melodien, Umfragen und eine Wortwolke: der fertige Quizabend für die ganze Familie.', 'weihnachten', 'weihnachten', [{ n: 5, cat: ['weihnachten'], kind: 'std', diff: 1 }, { n: 5, cat: ['weihnachten'], kind: 'std', diff: 2 }, { n: 3, cat: ['weihnachten'], sub: [XL] }, { n: 1, cat: ['weihnachten'], kind: 'std', diff: 3 }], { audience: 'Familien', difficulty: 1, plan: [
   { type: 'slide', text: 'Willkommen zum Weihnachtsquiz!', body: 'Haltet eure Handys bereit. Schnelle richtige Antworten bringen die meisten Punkte.' },
   { type: 'poll', text: 'Was ist euer Lieblingsweihnachtsessen?', options: ['Kartoffelsalat und Würstchen', 'Weihnachtsgans', 'Raclette', 'Fondue'], time: 30 },
-  ...spread(xm.filter(q => q.difficulty === 1), 5), library.find(q => q.id === 'melodie001'), { type: 'wordcloud', text: 'Was verbindet ihr mit Weihnachten?', time: 45 }, ...spread(xm.filter(q => q.difficulty === 2), 5), library.find(q => q.id === 'melodie002'),
-  { type: 'decision', text: 'Würdest du lieber beim Weihnachtsmann in der Werkstatt arbeiten oder seinen Schlitten fliegen?', options: ['In der Werkstatt', 'Den Schlitten fliegen'], time: 20 }, library.find(q => q.id === 'melodie003'), { ...xm.filter(q => q.difficulty === 3).at(-1), bonus: true }, { type: 'scale', text: 'Wie weihnachtlich ist euch gerade zumute?', max: 10, minLabel: 'Gar nicht', maxLabel: 'Sehr', time: 30 }], { audience: 'Familien', difficulty: 1 });
-quiz('start-neu3', 'Frisch gemischt', '20 neue Fragen aus allen Kategorien.', 'gemischt', 'standard', categories.flatMap(({ id }) => { const l = by(id, std).slice(-10); return [l[0], l[5]]; }), { difficulty: 1 });
-quiz('start-puzzle', 'Der große Puzzle-Abend', 'Buchstaben, Bilder, Memory, Zeitstrahl und mehr: alle neuen Aufgaben in einem Quiz.', 'gemischt', 'standard', puzzle);
-quiz('start-schaetzen', 'Gut geschätzt!', 'Jahreszahlen, Höhen, Längen und Flächen. Wer am nächsten dran ist, gewinnt.', 'allgemeinwissen', 'geschichte', schaetzen);
-quiz('start-orte', 'Triff den Ort', 'Je näher am Ziel, desto mehr Punkte.', 'geografie', 'weltreise', orte);
-quiz('start-weihnachten', 'Weihnachten rund um die Welt', 'Bräuche, Lieder, Filme und Geschichten zum Fest.', 'weihnachten', 'weihnachten', spread(xm, 20));
-quiz('start-geografie', 'Einmal um die Erde', 'Hauptstädte, Flüsse, Gebirge und Rekorde.', 'geografie', 'weltreise', spread(by('geografie', q => std(q) && !q.image), 20));
-quiz('start-flaggen', 'Flaggen erkennen', 'Welche Flagge gehört zu welchem Land?', 'geografie', 'weltreise', by('geografie', q => std(q) && q.image));
-quiz('start-karten', 'Wo liegt das?', 'Tippe auf die Karte: Welt, Europa und Deutschland.', 'geografie', 'weltreise', by('geografie', q => q.type === 'map'));
-quiz('start-geschichte', 'Zeitreise durch die Geschichte', 'Von den Pyramiden bis zur Wiedervereinigung.', 'geschichte', 'mittelalter', spread(by('geschichte'), 20));
-quiz('start-allgemein', 'Allgemeinwissen querbeet', 'Ein bisschen von allem für gemischte Runden.', 'allgemeinwissen', 'standard', spread(by('allgemeinwissen'), 20));
-quiz('start-tiere', 'Tierisch gut', 'Haustiere, Wildtiere, Wälder und Meere.', 'tiere', 'dschungel', spread(by('tiere'), 20));
-quiz('start-musik', 'Ohren auf: das Musikquiz', 'Instrumente, Komponisten und Melodien zum Erkennen.', 'musik', 'neon', [...spread(by('musik', std), 12), ...by('musik', q => q.type === 'audio')]);
-quiz('start-filme', 'Film ab!', 'Zeichentrick, Serien und große Rollen.', 'filme', 'dunkel', spread(by('filme'), 15));
-quiz('start-natur', 'Labor und Sternwarte', 'Physik, Chemie, Biologie und Astronomie.', 'naturwissenschaften', 'weltraum', spread(by('naturwissenschaften'), 15));
-quiz('start-sport', 'Anpfiff', 'Fußball, Olympia und Rekorde.', 'sport', 'sommer', spread(by('sport'), 15));
-quiz('start-raetsel', 'Knobelabend', 'Scherzfragen, Logik und Wortspiele.', 'raetsel', 'koenigreich', spread(by('raetsel'), 15).map(q => ({ ...q, time: 60 })));
+  0, 0, 0, 0, 0, 2, { type: 'wordcloud', text: 'Was verbindet ihr mit Weihnachten?', time: 45 }, 1, 1, 1, 1, 1, 2,
+  { type: 'decision', text: 'Würdest du lieber beim Weihnachtsmann in der Werkstatt arbeiten oder seinen Schlitten fliegen?', options: ['In der Werkstatt', 'Den Schlitten fliegen'], time: 20 }, 2, 3, { type: 'scale', text: 'Wie weihnachtlich ist euch gerade zumute?', max: 10, minLabel: 'Gar nicht', maxLabel: 'Sehr', time: 30 }] });
+frisch('start-neu3', 'Frisch gemischt', '20 Fragen aus allen Kategorien.', 'gemischt', 'standard', [{ n: 20, kind: 'std' }], { difficulty: 1 });
+frisch('start-melodien', 'Erkennst du das Lied?', 'Kinderlieder, Volkslieder, Klassik und Weihnachtslieder zum Raten.', 'musik', 'neon', [{ n: 12, sub: LIED }], { difficulty: 1 });
+frisch('start-flaggenkarte', 'Flagge sucht Land', 'Du siehst eine Flagge und tippst auf der Karte auf das passende Land.', 'geografie', 'weltreise', [{ n: 15, sub: ['Flagge und Karte'] }]);
+frisch('start-landkreise', 'Landkreise in Deutschland', 'Alle 294 Landkreise können drankommen. Findest du sie auf der Karte?', 'geografie', 'weltreise', [{ n: 15, sub: ['Landkreise auf der Karte'] }], { difficulty: 3 });
+frisch('start-fluesse', 'Flüsse und Meere', 'Tippe auf den richtigen Fluss oder das richtige Meer.', 'geografie', 'unterwasser', [{ n: 8, sub: ['Flüsse auf der Karte'] }, { n: 8, sub: ['Meere auf der Karte'] }]);
+const PZ = (n, ...types) => ({ n, sub: ['Puzzles'], types }), stueck = t => puzzle.find(q => q.type === t);
+frisch('start-puzzle', 'Der große Puzzle-Abend', 'Buchstaben, Bilder, Memory, Zeitstrahl und mehr in einem Quiz.', 'gemischt', 'standard', [PZ(2, 'letters'), PZ(2, 'timeline'), PZ(1, 'memory'), PZ(1, 'connect'), PZ(1, 'spell'), PZ(1, 'flag'), PZ(1, 'math'), PZ(1, 'sentence'), PZ(1, 'error'), PZ(1, 'recall')], { plan: [0, stueck('jigsaw'), 1, puzzle.find(q => q.place), 2, 4, 3, stueck('cloze'), 5, stueck('numsort'), 6, 0, 7, 8, 9, 1, stueck('crossword')] });
+frisch('start-schaetzen', 'Gut geschätzt!', 'Jahreszahlen, Höhen, Längen und Flächen. Wer am nächsten dran ist, gewinnt.', 'allgemeinwissen', 'geschichte', [{ n: 10, sub: ['Schätzfragen'] }]);
+frisch('start-orte', 'Triff den Ort', 'Je näher am Ziel, desto mehr Punkte.', 'geografie', 'weltreise', [{ n: 10, sub: ['Städte auf der Karte'] }]);
+frisch('start-weihnachten', 'Weihnachten rund um die Welt', 'Bräuche, Lieder, Filme und Geschichten zum Fest.', 'weihnachten', 'weihnachten', [{ n: 20, cat: ['weihnachten'], kind: 'std' }]);
+frisch('start-geografie', 'Einmal um die Erde', 'Hauptstädte, Flüsse, Gebirge und Rekorde.', 'geografie', 'weltreise', [{ n: 20, cat: ['geografie'], kind: 'std' }]);
+frisch('start-flaggen', 'Flaggen erkennen', 'Welche Flagge gehört zu welchem Land?', 'geografie', 'weltreise', [{ n: 20, cat: ['geografie'], kind: 'flag' }]);
+frisch('start-karten', 'Wo liegt das?', 'Tippe auf die Karte: Welt, Europa und Deutschland.', 'geografie', 'weltreise', [{ n: 16, cat: ['geografie'], sub: ['Länder auf der Karte', 'Städte auf der Karte'] }]);
+frisch('start-geschichte', 'Zeitreise durch die Geschichte', 'Von den Pyramiden bis zur Wiedervereinigung.', 'geschichte', 'mittelalter', [{ n: 20, cat: ['geschichte'], kind: 'std' }]);
+frisch('start-allgemein', 'Allgemeinwissen querbeet', 'Ein bisschen von allem für gemischte Runden.', 'allgemeinwissen', 'standard', [{ n: 20, cat: ['allgemeinwissen'], kind: 'std' }]);
+frisch('start-tiere', 'Tierisch gut', 'Haustiere, Wildtiere, Wälder und Meere.', 'tiere', 'dschungel', [{ n: 20, cat: ['tiere'], kind: 'std' }]);
+frisch('start-musik', 'Ohren auf: das Musikquiz', 'Instrumente, Komponisten und Melodien zum Erkennen.', 'musik', 'neon', [{ n: 12, cat: ['musik'], kind: 'std' }, { n: 4, cat: ['musik'], kind: 'audio' }]);
+frisch('start-filme', 'Film ab!', 'Zeichentrick, Serien und große Rollen.', 'filme', 'dunkel', [{ n: 15, cat: ['filme'], kind: 'std' }]);
+frisch('start-natur', 'Labor und Sternwarte', 'Physik, Chemie, Biologie und Astronomie.', 'naturwissenschaften', 'weltraum', [{ n: 15, cat: ['naturwissenschaften'], kind: 'std' }]);
+frisch('start-sport', 'Anpfiff', 'Fußball, Olympia und Rekorde.', 'sport', 'sommer', [{ n: 15, cat: ['sport'], kind: 'std' }]);
+frisch('start-raetsel', 'Knobelabend', 'Scherzfragen, Logik und Wortspiele.', 'raetsel', 'koenigreich', [{ n: 15, cat: ['raetsel'], kind: 'std' }], { time: 60 });
 quiz('start-familie', 'Familienquiz zum Anpassen', 'Speichere eine Kopie und trage eure Namen und Antworten ein.', 'gemischt', 'geburtstag', [
   { type: 'poll', text: 'Wer steht morgens am frühesten auf?', options: ['Mama', 'Papa', 'Oma', 'Opa'], time: 30 }, { type: 'open', text: 'Was ist Omas Lieblingsessen?', time: 60 }, { type: 'poll', text: 'Wer erzählt die meisten Witze?', options: ['Mama', 'Papa', 'Oma', 'Opa'], time: 30 }, { type: 'poll', text: 'Wer schmückt jedes Jahr den Weihnachtsbaum?', options: ['Mama', 'Papa', 'Die Kinder', 'Alle zusammen'], time: 30 }, { type: 'wordcloud', text: 'Beschreibt unsere Familie mit einem Wort.', time: 45 }], { audience: 'Familien', difficulty: 1 });
 quiz('start-umfrage', 'Stimmungsbild für die Runde', 'Nur Abstimmungen, ganz ohne Gewinner.', 'gemischt', 'sommer', [
@@ -121,4 +179,4 @@ quiz('start-umfrage', 'Stimmungsbild für die Runde', 'Nur Abstimmungen, ganz oh
 for (const z of quizzes) z.questions.forEach((q, i) => { const p = problem(q); if (p) { bad++; console.error(z.id, i, p); } });
 const seed = { categories, library, quizzes }; seed.version = createHash('sha256').update(JSON.stringify(seed).replace(/"id":"[a-z0-9]{12}"/g, '')).digest('hex').slice(0, 12);
 fs.writeFileSync(P('backend/seed.js'), `// Erzeugt durch scripts/build-content.mjs – nicht von Hand ändern.\nexport default ${JSON.stringify(seed).replace(/[\u2028\u2029]/g, '')};\n`);
-console.log(`${base} Wissensfragen + ${library.length - base} Karten-/Audiofragen, ${quizzes.length} Quizze, Version ${seed.version}`); if (bad) process.exit(1);
+console.log(`${base} Wissensfragen + ${library.length - base} weitere (Karten, Flaggen, Lieder, Puzzles), ${quizzes.length} Quizze, Version ${seed.version}`); if (bad) process.exit(1);

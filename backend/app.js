@@ -38,7 +38,7 @@ export async function saveGame(db, d, res, users) {
 export async function cleanup(db, media) {
   const now = Date.now();
   await db.batch([
-    ['DELETE FROM sessions WHERE expires<?', [now]], ['DELETE FROM limits WHERE until<?', [now]], ['DELETE FROM rooms WHERE active<?', [now - DAY]],
+    ['DELETE FROM sessions WHERE expires<?', [now]], ['DELETE FROM limits WHERE until<?', [now]], ['DELETE FROM seen WHERE at<?', [now - 365 * DAY]], ['DELETE FROM rooms WHERE active<?', [now - DAY]],
     ['DELETE FROM games WHERE at<?', [now - 365 * DAY]], ['DELETE FROM plays WHERE at<?', [now - 730 * DAY]],
     ['DELETE FROM reports WHERE done=1 AND at<?', [now - 90 * DAY]], ['DELETE FROM audit WHERE at<?', [now - 365 * DAY]],
   ]);
@@ -52,7 +52,7 @@ export async function cleanup(db, media) {
 }
 async function wipeUser(db, id) {
   await db.batch([
-    ['DELETE FROM quizzes WHERE owner=?', [id]], ['DELETE FROM games WHERE host=?', [id]], ['DELETE FROM plays WHERE user_id=?', [id]], ['DELETE FROM awards WHERE user_id=?', [id]],
+    ['DELETE FROM quizzes WHERE owner=?', [id]], ['DELETE FROM games WHERE host=?', [id]], ['DELETE FROM plays WHERE user_id=?', [id]], ['DELETE FROM seen WHERE user_id=?', [id]], ['DELETE FROM awards WHERE user_id=?', [id]],
     ['DELETE FROM favorites WHERE user_id=?', [id]], ['DELETE FROM templates WHERE user_id=?', [id]], ['UPDATE media SET owner=NULL WHERE owner=?', [id]], ['UPDATE reports SET reporter=NULL WHERE reporter=?', [id]],
     ['DELETE FROM sessions WHERE user_id=?', [id]], ['DELETE FROM users WHERE id=?', [id]],
   ]);
@@ -114,7 +114,7 @@ export function createApp({ db, media, hub, config = {} }) {
 
   on('GET', '/api/boot', async c => ({
     user: pubUser(c.user), categories: await db.all('SELECT c.id,c.name,c.icon,(SELECT COUNT(*) FROM library l WHERE l.category=c.id AND l.active=1) AS n FROM categories c ORDER BY pos,name'),
-    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset, own: m.own }])), avatars: AVATARS, hats: HATS,
+    themes: await themes(), modes: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, { name: m.name, force: m.force, preset: m.preset, own: m.own, gen: m.gen }])), avatars: AVATARS, hats: HATS,
     operator: await setting('operator', config.operator || ''), notice: await setting('notice', ''),
   }));
   on('POST', '/api/auth/register', async c => {
@@ -135,7 +135,7 @@ export function createApp({ db, media, hub, config = {} }) {
     if (u.disabled) fail(403, 'Dieses Konto ist gesperrt.');
     if (c.user?.guest) { // Inhalte des Gastprofils übernehmen
       const g = c.user.id;
-      await db.batch([['UPDATE quizzes SET owner=? WHERE owner=?', [u.id, g]], ['UPDATE games SET host=? WHERE host=?', [u.id, g]], ['UPDATE plays SET user_id=? WHERE user_id=?', [u.id, g]], ['UPDATE media SET owner=? WHERE owner=?', [u.id, g]], ['UPDATE templates SET user_id=? WHERE user_id=?', [u.id, g]], ['UPDATE OR IGNORE favorites SET user_id=? WHERE user_id=?', [u.id, g]]]);
+      await db.batch([['UPDATE quizzes SET owner=? WHERE owner=?', [u.id, g]], ['UPDATE games SET host=? WHERE host=?', [u.id, g]], ['UPDATE plays SET user_id=? WHERE user_id=?', [u.id, g]], ['UPDATE media SET owner=? WHERE owner=?', [u.id, g]], ['UPDATE templates SET user_id=? WHERE user_id=?', [u.id, g]], ['UPDATE OR IGNORE favorites SET user_id=? WHERE user_id=?', [u.id, g]], ['UPDATE OR IGNORE seen SET user_id=? WHERE user_id=?', [u.id, g]]]);
       await wipeUser(db, g);
     }
     await login(c, u.id); return { user: pubUser(u) };
@@ -192,7 +192,7 @@ export function createApp({ db, media, hub, config = {} }) {
   on('POST', '/api/quizzes', async c => { await limit('newq:' + await ipKey(c), 120, 3600); return { id: await insertQuiz(c, sanitizeQuiz(c.body)) }; }, { max: 1.5e6 });
   on('GET', '/api/quizzes/:id', async c => {
     const r = await getQuiz(c, c.p.id), best = c.user ? (await db.get("SELECT MAX(score) b FROM plays WHERE user_id=? AND quiz_id=? AND mode='solo'", c.user.id, r.id))?.b : null;
-    const o = { id: r.id, visibility: r.visibility, builtin: !!r.builtin, own: r.own, edit: r.edit, author: r.author, plays: r.plays, updated: r.updated, best, fav: c.user ? !!await db.get('SELECT 1 x FROM favorites WHERE user_id=? AND quiz_id=?', c.user.id, r.id) : false };
+    const o = { id: r.id, visibility: r.visibility, builtin: !!r.builtin, own: r.own, edit: r.edit, author: r.author, plays: r.plays, updated: r.updated, best, fresh: r.d.pool ? true : undefined, fav: c.user ? !!await db.get('SELECT 1 x FROM favorites WHERE user_id=? AND quiz_id=?', c.user.id, r.id) : false };
     // Lösungen sieht nur, wer das Quiz bearbeiten darf.
     if (r.edit) return { ...o, quiz: r.d, problems: quizProblems(r.d) };
     return { ...o, quiz: { ...r.d, questions: r.d.questions.map(q => ({ type: q.type, text: q.text, difficulty: q.difficulty, bonus: q.bonus, time: q.time })) } };
@@ -239,15 +239,40 @@ export function createApp({ db, media, hub, config = {} }) {
     const W = w.join(' AND '), off = Math.max(0, +g('offset') || 0);
     return { total: (await db.get(`SELECT COUNT(*) n FROM library WHERE ${W}`, ...a)).n, items: (await db.all(`SELECT id,data FROM library WHERE ${W} ORDER BY category,sub,id LIMIT 30 OFFSET ?`, ...a, off)).map(r => ({ ...sanitizeQuestion(JSON.parse(r.data)), id: r.id })), subs: g('category') ? (await db.all('SELECT DISTINCT sub FROM library WHERE active=1 AND category=? ORDER BY sub', g('category'))).map(r => r.sub) : [] };
   });
-  async function randomQuestions({ categories, difficulty, count, time, survey }) {
-    const cats = (Array.isArray(categories) ? categories : []).filter(x => typeof x === 'string').slice(0, 30), w = ['active=1'], a = [];
-    if (cats.length) { w.push(`category IN (${cats.map(() => '?')})`); a.push(...cats); }
-    if ([1, 2, 3].includes(+difficulty)) { w.push('difficulty=?'); a.push(+difficulty); }
-    const n = Math.min(100, Math.max(1, parseInt(count) || 10));
-    return (await db.all(`SELECT data FROM library WHERE ${w.join(' AND ')} ORDER BY RANDOM() LIMIT ?`, ...a, n)).map(r => { const q = JSON.parse(r.data); q.id = newId(); if (time !== undefined && time !== null && time !== '') q.time = +time; return sanitizeQuestion(q); });
+  // Zieht Fragen aus der Bibliothek: zuerst solche, die diese Person noch nie oder am längsten nicht hatte,
+  // gleichmäßig über Kategorien und Themen verteilt und ohne zwei Fragen zum selben Land in einer Runde.
+  const KIND = { std: "type NOT IN ('map','audio') AND data NOT LIKE '%/assets/flags/%'", flag: "type<>'map' AND data LIKE '%/assets/flags/%'", map: "type='map'", audio: "type='audio'" };
+  async function draw({ n, cat = [], sub = [], not = [], kind, diff, types = [] }, user, used = new Set()) {
+    const w = ['active=1'], a = [], within = (col, l, no) => { if (l.length) { w.push(`${col} ${no ? 'NOT ' : ''}IN (${l.map(() => '?')})`); a.push(...l); } };
+    within('category', cat); within('sub', sub); within('sub', not, true); within('type', types); if (KIND[kind]) w.push(`(${KIND[kind]})`); if ([1, 2, 3].includes(+diff)) { w.push('difficulty=?'); a.push(+diff); }
+    const rows = await db.all(`SELECT id,category,sub,(SELECT at FROM seen WHERE user_id=? AND qid=library.id) at FROM library WHERE ${w.join(' AND ')}`, user || '', ...a), l = shuffle(rows).sort((x, y) => (x.at || 0) - (y.at || 0));
+    const nc = new Set(l.map(r => r.category)).size, ns = new Set(l.map(r => r.category + r.sub)).size, out = [], cn = {}, sn = {}, fact = id => id.slice(id.indexOf('-') + 1);
+    const caps = [[Math.ceil(n / Math.max(1, nc)), Math.max(1, Math.ceil(n / Math.max(1, ns)))], [Math.ceil(n / Math.max(1, nc)), Math.max(2, Math.ceil(2 * n / Math.max(1, ns)))], [Infinity, Infinity]];
+    // Zuerst nur Ungesehenes; reicht das nicht, kommen die Fragen dazu, die am längsten her sind
+    for (const [seen, [cc, sc]] of [...caps.map(c => [false, c]), ...caps.map(c => [true, c])]) for (const r of l) {
+      if (out.length >= n) break; const s = r.category + r.sub, f = fact(r.id);
+      if (!seen && r.at || used.has(f) || (cn[r.category] || 0) >= cc || (sn[s] || 0) >= sc) continue;
+      used.add(f); cn[r.category] = (cn[r.category] || 0) + 1; sn[s] = (sn[s] || 0) + 1; out.push(r.id);
+    }
+    const data = new Map(); for (let i = 0; i < out.length; i += 50) { const part = out.slice(i, i + 50); for (const r of await db.all(`SELECT id,data FROM library WHERE id IN (${part.map(() => '?')})`, ...part)) data.set(r.id, JSON.parse(r.data)); }
+    return shuffle(out).map(id => ({ ...sanitizeQuestion(data.get(id)), id: newId(), lib: id }));
+  }
+  const remember = async (user, qs) => { const now = Date.now(), ids = [...new Set(qs.map(q => q.lib).filter(Boolean))]; for (const q of qs) delete q.lib; for (let i = 0; i < ids.length; i += 50) await db.batch(ids.slice(i, i + 50).map(id => ['INSERT INTO seen (user_id,qid,at) VALUES (?,?,?) ON CONFLICT(user_id,qid) DO UPDATE SET at=excluded.at', [user, id, now]])); };
+  const howMany = (v, d = 10) => Math.min(100, Math.max(1, parseInt(v) || d));
+  async function randomQuestions({ categories, difficulty, count, time }, user, used) {
+    const cat = (Array.isArray(categories) ? categories : []).filter(x => typeof x === 'string').slice(0, 30), qs = await draw({ n: howMany(count), cat, diff: difficulty }, user, used);
+    return qs.map(q => time !== undefined && time !== null && time !== '' ? { ...sanitizeQuestion({ ...q, time: +time }), lib: q.lib } : q);
+  }
+  // Fertige Quizze von QuizArena beschreiben nur, welche Themen vorkommen; die Fragen werden bei jedem Spiel neu gezogen.
+  async function fromPool(pool, spec, user, used) {
+    const diff = +spec.difficulty || 0, sum = pool.picks.reduce((a, p) => a + p.n, 0), want = +spec.count && !pool.plan ? Math.min(+spec.count, 100) : sum, got = []; let rest = want;
+    for (const [i, p] of pool.picks.entries()) { const n = i === pool.picks.length - 1 ? rest : Math.min(rest, Math.round(p.n * want / sum)); rest -= n; got.push(n ? await draw({ ...p, n, ...(diff ? { diff } : {}) }, user, used) : []); }
+    const fix = q => pool.time ? { ...q, time: pool.time } : q;
+    if (pool.plan) return pool.plan.map(x => typeof x === 'number' ? got[x].shift() : { ...sanitizeQuestion(x), id: newId() }).filter(Boolean).map(fix);
+    return (pool.keep ? got.flat() : shuffle(got.flat())).map(fix);
   }
   on('POST', '/api/quizzes/random', async c => {
-    const qs = await randomQuestions(c.body); if (!qs.length) fail(400, 'Für diese Auswahl gibt es keine Fragen in der Bibliothek.');
+    const qs = await randomQuestions(c.body, c.user?.id); if (!qs.length) fail(400, 'Für diese Auswahl gibt es keine Fragen in der Bibliothek.');
     const cats = c.body.categories || []; return { id: await insertQuiz(c, sanitizeQuiz({ title: clean(c.body.title, 100) || 'Zufallsquiz', category: cats.length === 1 ? cats[0] : 'gemischt', difficulty: c.body.difficulty || 2, questions: qs })), count: qs.length };
   });
   on('GET', '/api/templates', async c => c.user ? { items: (await db.all('SELECT id,name,data FROM templates WHERE user_id=? ORDER BY name', c.user.id)).map(r => ({ id: r.id, name: r.name, q: sanitizeQuestion(JSON.parse(r.data)) })) } : { items: [] });
@@ -276,9 +301,14 @@ export function createApp({ db, media, hub, config = {} }) {
   });
 
   // ---------- Räume ----------
-  async function part(c, spec, mode) {
+  async function part(c, spec, mode, used = new Set()) {
     if (spec?.quizId) {
-      const r = await getQuiz(c, String(spec.quizId)); let qs = r.d.questions.filter(q => !problem(q));
+      const r = await getQuiz(c, String(spec.quizId));
+      if (r.d.pool && !spec.only) {
+        const qs = await fromPool(r.d.pool, { ...spec, difficulty: mode === 'expert' ? 3 : spec.difficulty }, c.user?.id, used); if (!qs.length) fail(400, 'In diesem Quiz gibt es keine Fragen mit dem gewählten Schwierigkeitsgrad.');
+        await db.run('UPDATE quizzes SET plays=plays+1 WHERE id=?', r.id); return { title: r.d.title, quizId: r.id, category: r.category, difficulty: r.difficulty, theme: r.d.theme, music: r.d.music, questions: qs };
+      }
+      let qs = r.d.questions.filter(q => !problem(q));
       if (Array.isArray(spec.only) && r.edit) qs = r.d.questions.filter(q => spec.only.includes(q.id) && !problem(q));
       if (!qs.length) { const p = quizProblems(r.d)[0]; fail(400, 'Dieses Quiz hat noch keine spielbaren Fragen.' + (p ? ' ' + p.text : '')); }
       if (+spec.difficulty) { qs = qs.filter(q => q.difficulty === +spec.difficulty); if (!qs.length) fail(400, 'In diesem Quiz gibt es keine Fragen mit dem gewählten Schwierigkeitsgrad.'); }
@@ -286,17 +316,34 @@ export function createApp({ db, media, hub, config = {} }) {
       if (!spec.only) await db.run('UPDATE quizzes SET plays=plays+1 WHERE id=?', r.id);
       return { title: r.d.title, quizId: r.id, category: r.category, difficulty: r.difficulty, theme: r.d.theme, music: r.d.music, questions: qs };
     }
-    const rd = spec?.random || {}, qs = await randomQuestions({ ...rd, difficulty: mode === 'expert' ? 3 : rd.difficulty });
+    const rd = spec?.random || {}, qs = await randomQuestions({ ...rd, difficulty: mode === 'expert' ? 3 : rd.difficulty }, c.user?.id, used);
     if (!qs.length) fail(400, 'Für diese Auswahl gibt es keine Fragen in der Bibliothek.');
     const cats = Array.isArray(rd.categories) ? rd.categories : [], n = cats.length ? (await db.all(`SELECT name FROM categories WHERE id IN (${cats.slice(0, 30).map(() => '?')})`, ...cats.slice(0, 30))).map(x => x.name) : [];
     return { title: n.length ? (n.length > 2 ? 'Gemischte Fragen' : n.join(' und ')) : 'Gemischte Fragen', quizId: null, category: cats.length === 1 ? cats[0] : 'gemischt', difficulty: +rd.difficulty || 2, questions: qs };
   }
+  // Modi mit eigenem Fragenvorrat: Themen und Anzahl wählt der Gastgeber
+  const GEN = {
+    maps: { cat: 'geografie', theme: 'weltreise', topics: { flaggen: ['Flagge und Karte'], landkreise: ['Landkreise auf der Karte'], fluesse: ['Flüsse auf der Karte'], meere: ['Meere auf der Karte'], staedte: ['Städte auf der Karte'], laender: ['Länder auf der Karte'] } },
+    melody: { cat: null, theme: 'neon', topics: { kinder: ['Kinderlieder erkennen'], volk: ['Volkslieder erkennen'], weihnachten: ['Weihnachtslieder erkennen'], klassik: ['Klassik erkennen'], welt: ['Lieder der Welt erkennen'] } },
+  };
   async function buildGame(c, b, mode) {
+    const g = await buildFresh(c, b, mode); await remember(c.user.id, g.questions);
+    if (!MODES[mode].own) g.src = JSON.parse(JSON.stringify({ quizId: b.quizId, only: b.only, count: b.count, difficulty: b.difficulty, random: b.random, rounds: b.rounds, title: b.title, gen: b.gen })); return g;
+  }
+  async function buildFresh(c, b, mode) {
+    const G = GEN[MODES[mode].gen];
+    if (G) {
+      const g = b.gen || {}, all = Object.keys(G.topics), on = (Array.isArray(g.topics) ? g.topics : []).filter(t => all.includes(t)), use = shuffle(on.length ? on : all), n = howMany(g.count), used = new Set(), qs = [];
+      for (const [i, t] of use.entries()) { const k = Math.floor(n / use.length) + (i < n % use.length ? 1 : 0); if (k) qs.push(...await draw({ n: k, cat: G.cat ? [G.cat] : [], sub: G.topics[t], diff: g.difficulty }, c.user?.id, used)); }
+      if (qs.length < n) qs.push(...await draw({ n: n - qs.length, cat: G.cat ? [G.cat] : [], sub: use.flatMap(t => G.topics[t]), diff: g.difficulty }, c.user?.id, used));
+      if (!qs.length) fail(400, 'Für diese Auswahl gibt es keine Fragen in der Bibliothek.');
+      return { title: MODES[mode].name, quizId: null, category: G.cat || 'musik', difficulty: +g.difficulty || 2, theme: G.theme, questions: shuffle(qs), rounds: [{ title: MODES[mode].name, end: qs.length - 1 }] };
+    }
     if (MODES[mode].own) return { title: MODES[mode].name, quizId: null, category: 'gemischt', difficulty: 2, questions: [], rounds: [] };
     if (mode === 'tournament') {
       const rs = (Array.isArray(b.rounds) ? b.rounds : []).slice(0, 8); if (rs.length < 2) fail(400, 'Ein Turnier braucht mindestens zwei Runden.');
-      const questions = [], rounds = [];
-      for (const r of rs) { const p = await part(c, r, mode); questions.push(...p.questions); rounds.push({ title: clean(r.title, 40) || p.title, end: questions.length - 1 }); }
+      const questions = [], rounds = [], used = new Set();
+      for (const r of rs) { const p = await part(c, r, mode, used); questions.push(...p.questions); rounds.push({ title: clean(r.title, 40) || p.title, end: questions.length - 1 }); }
       return { title: clean(b.title, 80) || 'Turnier', quizId: null, category: 'gemischt', difficulty: 2, questions, rounds };
     }
     const p = await part(c, b, mode); let qs = p.questions;
@@ -314,7 +361,9 @@ export function createApp({ db, media, hub, config = {} }) {
     if (r.error) fail(503, r.error); return r;
   });
   on('POST', '/api/rooms/:code/reload', async c => {
-    await ensure(c); const mode = Object.hasOwn(MODES, c.body.mode) ? c.body.mode : 'classic', game = await buildGame(c, c.body, mode); delete game.theme; delete game.music;
+    await ensure(c); const mode = Object.hasOwn(MODES, c.body.mode) ? c.body.mode : 'classic', from = c.body.same === true ? await hub.source(c.p.code, String(c.body.token || '')) : null; if (from?.error) fail(400, from.error);
+    if (from && !from.src) return { same: true }; // Raum aus einer älteren Version: dieselben Fragen noch einmal
+    const game = await buildGame(c, from ? from.src : c.body, from ? from.mode : mode); delete game.theme; delete game.music;
     const r = await hub.reload(c.p.code, String(c.body.token || ''), game); if (r.error) fail(400, r.error); return r;
   });
   on('GET', '/api/rooms/public', async () => ({ items: await hub.listPublic() }));
