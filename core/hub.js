@@ -5,9 +5,9 @@ const LIMITS = { idleLobby: 3 * 3600e3, idle: 90 * 60e3, podium: 60 * 60e3, empt
 
 export class Hub {
   // store: { save(data), remove(code), loadAll() }, onFinish(room,result,users), themes()
-  constructor({ store, onFinish, themes, log = () => {}, maxRooms = 500 }) { Object.assign(this, { store, onFinish, themes, log, maxRooms }); this.rooms = new Map(); this.fails = new Map(); this.reported = 0; }
+  constructor({ store, onFinish, themes, log = () => {}, maxRooms = 500 }) { Object.assign(this, { store, onFinish, themes, log, maxRooms }); this.rooms = new Map(); this.tvs = new Map(); this.wish = new Map(); this.fails = new Map(); this.reported = 0; }
   hooks() {
-    return { now: () => Date.now(), themes: this.themes, save: r => Promise.resolve(this.store.save(r.d)).catch(e => this.log('save', e)),
+    return { now: () => Date.now(), themes: this.themes, tv: (r, id) => this.showOn(r, id), save: r => Promise.resolve(this.store.save(r.d)).catch(e => this.log('save', e)),
       finish: (r, res, users) => Promise.resolve(this.onFinish?.(r.d, res, users)).catch(e => this.log('finish', e)),
       closed: r => { this.rooms.delete(r.d.code); Promise.resolve(this.store.remove(r.d.code)).catch(e => this.log('remove', e)); } };
   }
@@ -47,6 +47,21 @@ export class Hub {
   }
   stats() { const l = [...this.rooms.values()]; return { rooms: l.length, connections: l.reduce((a, r) => a + r.conns.size, 0), players: l.reduce((a, r) => a + r.players.length, 0) }; }
 
+  // Wartende Fernseher: Ihre zufällige Kennung steht nur im QR-Code auf dem Bildschirm.
+  showOn(room, id, late) {
+    if (!/^[a-z0-9]{16}$/.test(id)) return 'Dieser Fernseher ist nicht bekannt. Scanne den QR-Code noch einmal.'; if (room.d.screen && room.tvId === id) return null;
+    let c = this.tvs.get(id);
+    if (!c) for (const r of this.rooms.values()) { // Der Fernseher zeigt noch einen Raum: umschalten darf nur, wem der Raum gehört, oder wenn dort kein Admin mehr ist
+      const o = r.screens().find(x => x.tvId === id); if (!o) continue; if (r === room) return null;
+      if (r.d.hostUser !== room.d.hostUser && [...r.conns].some(x => x.role === 'host')) return 'Der Fernseher zeigt gerade ein anderes Spiel.';
+      r.conns.delete(o); r.d.screen = null; r.tvId = null; r.changed(); c = o; break;
+    }
+    if ((!c || c.gone) && !late) { // Fernseher verbindet sich vielleicht gerade neu: kurz warten
+      if (this.wish.size > 500) this.wish.clear(); const w = { room }; this.wish.set(id, w); setTimeout(() => { if (this.wish.get(id) !== w) return; this.wish.delete(id); const e = this.showOn(room, id, true); if (e && !room.closed) for (const x of room.conns) if (x.role === 'host') room.err(x, 'tv', e); }, 6000).unref?.(); return null;
+    }
+    if (!c || c.gone) return 'Der Fernseher ist nicht erreichbar. Öffne QuizArena dort neu und scanne den QR-Code noch einmal.';
+    this.wish.delete(id); this.tvs.delete(id); c.tv = null; room.tvId = id; room.attachScreen(c); return null;
+  }
   // conn: { send(str), close(code, reason), ip, userId, verify(pass, stored) }
   open(conn) { conn.t0 = Date.now(); conn.msgs = 0; }
   async message(conn, raw) {
@@ -59,8 +74,14 @@ export class Hub {
     if (m.t === 'ping') return conn.send('{"t":"pong"}');
     if (conn.room) { if (conn.room.closed) return; return conn.room.onMessage(conn, m); }
     const err = (code, text) => conn.send(JSON.stringify({ t: 'error', code, text, fatal: true }));
-    if (!['host', 'join', 'resume'].includes(m.t) || conn.busy) return;
+    if (!['host', 'join', 'resume', 'tv', 'screen'].includes(m.t) || conn.busy) return;
     if (this.blocked(conn.ip)) return err('limit', 'Zu viele Fehlversuche. Bitte warte fünf Minuten.');
+    if (m.t === 'tv') {
+      if (conn.tv || !/^[a-z0-9]{16}$/.test(m.id || '')) return;
+      const old = this.tvs.get(m.id); if (!old && this.tvs.size >= this.maxRooms) return err('full', 'Zurzeit warten zu viele Fernseher. Bitte versuche es in ein paar Minuten erneut.');
+      if (old) { old.tv = null; old.close(4001, 'ersetzt'); }
+      conn.tv = conn.tvId = m.id; this.tvs.set(m.id, conn); conn.send('{"t":"tv"}'); const w = this.wish.get(m.id); if (w && !w.room.closed) this.showOn(w.room, m.id, true); return;
+    }
     const room = this.rooms.get(String(m.code || '').replace(/\D/g, ''));
     if (!room) { this.fail(conn.ip); return err('gone', 'Diesen Raum gibt es nicht oder er ist abgelaufen.'); }
     if (m.t === 'host') {
@@ -68,6 +89,7 @@ export class Hub {
       if (room.s.hostPlays && !conn.pid && m.name) { const e = room.join(conn, { ...m, spectator: false, isHost: true, userId: conn.userId }); if (e) room.err(conn, ...e); }
       return;
     }
+    if (m.t === 'screen') { if (!room.d.screen || !same(m.token || '', room.d.screen)) { this.fail(conn.ip); return err('token', 'Der Fernseher ist nicht mehr mit diesem Raum verbunden.'); } conn.tvId = String(m.id || '').slice(0, 16); room.tvId = conn.tvId; room.attachScreen(conn); const w = this.wish.get(conn.tvId); if (w && w.room !== room && !w.room.closed) { this.wish.delete(conn.tvId); const e = this.showOn(w.room, conn.tvId, true); if (e) for (const x of w.room.conns) if (x.role === 'host') w.room.err(x, 'tv', e); } return; }
     if (m.t === 'resume') { if (!room.resume(conn, m.token)) { this.fail(conn.ip); err('token', 'Dein Platz in diesem Raum ist nicht mehr vorhanden. Tritt bitte neu bei.'); } return; }
     if (room.d.passHash) {
       conn.busy = true; const ok = !!m.password && await conn.verify(String(m.password).slice(0, 100), room.d.passHash); conn.busy = false;
@@ -77,7 +99,7 @@ export class Hub {
     const e = room.join(conn, { name: m.name, avatar: m.avatar, spectator: m.spectator === true, userId: conn.userId });
     if (e) err(...e);
   }
-  closed(conn) { conn.gone = true; conn.room?.detach(conn); }
+  closed(conn) { conn.gone = true; if (conn.tv && this.tvs.get(conn.tv) === conn) this.tvs.delete(conn.tv); conn.room?.detach(conn); }
   sweep() {
     const now = Date.now();
     for (const [ip, f] of this.fails) if (f.until < now) this.fails.delete(ip);

@@ -40,6 +40,13 @@ export class Room {
     c.pid = this.list.find(p => p.isHost)?.id || null;
     this.conns.add(c); this.touch(); this.send(c, { t: 'joined', role: 'host', code: this.d.code }); this.changed(); return true;
   }
+  // Fernseher: reine Anzeige. Er sieht, was alle sehen dürfen, und kann nichts steuern.
+  attachScreen(c) {
+    for (const o of this.screens()) if (o !== c) { this.send(o, { t: 'closed', text: 'Das Spiel läuft jetzt auf einem anderen Fernseher.' }); this.conns.delete(o); o.close(4001, 'ersetzt'); }
+    this.d.screen ||= hex(24); c.role = 'screen'; c.room = this; c.pid = null; this.conns.add(c); this.touch();
+    this.send(c, { t: 'joined', role: 'screen', code: this.d.code, token: this.d.screen }); this.changed();
+  }
+  screens() { return [...this.conns].filter(c => c.role === 'screen'); }
   // Rückgabe: Fehlercode oder null
   join(c, { name, avatar, spectator, isHost, userId }) {
     const d = this.d;
@@ -101,7 +108,7 @@ export class Room {
         if (!p && c.role !== 'host' || !EMOJIS.includes(m.v) || n - (c.lastEmoji || 0) < 700) return;
         c.lastEmoji = n; return this.all({ t: 'emoji', v: m.v, name: p?.name || '' });
       }
-      case 'leave': if (p && c.role !== 'host') { this.conns.delete(c); if (['lobby', 'podium'].includes(this.d.phase) || p.spectator) { delete this.d.players[p.id]; this.ownDrop(p.id); } c.close(4000, 'verlassen'); this.changed(); this.d.phase === 'question' && this.checkAll(); } return;
+      case 'leave': if (c.role === 'screen') return c.close(4000, 'verlassen'); if (p && c.role !== 'host') { this.conns.delete(c); if (['lobby', 'podium'].includes(this.d.phase) || p.spectator) { delete this.d.players[p.id]; this.ownDrop(p.id); } c.close(4000, 'verlassen'); this.changed(); this.d.phase === 'question' && this.checkAll(); } return;
       case 'host': return c.role === 'host' ? this.hostCmd(c, m) : this.err(c, 'forbidden', 'Nur der Gastgeber darf das.');
     }
   }
@@ -181,6 +188,8 @@ export class Room {
       case 'resume': if (d.paused) { const x = this.now() - d.paused; for (const k of ['deadline', 'openAt', 'endsAt']) if (d[k]) d[k] += x; d.paused = null; this.arm(); this.changed(); } return;
       case 'finish': return ['lobby', 'podium'].includes(d.phase) ? null : this.finish();
       case 'lock': d.locked = !!m.v; return this.changed();
+      case 'tv': { const e = this.h.tv?.(this, String(m.id || '')); return e && this.err(c, 'tv', e); }
+      case 'tvOff': for (const o of this.screens()) { this.send(o, { t: 'closed', text: 'Der Fernseher ist wieder frei.' }); this.conns.delete(o); o.close(4001, 'getrennt'); } d.screen = null; this.tvId = null; return this.changed();
       case 'kick':
         if (!p || p.isHost) return;
         for (const o of [...this.conns]) if (o.pid === p.id) { this.send(o, { t: 'kicked' }); this.conns.delete(o); o.close(4002, 'entfernt'); }
@@ -383,7 +392,7 @@ export class Room {
   flush() { const cache = {}; for (const c of this.conns) this.sendState(c, cache); }
   hosts() { for (const c of this.conns) if (c.role === 'host') this.sendState(c); }
   sendState(c, cache = {}) {
-    const p = c.pid && this.d.players[c.pid], kind = c.role === 'host' ? 'host' : p?.spectator || this.s.showOnPlayers ? 'full' : 'bare';
+    const p = c.pid && this.d.players[c.pid], kind = c.role === 'host' ? 'host' : c.role === 'screen' ? 'screen' : p?.spectator || this.s.showOnPlayers ? 'full' : 'bare';
     const shared = cache[kind] ||= JSON.stringify(this.view(kind));
     this.send(c, `{"t":"state","s":${shared},"me":${JSON.stringify(p ? this.me(p) : null)}}`);
   }
@@ -408,7 +417,7 @@ export class Room {
       code: d.code, phase: d.phase, g: d.gameNo, paused: !!d.paused, locked: d.locked, title: d.title, test: d.test || undefined, total: d.questions.length, pass: !!d.passHash,
       settings: s, n: this.players.length, spectators: this.list.length - this.players.length,
       left: d.phase === 'question' ? (d.endsAt ? Math.max(0, d.endsAt - now) : null) : d.deadline ? Math.max(0, d.deadline - now) : null,
-      hostOn: [...this.conns].some(c => c.role === 'host'),
+      hostOn: [...this.conns].some(c => c.role === 'host'), tv: this.screens().length > 0 || undefined,
     };
     if (s.mode === 'team') v.teams = ['board', 'podium'].includes(d.phase) ? this.teamRank() : d.teams.map((t, i) => ({ i, name: t.name }));
     if (d.phase === 'lobby') { v.players = this.list.map(p => this.pub(p)); v.rounds = d.rounds.length > 1 ? d.rounds.map(r => r.title) : undefined; }
@@ -436,7 +445,7 @@ export class Room {
     if (d.phase === 'reveal' && q?.by) v.by = d.players[q.by]?.name;
     if (d.phase === 'board' && s.mode === 'race') { v.race = this.ranked().slice(0, 8).map(p => this.raceRow(p)); v.finale = d.qi + 1 >= d.questions.length || undefined; }
     if (['reveal', 'board'].includes(d.phase)) v.top = this.ranked().slice(0, 5).map(p => this.row(p));
-    if (d.phase === 'podium') { v.ranking = this.ranked().map(p => this.row(p)); v.compete = d.result?.compete; v.scored = d.result?.scored; if (host || s.mode === 'survey') v.summary = d.result?.questions.map(h => ({ i: h.i, type: h.q.type, text: h.q.text, options: h.q.options, counts: h.counts, n: h.n, correct: h.correct, wrong: h.wrong + h.none, avg: h.values?.length ? h.values.reduce((a, b) => a + b, 0) / h.values.length : undefined, max: h.q.max })); }
+    if (d.phase === 'podium') { v.ranking = this.ranked().map(p => this.row(p)); v.compete = d.result?.compete; v.scored = d.result?.scored; if (host || kind === 'screen' || s.mode === 'survey') v.summary = d.result?.questions.map(h => ({ i: h.i, type: h.q.type, text: h.q.text, options: h.q.options, counts: h.counts, n: h.n, correct: h.correct, wrong: h.wrong + h.none, avg: h.values?.length ? h.values.reduce((a, b) => a + b, 0) / h.values.length : undefined, max: h.q.max })); }
     return v;
   }
   openList(all) { const d = this.d; return Object.entries(d.answers).filter(([id]) => all || d.shownOpen.includes(id)).map(([id, a]) => ({ pid: all ? id : undefined, name: all ? d.players[id]?.name : undefined, text: a.v, shown: d.shownOpen.includes(id), flagged: all && isBlocked(a.v) || undefined })); }

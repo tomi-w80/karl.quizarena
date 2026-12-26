@@ -4,9 +4,10 @@ import { playMusic } from './sound.js';
 import './install.js';
 import * as home from './home.js';
 import * as pages from './pages.js';
+import { isTv, tvHome, tvPair } from './tv.js';
 const root = document.getElementById('app'); let current = null, nav = 0;
 const R = [
-  [/^\/$/, home.home], [/^\/(?:j|beitreten)(?:\/(\d{3} ?\d{3}))?$/, home.join], [/^\/erstellen$/, home.create], [/^\/spiel\/(\d{6})$/, home.play], [/^\/gastgeber\/(\d{6})$/, home.host],
+  [/^\/$/, el => isTv() ? app.go('/tv', true) : home.home(el)], [/^\/tv$/, tvHome], [/^\/tv\/([a-z0-9]{16})$/, tvPair], [/^\/(?:j|beitreten)(?:\/(\d{3} ?\d{3}))?$/, home.join], [/^\/erstellen$/, home.create], [/^\/spiel\/(\d{6})$/, home.play], [/^\/gastgeber\/(\d{6})$/, home.host],
   [/^\/quiz\/([\w-]+)$/, pages.quizPage], [/^\/meine-quizze$/, pages.mine], [/^\/entdecken$/, pages.discover], [/^\/einzelspieler$/, pages.solo], [/^\/raeume$/, pages.rooms], [/^\/spielmodi$/, pages.modes], [/^\/bibliothek$/, pages.library], [/^\/verlauf$/, pages.historyList], [/^\/verlauf\/([\w-]+)$/, pages.historyGame], [/^\/statistik$/, pages.stats], [/^\/einstellungen$/, pages.settings], [/^\/hilfe$/, pages.help], [/^\/datenschutz$/, pages.privacy], [/^\/konto$/, pages.account],
   [/^\/eigene-fragen$/, async el => (await import('./eigene.js')).eigene(el)], [/^\/quiz-machen(?:\/([\w-]+))?$/, async (el, id) => (await import('./eigene.js')).bauen(el, id)], [/^\/editor\/([\w-]+)$/, async (el, id) => (await import('./editor.js')).editor(el, id)], [/^\/admin$/, async el => (await import('./admin.js')).admin(el)],
 ];

@@ -1,4 +1,4 @@
-# QuizArena – Version 4.0
+# QuizArena – Version 6.0
 
 **Spielen. Wissen. Gewinnen.** Kostenlose Online-Quizplattform für Familie, Schule und Feste: Raum erstellen, Code
 teilen, gemeinsam spielen. Mitspieler öffnen nur die Website und geben Code und Namen ein, ohne Anmeldung und ohne
@@ -13,6 +13,7 @@ Installation. Wer mag, installiert QuizArena als App (PWA).
 - **Echter Online-Mehrspieler** über WebSockets: sechsstelliger Code, QR-Code und Einladungslink, Lobby, Teams,
   private und öffentliche Räume, Passwort, Zuschauer, automatische Wiederverbindung
 - **Mitmachen per QR-Code:** direkt in der App scannen, mit der Kamera-App oder den Code eintippen
+- **Fernseher:** `/tv` am Fernseher öffnen, der Admin verbindet ihn per QR-Code mit dem Handy und wählt dort alles aus, oder alles mit der Fernbedienung. Der Fernseher zeigt nur an, steuern kann nur der Admin
 - **Eigenes Profil:** Name, 32 Köpfe (Huhn, Pinguin, Panda …) und 13 Hüte
 - **Der Gastgeber rät mit**, auf Wunsch zeigt sein Gerät nur den Hauptbildschirm
 - **Tierrennen:** Die Figuren laufen nach jeder Frage auf einer Rennbahn weiter, am Ende gibt es einen Zieleinlauf

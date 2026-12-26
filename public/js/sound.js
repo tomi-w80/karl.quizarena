@@ -3,6 +3,7 @@ import { prefs } from './util.js';
 let ac, master, music, timer, playing = null, pos = 0, at = 0;
 const S = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }, hz = n => 440 * 2 ** ((S[n[0]] + (n[1] === '#' ? 1 : 0) + (+n.at(-1) + 1) * 12 - 69) / 12);
 export function unlock() { if (!ac) { const A = window.AudioContext || window.webkitAudioContext; if (!A) return; ac = new A(); master = ac.createGain(); master.connect(ac.destination); music = ac.createGain(); music.connect(master); level(); } if (ac.state === 'suspended') ac.resume(); }
+export const silent = () => !ac || ac.state !== 'running';
 export function level() { if (!ac) return; master.gain.value = (prefs.volume / 100) ** 1.5; music.gain.value = prefs.music ? .5 : 0; }
 addEventListener('prefs', level); for (const e of ['pointerdown', 'keydown']) addEventListener(e, unlock, { passive: true });
 function tone(f, t, d, { type = 'triangle', v = .2, to = master, slide } = {}) { const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(slide, t + d); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .012); g.gain.exponentialRampToValueAtTime(.0008, t + d); o.connect(g).connect(to); o.start(t); o.stop(t + d + .03); }

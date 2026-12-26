@@ -1,4 +1,4 @@
-# Testbericht Version 5.2 (Stand 25.12.2026)
+# Testbericht Version 6.0 (Stand 26.12.2026)
 
 Alle Tests liefen auf **einem Rechner** in der Entwicklungsumgebung. Mehrere Spieler waren mehrere echte Verbindungen zum
 echten Server, aber keine echten Handys und keine verschiedenen Internetanschlüsse.
@@ -12,6 +12,8 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 | Eigenes Quiz (Version 5.1): Frage für Frage gebaut, Seite neu geladen, Titel gegeben, wiedergefunden, geändert, verschoben, gelöscht, gespielt, dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
 | Version 5: Trefferflächen aller Karten, volle Punkte überall in Italien, keine Lösung vor dem Ende, vier Spiele ohne Wiederholung, „Noch einmal“ mit neuen Fragen | `test/v5.test.mjs` |
 | Version 5: Landkarten-Jagd auf Handy und PC angetippt, Melodien raten mit Plattenspieler, Weltreise, Kartenfrage im Editor | `test/v5-browser.mjs` |
+| Fernseher: Verbindung per Admin-Code, reine Anzeige ohne Steuerrechte, keine Lösung vor der Auflösung, fremder Zugriff, Raumwechsel, Neustart | `test/tv.test.mjs` |
+| Fernseher im Browser: Admin-Handy, Pfeiltasten und OK, Anzeige bei 1920 × 1080 und 960 × 540, alle Fragearten passen auf den Bildschirm | `test/tv-browser.mjs`, `test/tv-passt.mjs` |
 | Version 4: Diagramm und Punkteliste nach der Frage, Tierrennen bis zum Zieleinlauf, Geräusche raten mit nachgestelltem Mikrofon, Wer bin ich? mit Foto, Aufnahme im Editor, Mikrofon verweigert | `test/v4-browser.mjs` |
 | Version 3: Gastgeber rät mit, QR-Code mit nachgestellter Kamera gescannt (schräg, verrauscht), fremder QR-Code, keine Kamera, Kopf und Hut, Rangliste | `test/v3-browser.mjs` |
 | Jeder neue Fragetyp: richtig, teilweise und falsch gelöst, keine Lösung vor der Auflösung, keine doppelte Antwort, letzter Stand zählt bei Zeitablauf | `test/puzzles.test.mjs` |
@@ -29,6 +31,8 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 
 ## Noch offen
 
+- [ ] QuizArena auf einem echten Fernseher (Samsung, LG, Fire TV, Google TV): Bild, Fernbedienung und Ton; hier lief es nur in Chromium mit Fernsehgröße und nachgestellten Tasten
+- [ ] Ältere Fernseher: Dort soll eine verständliche Meldung erscheinen, geprüft ist sie nur nachgestellt
 - [ ] Die Lieder nach Gehör prüfen; verglichen wurden nur die Noten von 28 älteren und 6 der 40 neuen Lieder mit einer Notensammlung
 - [ ] Die neuen Wissensfragen einzeln nachschlagen; gegengelesen sind sie, online nachgeschlagen nur einzelne
 - [ ] Aufnahme mit echtem Handymikrofon, vor allem auf dem iPhone, und Abspielen auf anderen Geräten

@@ -88,7 +88,7 @@ export function answerArea(q, send, c = {}) {
   return h('div.answer', h('form', { onsubmit: e => { e.preventDefault(); if (!i.value.trim()) return; e.target.querySelector('.btn').disabled = true; done(i.value); } }, i, h('button.btn.big.green', 'Antwort abgeben'), long ? h('small.center', 'Deine Antwort sieht zuerst nur der Gastgeber.') : null));
 }
 export function hostQuestion(q) {
-  if (PUZ.includes(q.type)) return h('div.hostpuz', { inert: true }, PLAY[q.type](q, { ro: true }));
+  if (PUZ.includes(q.type)) return h('div.hostpuz', { class: 'z-' + q.type, inert: true }, PLAY[q.type](q, { ro: true }));
   if (CHOICE.includes(q.type)) return optionGrid(q, { big: true });
   if (q.type === 'map') return h('div.center', mapBox(q.image, { zoom: false }));
   if (q.type === 'order') return h('ul.sortl.cards', q.options.map(o => h('li', h('span.txt', o.image ? h('img', { src: o.image, alt: '', height: 46 }) : null, o.text))));
