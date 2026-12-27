@@ -11,6 +11,7 @@ QuizArena selbst steht unter der GNU GPL v3 oder später (`LICENSE`). Enthalten 
 | Natural Earth (natural-earth-vector) | Flüsse, Meere, Länderflächen | gemeinfrei |
 | qrcode-generator, © 2009 Kazuhiko Arase | QR-Code (`public/js/vendor`) | MIT, Hinweis im Dateikopf |
 | jsQR 1.4.0, Cosmo Wolfe und Mitwirkende | QR-Code scannen (`public/js/vendor`) | Apache 2.0, `licenses/jsQR-Apache-2.0.txt` |
+| three.js 0.182.0, three.js authors | 3D-Pokal bei der Siegerehrung (`public/js/vendor/three.js`, verkleinert) | MIT, `licenses/three-MIT.txt` |
 | ws | WebSocket-Server | MIT, `licenses/ws-MIT.txt` |
 
 Logo, Oberfläche, Hintergründe, Avatare, Musik, Klänge und Melodien sind für QuizArena entstanden. Musik und

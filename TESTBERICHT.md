@@ -1,4 +1,4 @@
-# Testbericht Version 6.0 (Stand 26.12.2026)
+# Testbericht Version 6.1 (Stand 27.12.2026)
 
 Alle Tests liefen auf **einem Rechner** in der Entwicklungsumgebung. Mehrere Spieler waren mehrere echte Verbindungen zum
 echten Server, aber keine echten Handys und keine verschiedenen Internetanschlüsse.
@@ -7,7 +7,7 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 
 | Bereich | Wie |
 |---|---|
-| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 67 Tests |
+| Spiellogik, Punkte, Rangliste, Konten, Import und Export, Rechte, Wiederverbindung | `npm test`, 69 Tests |
 | Lied erraten (Version 5.2): Sound hochgeladen, falsche Titel ergänzt, im Spiel geraten, Lösung vorher nicht sichtbar; Handy und PC | `test/lied-browser.mjs` |
 | Eigenes Quiz (Version 5.1): Frage für Frage gebaut, Seite neu geladen, Titel gegeben, wiedergefunden, geändert, verschoben, gelöscht, gespielt, dazugemischt, privat gegenüber Fremden; Umriss auf der Karte, Land eintippen; Handy und PC | `test/eigene-browser.mjs`, `test/v5.test.mjs` |
 | Version 5: Trefferflächen aller Karten, volle Punkte überall in Italien, keine Lösung vor dem Ende, vier Spiele ohne Wiederholung, „Noch einmal“ mit neuen Fragen | `test/v5.test.mjs` |
@@ -22,6 +22,7 @@ echten Server, aber keine echten Handys und keine verschiedenen Internetanschlü
 | Jeder neue Fragetyp im Editor angelegt, gespeichert und neu geladen, Bilderpuzzle mit Bild-Upload | `test/editor-browser.mjs` |
 | Update von Version 4 (früher auch von Version 1, 2 und 3): Konto, Quiz, Spielverlauf und ein laufendes Spiel mit Punktestand bleiben | `test/upgrade.mjs` |
 | Grafikstufen, Schalter, reduzierte Bewegung, Einstellungen, Profil, Administration, schmales Handy mit großer Schrift | `test/grafik.mjs` |
+| 3D-Grafik: Kulissen je Format, Bilder der Spielmodi, Pokal und Krone drehbar, Rückfall ohne Bilder und ohne schnelle Grafik, Freigabe des Grafikspeichers | `test/grafik3d.mjs` |
 | Ganzer Durchlauf auf PC, Handy und Tablet, alle Spielwelten, Weihnachts-, Königs- und Teammodus | `test/e2e.mjs`, `test/looks.mjs` |
 | Last: 10 Räume mit je 50 Spielern | 2.000 Antworten, alle verbunden, keine falsch gewertet, Lösung nach höchstens 78 ms |
 | PWA: installierbar, Start ohne Netz mit Hinweis | `test/pwa.mjs` |
@@ -32,6 +33,7 @@ Nur mit Version 1.0 geprüft: Docker hinter nginx mit HTTPS, Container-Austausch
 ## Noch offen
 
 - [ ] QuizArena auf einem echten Fernseher (Samsung, LG, Fire TV, Google TV): Bild, Fernbedienung und Ton; hier lief es nur in Chromium mit Fernsehgröße und nachgestellten Tasten
+- [ ] 3D-Pokal auf echten Handys und Fernsehern; hier lief er nur mit nachgestellter Grafikkarte
 - [ ] Ältere Fernseher: Dort soll eine verständliche Meldung erscheinen, geprüft ist sie nur nachgestellt
 - [ ] Die Lieder nach Gehör prüfen; verglichen wurden nur die Noten von 28 älteren und 6 der 40 neuen Lieder mit einer Notensammlung
 - [ ] Die neuen Wissensfragen einzeln nachschlagen; gegengelesen sind sie, online nachgeschlagen nur einzelne

@@ -1,4 +1,4 @@
-// Vorschaubilder der Spielmodi: eine Spielwelt als Kulisse, davor ein eigenes Motiv.
+// Vorschaubilder der Spielmodi: 3D-Bilder aus blender/modi.py. Fehlt eines, wird das Motiv vor seiner Spielwelt gezeichnet.
 import { h, svg } from './util.js';
 import { thumb } from './theme.js';
 const p = (d, fill, x = {}) => svg('path', { d, fill, ...x }), c = (cx, cy, r, fill, x = {}) => svg('circle', { cx, cy, r, fill, ...x }), rc = (x, y, width, height, fill, rx = 0, o = {}) => svg('rect', { x, y, width, height, fill, rx, ...o }), g = (t, ...k) => svg('g', { transform: t }, ...k);
@@ -25,5 +25,6 @@ const ART = {
   expert: ['weltraum', () => [p('M0-44L66-16L0 12L-66-16z', V), p('M-36 0V26C-22 42 22 42 36 26V0L0 15z', '#5b34c4'), p('M56-12V24', 'none', { stroke: Y, 'stroke-width': 5 }), c(56, 30, 8, Y), star(-52, 38, 11, Y), star(12, 52, 8, W)]],
   solo: ['sommer', () => [c(0, 0, 56, W), c(0, 0, 44, R), c(0, 0, 31, W), c(0, 0, 18, R), g('rotate(-38)', rc(2, -3, 66, 6, '#5b3a1e', 2), p('M62-12L82-12L74 0L82 12H62L54 0z', B), p('M-2 0L12-8V8z', '#d8def5'))]],
 };
-export function modeArt(k) { const [t, draw] = ART[k] || ART.classic, cv = h('canvas', { 'aria-hidden': 'true' }); requestAnimationFrame(() => thumb(cv, t, 360, 220)); return h('div.art', cv, svg('svg', { viewBox: '-100 -75 200 150', 'aria-hidden': 'true' }, draw())); }
+const drawnArt = k => { const [t, draw] = ART[k] || ART.classic, cv = h('canvas', { 'aria-hidden': 'true' }); requestAnimationFrame(() => thumb(cv, t, 360, 220)); return h('div.art', cv, svg('svg', { viewBox: '-100 -75 200 150', 'aria-hidden': 'true' }, draw())); };
+export function modeArt(k) { const img = h('img', { src: `/assets/modi/${ART[k] ? k : 'classic'}.webp`, alt: '', width: 640, height: 392, loading: 'lazy', decoding: 'async' }); img.addEventListener('error', () => img.parentNode?.replaceWith(drawnArt(k)), { once: true }); return h('div.art', { 'aria-hidden': 'true' }, img); }
 export function worldArt(k) { const cv = h('canvas', { 'aria-hidden': 'true' }); requestAnimationFrame(() => thumb(cv, k, 300, 180)); return cv; }

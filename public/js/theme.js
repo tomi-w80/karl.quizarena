@@ -1,6 +1,8 @@
-// 17 Spielwelten: je eigene Farben, eine gezeichnete Kulisse und passende Bewegung. Alles selbst gezeichnet, keine Bilddateien.
+// 17 Spielwelten: je eigene Farben, eine 3D-Kulisse (mit Blender gebaut, siehe blender/) und passende Bewegung.
+// Lädt ein Bild nicht, wird die Kulisse wie früher gezeichnet.
 import { prefs, calm } from './util.js';
 import LAND from './land.js';
+import LICHT from './lichter.js';
 export const T = {
   standard: { name: 'Quizstudio', c: ['#0b1038', '#3a1f94'], tile: '#2c2a7c', a: '#5b5cf0', scene: 'studio', p: 'beam' },
   weihnachten: { name: 'Weihnachtswelt', c: ['#071a33', '#17504f'], tile: '#175049', a: '#d8344a', scene: 'village', p: 'snow' },
@@ -48,11 +50,37 @@ export function applyLook() {
 }
 function resize() {
   W = innerWidth; H = innerHeight; document.documentElement.dataset.gfx = level(); dpr = Math.min(LV[level()].dpr, devicePixelRatio || 1);
-  for (const c of [bg, fxc, cfc]) { c.width = W * dpr; c.height = H * dpr; } const c = bg.getContext('2d'); c.scale(dpr, dpr); paint(c, cur, W, H, light()); ctx = fxc.getContext('2d'); seed(); loop(true);
+  for (const c of [bg, fxc, cfc]) { c.width = W * dpr; c.height = H * dpr; } const c = bg.getContext('2d'); c.scale(dpr, dpr); pic = null; backdrop(c); ctx = fxc.getContext('2d'); seed(); loop(true);
+}
+// ---------- 3D-Kulissen ----------
+// Bild je Spielwelt und Format. pic ist gesetzt, sobald die Kulisse der Seite ein Bild ist.
+let pic = null; const PICS = new Map(), file3d = (name, art) => `/assets/welten/${name}-${art}.webp`;
+function picture(name, art) { const k = file3d(name, art); if (!PICS.has(k)) { const i = new Image(), e = { img: i, ok: null }; i.decoding = 'async'; e.ready = new Promise(res => { i.onload = () => res(e.ok = true); i.onerror = () => { PICS.delete(k); res(e.ok = false); }; }); i.src = k; PICS.set(k, e); if (PICS.size > 44) PICS.delete(PICS.keys().next().value); } return PICS.get(k); }
+const has3d = name => T[name].scene !== 'none', DIM = { standard: .36, winter: .5, sommer: .5, rom: .5, schule: .42, weltreise: .42, dschungel: .4, unterwasser: .4, mittelalter: .4 };
+function cover(c, img, w, h) { const s = Math.max(w / img.naturalWidth, h / img.naturalHeight), iw = img.naturalWidth * s, ih = img.naturalHeight * s, x = (w - iw) / 2, y = (h - ih) / 2; c.drawImage(img, x, y, iw, ih); return { x, y, w: iw, h: ih }; }
+function backdrop(c) {
+  const name = cur, lt = light(); if (lt || !has3d(name)) return paint(c, name, W, H, lt);
+  const art = W < H * .9 ? 'hoch' : 'quer', e = picture(name, art), t = T[name], g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, t.c[0]); g.addColorStop(1, t.c[1]); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const draw = () => { const box = cover(c, e.img, W, H), a = DIM[name] || .22, v = c.createLinearGradient(0, 0, 0, H), q = x => t.c[0] + Math.round(x * 255).toString(16).padStart(2, '0'); v.addColorStop(0, q(Math.min(.8, a * 1.5))); v.addColorStop(.5, q(a)); v.addColorStop(1, q(a * 1.25)); c.fillStyle = v; c.fillRect(0, 0, W, H); pic = { ...box, art, name, l: LICHT[name]?.[art] || [] }; };
+  if (e.ok) return draw(); const w = W, ht = H; e.ready.then(ok => { if (cur !== name || light() || w !== W || ht !== H) return; if (ok) { draw(); if (!calm()) bg.animate([{ opacity: .25 }, { opacity: 1 }], { duration: 450, easing: 'ease-out' }); } else { paint(c, name, W, H, false); drawn = true; } loop(true); }); drawn = false;
+}
+let drawn = false; const SPR = new Map();
+function sprite(col) { if (!SPR.has(col)) { const s = document.createElement('canvas'); s.width = s.height = 64; const c = s.getContext('2d'), g = c.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, col + 'd0'); g.addColorStop(.3, col + '55'); g.addColorStop(1, col + '00'); c.fillStyle = g; c.fillRect(0, 0, 64, 64); SPR.set(col, s); } return SPR.get(col); }
+// Lampen, Kerzen und Kugeln im Bild funkeln genau dort, wo Blender sie gerechnet hat; Bühne, Meer und Dschungel bekommen wandernde Strahlen.
+function glint(c, t, lv) {
+  const s = T[pic.name].scene, flame = /throne|castle|history|balloons|pumpkins/.test(s), k = pic.art === 'hoch' ? pic.h * .667 : pic.w * .833; c.globalCompositeOperation = 'lighter';
+  if (prefs.gfxGlow) pic.l.forEach(([x, y, z, col], i) => { const px = pic.x + x * pic.w, py = pic.y + y * pic.h; if (px < -40 || px > W + 40) return; const r = Math.max(9, z * k * 2.1) * (flame ? 1 + Math.sin(t / 95 + i * 5) * .13 : 1); c.globalAlpha = flame ? .6 + .3 * Math.sin(t / 130 + i * 3) : .12 + .75 * Math.max(0, Math.sin(t / 800 + i * 2.4)) ** 2; c.drawImage(sprite(col), px - r, py - r, r * 2, r * 2); });
+  c.globalAlpha = 1; const ray = { studio: ['255,201,60', '120,130,255', '255,95,162', '66,217,255'], reef: ['170,235,255'], jungle: ['255,246,190'] }[s];
+  if (ray && lv > 0) { const n = W < 700 ? 3 : 5; for (let i = 0; i < n; i++) { const x = W * (i + .5) / n, a = Math.sin(t / 3400 + i * 1.7) * .26 + (i - (n - 1) / 2) * -.07, L = H * .95, g = c.createLinearGradient(x, 0, x + Math.sin(a) * L, L), col = ray[i % ray.length]; g.addColorStop(0, `rgba(${col},.15)`); g.addColorStop(1, `rgba(${col},0)`); c.fillStyle = g; c.beginPath(); c.moveTo(x - 6, 0); c.lineTo(x + 6, 0); c.lineTo(x + Math.sin(a + .1) * L, L); c.lineTo(x + Math.sin(a - .1) * L, L); c.fill(); } }
+  if (s === 'space' && lv > 1) { const q = t / 5200 % 1; if (q < .16) { const p = q / .16; c.strokeStyle = wht(.9 * (1 - p)); c.lineWidth = 2; c.beginPath(); c.moveTo(W * (.3 + p * .4), H * (.08 + p * .24)); c.lineTo(W * (.3 + p * .4) - 90, H * (.08 + p * .24) - 45); c.stroke(); } }
+  c.globalCompositeOperation = 'source-over';
 }
 function seed() { const k = T[cur].p, n = moves() && prefs.gfxParts ? Math.round(({ snow: 90, ember: 24, gold: 34, star: 100, chalk: 20, confetti: 40, bat: 9, sun: 14, firefly: 30, bubble: 34, neon: 20, laurel: 16, beam: 26 }[k] || 0) * LV[level()].n * Math.min(1, W * H / 9e5 + .35)) : 0; parts = light() ? [] : Array.from({ length: n }, () => ({ x: R(0, W), y: R(0, H), r: Math.random(), v: R(.5, 1.5), a: R(0, 7), c: COL[Math.floor(R(0, 6))] })); }
 // Kleines Standbild einer Spielwelt, zum Beispiel für Auswahlkarten
-export function thumb(cv, name, w = 320, h = 180) { cv.width = w; cv.height = h; const c = cv.getContext('2d'); paint(c, T[name] ? name : 'standard', w, h, false); overlay(c, T[name] ? name : 'standard', w, h, 2600, 2); return cv; }
+export function thumb(cv, name, w = 320, h = 180) {
+  if (!T[name]) name = 'standard'; cv.width = w; cv.height = h; const c = cv.getContext('2d'), old = () => { paint(c, name, w, h, false); overlay(c, name, w, h, 2600, 2); }; if (!has3d(name)) { old(); return cv; }
+  c.fillStyle = T[name].tile; c.fillRect(0, 0, w, h); const e = picture(name, 'klein'), go = ok => ok ? cover(c, e.img, w, h) : old(); e.ok ? go(true) : e.ready.then(go); return cv;
+}
 
 const rnd = i => { const s = Math.sin(i * 127.1 + 3) * 43758.5; return s - Math.floor(s); }, wht = a => `rgba(255,255,255,${a})`, dark = a => `rgba(0,0,0,${a})`;
 const tools = c => {
@@ -155,7 +183,7 @@ function overlay(c, name, W, H, t, lv) {
 }
 function frame(dt, t) {
   const c = ctx; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, fxc.width, fxc.height); c.scale(dpr, dpr); const k = T[cur].p, dot = (x, y, r) => { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); };
-  if (prefs.gfxBg && !light() || calm() || level() === 0) if (!light()) { c.save(); if (level() === 3) c.translate(mx * -8, my * -5); overlay(c, cur, W, H, moves() && prefs.gfxBg ? t : 2600, level()); c.restore(); }
+  if (!light()) { c.save(); const now = moves() && prefs.gfxBg ? t : 2600; if (pic) glint(c, now, moves() ? level() : 0); else if (drawn || !has3d(cur)) { if (level() === 3) c.translate(mx * -8, my * -5); overlay(c, cur, W, H, now, level()); } c.restore(); }
   for (const p of parts) {
     const up = d => { p.y -= d * dt; if (p.y < -20) { p.y = H + 20; p.x = R(0, W); } }, dn = d => { p.y += d * dt; if (p.y > H + 20) { p.y = -20; p.x = R(0, W); } };
     if (k === 'beam') { up(10 * p.v); p.x += Math.sin(t / 1700 + p.a) * 8 * dt; c.fillStyle = `rgba(255,236,190,${.12 + .3 * Math.abs(Math.sin(t / 1300 + p.a))})`; dot(p.x, p.y, .8 + p.r * 1.8); }

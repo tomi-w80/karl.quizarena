@@ -8,6 +8,7 @@ import { ownDlg } from './record.js';
 import { travelMap } from './travel.js';
 import { raceTrack } from './race.js';
 import { isTv, myTv, forgetTv, tvDlg } from './tv.js';
+import { trophy } from './pokal.js';
 import qrcode from './vendor/qrcode.js';
 const EMO = ['👏', '😂', '😮', '❤️', '🎉', '🔥', '😭', '🎄'];
 export const link = c => `${location.origin}/j/${c}`;
@@ -177,7 +178,7 @@ export class Game {
     else {
       const rows = s.teams ? s.teams.map(t => ({ ...t, id: 't' + t.i })) : r, w = rows[0], order = [rows[1], rows[0], rows[2]];
       main.append(h('h1.center.sign', { style: { fontSize: 'clamp(1.7rem,5vw,3.2rem)' } }, king && w ? `${w.name} ${avParts(w.avatar)[0] === 'koenigin' && w.avatar ? 'ist Quizkönigin' : w.avatar && avParts(w.avatar)[0] === 'koenig' ? 'ist Quizkönig' : 'trägt die Quizkrone'}!` : 'Siegerehrung')); if (xm) main.append(h('div.lights', { 'aria-hidden': 'true' }, Array.from({ length: 14 }, (_, i) => h('i', { class: 'k' + i % 5 }))));
-      const tv = this.big && isTv(), pod = h('div.podium', order.map((p, i) => { const pos = [2, 1, 3][i]; return p ? h('div.pod', { class: `p${pos} ${king && pos === 1 ? 'throne' : ''}` }, king && pos === 1 ? h('span.crown', '👑') : h('span.medal', ['🥈', '🥇', '🥉'][i]), p.avatar ? avatar(p.avatar) : null, h('strong', p.name), h('span', `${fmt(p.score)} Punkte`), h('i', { class: '' }, p.rank)) : h('div.pod'); })); if (!tv) main.append(pod);
+      const tv = this.big && isTv(), pod = h('div.podium', order.map((p, i) => { const pos = [2, 1, 3][i]; return p ? h('div.pod', { class: `p${pos} ${king && pos === 1 ? 'throne' : ''}` }, pos === 1 ? trophy(king ? 'krone' : 'pokal') : h('span.medal', ['🥈', '🥇', '🥉'][i]), p.avatar ? avatar(p.avatar) : null, h('strong', p.name), h('span', `${fmt(p.score)} Punkte`), h('i', { class: '' }, p.rank)) : h('div.pod'); })); if (!tv) main.append(pod);
       if (xm) main.append(h('div.gifts', { 'aria-hidden': 'true' }, '🎁 🎄 🎁 ⭐ 🎁 🎄 🎁'));
       if (me && !me.spectator) main.append(h('div.status', { style: { flex: 'none', padding: 0 } }, h('h2', `Du bist auf Platz ${me.rank} mit ${fmt(me.score)} Punkten.`), P.awardChips(me.awards)));
       const fin = h('section.final', h('h2.center', s.teams ? 'Alle Spieler' : 'Rangliste'), P.boardList(r, me?.id)); main.append(tv ? h('div.duo.fin', pod, fin) : fin, h('small.center', 'Bei Punktgleichheit zählen erst die richtigen Antworten, dann die kürzere Antwortzeit.'));
